@@ -1,0 +1,1 @@
+- 2026-11-28: Kev, 28 Nov 2026 (relayed): wants 30 minutes every morning learning the disciplines the way Dallas Willard set them up (The Spirit of the Disciplines, with Comer and Ortberg as companions). Draft 12-week plan from Mon 30 Nov in employees/barnabas/workshop/seed/disciplines/; awaiting his yes on time slot and purchases.
