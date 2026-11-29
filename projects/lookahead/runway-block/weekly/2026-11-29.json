@@ -1,0 +1,152 @@
+{
+ "asOf": "2026-11-29",
+ "generatedAt": "2026-11-29T21:14:18.171Z",
+ "owner": "Kev",
+ "weeks": 8,
+ "startSunday": "2026-11-29",
+ "horizons": {
+  "w2": "2026-12-12",
+  "w4": "2026-12-26",
+  "w6": "2027-01-09"
+ },
+ "events": [
+  {
+   "id": "f-1203",
+   "title": "Family",
+   "start": "2026-12-03",
+   "end": "2026-12-03",
+   "kind": "milestone",
+   "status": "tentative",
+   "who": "Family",
+   "note": "",
+   "source": "page"
+  },
+  {
+   "id": "12-06-bday",
+   "title": "Nick's birthday",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "kind": "family",
+   "status": "confirmed",
+   "who": "Family",
+   "note": "",
+   "source": "calendar"
+  },
+  {
+   "id": "f-1210",
+   "title": "Family",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "kind": "milestone",
+   "status": "tentative",
+   "who": "Family",
+   "note": "",
+   "source": "page"
+  },
+  {
+   "id": "c12-forum-1215",
+   "title": "C12 Forum",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "kind": "work",
+   "status": "confirmed",
+   "who": "Kev",
+   "note": "Third Tuesday. Jethro has the prep pack ready 48 hours before.",
+   "source": "page"
+  },
+  {
+   "id": "f-1215-break",
+   "title": "Family",
+   "start": "2026-12-15",
+   "end": "2026-12-31",
+   "kind": "family",
+   "status": "confirmed",
+   "who": "Family",
+   "note": "",
+   "source": "page"
+  },
+  {
+   "id": "f-1220",
+   "title": "Family",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "kind": "family",
+   "status": "confirmed",
+   "who": "Family",
+   "note": "",
+   "source": "calendar"
+  },
+  {
+   "id": "christmas",
+   "title": "Christmas",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "kind": "milestone",
+   "status": "confirmed",
+   "who": "Family",
+   "note": "",
+   "source": "page"
+  },
+  {
+   "id": "12-27-bday",
+   "title": "Luis' birthday",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "kind": "family",
+   "status": "confirmed",
+   "who": "Family",
+   "note": "",
+   "source": "calendar"
+  },
+  {
+   "id": "new-year",
+   "title": "New Year's Day",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "kind": "milestone",
+   "status": "confirmed",
+   "who": "Family",
+   "note": "",
+   "source": "page"
+  },
+  {
+   "id": "0107-bday",
+   "title": "Chris Catalano's birthday",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "kind": "family",
+   "status": "confirmed",
+   "who": "Family",
+   "note": "",
+   "source": "calendar"
+  },
+  {
+   "id": "f-0107b",
+   "title": "Family",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "kind": "milestone",
+   "status": "tentative",
+   "who": "Family",
+   "note": "",
+   "source": "page"
+  },
+  {
+   "id": "c12-forum-0119",
+   "title": "C12 Forum",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "kind": "work",
+   "status": "confirmed",
+   "who": "Kev",
+   "note": "Third Tuesday. Jethro has the prep pack ready 48 hours before.",
+   "source": "page"
+  }
+ ],
+ "openDecisions": [
+  {
+   "title": "Family decision",
+   "decideBy": "2026-11-30"
+  }
+ ]
+}
