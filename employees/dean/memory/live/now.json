@@ -1,19 +1,21 @@
 {
-  "task": "Role playbooks v1 (t-202611162050-rplb)",
+  "task": "Routine check-in (sync patrol ticket t-202611290625-sden): memory read, nothing in flight",
   "since": "2026-11-03T22:50:00Z",
-  "state": "v1 playbook markdown drafted, not published, not committed. Riley pack checked and patched (day-90 stop, title TBD, gatekeeper yes, training status). Bran partial: guide is in Drive, not read.",
+  "state": "idle",
   "files": [
     "projects/workforce/playbooks/README.md",
     "projects/workforce/playbooks/riley-backend-support.md",
     "projects/workforce/hiring/riley-backend-support.md"
   ],
   "page": "https://claude.ai/artifact/4Nasro5TiVN8G5Wta6k2jT",
-  "updated": "2026-11-16T23:59:00Z",
+  "updated": "2026-11-29T14:45:00Z",
   "blockedOn": "Kev: Sadie/Rex/Presley hires, WIP & PIPE style, Drive read of Bran's guide, Riley week-2 rehearsal and track",
   "on": "Recorded trainings plan done (Eden 101 + Eden U library); waiting on Kev for dates and Drive folder OK",
-  "updatedAt": "2026-11-24T15:20:00Z",
+  "updatedAt": "2026-11-29T14:45:00Z",
   "last": "Role playbooks v1 drafted under projects/workforce/playbooks/ (7 files + README)",
   "open": [
     "Eden 101 recording: dates (1 and 3 Dec proposed), Drive folder OK, room, GPS refresh"
-  ]
+  ],
+  "lastRun": "2026-11-29T14:45:00Z",
+  "note": "Sun 29 Nov check-in: live memory read. Due this week: Wed 2 Dec Headhunter Training page; Fri 4 Dec weekly scorecard (Crelate pull, 42-box cards) and Sunday 6 Dec lab review with 2-3 asks. Still waiting on Kev: Eden 101 recording dates (1 and 3 Dec proposed), Drive folder OK, Sadie/Rex/Presley hires. Nothing sent or committed."
 }

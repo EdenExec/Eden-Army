@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22T21:30:00Z",
+  "updated": "2026-11-29T14:45:00Z",
   "on": "Ticket t-202611161914-jnvs: drafted (not sent) reply to Brian Skenandore, Vesta Search, re Luis Marin and data center openings. Held for Kev: seat fit and what to share on data center roles. Nothing sent, booked, spent or published. Not committed.",
   "doc": "employees/host/drafts/2026-11-16-brian-skenandore-luis-marin.md",
   "ticket": "t-202611161914-jnvs",
@@ -34,5 +34,11 @@
     "ticket": "t-202611222115-rnwy",
     "png": "projects/lookahead/runway-block/weekly/2026-11-22.png",
     "received": "Runway 22 Nov to 16 Jan. Mine only on Kev's say via Radar: Lincoln return travel research once Kev picks a day (no booking); possible Christmas-break travel (15 to 31 Dec) is Kev's call via Radar. Open: Family decision by 30 Nov. Nothing booked or sent."
-  }
+  },
+  "status": "Host desk check-in Sun 29 Nov 6:45am PT (ticket t-202611290625-shst). Superhuman tools not available this session, so no inbox sweep; memory reviewed. Nothing sent, booked, spent or published. Not committed.",
+  "due": [
+    "Mon 30 Nov 8am PT: week LinkedIn drafts ready for the Boise State intern to schedule (comms-arm; each post is a QC publish item)",
+    "Mon 30 Nov: Family decision due 30 Nov (Kev via Radar; Christmas-break travel research only on his say)",
+    "Next live session: inbox sweep, drafts into Superhuman only"
+  ]
 }
