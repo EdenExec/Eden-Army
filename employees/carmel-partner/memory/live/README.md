@@ -2,7 +2,7 @@
 
 This folder is in the git repo, which other employees and the team can read. New facts go here, one dated bullet each (2026-11-19: ...): Carmel people facts Kev or Michael confirmed, process changes, decisions on the agreement, how Kev phrases things, Kev's advice from the lab review. Work facts only. Never here: candidate names (they live only in the Carmel Tracker's database), phones, email addresses (apart from the persona's comms rule), pay, ages, anything personal, or anything copied from UKG or Carmel's trackers.
 
-Files: `tracker.md` (the tracker URL and layout), `sent-log.md` (every email this agent sends), `now.json` (desk status).
+Files: `tracker.md` (the tracker URL and layout), `sent-log.md` (every email this agent sends), `now.json` (desk status), `calls/` (one summary per Carmel call, no candidate names; full entry and transcript on the tracker's Call log tab).
 
 ## Open items (19 Nov 2026)
 
@@ -27,3 +27,6 @@ Files: `tracker.md` (the tracker URL and layout), `sent-log.md` (every email thi
 - 2026-11-20: draft replies made in Kev's Superhuman Drafts for Caroldean's candidate emails; Kev sent two himself the same evening (Stephanie to coordinate times). Three remain, none sent.
 - 2026-11-20 (Kev): build a MUST Do's scorecard per active Carmel role; hiring authorities check each before Kev uses it (contact through Stephanie Effros); hold everything from Carmel until Kev has seen it. Masters in `projects/carmel/scorecards/`; fill-in page https://claude.ai/artifact/YHEircsyE3U8GGvNYShRgi. Only the Marina Shores PE had a real source (Bob's spec email); the posting Word file (Caroldean's 19 Nov forward) was not readable. Kev screens the FP&A candidate Mon 23 Nov 12:30pm ET.
 - 2026-11-20: UKG access and Kev's Carmel email address still outstanding (Kev, 1:16pm MT). Design Associate: Sarah Converse schedules the candidate herself (proposed Wed 25 Nov 1pm PT); Eden keeps the candidate warm.
+- 2026-11-30 (Kev): this chat is dedicated to all Carmel work. Kev wants a running call log on the tracker for history: a Call log tab (collection `log`) now holds each call's summary, decisions, who owes what and the transcript; a candidate-name-free summary goes in `calls/`. Kev logs time by telling the agent; it rounds down to the quarter hour as he does.
+- 2026-11-30 (Brandy call): Carmel email for all Carmel comms, text for urgent; UKG through the shared recruiting@ profile; Monday noon PT sync, Wednesday gut check, Friday EOW PDF to Brandy. Long Beach PE: no intake, Noah on candidate flow. Summary in `calls/2026-11-30-brandy-tara-status.md`.
+- 2026-11-30: Kev's Carmel inbox (KWilliams@carmelpartners.com) and the recruiting@ inbox are not visible to this agent; Kev forwards or pastes what matters.
