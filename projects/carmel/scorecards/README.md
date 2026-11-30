@@ -15,7 +15,7 @@ Role templates only. No candidate names, phones, emails or pay. Drafted 20 Nov 2
 | 2 | Senior Analyst, Asset Management, NY | Carly Lenderts | From intake notes, confirm with the HA (thinnest) | Draft |
 | 3 | Analyst, Acquisitions & Development, NY | Lee and Elaine | From intake notes, confirm with the HA | Draft |
 | 4 | Marina Shores Project Engineer, Long Beach | Bob Robinson, Ryan Molina | From Bob's spec email; JD file exists but unread | Draft |
-| 5 | Development Execution & Capital Projects, Santa Monica | Eric Snow | Stub from intake notes | Do not use until Eric confirms |
+| 5 | Associate, Development Execution & Capital Projects, Santa Monica | Eric Snow | v2 from Eric's intake, 30 Nov | Ready for Kev; then to Eric |
 
 Not built: Design Associate (Sarah Converse runs her own screens; Eden only keeps the candidate warm), Investor Relations and IR Analyst (offer out or not posted), Director of Capital Projects and Senior Associate, Investor Services (filled or at offer).
 

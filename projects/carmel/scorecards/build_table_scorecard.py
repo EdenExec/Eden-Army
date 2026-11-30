@@ -132,22 +132,35 @@ ROLES = {
             "Why a project running into 2029? What would keep you on it?"],
     ),
     "dev": dict(
-        role="Development Execution & Capital Projects (Santa Monica), STUB",
-        ha="Eric Snow (with Kim Hoeksema, to confirm)",
-        lines=["STUB: do not use as a screen until Eric confirms must-haves. Must-haves: confirm with Eric."],
+        role="Associate, Development Execution & Capital Projects (Santa Monica)",
+        ha="Eric Snow (reports to Eric; Joe, Director, is the day-to-day player-coach)",
+        lines=["v2 from Eric's intake, 30 Nov 2026. Associate level, about 3 to 5 years. Backfill below Ed's level "
+               "(Ed was VP): lower-level work with room to grow; gives the team someone to manage.",
+               "First 12 months: Bundy (deliver units from Q1 2027 for about 12 months: turnover, amenities, "
+               "closeout, AM and PM handoff) and Long Beach (just broke ground: consultants, RFIs, submittals, "
+               "schedule, budget, model updates). West Coast after that: Bay Area, San Diego, maybe Seattle.",
+               "Process: Kev screen > 40-min Zoom with Eric > in person in Santa Monica > offer. "
+               "Office Mon to Thu, Friday optional from home, one site day a week (Bundy and Long Beach alternate)."],
         rec="Advance to Eric / Hold / Decline",
-        must=["Development execution on multifamily or comparable (to confirm)",
-              "Capital projects: budget, schedule, cost tracking (to confirm)",
-              "Coordinates construction, design and finance teams (to confirm)",
-              "Can step into the departing person's seat; level to confirm",
-              "Based in or near Santa Monica; in-office days to confirm"],
-        qs=["Development or capital projects: types, size, your role?",
-            "How do you build and track budget and schedule, and report variances?",
-            "A project that ran over cost or time: what did you do?",
-            "How do you work with construction, design and finance on a deal?",
-            "What does design-to-construction handoff look like for you?",
-            "Which systems and reports do you use for cost and schedule?",
-            "What part of a development project do you want to own most?"],
+        must=["Background in one of Eric's three buckets: a multifamily developer (direct competitor), "
+              "construction (PE or similar at a GC), or architecture and design, with the finance bridged "
+              "(finance degree, MRED or MBA)",
+              "Boots-on-the-ground execution, not only underwriting, acquisitions or entitlements",
+              "Uses, updates and manipulates existing Excel models (budget, schedule, forecast); does not need to build one",
+              "Construction admin: RFIs, submittals and change orders in Procore; Bluebeam daily (P6 a plus)",
+              "Consultant management and cross-functional work with construction, asset management, "
+              "property management and design: high-touch and visible",
+              "Turnover and closeout: units and amenities handed over, AM and PM teams up and running",
+              "Associate level (about 3 to 5 years) and wants to grow; takes direction from Eric and Joe",
+              "Santa Monica office Mon to Thu, weekly site days, California travel"],
+        qs=["Walk me through a project from design to turnover: what did you own at each stage?",
+            "Tell me about a model you inherited and had to update. What changed, and how did you check it?",
+            "How have you handled RFIs, submittals and change orders? Which tools, and what volume?",
+            "A consultant or contractor deliverable slipped. What did you do, and who did you loop in?",
+            "Have you been through a unit turnover or closeout? What went wrong and how did you fix it?",
+            "How do you work with construction, asset management and design when they want different things?",
+            "Why the owner side now, and why this role at this level?",
+            "Santa Monica office four days, weekly site days, travel up and down California: how does that fit?"],
     ),
 }
 
