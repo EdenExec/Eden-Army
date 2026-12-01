@@ -36,7 +36,7 @@ select,input,textarea{font:inherit;font-size:16px;color:var(--ink);background:va
 .meter s{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--bad)}
 .capl{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);flex-wrap:wrap;gap:6px}
 .scroll{overflow-x:auto}
-.board{display:grid;grid-template-columns:120px repeat(6,minmax(130px,1fr));min-width:920px;border-top:1px solid var(--ink)}
+.board{display:grid;grid-template-columns:120px repeat(7,minmax(124px,1fr));min-width:1000px;border-top:1px solid var(--ink)}
 .board .h{font-size:12.5px;font-weight:700;padding:8px 8px;border-bottom:1px solid var(--rule)}
 .board .h small{display:block;font-weight:500;color:var(--muted)}
 .lane{font-weight:700;font-size:14px;padding:10px 8px;border-bottom:1px solid var(--rule)}
@@ -179,7 +179,7 @@ dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
 
 <script>
 {
-const STAGES=[["Screen","Recruiter screen"],["HM Zoom","Hiring manager Zoom"],["Model test","Assessment"],["In person","On site"],["Finalist","Final 5"],["Offer","1 to 2"]];
+const STAGES=[["Screen","Recruiter screen"],["HM Zoom","Hiring manager Zoom"],["Model test","Assessment"],["In person","On site"],["Finalist","Final 5"],["Offer","1 to 2"],["Decline","Not moving forward"]];
 const LANES=[["Priority","Top 5, move fast",5],["Backup","5 to 7, move as needed",7],["New","Applicants to review",0],["Hold","Outside the cap",0]];
 const OWNERS=[["ha","Hiring authority"],["cand","Candidate"],["mike","Eden (Michael)"],["kev","Eden (Kev)"],["none","No one yet"]];
 const OFF=[{id:"sf",name:"San Francisco",sub:"Headquarters · 1000 Sansome Street",x:4.41,y:46.76,cls:"r"},{id:"la",name:"Los Angeles",sub:"Santa Monica and Long Beach",x:11.37,y:62.06,cls:"r"},{id:"den",name:"Denver",sub:"No open searches with Eden",x:34.21,y:38.97,cls:""},{id:"ny",name:"New York",sub:"New York office",x:87.18,y:35.14,cls:"l"}];
@@ -188,11 +188,12 @@ const S={pipeline:[],roles:[]};let db=null,canWrite=true,cur=null,editing=null,l
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function role(){return S.roles.find(r=>r.id===cur)||{title:"",cap:12,ha:""}}
-function rows(){return S.pipeline.filter(p=>p.role===cur&&p.stage!=="Closed")}
+function rows(){return S.pipeline.filter(p=>p.role===cur&&p.stage!=="Closed"&&p.stage!=="Decline")}
+function boardRows(){return S.pipeline.filter(p=>p.role===cur&&p.stage!=="Closed")}
 function clip(t,n){if(t.length<=n)return t;const c=t.slice(0,n);return c.slice(0,Math.max(c.lastIndexOf(" "),n-15)).replace(/[,;(]+$/,"")+"…"}
 function ownerLabel(o){const r=role();return o==="ha"?(r.ha||"Hiring authority"):o==="kev"?"Eden (Kev)":o==="mike"?"Eden (Michael)":o==="cand"?"Candidates":"No one yet"}
 function openRoles(o){return S.roles.filter(r=>r.office===o&&r.status!=="closed")}
-function counts(id){const a=S.pipeline.filter(p=>p.role===id&&p.stage!=="Closed");return {all:a.length,act:a.filter(p=>p.lane==="Priority"||p.lane==="Backup").length,fin:a.filter(p=>["Finalist","Offer"].includes(p.stage)).length}}
+function counts(id){const a=S.pipeline.filter(p=>p.role===id&&p.stage!=="Closed"&&p.stage!=="Decline");return {all:a.length,act:a.filter(p=>p.lane==="Priority"||p.lane==="Backup").length,fin:a.filter(p=>["Finalist","Offer"].includes(p.stage)).length}}
 function go(n){slide=Math.max(0,Math.min(2,n));if(slide>=1&&!office)slide=0;if(slide===2&&!cur)slide=1;const el=$("s"+slide);$("deck").scrollTo({left:el.offsetLeft,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});size();crumbs()}
 function size(){$("deck").style.height=$("s"+slide).offsetHeight+"px"}
 function crumbs(){for(let i=0;i<3;i++){const b=$("cr"+i);b.toggleAttribute("aria-current",i===slide);if(i===slide)b.setAttribute("aria-current","step");b.disabled=(i===1&&!office)||(i===2&&!cur)}
@@ -217,8 +218,8 @@ function render(){if(typeof renderHot==="function"&&$("hl"))try{renderHot()}catc
   $("figs").innerHTML=[[all.length,"In process",all.length>cap],[act.length,"Active (cap "+cap+")",act.length>cap],[zooms,"HM interviews done",0],[fin,"Finalists",0]].map(f=>`<div class="fig ${f[2]?"bad":""}"><b>${f[0]}</b><span>${f[1]}</span></div>`).join("");
   const max=Math.max(all.length,cap,1);$("meter").querySelector("i").style.width=(act.length/max*100)+"%";$("meter").querySelector("s").style.left=(cap/max*100)+"%";
   $("capl").innerHTML=`<span>Active pool ${act.length} of a ${cap} cap (priority ${all.filter(p=>p.lane==="Priority").length} · backup ${all.filter(p=>p.lane==="Backup").length})</span><span>${all.filter(p=>p.lane==="New").length} new to review · ${all.filter(p=>p.lane==="Hold").length} on hold outside the cap</span>`;
-  let h=`<div class="h">Lane</div>`+STAGES.map(s=>`<div class="h">${esc(s[0])}<small>${esc(s[1])} · ${all.filter(p=>p.stage===s[0]).length}</small></div>`).join("");
-  LANES.forEach(([ln,sub])=>{h+=`<div class="lane">${ln}<small>${sub}</small></div>`;STAGES.forEach(([st])=>{const here=all.filter(p=>p.lane===ln&&p.stage===st).sort((a,b)=>(a.rank||9)-(b.rank||9));h+=`<div class="cell ${ln==="Priority"?"p":""}" data-lane="${esc(ln)}" data-stage="${esc(st)}">${here.map(p=>`<button class="c ${esc(p.owner)}" data-id="${esc(p.id)}" draggable="${canWrite?"true":"false"}"><b>${esc(p.name)}</b><small>${esc(clip(p.next||"",70))}</small></button>`).join("")}</div>`})});
+  const bAll=boardRows();let h=`<div class="h">Lane</div>`+STAGES.map(s=>`<div class="h">${esc(s[0])}<small>${esc(s[1])} · ${bAll.filter(p=>p.stage===s[0]).length}</small></div>`).join("");
+  LANES.forEach(([ln,sub])=>{h+=`<div class="lane">${ln}<small>${sub}</small></div>`;STAGES.forEach(([st])=>{const here=bAll.filter(p=>p.lane===ln&&p.stage===st).sort((a,b)=>(a.rank||9)-(b.rank||9));h+=`<div class="cell ${ln==="Priority"?"p":""}" data-lane="${esc(ln)}" data-stage="${esc(st)}">${here.map(p=>`<button class="c ${esc(p.owner)}" data-id="${esc(p.id)}" draggable="${canWrite?"true":"false"}"><b>${esc(p.name)}</b><small>${esc(clip(p.next||"",70))}</small></button>`).join("")}</div>`})});
   $("board").innerHTML=h;
   const groups=OWNERS.filter(o=>o[0]!=="none").map(o=>[o,(r.todos||[]).filter(t=>t.owner===o[0]&&!t.done).map(t=>({name:"Search",next:t.text})).concat(all.filter(p=>p.owner===o[0]&&p.lane!=="Hold"&&p.next))]);
   $("who").innerHTML=groups.map(([o,list])=>`<div><h3><span>${esc(ownerLabel(o[0]))}</span><span>${list.length}</span></h3><ul>${list.length?list.map(p=>`<li><b>${esc(p.name)}</b><span>${esc(p.next)}</span></li>`).join(""):`<li class="note">Nothing waiting.</li>`}</ul></div>`).join("");
@@ -229,8 +230,8 @@ $("board").addEventListener("dragstart",e=>{const b=e.target.closest(".c");if(!b
 $("board").addEventListener("dragend",e=>{dragId=null;document.querySelectorAll(".c.drag,.cell.over").forEach(x=>x.classList.remove("drag","over"))});
 $("board").addEventListener("dragover",e=>{const c=e.target.closest(".cell");if(!c||!dragId)return;e.preventDefault();document.querySelectorAll(".cell.over").forEach(x=>x!==c&&x.classList.remove("over"));c.classList.add("over")});
 $("board").addEventListener("drop",async e=>{const c=e.target.closest(".cell");if(!c||!dragId||!db)return;e.preventDefault();c.classList.remove("over");const p=S.pipeline.find(x=>x.id===dragId);dragId=null;if(!p||(p.lane===c.dataset.lane&&p.stage===c.dataset.stage))return;
-  const old={lane:p.lane,stage:p.stage};Object.assign(p,{lane:c.dataset.lane,stage:c.dataset.stage});render();
-  try{await db.doc("pipeline/"+p.id).update({lane:c.dataset.lane,stage:c.dataset.stage,updated_at:new Date().toISOString()});$("msg").textContent=p.name+" moved to "+c.dataset.lane+" · "+c.dataset.stage+"."}catch(err){Object.assign(p,old);render();$("msg").textContent="Could not move "+p.name+" ("+(err&&err.code||"error")+")."}});
+  const old={lane:p.lane,stage:p.stage};Object.assign(p,{lane:c.dataset.lane,stage:c.dataset.stage});if(p.stage==="Decline")p.hot=false;render();
+  try{await db.doc("pipeline/"+p.id).update(Object.assign({lane:c.dataset.lane,stage:c.dataset.stage,updated_at:new Date().toISOString()},c.dataset.stage==="Decline"?{hot:false}:{}));$("msg").textContent=p.name+" moved to "+c.dataset.lane+" · "+c.dataset.stage+"."}catch(err){Object.assign(p,old);render();$("msg").textContent="Could not move "+p.name+" ("+(err&&err.code||"error")+")."}});
 $("role").addEventListener("change",()=>{cur=$("role").value;const r=role();if(r.office)office=r.office;render();size()});
 document.addEventListener("click",e=>{const p=e.target.closest("[data-off]");if(p){office=p.dataset.off;renderOffice();go(1);return}const r=e.target.closest("[data-role]");if(r){cur=r.dataset.role;render();go(2);return}const g=e.target.closest("[data-go]");if(g)go(+g.dataset.go)});
 $("prev").addEventListener("click",()=>go(slide-1));$("next").addEventListener("click",()=>go(slide+1));
@@ -260,7 +261,7 @@ $("csv").addEventListener("change",async()=>{const file=$("csv").files[0];if(!fi
   $("csv").value=""});
 function report(){const r=role(),all=rows(),act=all.filter(p=>p.lane==="Priority"||p.lane==="Backup").sort((a,b)=>(a.lane>b.lane?-1:a.lane<b.lane?1:(a.rank||99)-(b.rank||99))),nw=all.filter(p=>p.lane==="New");
   const d=new Date().toLocaleDateString(undefined,{day:"numeric",month:"short",year:"numeric"}),mx=Math.max(1,...STAGES.map(s=>all.filter(p=>p.stage===s[0]).length));
-  const fun=STAGES.map(s=>{const n=all.filter(p=>p.stage===s[0]).length;return `<div style="display:grid;grid-template-columns:150px 1fr 24px;gap:8px;align-items:center;margin:2px 0"><span>${esc(s[0])} <span style="color:#5f5d58">${esc(s[1])}</span></span><div style="height:10px;background:#efece6"><div style="height:10px;width:${n/mx*100}%;background:#141414"></div></div><b style="text-align:right">${n}</b></div>`}).join("");
+  const fun=STAGES.filter(s=>s[0]!=="Decline").map(s=>{const n=all.filter(p=>p.stage===s[0]).length;return `<div style="display:grid;grid-template-columns:150px 1fr 24px;gap:8px;align-items:center;margin:2px 0"><span>${esc(s[0])} <span style="color:#5f5d58">${esc(s[1])}</span></span><div style="height:10px;background:#efece6"><div style="height:10px;width:${n/mx*100}%;background:#141414"></div></div><b style="text-align:right">${n}</b></div>`}).join("");
   const tr=list=>list.map(p=>`<tr><td style="padding:3px 6px;border-bottom:1px solid #d9d5cc;font-weight:600;white-space:nowrap">${esc(p.name)}</td><td style="padding:3px 6px;border-bottom:1px solid #d9d5cc">${esc(p.lane)}</td><td style="padding:3px 6px;border-bottom:1px solid #d9d5cc;white-space:nowrap">${esc(p.stage)}</td><td style="padding:3px 6px;border-bottom:1px solid #d9d5cc">${esc(p.next||"")}</td></tr>`).join("");
   const who=OWNERS.filter(o=>o[0]!=="none").map(o=>{const l=all.filter(p=>p.owner===o[0]&&p.lane!=="Hold"&&p.next),rt=(r.todos||[]).filter(t=>t.owner===o[0]&&!t.done);return `<div style="margin-bottom:10px"><b style="font-size:13px">${esc(ownerLabel(o[0]))} · ${l.length+rt.length}</b><ul style="margin:3px 0 0;padding-left:14px">${rt.map(t=>`<li><b>Search</b>: ${esc(t.text)}</li>`).join("")}${l.slice(0,8).map(p=>`<li><b>${esc(p.name)}</b>: ${esc(p.next)}</li>`).join("")||(rt.length?"":"<li>Nothing waiting.</li>")}${l.length>8?`<li>and ${l.length-8} more</li>`:""}</ul></div>`}).join("");
   $("rep").innerHTML=`<div style="display:flex;justify-content:space-between;border-bottom:2px solid #141414;padding-bottom:6px;font-size:10px;font-weight:700;letter-spacing:.16em"><span>EDEN PARTNER GROUP</span><span style="font-weight:500;letter-spacing:0;color:#5f5d58">Carmel Partners &amp; Eden Partner Group · ${esc(d)}</span></div>
@@ -270,7 +271,7 @@ function report(){const r=role(),all=rows(),act=all.filter(p=>p.lane==="Priority
   ${nw.length?`<div style="font-size:10px;font-weight:700;letter-spacing:.12em;border-bottom:1.5px solid #141414;margin:10px 0 2px">NEW FOR REVIEW · ${nw.length}</div><div style="font-size:11px">${nw.map(p=>esc(p.name)).join(" · ")}</div>`:""}</div>
   <div style="border-left:1.5px solid #141414;padding-left:14px;font-size:11px"><div style="font-size:10px;font-weight:700;letter-spacing:.12em;margin-bottom:6px">TO-DOS · WHO'S UP</div>${who}</div></div>
   <div style="position:absolute;left:48px;right:48px;bottom:22px;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.12em;color:#5f5d58;border-top:1px solid #d9d5cc;padding-top:4px"><span>edenpartnergroup.com</span><span>A person decides every move; no score decides.</span><span>EDEN PARTNER GROUP</span></div>`;}
-function renderHot(){const list=S.pipeline.filter(p=>p.hot&&p.stage!=="Closed").sort((a,b)=>(a.hot_rank||99)-(b.hot_rank||99));
+function renderHot(){const list=S.pipeline.filter(p=>p.hot&&p.stage!=="Closed"&&p.stage!=="Decline").sort((a,b)=>(a.hot_rank||99)-(b.hot_rank||99));
   $("hotb").textContent="Hot list"+(list.length?" · "+list.length:"");
   $("hots").textContent=list.length?`${list.length} candidate${list.length===1?"":"s"} to call for scheduling`:"No scheduling calls waiting.";
   $("hl").innerHTML=list.map(p=>`<li><input type="checkbox" data-hot="${esc(p.id)}" aria-label="Done: ${esc(p.name)}" ${canWrite?"":"disabled"}><div><b>${esc(p.name)}</b><small>${esc(roleTitle(p.role))}</small></div><div class="w"><span class="lab">Meeting with</span>${esc(p.meet_with||"")}${p.meet_type?`<small>${esc(p.meet_type)}</small>`:""}</div><div class="w"><span class="lab">Best windows</span>${esc(p.windows||"")}${p.ask?`<small>${esc(p.ask)}</small>`:""}</div></li>`).join("")}
