@@ -65,6 +65,7 @@ dialog form{display:grid;gap:10px}
 dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .ro .edit{display:none}
+.c[draggable=true]{cursor:grab}.c.drag{opacity:.45}.cell.over{outline:2px dashed var(--ink);outline-offset:-3px}
 .c.ha{border-left-color:var(--warn)}
 @media(max-width:760px){.top,.grid2{grid-template-columns:minmax(0,1fr)}.who li{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -138,12 +139,19 @@ function render(){
   const max=Math.max(all.length,cap,1);$("meter").querySelector("i").style.width=(act.length/max*100)+"%";$("meter").querySelector("s").style.left=(cap/max*100)+"%";
   $("capl").innerHTML=`<span>Active pool ${act.length} of a ${cap} cap (priority ${all.filter(p=>p.lane==="Priority").length} · backup ${all.filter(p=>p.lane==="Backup").length})</span><span>${all.filter(p=>p.lane==="New").length} new to review · ${all.filter(p=>p.lane==="Hold").length} on hold outside the cap</span>`;
   let h=`<div class="h">Lane</div>`+STAGES.map(s=>`<div class="h">${esc(s[0])}<small>${esc(s[1])} · ${all.filter(p=>p.stage===s[0]).length}</small></div>`).join("");
-  LANES.forEach(([ln,sub])=>{h+=`<div class="lane">${ln}<small>${sub}</small></div>`;STAGES.forEach(([st])=>{const here=all.filter(p=>p.lane===ln&&p.stage===st).sort((a,b)=>(a.rank||9)-(b.rank||9));h+=`<div class="cell ${ln==="Priority"?"p":""}">${here.map(p=>`<button class="c ${esc(p.owner)}" data-id="${esc(p.id)}"><b>${esc(p.name)}</b><small>${esc((p.next||"").slice(0,64))}</small></button>`).join("")}</div>`})});
+  LANES.forEach(([ln,sub])=>{h+=`<div class="lane">${ln}<small>${sub}</small></div>`;STAGES.forEach(([st])=>{const here=all.filter(p=>p.lane===ln&&p.stage===st).sort((a,b)=>(a.rank||9)-(b.rank||9));h+=`<div class="cell ${ln==="Priority"?"p":""}" data-lane="${esc(ln)}" data-stage="${esc(st)}">${here.map(p=>`<button class="c ${esc(p.owner)}" data-id="${esc(p.id)}" draggable="${canWrite?"true":"false"}"><b>${esc(p.name)}</b><small>${esc((p.next||"").slice(0,64))}</small></button>`).join("")}</div>`})});
   $("board").innerHTML=h;
   const groups=OWNERS.filter(o=>o[0]!=="none").map(o=>[o,all.filter(p=>p.owner===o[0]&&p.lane!=="Hold"&&p.next)]);
   $("who").innerHTML=groups.map(([o,list])=>`<div><h3><span>${esc(ownerLabel(o[0]))}</span><span>${list.length}</span></h3><ul>${list.length?list.map(p=>`<li><b>${esc(p.name)}</b><span>${esc(p.next)}</span></li>`).join(""):`<li class="note">Nothing waiting.</li>`}</ul></div>`).join("");
 }
 $("board").addEventListener("click",e=>{const b=e.target.closest(".c");if(!b)return;open(b.dataset.id)});
+let dragId=null;
+$("board").addEventListener("dragstart",e=>{const b=e.target.closest(".c");if(!b||!canWrite)return;dragId=b.dataset.id;b.classList.add("drag");try{e.dataTransfer.setData("text/plain",dragId);e.dataTransfer.effectAllowed="move"}catch(_){}});
+$("board").addEventListener("dragend",e=>{dragId=null;document.querySelectorAll(".c.drag,.cell.over").forEach(x=>x.classList.remove("drag","over"))});
+$("board").addEventListener("dragover",e=>{const c=e.target.closest(".cell");if(!c||!dragId)return;e.preventDefault();document.querySelectorAll(".cell.over").forEach(x=>x!==c&&x.classList.remove("over"));c.classList.add("over")});
+$("board").addEventListener("drop",async e=>{const c=e.target.closest(".cell");if(!c||!dragId||!db)return;e.preventDefault();c.classList.remove("over");const p=S.pipeline.find(x=>x.id===dragId);dragId=null;if(!p||(p.lane===c.dataset.lane&&p.stage===c.dataset.stage))return;
+  const old={lane:p.lane,stage:p.stage};Object.assign(p,{lane:c.dataset.lane,stage:c.dataset.stage});render();
+  try{await db.doc("pipeline/"+p.id).update({lane:c.dataset.lane,stage:c.dataset.stage,updated_at:new Date().toISOString()});$("msg").textContent=p.name+" moved to "+c.dataset.lane+" · "+c.dataset.stage+"."}catch(err){Object.assign(p,old);render();$("msg").textContent="Could not move "+p.name+" ("+(err&&err.code||"error")+")."}});
 $("role").addEventListener("change",()=>{cur=$("role").value;render()});
 $("fs").innerHTML=STAGES.map(s=>`<option>${s[0]}</option>`).join("")+"<option>Closed</option>";
 $("fl").innerHTML=LANES.map(l=>`<option>${l[0]}</option>`).join("");
