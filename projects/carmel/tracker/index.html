@@ -541,6 +541,7 @@ pre.transcript { white-space: pre-wrap; overflow-wrap: anywhere; font-family: va
       var kids = [el("div", { cls: "row" }, [el("span", { cls: "chip", text: e.kind || "call" })]), el("h3", { text: e.title || "Call" }), el("div", { cls: "meta", text: meta })];
       if (e.summary) kids.push(el("p", { style: "margin:0", text: e.summary }));
       [list("Decisions", e.decisions), list("Eden owes", e.eden_owes), list("Carmel owes", e.carmel_owes), list("By role", e.by_role), list("To confirm", e.to_confirm)].forEach(function (x) { if (x) kids.push(x); });
+      if (/^https:\/\//.test(e.recording_url || "")) kids.push(el("p", { style: "margin:0" }, [el("a", { cls: "lnk", href: e.recording_url, target: "_blank", rel: "noopener", text: (e.recording_label || "Open the call notes") + " ↗" })]));
       if (e.caveat) kids.push(el("div", { cls: "banner", text: "Recording note: " + e.caveat }));
       if (e.transcript) kids.push(el("details", null, [el("summary", { text: "Transcript" }), el("pre", { cls: "transcript", text: e.transcript })]));
       kids.push(src(e.source));
