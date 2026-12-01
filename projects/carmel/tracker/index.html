@@ -104,6 +104,10 @@ ol.steps { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
 a.lnk { color: var(--ink); font-weight: 600; }
 .rolehead { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: baseline; }
 .rolehead h3 { margin: 0; font-size: 15px; }
+h4.lh { margin: 0 0 4px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+ul.ll { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+details summary { cursor: pointer; font-weight: 600; font-size: 13px; }
+pre.transcript { white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--mono); font-size: 12px; max-height: 460px; overflow: auto; margin: 8px 0 0; padding: 10px; background: var(--bg); border: 1px solid var(--rule); }
 @media (max-width: 720px) {
   .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   h1 { font-size: 22px; }
@@ -138,6 +142,7 @@ a.lnk { color: var(--ink); font-weight: 600; }
     <button role="tab" id="tab-comms" aria-controls="p-comms" aria-selected="false">Comms log<span class="n" id="n-comms"></span></button>
     <button role="tab" id="tab-steps" aria-controls="p-steps" aria-selected="false">Next steps<span class="n" id="n-steps"></span></button>
     <button role="tab" id="tab-eod" aria-controls="p-eod" aria-selected="false">EOD status<span class="n" id="n-eod"></span></button>
+    <button role="tab" id="tab-log" aria-controls="p-log" aria-selected="false" data-internal>Call log<span class="n" id="n-log"></span></button>
     <button role="tab" id="tab-hours" aria-controls="p-hours" aria-selected="false" data-internal>Hours<span class="n" id="n-hours"></span></button>
   </nav>
 
@@ -245,6 +250,11 @@ a.lnk { color: var(--ink); font-weight: 600; }
     <div id="eod"></div>
   </section>
 
+  <section class="pane" id="p-log" role="tabpanel" aria-labelledby="tab-log" hidden data-internal>
+    <p class="lede">Every Carmel call and sync, newest first: who was on it, what was decided, what each side owes, and the transcript if there is one. Carmel's Partner writes an entry after each call Kev hands it, keeps transcripts as recorded and notes any speaker-labelling problems.</p>
+    <div id="log" style="display:grid;gap:12px"></div>
+  </section>
+
   <section class="pane" id="p-hours" role="tabpanel" aria-labelledby="tab-hours" hidden data-internal>
     <p class="lede">Billable Carmel time for the weekly invoice. Weeks run Monday to Friday, and weekend time counts toward the next week. Carmel's Partner drafts Kev's lines each night, and Kev includes or excludes each one before the day ends. Michael and Admin log their own time and submit by Thursday night. Kev closes the week on Friday by 3:30pm MT, before sunset, and Radar drafts the invoice from the closed week.</p>
     <div class="row">
@@ -306,7 +316,7 @@ a.lnk { color: var(--ink); font-weight: 600; }
     ["agency", "Outside agency", "Outside agency through Eden: no more than 24% all in, only on a role Carmel approves in writing (hourly draft 7.4 to 7.6)"],
     ["internal", "Internal promotion or transfer", "No fee (internal move)"]
   ];
-  var S = { roles: [], candidates: [], people: [], comms: [], steps: [], eod: [], hours: [], rates: [], weeks: [], scorecards: [], reviews: [] };
+  var S = { roles: [], candidates: [], people: [], comms: [], steps: [], eod: [], hours: [], rates: [], weeks: [], scorecards: [], reviews: [], log: [] };
   var SCHED = ["Needs reply", "Needs time", "Awaiting candidate", "Proposed", "Booked", "Done", "Blocked"];
   var SCHED_CLS = { "Needs reply": "bad", "Needs time": "warn", "Awaiting candidate": "", "Proposed": "warn", "Booked": "ok", "Done": "ok", "Blocked": "bad" };
   var DEC_CLS = { Advance: "ok", Hold: "warn", Decline: "bad", Pending: "" };
@@ -515,6 +525,27 @@ a.lnk { color: var(--ink); font-weight: 600; }
         ]));
       });
       box.appendChild(el("div", { cls: "eodday" }, [el("h3", { text: fmtDate(d) + (i === 0 ? " · latest" : "") }), el("div", { cls: "scroll" }, [el("table", null, [el("thead", null, [el("tr", null, ["Status", "Workstream", "Today"].map(function (h) { return el("th", { text: h }); }))]), tb])])]));
+    });
+  }
+
+  function renderLog() {
+    var box = $("log"); box.replaceChildren();
+    $("n-log").textContent = S.log.length || "";
+    if (!S.log.length) { box.appendChild(emptyState(loaded.log ? "No calls logged yet" : "Loading the call log…", "Carmel's Partner adds an entry after each call: summary, decisions, who owes what, and the transcript.")); return; }
+    function list(title, items) {
+      if (!items || !items.length) return null;
+      return el("div", null, [el("h4", { cls: "lh", text: title }), el("ul", { cls: "ll" }, items.map(function (x) { return el("li", { text: x }); }))]);
+    }
+    S.log.slice().sort(function (a, b) { return String(b.started_at || b.date || "").localeCompare(String(a.started_at || a.date || "")); }).forEach(function (e) {
+      var meta = [fmtDate(e.date), e.time_label, e.minutes ? e.minutes + " min" : null, e.with].filter(Boolean).join(" · ");
+      var kids = [el("div", { cls: "row" }, [el("span", { cls: "chip", text: e.kind || "call" })]), el("h3", { text: e.title || "Call" }), el("div", { cls: "meta", text: meta })];
+      if (e.summary) kids.push(el("p", { style: "margin:0", text: e.summary }));
+      [list("Decisions", e.decisions), list("Eden owes", e.eden_owes), list("Carmel owes", e.carmel_owes), list("By role", e.by_role), list("To confirm", e.to_confirm)].forEach(function (x) { if (x) kids.push(x); });
+      if (/^https:\/\//.test(e.recording_url || "")) kids.push(el("p", { style: "margin:0" }, [el("a", { cls: "lnk", href: e.recording_url, target: "_blank", rel: "noopener", text: (e.recording_label || "Open the call notes") + " ↗" })]));
+      if (e.caveat) kids.push(el("div", { cls: "banner", text: "Recording note: " + e.caveat }));
+      if (e.transcript) kids.push(el("details", null, [el("summary", { text: "Transcript" }), el("pre", { cls: "transcript", text: e.transcript })]));
+      kids.push(src(e.source));
+      box.appendChild(el("article", { cls: "card" }, kids));
     });
   }
 
@@ -876,10 +907,10 @@ a.lnk { color: var(--ink); font-weight: 600; }
     }
   }
 
-  function renderAll() { renderStrip(); renderRoles(); renderCands(); fillCandSelects(); renderPipeline(); renderProcess(); renderScorecards(); renderReviews(); if (openDlg && !(document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) && $("dlg").contains(document.activeElement))) { if (openDlg[0] === "c") showCand(openDlg[1]); else showRole(openDlg[1]); } renderPeople(); renderComms(); renderSteps(); renderEod(); fillRoleSelects(); fillHoursSelects(); renderHours(); }
+  function renderAll() { renderStrip(); renderRoles(); renderCands(); fillCandSelects(); renderPipeline(); renderProcess(); renderScorecards(); renderReviews(); if (openDlg && !(document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) && $("dlg").contains(document.activeElement))) { if (openDlg[0] === "c") showCand(openDlg[1]); else showRole(openDlg[1]); } renderPeople(); renderComms(); renderSteps(); renderEod(); renderLog(); fillRoleSelects(); fillHoursSelects(); renderHours(); }
 
   /* ---------- tabs (hash-routed) ---------- */
-  var TABS = ["roles", "candidates", "pipeline", "process", "scorecards", "reviews", "people", "comms", "steps", "eod", "hours"];
+  var TABS = ["roles", "candidates", "pipeline", "process", "scorecards", "reviews", "people", "comms", "steps", "eod", "log", "hours"];
   function show(name) {
     if (TABS.indexOf(name) < 0) name = "roles";
     TABS.forEach(function (t) { $("tab-" + t).setAttribute("aria-selected", t === name ? "true" : "false"); $("p-" + t).hidden = t !== name; });
