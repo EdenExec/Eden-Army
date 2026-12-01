@@ -256,7 +256,7 @@ pre.transcript { white-space: pre-wrap; overflow-wrap: anywhere; font-family: va
   </section>
 
   <section class="pane" id="p-hours" role="tabpanel" aria-labelledby="tab-hours" hidden data-internal>
-    <p class="lede">Billable Carmel time for the weekly invoice. Weeks run Monday to Friday, and weekend time counts toward the next week. Carmel's Partner drafts Kev's lines each night, and Kev includes or excludes each one before the day ends. Michael and Admin log their own time and submit by Thursday night. Kev closes the week on Friday by 3:30pm MT, before sunset, and Radar drafts the invoice from the closed week.</p>
+    <p class="lede">Billable Carmel time for the weekly invoice. Weeks run Sunday to Saturday (no time on the Sabbath, Friday sunset to Saturday sunset). Carmel's Partner drafts Kev's lines each night, and Kev includes or excludes each one before the day ends. Michael and Admin log their own time and submit by Thursday night. Kev closes the week on Friday by 3:30pm MT, before sunset, and Radar drafts the invoice from the closed week.</p>
     <div class="row">
       <button class="btn ghost small" type="button" id="h-prev" aria-label="Previous week">&larr;</button>
       <label class="row note" for="h-week">Week of <select id="h-week" style="width:auto"></select></label>
@@ -743,11 +743,11 @@ pre.transcript { white-space: pre-wrap; overflow-wrap: anywhere; font-family: va
   function ymd(d) { return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
   function weekOf(iso) {
     var d = new Date((iso || today()) + "T12:00:00"), w = d.getDay();
-    if (w === 6) d.setDate(d.getDate() + 2); else if (w === 0) d.setDate(d.getDate() + 1); else d.setDate(d.getDate() - (w - 1));
+    d.setDate(d.getDate() - w);
     return ymd(d);
   }
   function shiftWeek(wk, n) { var d = new Date(wk + "T12:00:00"); d.setDate(d.getDate() + 7 * n); return ymd(d); }
-  function weekLabel(wk) { var a = new Date(wk + "T12:00:00"), b = new Date(wk + "T12:00:00"); b.setDate(b.getDate() + 4); var o = { day: "numeric", month: "short" }; return a.toLocaleDateString(undefined, o) + " to " + b.toLocaleDateString(undefined, o); }
+  function weekLabel(wk) { var a = new Date(wk + "T12:00:00"), b = new Date(wk + "T12:00:00"); b.setDate(b.getDate() + 6); var o = { day: "numeric", month: "short" }; return a.toLocaleDateString(undefined, o) + " to " + b.toLocaleDateString(undefined, o); }
   function personLabel(p) { var r = S.rates.filter(function (x) { return x.id === p; })[0]; if (r && r.label) return r.label; var d = PEOPLE.filter(function (x) { return x[0] === p; })[0]; return d ? d[1] : p; }
   function rateOf(p) { var r = S.rates.filter(function (x) { return x.id === p; })[0]; return r && typeof r.rate === "number" ? r.rate : null; }
   function tiers() { var t = S.rates.filter(function (x) { return x.id === "_tiers"; })[0]; return t && Array.isArray(t.tiers) ? t.tiers.filter(function (n) { return typeof n === "number"; }) : []; }

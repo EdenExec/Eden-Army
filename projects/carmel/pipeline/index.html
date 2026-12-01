@@ -65,6 +65,7 @@ dialog form{display:grid;gap:10px}
 dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .ro .edit{display:none}
+.c.mike{border-left-color:var(--muted)}
 .c[draggable=true]{cursor:grab}.c.drag{opacity:.45}.cell.over{outline:2px dashed var(--ink);outline-offset:-3px}
 .c.ha{border-left-color:var(--warn)}
 @media(max-width:760px){.top,.grid2{grid-template-columns:minmax(0,1fr)}.who li{grid-template-columns:minmax(0,1fr)}}
@@ -171,7 +172,7 @@ dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
 {
 const STAGES=[["Screen","Recruiter screen"],["HM Zoom","Hiring manager Zoom"],["Model test","Assessment"],["In person","On site"],["Finalist","Final 5"],["Offer","1 to 2"]];
 const LANES=[["Priority","Top 5, move fast",5],["Backup","5 to 7, move as needed",7],["New","Applicants to review",0],["Hold","Outside the cap",0]];
-const OWNERS=[["ha","Hiring authority"],["cand","Candidate"],["kev","Eden (Kev)"],["none","No one yet"]];
+const OWNERS=[["ha","Hiring authority"],["cand","Candidate"],["mike","Eden (Michael)"],["kev","Eden (Kev)"],["none","No one yet"]];
 const OFF=[{id:"sf",name:"San Francisco",sub:"Headquarters · 1000 Sansome Street",x:4.41,y:46.76,cls:"r"},{id:"la",name:"Los Angeles",sub:"Santa Monica and Long Beach",x:11.37,y:62.06,cls:"r"},{id:"den",name:"Denver",sub:"No open searches with Eden",x:34.21,y:38.97,cls:""},{id:"ny",name:"New York",sub:"New York office",x:87.18,y:35.14,cls:"l"}];
 let slide=0,office=null;
 const S={pipeline:[],roles:[]};let db=null,canWrite=true,cur=null,editing=null,loaded=false;
@@ -180,7 +181,7 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 function role(){return S.roles.find(r=>r.id===cur)||{title:"",cap:12,ha:""}}
 function rows(){return S.pipeline.filter(p=>p.role===cur&&p.stage!=="Closed")}
 function clip(t,n){if(t.length<=n)return t;const c=t.slice(0,n);return c.slice(0,Math.max(c.lastIndexOf(" "),n-15)).replace(/[,;(]+$/,"")+"…"}
-function ownerLabel(o){const r=role();return o==="ha"?(r.ha||"Hiring authority"):o==="kev"?"Eden (Kev)":o==="cand"?"Candidates":"No one yet"}
+function ownerLabel(o){const r=role();return o==="ha"?(r.ha||"Hiring authority"):o==="kev"?"Eden (Kev)":o==="mike"?"Eden (Michael)":o==="cand"?"Candidates":"No one yet"}
 function openRoles(o){return S.roles.filter(r=>r.office===o&&r.status!=="closed")}
 function counts(id){const a=S.pipeline.filter(p=>p.role===id&&p.stage!=="Closed");return {all:a.length,act:a.filter(p=>p.lane==="Priority"||p.lane==="Backup").length,fin:a.filter(p=>["Finalist","Offer"].includes(p.stage)).length}}
 function go(n){slide=Math.max(0,Math.min(2,n));if(slide>=1&&!office)slide=0;if(slide===2&&!cur)slide=1;const el=$("s"+slide);$("deck").scrollTo({left:el.offsetLeft,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});size();crumbs()}
