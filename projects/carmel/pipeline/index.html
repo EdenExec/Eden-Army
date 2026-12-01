@@ -1,6 +1,8 @@
 <title>Carmel Hiring Pipeline</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,700&display=swap">
 <style>
 /* VOICE work: a client-facing hiring pipeline for Carmel's hiring authorities
@@ -63,6 +65,7 @@ dialog form{display:grid;gap:10px}
 dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .ro .edit{display:none}
+.c.ha{border-left-color:var(--warn)}
 @media(max-width:760px){.top,.grid2{grid-template-columns:minmax(0,1fr)}.who li{grid-template-columns:minmax(0,1fr)}}
 </style>
 
@@ -74,7 +77,7 @@ dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
       <p class="find" id="find">Loading the pipeline…</p>
       <div class="ctl"><label for="role">Role <select id="role"></select></label>
         <span class="edit"><label class="btn g" for="csv" style="display:inline-block">Update from tracker (CSV)</label><input id="csv" type="file" accept=".csv,text/csv" hidden></span>
-        <span id="msg" role="status"></span></div>
+        <button class="btn" id="pdf" type="button" hidden>Download PDF report</button><span id="msg" role="status"></span></div>
     </div>
     <div class="figs" id="figs"></div>
   </div>
@@ -102,6 +105,7 @@ dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
   </div>
 </div>
 
+<div id="rep" aria-hidden="true" style="position:fixed;left:-20000px;top:0;width:1056px;height:816px;background:#fff;color:#141414;padding:40px 48px;font:12px/1.4 Montserrat,Arial,sans-serif"></div>
 <dialog id="dlg"><form id="f" method="dialog">
   <h2 id="dn" style="margin:0"></h2>
   <div class="row"><label for="fs">Stage<select id="fs"></select></label><label for="fl">Lane<select id="fl"></select></label><label for="fo">Who's up<select id="fo"></select></label></div>
@@ -114,8 +118,8 @@ dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
 <script>
 {
 const STAGES=[["Screen","Recruiter screen"],["HM Zoom","Hiring manager Zoom"],["Model test","Assessment"],["In person","Lee and Elaine"],["Finalist","Final 5"],["Offer","1 to 2"]];
-const LANES=[["Priority","Top 5, move fast",5],["Backup","5 to 7, move as needed",7],["Hold","Outside the cap",0]];
-const OWNERS=[["kev","Eden (Kev)"],["ha","Hiring authority"],["cand","Candidate"],["none","No one yet"]];
+const LANES=[["Priority","Top 5, move fast",5],["Backup","5 to 7, move as needed",7],["New","Applicants to review",0],["Hold","Outside the cap",0]];
+const OWNERS=[["ha","Hiring authority"],["cand","Candidate"],["kev","Eden (Kev)"],["none","No one yet"]];
 const S={pipeline:[],roles:[]};let db=null,canWrite=true,cur=null,editing=null,loaded=false;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -125,14 +129,14 @@ function ownerLabel(o){const r=role();return o==="ha"?(r.ha||"Hiring authority")
 function render(){
   const sel=$("role");if(sel.options.length!==S.roles.length){sel.innerHTML=S.roles.map(r=>`<option value="${esc(r.id)}">${esc(r.title)}</option>`).join("")}
   if(!cur&&S.roles.length)cur=S.roles[0].id;sel.value=cur||"";
-  const all=rows(),act=all.filter(p=>p.lane!=="Hold"),r=role(),cap=r.cap||12;
+  const all=rows(),act=all.filter(p=>p.lane==="Priority"||p.lane==="Backup"),r=role(),cap=r.cap||12;
   const zooms=all.filter(p=>p.hm_done).length,fin=all.filter(p=>["Finalist","Offer"].includes(p.stage)).length;
   if(!loaded){$("find").textContent="Loading the pipeline…";return}
   if(!all.length){$("find").textContent="No candidates on this role yet. Update from the tracker to load them.";}
   else $("find").textContent=`${r.title}: ${all.length} people in process and ${zooms} hiring-manager interviews done, but ${fin} finalists. Proposal: cap the active pool at ${cap} and move the top 5 first.`;
   $("figs").innerHTML=[[all.length,"In process",all.length>cap],[act.length,"Active (cap "+cap+")",act.length>cap],[zooms,"HM interviews done",0],[fin,"Finalists",0]].map(f=>`<div class="fig ${f[2]?"bad":""}"><b>${f[0]}</b><span>${f[1]}</span></div>`).join("");
   const max=Math.max(all.length,cap,1);$("meter").querySelector("i").style.width=(act.length/max*100)+"%";$("meter").querySelector("s").style.left=(cap/max*100)+"%";
-  $("capl").innerHTML=`<span>Active pool ${act.length} of a ${cap} cap (priority ${all.filter(p=>p.lane==="Priority").length} · backup ${all.filter(p=>p.lane==="Backup").length})</span><span>${all.length-act.length} on hold outside the cap</span>`;
+  $("capl").innerHTML=`<span>Active pool ${act.length} of a ${cap} cap (priority ${all.filter(p=>p.lane==="Priority").length} · backup ${all.filter(p=>p.lane==="Backup").length})</span><span>${all.filter(p=>p.lane==="New").length} new to review · ${all.filter(p=>p.lane==="Hold").length} on hold outside the cap</span>`;
   let h=`<div class="h">Lane</div>`+STAGES.map(s=>`<div class="h">${esc(s[0])}<small>${esc(s[1])} · ${all.filter(p=>p.stage===s[0]).length}</small></div>`).join("");
   LANES.forEach(([ln,sub])=>{h+=`<div class="lane">${ln}<small>${sub}</small></div>`;STAGES.forEach(([st])=>{const here=all.filter(p=>p.lane===ln&&p.stage===st).sort((a,b)=>(a.rank||9)-(b.rank||9));h+=`<div class="cell ${ln==="Priority"?"p":""}">${here.map(p=>`<button class="c ${esc(p.owner)}" data-id="${esc(p.id)}"><b>${esc(p.name)}</b><small>${esc((p.next||"").slice(0,64))}</small></button>`).join("")}</div>`})});
   $("board").innerHTML=h;
@@ -159,13 +163,33 @@ $("csv").addEventListener("change",async()=>{const file=$("csv").files[0];if(!fi
     for(const r of g.slice(1)){const name=(r[ci]||"").trim();if(!name||/^(submit|recruiter screen|elaine zoom|assessment|ip lee|hold or pass|zi=|ia=|\*\*)/i.test(name))continue;
       const id=cur+"-"+slug(name),ex=S.pipeline.find(p=>p.id===id);
       const d={hm_notes:[en>=0?r[en]:"",ln>=0&&r[ln]?"Lee: "+r[ln]:""].filter(Boolean).join(" · ").trim(),rank_recruiter:ri>=0?r[ri].trim():"",rank_ha:ei>=0?r[ei].trim():"",tracker_next:nx>=0?r[nx].trim():"",synced_at:new Date().toISOString()};
-      if(ex){await db.doc("pipeline/"+id).update(d);upd++}else{await db.doc("pipeline/"+id).set(Object.assign({role:cur,name,stage:"Screen",lane:"Hold",owner:"none",next:"New from the tracker: place in a lane",source:"Imported from "+file.name},d));add++}}
+      if(ex){await db.doc("pipeline/"+id).update(d);upd++}else{await db.doc("pipeline/"+id).set(Object.assign({role:cur,name,stage:"Screen",lane:"New",owner:"ha",next:"New from the tracker: review and place in a lane",source:"Imported from "+file.name},d));add++}}
     $("msg").textContent=`Updated ${upd}, added ${add}. Phones, emails and pay columns are never read.`}catch(err){$("msg").textContent="Could not read that file ("+err.message+")."}
   $("csv").value=""});
+function report(){const r=role(),all=rows(),act=all.filter(p=>p.lane==="Priority"||p.lane==="Backup").sort((a,b)=>(a.lane>b.lane?-1:a.lane<b.lane?1:(a.rank||99)-(b.rank||99))),nw=all.filter(p=>p.lane==="New");
+  const d=new Date().toLocaleDateString(undefined,{day:"numeric",month:"short",year:"numeric"}),mx=Math.max(1,...STAGES.map(s=>all.filter(p=>p.stage===s[0]).length));
+  const fun=STAGES.map(s=>{const n=all.filter(p=>p.stage===s[0]).length;return `<div style="display:grid;grid-template-columns:150px 1fr 24px;gap:8px;align-items:center;margin:2px 0"><span>${esc(s[0])} <span style="color:#5f5d58">${esc(s[1])}</span></span><div style="height:10px;background:#efece6"><div style="height:10px;width:${n/mx*100}%;background:#141414"></div></div><b style="text-align:right">${n}</b></div>`}).join("");
+  const tr=list=>list.map(p=>`<tr><td style="padding:3px 6px;border-bottom:1px solid #d9d5cc;font-weight:600;white-space:nowrap">${esc(p.name)}</td><td style="padding:3px 6px;border-bottom:1px solid #d9d5cc">${esc(p.lane)}</td><td style="padding:3px 6px;border-bottom:1px solid #d9d5cc;white-space:nowrap">${esc(p.stage)}</td><td style="padding:3px 6px;border-bottom:1px solid #d9d5cc">${esc(p.next||"")}</td></tr>`).join("");
+  const who=OWNERS.filter(o=>o[0]!=="none").map(o=>{const l=all.filter(p=>p.owner===o[0]&&p.lane!=="Hold"&&p.next);return `<div style="margin-bottom:10px"><b style="font-size:13px">${esc(ownerLabel(o[0]))} · ${l.length}</b><ul style="margin:3px 0 0;padding-left:14px">${l.slice(0,8).map(p=>`<li><b>${esc(p.name)}</b>: ${esc(p.next)}</li>`).join("")||"<li>Nothing waiting.</li>"}${l.length>8?`<li>and ${l.length-8} more</li>`:""}</ul></div>`}).join("");
+  $("rep").innerHTML=`<div style="display:flex;justify-content:space-between;border-bottom:2px solid #141414;padding-bottom:6px;font-size:10px;font-weight:700;letter-spacing:.16em"><span>EDEN PARTNER GROUP</span><span style="font-weight:500;letter-spacing:0;color:#5f5d58">Carmel Partners &amp; Eden Partner Group · ${esc(d)}</span></div>
+  <div style="display:grid;grid-template-columns:1.9fr 1fr;gap:24px;margin-top:12px"><div><div style="font-size:26px;font-weight:700;font-style:italic">${esc(r.title)}: Search Pulse</div><div style="color:#5f5d58;margin-bottom:8px">${esc($("find").textContent)}</div>
+  <div style="font-size:10px;font-weight:700;letter-spacing:.12em;border-bottom:1.5px solid #141414;margin:8px 0 4px">FUNNEL</div>${fun}
+  <div style="font-size:10px;font-weight:700;letter-spacing:.12em;border-bottom:1.5px solid #141414;margin:10px 0 2px">IN THE FUNNEL NOW · ${act.length} OF A ${r.cap||12} CAP</div><table style="width:100%;border-collapse:collapse;font-size:11px">${tr(act)}</table>
+  ${nw.length?`<div style="font-size:10px;font-weight:700;letter-spacing:.12em;border-bottom:1.5px solid #141414;margin:10px 0 2px">NEW FOR REVIEW · ${nw.length}</div><div style="font-size:11px">${nw.map(p=>esc(p.name)).join(" · ")}</div>`:""}</div>
+  <div style="border-left:1.5px solid #141414;padding-left:14px;font-size:11px"><div style="font-size:10px;font-weight:700;letter-spacing:.12em;margin-bottom:6px">WHO'S UP</div>${who}</div></div>
+  <div style="position:absolute;left:48px;right:48px;bottom:22px;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.12em;color:#5f5d58;border-top:1px solid #d9d5cc;padding-top:4px"><span>edenpartnergroup.com</span><span>A person decides every move; no score decides.</span><span>EDEN PARTNER GROUP</span></div>`;}
+let dl=null;
+$("pdf").addEventListener("click",async()=>{if(!dl||!window.html2canvas||!window.jspdf){$("msg").textContent="PDF export isn't available in this view.";return}
+  $("msg").textContent="Building the PDF…";report();
+  try{await document.fonts.ready;const cv=await html2canvas($("rep"),{scale:2,backgroundColor:"#ffffff"});const pdf=new window.jspdf.jsPDF({orientation:"landscape",unit:"pt",format:"letter"});
+    pdf.addImage(cv.toDataURL("image/jpeg",0.92),"JPEG",0,0,792,612);const r=role();
+    await dl.save({filename:"Carmel "+r.title.replace(/[^A-Za-z0-9 &()-]/g,"")+" Search Pulse.pdf",data:pdf.output("blob")});$("msg").textContent="Saved."}
+  catch(err){$("msg").textContent=err&&err.code==="declined"?"Not saved.":"Could not build the PDF ("+(err&&(err.code||err.message)||"error")+")."}});
 render();
 const timer=setTimeout(()=>{if(!loaded){$("find").textContent="The pipeline data can't be reached yet. Open this page on claude.ai."}},10000);
 (async()=>{if(!window.claude||!window.claude.use){$("find").textContent="Open this page on claude.ai to load the pipeline.";return}
   const u=await window.claude.use("user");if(u){const w=await u.can("data.write");if(w===false){canWrite=false;document.body.classList.add("ro")}}
+  dl=await window.claude.use("downloads");if(dl)$("pdf").hidden=false;
   db=await window.claude.use("db");if(!db){$("find").textContent="Sign in on claude.ai to load the pipeline.";return}
   Object.keys(S).forEach(n=>db.collection(n).onSnapshot(snap=>{S[n]=snap.docs.map(x=>Object.assign({},x.data(),{id:x.id}));if(n==="pipeline"){loaded=true;clearTimeout(timer)}render()},()=>{$("find").textContent="The pipeline stopped updating. Reload the page."}));
 })();
