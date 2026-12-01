@@ -65,6 +65,14 @@ dialog form{display:grid;gap:10px}
 dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .ro .edit{display:none}
+#hot{width:min(980px,calc(100vw - 24px));max-height:calc(100dvh - 40px)}
+.hh{display:flex;justify-content:space-between;align-items:start;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:10px}
+.hl{list-style:none;margin:0;padding:0}
+.hl li{display:grid;grid-template-columns:28px minmax(0,1.1fr) minmax(0,1fr) minmax(0,1.3fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--rule);align-items:start}
+.hl input{width:20px;height:20px;margin:2px 0 0}
+.hl b{display:block;font-size:15px}.hl small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.hl .w{font-size:14px}.hl .lab{font-size:11.5px;color:var(--muted);display:block}
+@media(max-width:700px){.hl li{grid-template-columns:28px minmax(0,1fr)}.hl li>div:nth-child(n+3){grid-column:2}}
 .c.mike{border-left-color:var(--muted)}
 .c[draggable=true]{cursor:grab}.c.drag{opacity:.45}.cell.over{outline:2px dashed var(--ink);outline-offset:-3px}
 .c.ha{border-left-color:var(--warn)}
@@ -105,7 +113,7 @@ dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
 <div class="band" style="padding-bottom:0">
   <div class="mast"><span>CARMEL PARTNERS</span><span>Carmel Partners &amp; Eden Partner Group · open searches</span></div>
   <nav class="crumbs" aria-label="Steps"><button type="button" data-go="0" id="cr0">Offices</button><span>›</span><button type="button" data-go="1" id="cr1">Office</button><span>›</span><button type="button" data-go="2" id="cr2">Pipeline</button>
-    <span class="navb"><button class="btn g" type="button" id="prev" aria-label="Previous">&larr;</button><button class="btn g" type="button" id="next" aria-label="Next">&rarr;</button></span></nav>
+    <span class="navb"><button class="btn" type="button" id="hotb">Hot list</button><button class="btn g" type="button" id="prev" aria-label="Previous">&larr;</button><button class="btn g" type="button" id="next" aria-label="Next">&rarr;</button></span></nav>
 </div>
 <div class="deck" id="deck">
 <section class="slide" id="s0" aria-label="Offices">
@@ -159,6 +167,7 @@ dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
 </div>
 
 <div id="rep" aria-hidden="true" style="position:fixed;left:-20000px;top:0;width:1056px;height:816px;background:#fff;color:#141414;padding:40px 48px;font:12px/1.4 Montserrat,Arial,sans-serif"></div>
+<dialog id="hot" aria-labelledby="hott"><div class="hh"><div><h2 id="hott" style="margin:0">Hot list</h2><p class="note" id="hots" style="margin:2px 0 0"></p></div><button class="btn g" type="button" id="hotx">Close</button></div><ol class="hl" id="hl"></ol><p class="note">Scheduling calls only. Tick a call once the time is set or proposed; it drops off the list. Phone numbers stay in Eden's private hit list, never on this page.</p></dialog>
 <dialog id="dlg"><form id="f" method="dialog">
   <h2 id="dn" style="margin:0"></h2>
   <div class="row"><label for="fs">Stage<select id="fs"></select></label><label for="fl">Lane<select id="fl"></select></label><label for="fo">Who's up<select id="fo"></select></label></div>
@@ -197,7 +206,7 @@ function renderOffice(){if(!office)return;const o=OFF.find(x=>x.id===office),lis
   $("rlist").innerHTML=list.map(r=>{const c=counts(r.id);return `<button class="rc" data-role="${esc(r.id)}"><span><b>${esc(r.title)}</b><small>${esc(r.site||o.name)}</small></span><span>${esc(r.dept||"")}<small>Department</small></span><span>${esc(r.ha||"")}<small>Hiring authority</small></span><em>${c.act} active · ${c.fin} finalists &rarr;</em></button>`}).join("")}
 function renderLinks(){const r=role(),L=[["Interview scorecard",r.scorecard_url],["Job description",r.jd_url],["Carmel careers",r.careers_url]];
   $("links").innerHTML=L.map(([t,u])=>/^https:\/\//.test(u||"")?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} &#8599;</a>`:`<span>${esc(t)}: not linked yet</span>`).join("")}
-function render(){renderMap();renderOffice();if(cur){renderLinks();$("ptitle").textContent=role().title||"Hiring Pipeline"}crumbs();
+function render(){if(typeof renderHot==="function"&&$("hl"))try{renderHot()}catch(_){}renderMap();renderOffice();if(cur){renderLinks();$("ptitle").textContent=role().title||"Hiring Pipeline"}crumbs();
   const sel=$("role");if(sel.options.length!==S.roles.length){sel.innerHTML=S.roles.map(r=>`<option value="${esc(r.id)}">${esc(r.title)}</option>`).join("")}
   if(!cur&&S.roles.length)cur=S.roles[0].id;sel.value=cur||"";
   const all=rows(),act=all.filter(p=>p.lane==="Priority"||p.lane==="Backup"),r=role(),cap=r.cap||12;
@@ -261,6 +270,15 @@ function report(){const r=role(),all=rows(),act=all.filter(p=>p.lane==="Priority
   ${nw.length?`<div style="font-size:10px;font-weight:700;letter-spacing:.12em;border-bottom:1.5px solid #141414;margin:10px 0 2px">NEW FOR REVIEW · ${nw.length}</div><div style="font-size:11px">${nw.map(p=>esc(p.name)).join(" · ")}</div>`:""}</div>
   <div style="border-left:1.5px solid #141414;padding-left:14px;font-size:11px"><div style="font-size:10px;font-weight:700;letter-spacing:.12em;margin-bottom:6px">TO-DOS · WHO'S UP</div>${who}</div></div>
   <div style="position:absolute;left:48px;right:48px;bottom:22px;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.12em;color:#5f5d58;border-top:1px solid #d9d5cc;padding-top:4px"><span>edenpartnergroup.com</span><span>A person decides every move; no score decides.</span><span>EDEN PARTNER GROUP</span></div>`;}
+function renderHot(){const list=S.pipeline.filter(p=>p.hot&&p.stage!=="Closed").sort((a,b)=>(a.hot_rank||99)-(b.hot_rank||99));
+  $("hotb").textContent="Hot list"+(list.length?" · "+list.length:"");
+  $("hots").textContent=list.length?`${list.length} candidate${list.length===1?"":"s"} to call for scheduling`:"No scheduling calls waiting.";
+  $("hl").innerHTML=list.map(p=>`<li><input type="checkbox" data-hot="${esc(p.id)}" aria-label="Done: ${esc(p.name)}" ${canWrite?"":"disabled"}><div><b>${esc(p.name)}</b><small>${esc(roleTitle(p.role))}</small></div><div class="w"><span class="lab">Meeting with</span>${esc(p.meet_with||"")}${p.meet_type?`<small>${esc(p.meet_type)}</small>`:""}</div><div class="w"><span class="lab">Best windows</span>${esc(p.windows||"")}${p.ask?`<small>${esc(p.ask)}</small>`:""}</div></li>`).join("")}
+function roleTitle(id){const r=S.roles.find(x=>x.id===id);return r?r.title:""}
+$("hotb").addEventListener("click",()=>{renderHot();$("hot").showModal()});
+$("hotx").addEventListener("click",()=>$("hot").close());
+$("hl").addEventListener("change",async e=>{const c=e.target.closest("[data-hot]");if(!c||!db)return;const p=S.pipeline.find(x=>x.id===c.dataset.hot);if(!p)return;
+  try{await db.doc("pipeline/"+p.id).update({hot:false,hot_done_at:new Date().toISOString(),sched_status:"Proposed"})}catch(err){c.checked=false;$("hots").textContent="Could not save ("+(err&&err.code||"error")+")."}});
 let dl=null;
 $("pdf").addEventListener("click",async()=>{if(!dl||!window.html2canvas||!window.jspdf){$("msg").textContent="PDF export isn't available in this view.";return}
   $("msg").textContent="Building the PDF…";report();
