@@ -1,0 +1,173 @@
+<title>Carmel Hiring Pipeline</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,700&display=swap">
+<style>
+/* VOICE work: a client-facing hiring pipeline for Carmel's hiring authorities
+   IDEA a recruiting war-room board: lanes (priority, backup, hold) across stages, capped
+   PICTURE the board itself: three lanes by six stages, every candidate a chip, the cap drawn on it
+   COLOUR Eden: white ground, black ink, greys; muted green/amber/red for state only
+   TYPE Montserrat throughout (Eden standard)
+   LAYOUT finding + figures across the top, the board full width, then who's up and the model; stacks on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--panel:light-dark(#faf9f6,#1b1b1a);--ink:light-dark(#141414,#ece9e2);--muted:light-dark(#5f5d58,#a29e95);--rule:light-dark(#d9d5cc,#34322e);--chip:light-dark(#efece6,#262523);--ok:light-dark(#3d6b4f,#8fbf9f);--okb:light-dark(#e3ece5,#1f2b23);--warn:light-dark(#8a6a1f,#d6b46a);--warnb:light-dark(#f2ead6,#2c2618);--bad:light-dark(#9b2f2a,#e08a83);--badb:light-dark(#f4e1df,#331d1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:24px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px));max-width:1320px;margin:0 auto}
+.mast{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:8px;font-size:12px;font-weight:700;letter-spacing:.16em}
+.mast span:last-child{font-weight:500;letter-spacing:0;color:var(--muted)}
+h1{font-size:clamp(28px,4vw,42px);font-style:italic;font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:16px 0 6px}
+.find{font-size:17px;max-width:70ch;margin:0}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:end}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.5em,1fr));gap:8px}
+.fig{border:1px solid var(--rule);padding:8px 10px;background:var(--panel)}
+.fig b{display:block;font-size:26px;font-variant-numeric:tabular-nums;line-height:1.1}
+.fig span{font-size:12.5px;color:var(--muted)}
+.fig.bad{border-color:var(--bad)}.fig.bad b{color:var(--bad)}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px;font-size:13px;color:var(--muted)}
+select,input,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);padding:7px 9px}
+.btn{font:inherit;font-weight:600;font-size:13px;background:var(--ink);color:var(--bg);border:1px solid var(--ink);padding:8px 14px;cursor:pointer}
+.btn.g{background:transparent;color:var(--ink)}
+.cap{margin:18px 0 8px;display:grid;gap:6px}
+.meter{height:12px;background:var(--chip);position:relative}
+.meter i{position:absolute;inset:0 auto 0 0;background:var(--ink)}
+.meter s{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--bad)}
+.capl{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);flex-wrap:wrap;gap:6px}
+.scroll{overflow-x:auto}
+.board{display:grid;grid-template-columns:120px repeat(6,minmax(130px,1fr));min-width:920px;border-top:1px solid var(--ink)}
+.board .h{font-size:12.5px;font-weight:700;padding:8px 8px;border-bottom:1px solid var(--rule)}
+.board .h small{display:block;font-weight:500;color:var(--muted)}
+.lane{font-weight:700;font-size:14px;padding:10px 8px;border-bottom:1px solid var(--rule)}
+.lane small{display:block;font-weight:500;color:var(--muted);font-size:12.5px}
+.cell{border-bottom:1px solid var(--rule);border-left:1px solid var(--rule);padding:6px;display:flex;flex-direction:column;gap:5px;min-height:56px}
+.cell.p{background:var(--panel)}
+.c{all:unset;cursor:pointer;display:block;border:1px solid var(--rule);border-left:3px solid var(--muted);background:var(--bg);padding:5px 7px;font-size:13px;line-height:1.3}
+.c:focus-visible{outline:2px solid var(--ink)}
+.c b{font-weight:600}.c small{display:block;color:var(--muted);font-size:12px}
+.c.kev{border-left-color:var(--ink)}.c.ha{border-left-color:var(--warn)}.c.cand{border-left-color:var(--ok)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;margin-top:8px}
+h2{font-size:20px;margin:0 0 10px;letter-spacing:-.01em}
+.who{display:grid;gap:14px}
+.who h3{font-size:13px;margin:0 0 4px;display:flex;justify-content:space-between;border-bottom:1px solid var(--ink);padding-bottom:3px}
+.who ul{margin:0;padding:0;list-style:none;display:grid;gap:4px}
+.who li{font-size:14px;display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:10px}
+.who li b{font-weight:600}
+.steps{display:grid;gap:0;border-left:2px solid var(--ink);margin:0;padding:0;list-style:none}
+.steps li{padding:0 0 12px 14px;position:relative}
+.steps li::before{content:"";position:absolute;left:-6px;top:6px;width:10px;height:10px;background:var(--bg);border:2px solid var(--ink)}
+.steps b{display:block}
+.note{font-size:13px;color:var(--muted)}
+dialog{border:1px solid var(--rule);background:var(--bg);color:var(--ink);padding:18px;width:min(560px,calc(100vw - 32px))}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog form{display:grid;gap:10px}
+dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ro .edit{display:none}
+@media(max-width:760px){.top,.grid2{grid-template-columns:minmax(0,1fr)}.who li{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<div class="band">
+  <div class="mast"><span>EDEN PARTNER GROUP</span><span>Carmel Partners &amp; Eden Partner Group</span></div>
+  <div class="top">
+    <div>
+      <h1>Hiring Pipeline</h1>
+      <p class="find" id="find">Loading the pipeline…</p>
+      <div class="ctl"><label for="role">Role <select id="role"></select></label>
+        <span class="edit"><label class="btn g" for="csv" style="display:inline-block">Update from tracker (CSV)</label><input id="csv" type="file" accept=".csv,text/csv" hidden></span>
+        <span id="msg" role="status"></span></div>
+    </div>
+    <div class="figs" id="figs"></div>
+  </div>
+  <div class="cap"><div class="meter" id="meter"><i></i><s></s></div><div class="capl" id="capl"></div></div>
+</div>
+
+<div class="band" style="padding-top:0">
+  <div class="scroll"><div class="board" id="board"></div></div>
+  <p class="note">Click a candidate to update their stage, lane or next step. Left edge shows who's up: black is Eden, amber is the hiring authority, green is the candidate. Lanes are Eden's proposal from the hiring authority's rankings; a person decides every move.</p>
+</div>
+
+<div class="band">
+  <div class="grid2">
+    <section><h2>Who's up</h2><div class="who" id="who"></div></section>
+    <section>
+      <h2>How we run the funnel</h2>
+      <ol class="steps">
+        <li><b>Cap the pool at 10 to 12</b>UKG tells us who to screen. Only 10 to 12 are in process at once; everyone else waits.</li>
+        <li><b>Top 5 move fast, 5 to 7 back them up</b>Priority candidates get the next open slot. A backup moves up only when a priority drops.</li>
+        <li><b>5 finalists</b>The in-person round and assessment for the best five.</li>
+        <li><b>1 to 2 offers</b>First choice gets the offer; second place gets it if the first declines.</li>
+      </ol>
+      <p class="note">There is no reason to screen more people until the priority candidates have moved through. This page becomes the Friday status recap.</p>
+    </section>
+  </div>
+</div>
+
+<dialog id="dlg"><form id="f" method="dialog">
+  <h2 id="dn" style="margin:0"></h2>
+  <div class="row"><label for="fs">Stage<select id="fs"></select></label><label for="fl">Lane<select id="fl"></select></label><label for="fo">Who's up<select id="fo"></select></label></div>
+  <label for="fx">Next step<input id="fx" autocomplete="off"></label>
+  <label for="fn">Notes (work facts only; no phones, emails or pay)<textarea id="fn" rows="4"></textarea></label>
+  <p class="note" id="dsrc"></p>
+  <div class="row"><button class="btn" id="save" value="save">Save</button><button class="btn g" value="cancel" formnovalidate>Close</button></div>
+</form></dialog>
+
+<script>
+{
+const STAGES=[["Screen","Recruiter screen"],["HM Zoom","Hiring manager Zoom"],["Model test","Assessment"],["In person","Lee and Elaine"],["Finalist","Final 5"],["Offer","1 to 2"]];
+const LANES=[["Priority","Top 5, move fast",5],["Backup","5 to 7, move as needed",7],["Hold","Outside the cap",0]];
+const OWNERS=[["kev","Eden (Kev)"],["ha","Hiring authority"],["cand","Candidate"],["none","No one yet"]];
+const S={pipeline:[],roles:[]};let db=null,canWrite=true,cur=null,editing=null,loaded=false;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function role(){return S.roles.find(r=>r.id===cur)||{title:"",cap:12,ha:""}}
+function rows(){return S.pipeline.filter(p=>p.role===cur&&p.stage!=="Closed")}
+function ownerLabel(o){const r=role();return o==="ha"?(r.ha||"Hiring authority"):o==="kev"?"Eden (Kev)":o==="cand"?"Candidate":"No one yet"}
+function render(){
+  const sel=$("role");if(sel.options.length!==S.roles.length){sel.innerHTML=S.roles.map(r=>`<option value="${esc(r.id)}">${esc(r.title)}</option>`).join("")}
+  if(!cur&&S.roles.length)cur=S.roles[0].id;sel.value=cur||"";
+  const all=rows(),act=all.filter(p=>p.lane!=="Hold"),r=role(),cap=r.cap||12;
+  const zooms=all.filter(p=>p.hm_done).length,fin=all.filter(p=>["Finalist","Offer"].includes(p.stage)).length;
+  if(!loaded){$("find").textContent="Loading the pipeline…";return}
+  if(!all.length){$("find").textContent="No candidates on this role yet. Update from the tracker to load them.";}
+  else $("find").textContent=`${r.title}: ${all.length} people in process and ${zooms} hiring-manager interviews done, but ${fin} finalists. Proposal: cap the active pool at ${cap} and move the top 5 first.`;
+  $("figs").innerHTML=[[all.length,"In process",all.length>cap],[act.length,"Active (cap "+cap+")",act.length>cap],[zooms,"HM interviews done",0],[fin,"Finalists",0]].map(f=>`<div class="fig ${f[2]?"bad":""}"><b>${f[0]}</b><span>${f[1]}</span></div>`).join("");
+  const max=Math.max(all.length,cap,1);$("meter").querySelector("i").style.width=(act.length/max*100)+"%";$("meter").querySelector("s").style.left=(cap/max*100)+"%";
+  $("capl").innerHTML=`<span>Active pool ${act.length} of a ${cap} cap (priority ${all.filter(p=>p.lane==="Priority").length} · backup ${all.filter(p=>p.lane==="Backup").length})</span><span>${all.length-act.length} on hold outside the cap</span>`;
+  let h=`<div class="h">Lane</div>`+STAGES.map(s=>`<div class="h">${esc(s[0])}<small>${esc(s[1])} · ${all.filter(p=>p.stage===s[0]).length}</small></div>`).join("");
+  LANES.forEach(([ln,sub])=>{h+=`<div class="lane">${ln}<small>${sub}</small></div>`;STAGES.forEach(([st])=>{const here=all.filter(p=>p.lane===ln&&p.stage===st).sort((a,b)=>(a.rank||9)-(b.rank||9));h+=`<div class="cell ${ln==="Priority"?"p":""}">${here.map(p=>`<button class="c ${esc(p.owner)}" data-id="${esc(p.id)}"><b>${esc(p.name)}</b><small>${esc((p.next||"").slice(0,64))}</small></button>`).join("")}</div>`})});
+  $("board").innerHTML=h;
+  const groups=OWNERS.filter(o=>o[0]!=="none").map(o=>[o,all.filter(p=>p.owner===o[0]&&p.lane!=="Hold"&&p.next)]);
+  $("who").innerHTML=groups.map(([o,list])=>`<div><h3><span>${esc(ownerLabel(o[0]))}</span><span>${list.length}</span></h3><ul>${list.length?list.map(p=>`<li><b>${esc(p.name)}</b><span>${esc(p.next)}</span></li>`).join(""):`<li class="note">Nothing waiting.</li>`}</ul></div>`).join("");
+}
+$("board").addEventListener("click",e=>{const b=e.target.closest(".c");if(!b)return;open(b.dataset.id)});
+$("role").addEventListener("change",()=>{cur=$("role").value;render()});
+$("fs").innerHTML=STAGES.map(s=>`<option>${s[0]}</option>`).join("")+"<option>Closed</option>";
+$("fl").innerHTML=LANES.map(l=>`<option>${l[0]}</option>`).join("");
+function open(id){const p=S.pipeline.find(x=>x.id===id);if(!p)return;editing=p;$("dn").textContent=p.name;$("fs").value=p.stage;$("fl").value=p.lane;
+  $("fo").innerHTML=OWNERS.map(o=>`<option value="${o[0]}">${esc(ownerLabel(o[0]))}</option>`).join("");$("fo").value=p.owner||"none";
+  $("fx").value=p.next||"";$("fn").value=p.notes||"";$("dsrc").textContent=p.source?"Source: "+p.source:"";
+  ["fs","fl","fo","fx","fn"].forEach(i=>$(i).disabled=!canWrite);$("save").hidden=!canWrite;$("dlg").showModal()}
+$("f").addEventListener("submit",async e=>{const v=e.submitter&&e.submitter.value;if(v!=="save"||!editing||!db)return;e.preventDefault();
+  const d={stage:$("fs").value,lane:$("fl").value,owner:$("fo").value,next:$("fx").value.trim(),notes:$("fn").value.trim(),updated_at:new Date().toISOString()};
+  try{await db.doc("pipeline/"+editing.id).update(d);$("dlg").close()}catch(err){$("dsrc").textContent="Could not save ("+(err&&err.code||"error")+")."}});
+function parseCSV(t){const out=[];let row=[],f="",q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'&&t[i+1]==='"'){f+='"';i++}else if(c==='"')q=false;else f+=c}else if(c==='"')q=true;else if(c===",") {row.push(f);f=""}else if(c==="\n"||c==="\r"){if(c==="\r"&&t[i+1]==="\n")i++;row.push(f);out.push(row);row=[];f=""}else f+=c}if(f||row.length){row.push(f);out.push(row)}return out}
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,48);
+$("csv").addEventListener("change",async()=>{const file=$("csv").files[0];if(!file||!db)return;$("msg").textContent="Reading…";
+  try{const g=parseCSV(await file.text());const hd=g[0].map(x=>x.trim().toLowerCase());const col=n=>hd.findIndex(h=>h.startsWith(n));
+    const ci=col("candidate"),ri=col("ranking"),ei=col("elaine rank"),en=col("elaine notes"),ln=col("lee notes"),nx=col("next step");
+    if(ci<0)throw new Error("no Candidate column");let add=0,upd=0;
+    for(const r of g.slice(1)){const name=(r[ci]||"").trim();if(!name||/^(submit|recruiter screen|elaine zoom|assessment|ip lee|hold or pass|zi=|ia=|\*\*)/i.test(name))continue;
+      const id=cur+"-"+slug(name),ex=S.pipeline.find(p=>p.id===id);
+      const d={hm_notes:[en>=0?r[en]:"",ln>=0&&r[ln]?"Lee: "+r[ln]:""].filter(Boolean).join(" · ").trim(),rank_recruiter:ri>=0?r[ri].trim():"",rank_ha:ei>=0?r[ei].trim():"",tracker_next:nx>=0?r[nx].trim():"",synced_at:new Date().toISOString()};
+      if(ex){await db.doc("pipeline/"+id).update(d);upd++}else{await db.doc("pipeline/"+id).set(Object.assign({role:cur,name,stage:"Screen",lane:"Hold",owner:"none",next:"New from the tracker: place in a lane",source:"Imported from "+file.name},d));add++}}
+    $("msg").textContent=`Updated ${upd}, added ${add}. Phones, emails and pay columns are never read.`}catch(err){$("msg").textContent="Could not read that file ("+err.message+")."}
+  $("csv").value=""});
+render();
+const timer=setTimeout(()=>{if(!loaded){$("find").textContent="The pipeline data can't be reached yet. Open this page on claude.ai."}},10000);
+(async()=>{if(!window.claude||!window.claude.use){$("find").textContent="Open this page on claude.ai to load the pipeline.";return}
+  const u=await window.claude.use("user");if(u){const w=await u.can("data.write");if(w===false){canWrite=false;document.body.classList.add("ro")}}
+  db=await window.claude.use("db");if(!db){$("find").textContent="Sign in on claude.ai to load the pipeline.";return}
+  Object.keys(S).forEach(n=>db.collection(n).onSnapshot(snap=>{S[n]=snap.docs.map(x=>Object.assign({},x.data(),{id:x.id}));if(n==="pipeline"){loaded=true;clearTimeout(timer)}render()},()=>{$("find").textContent="The pipeline stopped updating. Reload the page."}));
+})();
+}
+</script>
