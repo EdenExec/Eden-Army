@@ -1,0 +1,11 @@
+{
+  "episode": "before-the-signature",
+  "characters": 25250,
+  "rendered_characters": 571,
+  "model": "eleven_multilingual_v2",
+  "voices": {
+    "GUIDE": "PerZoH0r6nxBZXCoIPpv",
+    "KID": "s3TPKV1kjDlVtZbl4Ksh"
+  },
+  "duration_s": 1974.465306
+}

@@ -184,4 +184,8 @@ GUIDE: Go.
 KID: Before the paper, walk the offer out loud and ask if she'd sign the same day. Close on why she wanted to leave, not on the money, because money's the one thing her boss can match. Vaccinate against the counter at the screen. Teach with facts, listen with labels and how-questions. Script the resignation, and don't let go until day one-eighty. And on nuclear, know the two islands, know the ladder from study to EPC, and remember that a memo is not a job.
 GUIDE: That's it. And one sentence to keep, Cole. The close happens before the signature, and the placement happens after it.
 KID: Before and after. Got it.
-GUIDE: Next time: we take a multifamily podium job from dirt to lease-up and name everybody who gets hired on the way.
+GUIDE: Now, back to work. Here's the assignment, and it's due before lunch. Every one of you picks one live candidate. Not a practice run. A real one, with an offer in sight.
+KID: And runs the trial close.
+GUIDE: Runs the trial close. Walk the title, the number and the start date out loud, then ask, "If it came exactly as we discussed, would you sign?" Then log two things in Crelate. The answer you got, word for word. And the real reason under it, the one you heard when you went quiet and listened.
+KID: The answer and the real reason. Before lunch.
+GUIDE: Before lunch. That's the training. Go close.
