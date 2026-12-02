@@ -1,0 +1,11 @@
+{
+  "episode": "dirt-to-lease-up",
+  "characters": 25050,
+  "rendered_characters": 25050,
+  "model": "eleven_multilingual_v2",
+  "voices": {
+    "GUIDE": "PerZoH0r6nxBZXCoIPpv",
+    "KID": "s3TPKV1kjDlVtZbl4Ksh"
+  },
+  "duration_s": 1956.91102
+}

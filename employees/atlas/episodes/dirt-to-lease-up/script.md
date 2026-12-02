@@ -76,6 +76,17 @@ GUIDE: A project executive, or a senior PM, who's watching three or four jobs. T
 KID: So when a GC wins a new apartment job, what seat opens first?
 GUIDE: Usually the super. A GC can stretch a PM across two jobs. It can't stretch a superintendent across two sites. If they've won a job and haven't got a super finishing up somewhere else, that's a search.
 ---
+KID: We keep talking about the GC. But most of the people on that site don't work for the GC. Who are they?
+GUIDE: The subcontractors, and they're a hiring market most recruiters ignore. On a wood apartment job, the GC might have eight or ten people on the payroll. The subs might have three hundred.
+KID: Start with framing.
+GUIDE: A framing company that does multifamily is run by a small office and a big field. In the office, an owner or a general manager, an estimator, a project manager or two. In the field, a general superintendent over several jobs, and on each job a framing foreman running crews. The foreman who can keep forty framers productive and safe on the fifth floor is one of the most valuable people in the whole building.
+KID: Is that a seat clients pay a recruiter for?
+GUIDE: More and more. A big framing contractor that wants to grow into a new city needs a general superintendent who knows the local crews. That's a real search, and the GC side never sees it.
+KID: And the MEP subs?
+GUIDE: Same shape, different trade. The plumbing, mechanical and electrical contractors each have a project manager, foremen and a detailer or two. On multifamily, the plumbing and electrical scopes repeat hundreds of times, so they often prefabricate. Bathroom pods, plumbing walls, electrical assemblies built in a shop and dropped in. That's where you'll find a prefab manager, a newer title worth knowing.
+KID: ...hmm... so if a client's an MEP sub chasing apartment work, the prefab person might be the hire that changes their margin.
+GUIDE: That's exactly the kind of insight that gets you a second meeting. It's the VP of operations conversation from the MEP chapter on the training arc. What keeps them up at night is labor productivity. Prefab is their answer, and someone has to run it.
+---
 KID: Let's build. What does the podium phase look like?
 GUIDE: Site work first. Grading, utilities, and if there's a below-grade garage, excavation and shoring. Then foundations. Then the concrete podium, often a post-tensioned slab on top.
 KID: Post-tensioned. Say that plainer.

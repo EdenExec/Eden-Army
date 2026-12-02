@@ -73,4 +73,4 @@ Do not quote "most people who accept counters leave within six months": no sourc
 
 ## Production
 
-Route: ElevenLabs (route 3, approved for Atlas episodes), `employees/atlas/tools/render_eleven.py`. Rubric score: see the hand-off report.
+Route: ElevenLabs, `employees/atlas/tools/render_eleven.py`. 32.9 minutes (ffprobe), 25,250 characters, about 11,160 credits. Listen page: https://claude.ai/artifact/Rp515mFc9mKJQqfP8YoUyi (private until Kev shares it). Rubric: 18 of 20 (adult adaptation; no Kid, no ten-question interview for G).
