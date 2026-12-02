@@ -45,6 +45,15 @@ GUIDE: ...careful... I've looked for the study behind that number, and I can't f
 KID: That last one lands.
 GUIDE: It's the one to ask as a question, not a speech. "If they could've paid you this, why didn't they until today?"
 ---
+KID: Everything so far is the candidate. What about the client side of the close?
+GUIDE: Half the offers that die, die on the client's side. Slow paper. A number that comes in under what everybody discussed. A title that HR changed without telling anyone. So you run a trial close with the client too.
+KID: What's that sound like?
+GUIDE: "Before you send the paper, let me read back what I'm hearing. This title, this base, this start date, reporting to this person. If she says yes to exactly that, are you ready to put it in writing within a day?" If there's a pause on the client's side, you've found the hold-up early, same as with the candidate.
+KID: And if they want to come in low? Test the water?
+GUIDE: Then you tell them what it costs. "You can. Here's what happens. She'll feel it, she'll take it to her boss, and now you're in a bidding war you started." Clients respect a recruiter who protects the deal, even from them. That's matching, not selling. You're telling both sides the truth before it gets expensive.
+KID: Speed matters too, right?
+GUIDE: Speed is the whole game. Every day between the verbal yes and the written offer is a day for doubt to grow. A good rule is verbal and written inside forty-eight hours. If the client can't hit that, tell the candidate when the paper's coming, and then call her the day it's due, before she has to wonder.
+---
 KID: Kev keeps naming two books with this. The Challenger stuff and Chris Voss. Where do they fit?
 GUIDE: They're two tools for two moments. Start with the Challenger Sale, by Matthew Dixon and Brent Adamson, out of research at the Corporate Executive Board. Their finding was that the best sellers in complex sales don't just build relationships. They teach the customer something about their own business, tailor it to that person, and take control of the conversation.
 KID: How does that fit an offer?
@@ -150,6 +159,25 @@ KID: And for controls people?
 GUIDE: "What scheduling software, and how many activities in your biggest schedule?" "Did you report earned value to an owner?" For procurement: "What's the longest lead item you've expedited, and how did you track it?"
 KID: Clearance? Travel?
 GUIDE: Ask both. "Have you held unescorted access at a nuclear site?" And "These jobs run years in one spot. Are you open to a long-term relocation, or a rotation?" That last one sorts people faster than anything.
+---
+KID: How do I turn all this into a call? I don't want to just know it. I want to use it.
+GUIDE: Use the news as the reason for the call, then offer something they can't get anywhere else. Say you call a VP of Operations at a mechanical contractor in the Tri-Cities. You don't open with "checking in." You open with the trigger. "Saw the conventional island on Cascade went to the Kiewit, Black and Veatch, Aecon team."
+KID: Then the value.
+GUIDE: Then the value. "I'm talking to a couple of mechanical superintendents who've set turbines on gas plants and want to stay in the Northwest." And then the ask. "Worth fifteen minutes Thursday to walk you through who's out there?"
+KID: And if he says, "We're not hiring yet"?
+GUIDE: You believe him, and you ask the better question. "When the conventional island ramps up, what's the seat you're most worried about filling?" Now he's telling you next year's search. Write it down, and call him back when the news moves up the ladder.
+KID: ...huh... so the ladder's a calendar for my calls, too.
+GUIDE: That's exactly it. Every step up the ladder is a reason to call again.
+---
+KID: Wait, but. Small modular reactors. Small. Doesn't that mean small jobs, fewer people?
+GUIDE: That's the most common mistake I hear, and it's worth taking apart. Small describes each reactor, not the project. Cascade is four reactors on one site, with room for twelve. Every one of them still needs the full quality program, the licensing, the security, the switchyard and the turbine side.
+KID: So the people count doesn't shrink as much as the name suggests.
+GUIDE: Not the way you'd think. And there's a second twist. These designs try to build more in factories and ship modules to the site. That moves some of the hiring off the job site and into fabrication shops. Welders, shop QA, module fabrication managers. So if a candidate's spent ten years running a pipe-spool shop under a nuclear quality program, that person is suddenly very interesting.
+KID: And the field roles?
+GUIDE: Still there. Modules get set, connected, tested and turned over. Someone still has to run that. The job titles stay. Where people sit shifts.
+---
+KID: Give me something to do on the drive.
+GUIDE: Two things. Pick one candidate you're closing this month. In your head, say the trial close out loud. Title, number, start date, and the same-day question. Notice where you'd stumble. That's the part you don't know yet. Then pick one person on your desk from a gas plant or a refinery, and ask yourself which island they'd fit. If you can't answer, that's your first call Thursday.
 ---
 KID: Let me try to say the whole episode back.
 GUIDE: Go.
