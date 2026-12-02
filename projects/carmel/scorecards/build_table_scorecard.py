@@ -132,22 +132,27 @@ ROLES = {
             "Why a project running into 2029? What would keep you on it?"],
     ),
     "dev": dict(
-        role="Development Execution & Capital Projects (Santa Monica), STUB",
-        ha="Eric Snow (with Kim Hoeksema, to confirm)",
-        lines=["STUB: do not use as a screen until Eric confirms must-haves. Must-haves: confirm with Eric."],
+        role="Associate, Development Execution & Capital Projects (Santa Monica)",
+        ha="Eric Snow (reports to Eric; Joe, Director, is day-to-day)",
+        lines=["From Eric's intake, 30 Nov 2026. Level: Associate, about 3 to 5 years. First 12 months: Bundy turnover and closeout, plus the Long Beach build.",
+               "Disqualifiers: finance-only background leaning on side projects; front-end only (acquisitions, entitlements); construction career well past the level with no finance; many short stints."],
         rec="Advance to Eric / Hold / Decline",
-        must=["Development execution on multifamily or comparable (to confirm)",
-              "Capital projects: budget, schedule, cost tracking (to confirm)",
-              "Coordinates construction, design and finance teams (to confirm)",
-              "Can step into the departing person's seat; level to confirm",
-              "Based in or near Santa Monica; in-office days to confirm"],
-        qs=["Development or capital projects: types, size, your role?",
-            "How do you build and track budget and schedule, and report variances?",
-            "A project that ran over cost or time: what did you do?",
-            "How do you work with construction, design and finance on a deal?",
-            "What does design-to-construction handoff look like for you?",
-            "Which systems and reports do you use for cost and schedule?",
-            "What part of a development project do you want to own most?"],
+        must=["Background on one of Eric's three paths: multifamily developer; construction (GC project engineer); or architecture and design. Finance bridged by degree, MRED or MBA",
+              "Updates existing Excel models (budgets, pro formas, cost reports) without needing to build one from scratch",
+              "Procore hands-on: RFIs, submittals, change orders",
+              "Bluebeam daily (P6 is a plus; Yardi not needed)",
+              "Development execution: budget and schedule tracking, change orders, consultants, turnover and closeout",
+              "Level fit: about 3 to 5 years, steady tenure (not many short stints)",
+              "Santa Monica office Mon to Thu, one site day a week (Bundy or Long Beach), California travel later"],
+        qs=["Walk me through a project you carried from design through turnover. What did you own day to day?",
+            "Show me how you'd update an existing budget or pro forma when a change order lands. What moves, and who do you tell?",
+            "Procore: which modules have you run yourself, and how many RFIs or submittals a week?",
+            "Bluebeam: what do you mark up and review in a normal week? Any P6?",
+            "A change order or schedule slip you caught early: what did you do?",
+            "How do you work with the GC, the design team and the finance side when they disagree?",
+            "Office Mon to Thu in Santa Monica plus a site day a week at Bundy or Long Beach: does that work?",
+            "Are you authorized to work in the US? Will you now or in the future need sponsorship?",
+            "What pay range are you targeting for this role? (Expectations only, never current or past pay.)"],
     ),
 }
 
@@ -209,8 +214,9 @@ def table(doc, rows, widths, header=True, bold_first_col=False):
     return t
 
 
-def build(key, out_dir):
+def build(key, out_dir, cand=None):
     r = ROLES[key]
+    cand = cand or {}
     doc = Document()
     sec = doc.sections[0]
     sec.left_margin = sec.right_margin = Inches(0.7)
@@ -223,7 +229,7 @@ def build(key, out_dir):
         para(doc, ln, size=8.5, after=1)
 
     W = Inches(7.1)
-    table(doc, [["Candidate", ""], ["Date", ""], ["Screener", "Kev Williams"],
+    table(doc, [["Candidate", cand.get("name", "")], ["Date", cand.get("date", "")], ["Screener", cand.get("screener", "Kev Williams")],
                 ["Hiring manager", r["ha"]], ["Recommendation", r["rec"]]],
           [Inches(1.6), W - Inches(1.6)], header=False, bold_first_col=True)
     para(doc, OFF_LIMITS, size=9, bold=True, before=6, after=2)
@@ -241,8 +247,13 @@ def build(key, out_dir):
     heading(doc, "Quick checks")
     table(doc, [["Item", "Answer"]] + [q.split("|") for q in QUICK], [Inches(2.8), Inches(4.3)])
 
+    if cand.get("read"):
+        heading(doc, "Resume read (before the call)")
+        table(doc, [["What the resume shows", "Check on the call"]] + [x.split("|") for x in cand["read"]], [Inches(3.55), Inches(3.55)])
+
     heading(doc, "Questions to ask")
-    for i, q in enumerate(r["qs"], 1):
+    allq = list(cand.get("probes", [])) + r["qs"]
+    for i, q in enumerate(allq, 1):
         para(doc, f"{i}. {q}", size=9, after=1)
 
     heading(doc, "Strengths / Gaps")
@@ -254,12 +265,17 @@ def build(key, out_dir):
 
     para(doc, FOOTER, size=8.5, italic=True, before=8)
     os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, f"scorecard-{key}.docx")
+    path = os.path.join(out_dir, f"scorecard-{key}{('-' + cand['slug']) if cand.get('slug') else ''}.docx")
     doc.save(path)
     return path
 
 
 if __name__ == "__main__":
     keys = list(ROLES) if sys.argv[1] == "all" else [sys.argv[1]]
+    cands = [None]
+    if len(sys.argv) > 3:  # optional candidates JSON (kept out of the repo: names live only in Drive and the tracker)
+        import json
+        cands = json.load(open(sys.argv[3]))
     for k in keys:
-        print(build(k, sys.argv[2]))
+        for c in cands:
+            print(build(k, sys.argv[2], c))
