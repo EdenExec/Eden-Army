@@ -130,6 +130,16 @@ dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
 .sch-f{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-top:4px}
 .sch-f i{display:inline-block;width:14px;height:10px;border:1px solid var(--rule);border-left:3px solid var(--ink);vertical-align:middle;margin-right:5px}
 .sch-f i.prop{border-left:3px dashed var(--warn)}.sch-f i.done{border-left-color:var(--ok)}.sch-f i.hold{background:var(--chip);border-left-color:var(--muted)}
+.srch{position:relative;flex:1 1 260px;max-width:420px;margin-left:12px}
+.srch input{width:100%;font-size:14px;padding:7px 10px 7px 30px}
+.srch svg{position:absolute;left:9px;top:50%;transform:translateY(-50%);width:14px;height:14px;color:var(--muted);pointer-events:none}
+.sres{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 4px);background:var(--bg);border:1px solid var(--ink);max-height:min(60vh,460px);overflow:auto;margin:0;padding:4px 0;list-style:none;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.sres .sg{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:8px 12px 2px}
+.sres button{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;padding:6px 12px;font-size:13.5px;line-height:1.3}
+.sres button small{display:block;color:var(--muted);font-size:12px}
+.sres button[aria-selected=true],.sres button:hover{background:var(--chip)}
+.sres .none{padding:8px 12px;font-size:13px;color:var(--muted)}
+@media(max-width:760px){.srch{order:3;flex-basis:100%;max-width:none;margin:6px 0 0}}
 fieldset{border:1px solid var(--rule);padding:8px 10px;display:grid;gap:8px;margin:0}legend{font-size:13px;font-weight:600;padding:0 4px}
 @media(max-width:760px){.wk{grid-template-columns:minmax(0,1fr)}.day{min-height:0}.day.noev{display:none}}
 </style>
@@ -137,6 +147,7 @@ fieldset{border:1px solid var(--rule);padding:8px 10px;display:grid;gap:8px;marg
 <div class="band" style="padding-bottom:0">
   <div class="mast"><span>CARMEL PARTNERS</span><span>Carmel Partners &amp; Eden Partner Group · open searches</span></div>
   <nav class="crumbs" aria-label="Steps"><button type="button" data-go="0" id="cr0">Offices</button><span>›</span><button type="button" data-go="1" id="cr1">Office</button><span>›</span><button type="button" data-go="2" id="cr2">Pipeline</button>
+    <div class="srch" role="search"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg><input id="q" type="search" placeholder="Search candidates, contacts, jobs" autocomplete="off" aria-label="Search candidates, contacts and jobs" aria-controls="qres" aria-expanded="false"><ul class="sres" id="qres" role="listbox" hidden></ul></div>
     <span class="navb"><button class="btn" type="button" id="hotb">Hot list</button><button class="btn g" type="button" id="prev" aria-label="Previous">&larr;</button><button class="btn g" type="button" id="next" aria-label="Next">&rarr;</button></span></nav>
 </div>
 <div class="deck" id="deck">
@@ -383,6 +394,35 @@ function renderSched(){if(!$("schg"))return;const only=$("schf").value==="role"&
 function shortRole(id){const r=S.roles.find(x=>x.id===id);if(!r)return "";return r.title.replace(/\s*\(.*\)$/,"").replace(/^Analyst, /,"").replace(/^Associate, Development Execution & Capital Projects/,"Dev Execution").replace(/^Senior Analyst, /,"Sr ")}
 $("schf").addEventListener("change",renderSched);$("schp").addEventListener("click",()=>{wkOff--;renderSched()});$("schn").addEventListener("click",()=>{wkOff++;renderSched()});$("scht0").addEventListener("click",()=>{wkOff=0;renderSched()});
 $("schg").addEventListener("click",e=>{const b=e.target.closest("[data-ev]");if(b)open(b.dataset.ev)});
+
+function contacts(){const m=new Map();const add=(n,rid,how)=>{n=n.trim();if(!n||/^(eden|kev|michael|tbd|n\/a)$/i.test(n))return;const k=n.toLowerCase();if(!m.has(k))m.set(k,{name:n,roles:new Set(),how:new Set()});const c=m.get(k);if(rid)c.roles.add(rid);if(how)c.how.add(how)};
+  const split=t=>String(t||"").replace(/\([^)]*\)/g,m=>","+m.slice(1,-1)+",").split(/,| and |&|\//).map(x=>x.replace(/\b(his|her|their) boss.*$/i,"").replace(/\balso reviews\b.*$/i,"").trim()).filter(x=>/^[A-Z][a-z]+( [A-Z][a-zA-Z'-]+)?$/.test(x));
+  S.roles.forEach(r=>split(r.ha).forEach(n=>add(n,r.id,"Hiring authority")));
+  S.pipeline.forEach(p=>split(p.meet_with).forEach(n=>add(n,p.role,"Interviews")));
+  const all=[...m.values()];all.filter(c=>!c.name.includes(" ")).forEach(c=>{const full=all.filter(x=>x.name.includes(" ")&&x.name.split(" ")[0].toLowerCase()===c.name.toLowerCase());if(full.length===1){c.roles.forEach(r=>full[0].roles.add(r));c.how.forEach(h=>full[0].how.add(h));c.gone=true}});
+  return all.filter(c=>!c.gone)}
+function norm(t){return String(t||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
+let qSel=-1,qItems=[];
+function search(){const q=norm($("q").value).trim(),box=$("qres");if(!q){box.hidden=true;$("q").setAttribute("aria-expanded","false");return}
+  const words=q.split(/\s+/),hit=t=>{const n=norm(t);return words.every(w=>n.includes(w))};
+  const cands=S.pipeline.filter(p=>p.stage!=="Closed"&&hit(p.name)).sort((a,b)=>a.name.localeCompare(b.name)).slice(0,8);
+  const jobs=S.roles.filter(r=>hit([r.title,r.dept,r.site,r.ha].join(" "))).slice(0,6);
+  const cons=contacts().filter(c=>hit(c.name)).slice(0,6);
+  qItems=[];let h="";
+  const grp=(lab,list,f)=>{if(!list.length)return;h+=`<li class="sg">${lab}</li>`;list.forEach(x=>{const it=f(x);qItems.push(it);h+=`<li><button type="button" role="option" data-qi="${qItems.length-1}" aria-selected="false">${it.html}</button></li>`})};
+  grp("Candidates",cands,p=>({html:`<b>${esc(p.name)}</b><small>${esc(shortRole(p.role))} · ${esc(p.lane)} · ${esc(p.stage)}${p.next?" · "+esc(clip(p.next,60)):""}</small>`,go:()=>goCand(p)}));
+  grp("Jobs",jobs,r=>({html:`<b>${esc(r.title)}</b><small>${esc([r.dept,r.ha].filter(Boolean).join(" · "))}</small>`,go:()=>goRole(r.id)}));
+  grp("Contacts",cons,c=>{const rs=[...c.roles];return {html:`<b>${esc(c.name)}</b><small>${esc([...c.how].join(", "))} · ${esc(rs.map(shortRole).join(", "))}</small>`,go:()=>rs.length&&goRole(rs[0])}});
+  box.innerHTML=h||`<li class="none">Nothing matches “${esc($("q").value)}”.</li>`;box.hidden=false;$("q").setAttribute("aria-expanded","true");qSel=-1}
+function goRole(id){const r=S.roles.find(x=>x.id===id);if(!r)return;cur=id;if(r.office)office=r.office;render();go(2);closeQ()}
+function goCand(p){goRole(p.role);setTimeout(()=>open(p.id),350)}
+function closeQ(){$("qres").hidden=true;$("q").setAttribute("aria-expanded","false");$("q").value="";qSel=-1}
+function mark(){$("qres").querySelectorAll("[data-qi]").forEach(b=>{const on=+b.dataset.qi===qSel;b.setAttribute("aria-selected",on);if(on)b.scrollIntoView({block:"nearest"})})}
+$("q").addEventListener("input",search);
+$("q").addEventListener("keydown",e=>{if(e.key==="ArrowDown"){e.preventDefault();qSel=Math.min(qItems.length-1,qSel+1);mark()}else if(e.key==="ArrowUp"){e.preventDefault();qSel=Math.max(0,qSel-1);mark()}else if(e.key==="Enter"){e.preventDefault();const it=qItems[qSel<0?0:qSel];if(it)it.go()}else if(e.key==="Escape"){closeQ();$("q").blur()}});
+$("qres").addEventListener("click",e=>{const b=e.target.closest("[data-qi]");if(b)qItems[+b.dataset.qi].go()});
+document.addEventListener("click",e=>{if(!e.target.closest(".srch"))$("qres").hidden=true});
+document.addEventListener("keydown",e=>{if(e.key==="/"&&!e.target.closest("input,textarea,select,dialog")){e.preventDefault();$("q").focus()}});
 render();
 const timer=setTimeout(()=>{if(!loaded){$("find").textContent="The pipeline data can't be reached yet. Open this page on claude.ai."}},10000);
 (async()=>{if(!window.claude||!window.claude.use){$("find").textContent="Open this page on claude.ai to load the pipeline.";return}
