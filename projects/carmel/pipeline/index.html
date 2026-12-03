@@ -112,6 +112,26 @@ dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
 .links a:hover{border-color:var(--ink)}
 .links span{font-size:13px;color:var(--muted);border:1px dashed var(--rule);padding:6px 10px}
 @media(max-width:760px){.rc{grid-template-columns:minmax(0,1fr)}.pin b{font-size:11px;padding:3px 6px}}
+.sch-h{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:10px}
+.sch-h h2{margin:0}.sch-h .row{gap:6px}
+.wk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-left:1px solid var(--rule);margin-bottom:14px}
+.wkl{grid-column:1/-1;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:6px 0 4px;border-left:0}
+.day{border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);border-top:1px solid var(--rule);padding:6px;min-height:92px;display:flex;flex-direction:column;gap:5px}
+.day.past{background:var(--panel)}.day.past .ev{opacity:.6}
+.day.today{box-shadow:inset 0 3px 0 var(--ink)}
+.dh{font-size:12.5px;font-weight:700;display:flex;justify-content:space-between}.dh small{font-weight:500;color:var(--muted)}
+.ev{all:unset;cursor:pointer;display:block;border:1px solid var(--rule);border-left:3px solid var(--ink);background:var(--bg);padding:4px 6px;font-size:12.5px;line-height:1.3}
+.ev b{font-weight:600}.ev small{display:block;color:var(--muted);font-size:11.5px}
+.ev .t{font-variant-numeric:tabular-nums;font-weight:700}
+.ev.prop{border-left-style:dashed;border-left-color:var(--warn)}.ev.done{border-left-color:var(--ok)}
+.ev:focus-visible{outline:2px solid var(--ink)}
+.hold{font-size:11.5px;background:var(--chip);color:var(--ink);padding:3px 6px;border-left:3px solid var(--muted)}
+.empty{font-size:12px;color:var(--muted)}
+.sch-f{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-top:4px}
+.sch-f i{display:inline-block;width:14px;height:10px;border:1px solid var(--rule);border-left:3px solid var(--ink);vertical-align:middle;margin-right:5px}
+.sch-f i.prop{border-left:3px dashed var(--warn)}.sch-f i.done{border-left-color:var(--ok)}.sch-f i.hold{background:var(--chip);border-left-color:var(--muted)}
+fieldset{border:1px solid var(--rule);padding:8px 10px;display:grid;gap:8px;margin:0}legend{font-size:13px;font-weight:600;padding:0 4px}
+@media(max-width:760px){.wk{grid-template-columns:minmax(0,1fr)}.day{min-height:0}.day.noev{display:none}}
 </style>
 
 <div class="band" style="padding-bottom:0">
@@ -170,6 +190,15 @@ dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
 </section>
 </div>
 
+<section class="band" id="sched" aria-labelledby="scht">
+  <div class="sch-h"><div><h2 id="scht">Interview schedule</h2><p class="note" id="schs" style="margin:2px 0 0">Who is meeting whom, this week and next.</p></div>
+    <div class="row"><label for="schf" class="note">Show <select id="schf"><option value="all">All searches</option><option value="role">This search only</option></select></label>
+    <button class="btn g" type="button" id="schp" aria-label="Earlier week">&larr; Earlier</button><button class="btn g" type="button" id="scht0">This week</button><button class="btn g" type="button" id="schn" aria-label="Later week">Later &rarr;</button></div></div>
+  <div id="schg"></div>
+  <div class="sch-f"><span><i></i>Booked</span><span><i class="prop"></i>Proposed or time to confirm</span><span><i class="done"></i>Done</span><span><i class="hold"></i>Held day or note</span><span id="schw"></span></div>
+  <p class="note">Times show in the office's time zone (ET for New York, PT for California). Click an interview to change it; set the date and time on any candidate in their editor.</p>
+</section>
+
 <div id="rep" aria-hidden="true" style="position:fixed;left:-20000px;top:0;width:1056px;height:816px;background:#fff;color:#141414;padding:40px 48px;font:12px/1.4 Montserrat,Arial,sans-serif"></div>
 <dialog id="hot" aria-labelledby="hott"><div class="hh"><div><h2 id="hott" style="margin:0">Hot list</h2><p class="note" id="hots" style="margin:2px 0 0"></p></div><button class="btn g" type="button" id="hotx">Close</button></div><ol class="hl" id="hl"></ol><p class="note">Scheduling calls only. Tick a call once the time is set or proposed; it drops off the list. Phone numbers stay in Eden's private hit list, never on this page.</p></dialog>
 <dialog id="addd" aria-labelledby="adt"><form id="af" method="dialog">
@@ -186,6 +215,10 @@ dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
   <div class="row"><label for="fs">Stage<select id="fs"></select></label><label for="fl">Lane<select id="fl"></select></label><label for="fo">Who's up<select id="fo"></select></label></div>
   <label for="fx">Next step<input id="fx" autocomplete="off"></label>
   <label for="fn">Notes (work facts only; no phones, emails or pay)<textarea id="fn" rows="4"></textarea></label>
+  <fieldset><legend>Interview</legend>
+    <div class="row"><label for="fma">Date and time <span id="fmz"></span><input id="fma" type="datetime-local" step="900"></label><label for="fmd">Or day only<input id="fmd" type="date"></label><label for="fss">Status<select id="fss"><option value="">Not set</option><option>Needs time</option><option>Proposed</option><option>Booked</option><option>Done</option></select></label></div>
+    <div class="row"><label for="fmw">Meeting with<input id="fmw" autocomplete="off"></label><label for="fmt">Type<input id="fmt" autocomplete="off" placeholder="Zoom, model test, in person"></label></div>
+  </fieldset>
   <p class="note" id="dsrc"></p>
   <div class="row"><button class="btn" id="save" value="save">Save</button><button class="btn g" value="cancel" formnovalidate>Close</button></div>
 </form></dialog>
@@ -220,7 +253,7 @@ function renderOffice(){if(!office)return;const o=OFF.find(x=>x.id===office),lis
   $("rlist").innerHTML=list.map(r=>{const c=counts(r.id);return `<button class="rc" data-role="${esc(r.id)}"><span><b>${esc(r.title)}</b><small>${esc(r.site||o.name)}</small></span><span>${esc(r.dept||"")}<small>Department</small></span><span>${esc(r.ha||"")}<small>Hiring authority</small></span><em>${c.act} active · ${c.fin} finalists &rarr;</em></button>`}).join("")}
 function renderLinks(){const r=role(),L=[["Interview scorecard",r.scorecard_url],["Job description",r.jd_url],["Carmel careers",r.careers_url]];
   $("links").innerHTML=L.map(([t,u])=>/^https:\/\//.test(u||"")?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} &#8599;</a>`:`<span>${esc(t)}: not linked yet</span>`).join("")}
-function render(){if(typeof renderHot==="function"&&$("hl"))try{renderHot()}catch(_){}renderMap();renderOffice();if(cur){renderLinks();$("ptitle").textContent=role().title||"Hiring Pipeline"}crumbs();
+function render(){if(typeof renderHot==="function"&&$("hl"))try{renderHot()}catch(_){}try{renderSched()}catch(_){}renderMap();renderOffice();if(cur){renderLinks();$("ptitle").textContent=role().title||"Hiring Pipeline"}crumbs();
   const sel=$("role");if(sel.options.length!==S.roles.length){sel.innerHTML=S.roles.map(r=>`<option value="${esc(r.id)}">${esc(r.title)}</option>`).join("")}
   if(!cur&&S.roles.length)cur=S.roles[0].id;sel.value=cur||"";
   const all=rows(),act=all.filter(p=>p.lane==="Priority"||p.lane==="Backup"),r=role(),cap=r.cap||12;
@@ -266,9 +299,12 @@ $("fl").innerHTML=LANES.map(l=>`<option>${l[0]}</option>`).join("");
 function open(id){const p=S.pipeline.find(x=>x.id===id);if(!p)return;editing=p;$("dn").textContent=p.name;$("fs").value=p.stage;$("fl").value=p.lane;
   $("fo").innerHTML=OWNERS.map(o=>`<option value="${o[0]}">${esc(ownerLabel(o[0]))}</option>`).join("");$("fo").value=p.owner||"none";
   $("fx").value=p.next||"";$("fn").value=p.notes||"";$("dsrc").textContent=p.source?"Source: "+p.source:"";
-  ["fs","fl","fo","fx","fn"].forEach(i=>$(i).disabled=!canWrite);$("save").hidden=!canWrite;$("dlg").showModal()}
+  const tz=tzOf(p.role);$("fmz").textContent="("+tzLab(tz)+")";$("fma").value=p.meet_at?wall(p.meet_at,tz):"";$("fmd").value=p.meet_at?"":(p.meet_day||"");
+  $("fss").value=p.sched_status||"";$("fmw").value=p.meet_with||"";$("fmt").value=p.meet_type||"";
+  ["fs","fl","fo","fx","fn","fma","fmd","fss","fmw","fmt"].forEach(i=>$(i).disabled=!canWrite);$("save").hidden=!canWrite;$("dlg").showModal()}
 $("f").addEventListener("submit",async e=>{const v=e.submitter&&e.submitter.value;if(v!=="save"||!editing||!db)return;e.preventDefault();
   const d={stage:$("fs").value,lane:$("fl").value,owner:$("fo").value,next:$("fx").value.trim(),notes:$("fn").value.trim(),updated_at:new Date().toISOString()};
+  const ma=$("fma").value,md=$("fmd").value;d.meet_at=ma?toISO(ma,tzOf(editing.role)):null;d.meet_day=ma?null:(md||null);d.sched_status=$("fss").value||null;d.meet_with=$("fmw").value.trim();d.meet_type=$("fmt").value.trim();
   try{await db.doc("pipeline/"+editing.id).update(d);$("dlg").close()}catch(err){$("dsrc").textContent="Could not save ("+(err&&err.code||"error")+")."}});
 function parseCSV(t){const out=[];let row=[],f="",q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'&&t[i+1]==='"'){f+='"';i++}else if(c==='"')q=false;else f+=c}else if(c==='"')q=true;else if(c===",") {row.push(f);f=""}else if(c==="\n"||c==="\r"){if(c==="\r"&&t[i+1]==="\n")i++;row.push(f);out.push(row);row=[];f=""}else f+=c}if(f||row.length){row.push(f);out.push(row)}return out}
 const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,48);
@@ -310,6 +346,43 @@ $("pdf").addEventListener("click",async()=>{if(!dl||!window.html2canvas||!window
     pdf.addImage(cv.toDataURL("image/jpeg",0.92),"JPEG",0,0,792,612);const r=role();
     await dl.save({filename:"Carmel "+r.title.replace(/[^A-Za-z0-9 &()-]/g,"")+" Search Pulse.pdf",data:pdf.output("blob")});$("msg").textContent="Saved."}
   catch(err){$("msg").textContent=err&&err.code==="declined"?"Not saved.":"Could not build the PDF ("+(err&&(err.code||err.message)||"error")+")."}});
+
+const TZ={ny:"America/New_York",sf:"America/Los_Angeles",la:"America/Los_Angeles",den:"America/Denver"};
+function tzOf(rid){const r=S.roles.find(x=>x.id===rid);return TZ[(r&&r.office)||"ny"]||"America/New_York"}
+function tzLab(tz){return tz==="America/New_York"?"ET":tz==="America/Denver"?"MT":"PT"}
+function parts(ms,tz){const o={};new Intl.DateTimeFormat("en-US",{timeZone:tz,hourCycle:"h23",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit"}).formatToParts(new Date(ms)).forEach(x=>o[x.type]=x.value);return o}
+function tzOff(tz,ms){const g=parts(ms,tz);return (Date.UTC(+g.year,+g.month-1,+g.day,+g.hour%24,+g.minute,+g.second)-Math.floor(ms/1000)*1000)/60000}
+function toISO(v,tz){const [d,t]=v.split("T"),[y,m,dd]=d.split("-").map(Number),[h,mi]=(t||"0:0").split(":").map(Number),g=Date.UTC(y,m-1,dd,h,mi);let ms=g-tzOff(tz,g)*60000;ms=g-tzOff(tz,ms)*60000;return new Date(ms).toISOString()}
+function wall(iso,tz){const g=parts(Date.parse(iso),tz);return `${g.year}-${g.month}-${g.day}T${String(+g.hour%24).padStart(2,"0")}:${g.minute}`}
+function dayKey(d){return d.toISOString().slice(0,10)}
+function hm(iso,tz){const g=parts(Date.parse(iso),tz);let h=+g.hour%24;const ap=h<12?"am":"pm";h=h%12||12;return h+(g.minute!=="00"?":"+g.minute:"")+ap}
+let wkOff=0;
+function renderSched(){if(!$("schg"))return;const only=$("schf").value==="role"&&cur;
+  const now=new Date(),today=parts(now.getTime(),"America/Los_Angeles"),tk=`${today.year}-${today.month}-${today.day}`;
+  const base=new Date(Date.UTC(+today.year,+today.month-1,+today.day));const dow=base.getUTCDay();base.setUTCDate(base.getUTCDate()-((dow+6)%7)+wkOff*7);
+  const evs=S.pipeline.filter(p=>(!only||p.role===cur)&&p.stage!=="Closed"&&p.stage!=="Decline"&&(p.meet_at||p.meet_day)).map(p=>{const tz=tzOf(p.role);
+    if(p.meet_at){const w=wall(p.meet_at,tz);return {p,tz,day:w.slice(0,10),sort:Date.parse(p.meet_at),time:hm(p.meet_at,tz)+" "+tzLab(tz)}}
+    return {p,tz,day:p.meet_day,sort:Date.parse(p.meet_day+"T23:00:00Z"),time:p.meet_time||"Time TBD"}});
+  const holds=[];S.roles.filter(r=>(!only||r.id===cur)&&r.status!=="closed").forEach(r=>(r.holds||[]).forEach(h=>holds.push(Object.assign({role:r.id},h))));
+  const lastDay=new Date(base);lastDay.setUTCDate(lastDay.getUTCDate()+13);
+  const inWin=evs.filter(e=>e.day>=dayKey(base)&&e.day<=dayKey(lastDay));
+  let h="";for(let w=0;w<2;w++){const ws=new Date(base);ws.setUTCDate(ws.getUTCDate()+w*7);const we=new Date(ws);we.setUTCDate(we.getUTCDate()+4);
+    const lab=(wkOff+w===0?"This week":wkOff+w===1?"Next week":wkOff+w===-1?"Last week":"Week of")+" · "+ws.toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"})+" to "+we.toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"});
+    h+=`<div class="wk"><div class="wkl">${esc(lab)}</div>`;
+    for(let i=0;i<5;i++){const d=new Date(ws);d.setUTCDate(d.getUTCDate()+i);const k=dayKey(d);const de=evs.filter(e=>e.day===k).sort((a,b)=>a.sort-b.sort);
+      const dh=holds.filter(x=>x.from<=k&&(x.to||x.from)>=k);
+      h+=`<div class="day ${k<tk?"past":""} ${k===tk?"today":""} ${de.length||dh.length?"":"noev"}"><div class="dh"><span>${d.toLocaleDateString("en-US",{weekday:"short",timeZone:"UTC"})} ${d.getUTCDate()}</span><small>${k===tk?"Today":de.length?de.length+" interview"+(de.length===1?"":"s"):""}</small></div>`+
+      dh.map(x=>`<div class="hold">${only?"":`<b>${esc(shortRole(x.role))}</b> · `}${esc(x.text)}</div>`).join("")+
+      de.map(e=>{const s=e.p.sched_status||"";const cls=s==="Done"?"done":(s==="Booked"&&e.p.meet_at)?"":"prop";return `<button class="ev ${cls}" data-ev="${esc(e.p.id)}"><span class="t">${esc(e.time)}</span> <b>${esc(e.p.name)}</b><small>${esc([e.p.meet_type,e.p.meet_with?"with "+e.p.meet_with:""].filter(Boolean).join(" "))}${only?"":" · "+esc(shortRole(e.p.role))}${s&&s!=="Booked"?" · "+esc(s):""}</small></button>`}).join("")+
+      (de.length||dh.length?"":`<span class="empty">Nothing booked</span>`)+`</div>`}
+    h+=`</div>`}
+  $("schg").innerHTML=h;
+  const wait=S.pipeline.filter(p=>(!only||p.role===cur)&&p.stage!=="Closed"&&p.stage!=="Decline"&&!p.meet_at&&!p.meet_day&&(p.hot||p.sched_status==="Needs time")).length;
+  $("schs").textContent=`${inWin.length} interview${inWin.length===1?"":"s"} on the calendar for these two weeks`+(only?` for ${roleTitle(cur)}`:" across all searches")+".";
+  $("schw").textContent=wait?`${wait} more waiting on a time (see the Hot list)`:""}
+function shortRole(id){const r=S.roles.find(x=>x.id===id);if(!r)return "";return r.title.replace(/\s*\(.*\)$/,"").replace(/^Analyst, /,"").replace(/^Associate, Development Execution & Capital Projects/,"Dev Execution").replace(/^Senior Analyst, /,"Sr ")}
+$("schf").addEventListener("change",renderSched);$("schp").addEventListener("click",()=>{wkOff--;renderSched()});$("schn").addEventListener("click",()=>{wkOff++;renderSched()});$("scht0").addEventListener("click",()=>{wkOff=0;renderSched()});
+$("schg").addEventListener("click",e=>{const b=e.target.closest("[data-ev]");if(b)open(b.dataset.ev)});
 render();
 const timer=setTimeout(()=>{if(!loaded){$("find").textContent="The pipeline data can't be reached yet. Open this page on claude.ai."}},10000);
 (async()=>{if(!window.claude||!window.claude.use){$("find").textContent="Open this page on claude.ai to load the pipeline.";return}
