@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-01-14d79c",
+  "status": "pending",
+  "createdAt": "2026-12-01T00:44:48.911Z",
+  "employee": "radar",
+  "kind": "write_external",
+  "summary": "Add 9 Carmel power-hour holds to Kev's calendar",
+  "detail": "Busy holds titled 'Carmel Power Hour' on Kev's primary Google Calendar (Pacific, as the calendar shows): Tue 1 Dec 14:00-15:00; Wed 2 Dec 9:00-10:00; Thu 3 Dec 9:00-10:00; Fri 4 Dec 9:00-10:00; Mon 7 Dec 9:00-10:00; Tue 8 Dec 11:00-12:00; Wed 9 Dec 10:00-11:00; Fri 11 Dec 9:00-10:00. Thu 10 Dec dropped (C12 Combined Forum all day). Moved from Carmel's Partner's proposal after the live calendar check (ticket t-202611302353-pwrh); each sits inside Kev's own Recruiting block or open time, no accepted meeting overlaps."
+}

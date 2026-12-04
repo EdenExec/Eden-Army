@@ -113,11 +113,11 @@ describe("counting (Dean's rules)", () => {
 
 describe("the Monday week and today (the Command Center's recruiter leaderboard, Kev, 28 Oct 2026)", () => {
   const rows: ActivityRow[] = [
-    act("rp", "max", "2026-10-18T20:00:00Z"),                                              // Sunday 1pm Pacific: in the Sunday-start week, not in the Monday week
-    act("rp", "max", "2026-10-19T14:00:00Z"),                                              // Monday 7am Pacific: the Monday week starts here
-    act("rp", "max", "2026-10-22T17:00:00Z"), act("rp", "max", "2026-10-22T18:00:00Z"),    // Thursday, today
-    act("ptcs", "max", "2026-10-21T19:00:00Z", { contact: "same" }),                       // Wednesday
-    act("ptcs", "max", "2026-10-22T19:00:00Z", { contact: "same" }),                       // the same contact again today
+    act("rp", "bridger", "2026-10-18T20:00:00Z"),                                              // Sunday 1pm Pacific: in the Sunday-start week, not in the Monday week
+    act("rp", "bridger", "2026-10-19T14:00:00Z"),                                              // Monday 7am Pacific: the Monday week starts here
+    act("rp", "bridger", "2026-10-22T17:00:00Z"), act("rp", "bridger", "2026-10-22T18:00:00Z"),    // Thursday, today
+    act("ptcs", "bridger", "2026-10-21T19:00:00Z", { contact: "same" }),                       // Wednesday
+    act("ptcs", "bridger", "2026-10-22T19:00:00Z", { contact: "same" }),                       // the same contact again today
     act("ftis", "noah", "2026-10-22T07:30:00Z", { contact: "n1" }),                        // Thursday 00:30 Pacific: today, by the Pacific clock (UTC says the same day only by luck)
     act("ftis", "noah", "2026-10-22T06:30:00Z", { contact: "n2" }),                        // Wednesday 11:30pm Pacific: yesterday
   ];
@@ -129,13 +129,13 @@ describe("the Monday week and today (the Command Center's recruiter leaderboard,
     assert.equal(new Date(w.todayFromMs).toISOString(), "2026-10-22T07:00:00.000Z");
   });
   test("RPs: the Sunday call is in the Sunday-start week and not in the Monday week", () => {
-    assert.equal(r.persons.max!.this.rps, 4);
-    assert.equal(r.persons.max!.monWeek.rps, 3);
-    assert.equal(r.persons.max!.today.rps, 2);
+    assert.equal(r.persons.bridger!.this.rps, 4);
+    assert.equal(r.persons.bridger!.monWeek.rps, 3);
+    assert.equal(r.persons.bridger!.today.rps, 2);
   });
   test("unique contacts are counted again inside each window", () => {
-    assert.equal(r.persons.max!.monWeek.ptcs, 1);
-    assert.equal(r.persons.max!.today.ptcs, 1);
+    assert.equal(r.persons.bridger!.monWeek.ptcs, 1);
+    assert.equal(r.persons.bridger!.today.ptcs, 1);
   });
   test("today starts at Pacific midnight, not UTC midnight", () => {
     assert.equal(r.persons.noah!.today.ftis, 1);
@@ -143,21 +143,21 @@ describe("the Monday week and today (the Command Center's recruiter leaderboard,
   });
   test("the board document carries mon_week and today per person, and the Monday the week starts on", () => {
     const b = buildBoard({ nowMs: NOW, counts: r, jobsRead: 0, stageJobsRead: 0, fetchedActivities: rows.length });
-    const max = b.recruiters.find((p) => p.slug === "max")!;
-    assert.equal(max.mon_week.rps, 3);
-    assert.equal(max.today.rps, 2);
+    const br = b.recruiters.find((p) => p.slug === "bridger")!;
+    assert.equal(br.mon_week.rps, 3);
+    assert.equal(br.today.rps, 2);
     assert.equal(b.week.mon_start, "2026-10-19");
   });
 });
 
 describe("the board document", () => {
-  const rows = [act("rp", "max", "2026-10-19T17:00:00Z"), act("rp", "kunji", "2026-10-19T18:00:00Z")];
+  const rows = [act("rp", "bridger", "2026-10-19T17:00:00Z"), act("rp", "kunji", "2026-10-19T18:00:00Z")];
   const board = buildBoard({ nowMs: NOW, counts: countActivities(rows, jobs, [], W), jobsRead: 2, stageJobsRead: 2, fetchedActivities: 2 });
   test("goals: 75 RPs and 100 MPs a week per recruiter with a standard; Kyle (start TBD) is not in it yet", () => {
-    assert.equal(board.goals.recruiters_in_goal, 5);
-    assert.equal(board.goals.rps_team_week, 75 * 5);
-    assert.equal(board.goals.mps_team_week, 100 * 5);
-    assert.equal(board.goals.accelerator_team_quarter, 25000 * 5);
+    assert.equal(board.goals.recruiters_in_goal, 4);   // Evan, Noah, Andrew, Bridger (Max offboarded 4 Dec 2026, Kunji hidden)
+    assert.equal(board.goals.rps_team_week, 75 * 4);
+    assert.equal(board.goals.mps_team_week, 100 * 4);
+    assert.equal(board.goals.accelerator_team_quarter, 25000 * 4);
     assert.equal(board.recruiters.find((p) => p.slug === "kyle")!.status, "starts");
     assert.equal(board.recruiters.find((p) => p.slug === "kyle")!.start, "tbd");
   });
@@ -262,7 +262,7 @@ describe("the Crelate client", () => {
   });
   test("runBoard builds the document from the client's reads", async () => {
     const client = {
-      activities: async () => [act("rp", "max", "2026-10-19T17:00:00Z")],
+      activities: async () => [act("rp", "bridger", "2026-10-19T17:00:00Z")],
       jobs: async () => jobs,
       stageEntries: async () => [] as StageRow[],
     };
@@ -284,17 +284,17 @@ describe("RPs by day over two Monday weeks (the Team pulse, 30 Oct 2026)", () =>
     assert.equal(sun.priorMonStart, "2026-10-19"); assert.ok(sun.priorMonFromMs < sun.lastFromMs);
   });
   const rows: ActivityRow[] = [
-    act("rp", "max", "2026-10-20T17:00:00Z"), act("rp", "max", "2026-10-20T18:00:00Z"),   // Tue last week
-    act("rp", "max", "2026-10-19T14:00:00Z"),                                              // Mon last week
-    act("rp", "max", "2026-10-26T16:00:00Z"), act("rp", "max", "2026-10-29T17:00:00Z"),    // this week
-    act("rp", "max", "2026-10-18T20:00:00Z"),                                              // the Sunday before: outside the 10 weekdays
-    act("ptcs", "max", "2026-10-20T19:00:00Z"),                                            // not an RP: never in the day map
+    act("rp", "bridger", "2026-10-20T17:00:00Z"), act("rp", "bridger", "2026-10-20T18:00:00Z"),   // Tue last week
+    act("rp", "bridger", "2026-10-19T14:00:00Z"),                                              // Mon last week
+    act("rp", "bridger", "2026-10-26T16:00:00Z"), act("rp", "bridger", "2026-10-29T17:00:00Z"),    // this week
+    act("rp", "bridger", "2026-10-18T20:00:00Z"),                                              // the Sunday before: outside the 10 weekdays
+    act("ptcs", "bridger", "2026-10-20T19:00:00Z"),                                            // not an RP: never in the day map
   ];
   const r = countActivities(rows, jobs, [], w);
   test("RPs land on their Pacific day across both weeks; other measures are untouched", () => {
-    assert.deepEqual(r.persons.max!.rpsByDay2w, { "2026-10-19": 1, "2026-10-20": 2, "2026-10-26": 1, "2026-10-29": 1 });
-    assert.equal(r.persons.max!.monWeek.rps, 2);                                  // the week's own count is unchanged
-    assert.equal(r.persons.max!.this.ptcs, 0);
+    assert.deepEqual(r.persons.bridger!.rpsByDay2w, { "2026-10-19": 1, "2026-10-20": 2, "2026-10-26": 1, "2026-10-29": 1 });
+    assert.equal(r.persons.bridger!.monWeek.rps, 2);                                  // the week's own count is unchanged
+    assert.equal(r.persons.bridger!.this.ptcs, 0);
   });
   test("a Sunday read still sees the Monday of the week before", () => {
     const sunW = weekWindows(Date.parse("2026-11-01T17:00:00Z"));
@@ -304,11 +304,11 @@ describe("RPs by day over two Monday weeks (the Team pulse, 30 Oct 2026)", () =>
   });
   test("runBoard asks for one activities window, from the earliest start, and the board carries rp_by_day_2w", async () => {
     const asked: string[] = [];
-    const client = { activities: async (a: string) => { asked.push(a); return [act("rp", "max", "2026-10-20T17:00:00Z")]; }, jobs: async () => jobs, stageEntries: async () => [] as StageRow[] };
+    const client = { activities: async (a: string) => { asked.push(a); return [act("rp", "bridger", "2026-10-20T17:00:00Z")]; }, jobs: async () => jobs, stageEntries: async () => [] as StageRow[] };
     const sunNow = Date.parse("2026-11-01T17:00:00Z");
     const b = await runBoard({ client, nowMs: sunNow });
     assert.equal(asked.length, 1); assert.equal(asked[0], "2026-09-28T07:00:00Z");        // the ratios' four weeks reach furthest back
-    assert.deepEqual(b.recruiters.find((x) => x.slug === "max")!.rp_by_day_2w, { "2026-10-20": 1 });
+    assert.deepEqual(b.recruiters.find((x) => x.slug === "bridger")!.rp_by_day_2w, { "2026-10-20": 1 });
     assert.equal(b.week.prior_mon_start, "2026-10-19");
   });
   test("the ratios' four weeks: the four Monday weeks before this one, unique contacts across the window, this week left out", () => {

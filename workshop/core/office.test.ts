@@ -1,6 +1,6 @@
 import { test, describe } from "node:test";
 import assert from "node:assert/strict";
-import { buildFeed, buildAlerts, buildAgents, lastHeardOf, findUnused, planWrites, chunk, scrub, qcApprovalsByDay, DESKS, SENSITIVE_AGENTS, type SyncInput, SUPERHUMAN_URL } from "./office.ts";
+import { buildFeed, carryPublished, buildAlerts, buildAgents, lastHeardOf, findUnused, planWrites, chunk, scrub, qcApprovalsByDay, DESKS, SENSITIVE_AGENTS, type SyncInput, SUPERHUMAN_URL } from "./office.ts";
 import type { QcItem } from "./qc.ts";
 import type { GateRecord } from "./numbers-gate.ts";
 import { approvalHash } from "./qc.ts";
@@ -113,6 +113,7 @@ describe("staleness: a green glow on a dead agent is the worst lie", () => {
         { id: "t1", agent: "dean", status: "done", createdAt: "2026-10-20T10:00:00Z", pickedAt: "2026-10-20T11:00:00Z", doneAt: "2026-10-21T15:30:00Z" },
         { id: "t2", agent: "scout", status: "open", createdAt: "2026-10-19T09:00:00Z", updatedAt: "2026-10-21T12:00:00Z" },
         { id: "t3", agent: "q", status: "done", doneAt: "2026-10-22T09:00:00Z" },   // in the future: ignored
+        { id: "t4", agent: "radar", createdBy: "lookahead", status: "done", createdAt: "2026-10-21T08:00:00Z", doneAt: "2026-10-21T16:30:00Z" },   // filed by Hawk: heard from Hawk at createdAt only
       ],
       asks: [{ from: "tally", createdAt: "2026-10-21T14:00:00Z" }, { from: "scout", createdAt: "2026-10-21T13:00:00Z" }],
     });
@@ -121,6 +122,7 @@ describe("staleness: a green glow on a dead agent is the worst lie", () => {
     assert.equal(lastHeardOf("tally", i), "2026-10-21T14:00:00.000Z");
     assert.equal(lastHeardOf("radar", i), "2026-10-21T17:00:00.000Z");
     assert.equal(lastHeardOf("q", i), null);
+    assert.equal(lastHeardOf("lookahead", i), "2026-10-21T08:00:00.000Z");
     const by = Object.fromEntries(buildAgents(i, []).map((x) => [x.id, x]));
     assert.equal(by.dean!.silent, false);
     assert.equal(by.dean!.lastHeard, "2026-10-21T15:30:00.000Z");
@@ -177,6 +179,24 @@ describe("unused tools", () => {
     assert.equal(by.gate, undefined);
     assert.equal(by.hub!.evidence, "office-clicks");
   });
+  test("a page's publish date is carried as pagePublished and never counts as use", () => {
+    const f = buildFeed(base({}), tools, {}, {}, null, { hub: "2026-11-05T00:00:00.000Z" });
+    const docs = f.docs as Record<string, { pagePublished?: string; lastActivity: string | null }>;
+    assert.equal(docs["tools/hub"]!.pagePublished, "2026-11-05T00:00:00.000Z");
+    assert.equal(docs["tools/hub"]!.lastActivity, null);
+    assert.equal(docs["tools/gate"]!.pagePublished, undefined);
+  });
+  test("a run without the artifact list keeps each tool's last page date; a newer list date wins", () => {
+    const existing = {
+      "tools/hub": { data: { pagePublished: "2026-11-05T00:00:00.000Z" } },
+      "tools/runway": { data: { pagePublished: "2026-11-01T00:00:00.000Z" } },
+      "tools/gate": { data: {} },
+      "agents/q": { data: { pagePublished: "2026-11-09T00:00:00.000Z" } },
+    };
+    assert.deepEqual(carryPublished({}, existing), { hub: "2026-11-05T00:00:00.000Z", runway: "2026-11-01T00:00:00.000Z" });
+    assert.deepEqual(carryPublished({ runway: "2026-11-15T00:00:00.000Z" }, existing).runway, "2026-11-15T00:00:00.000Z");
+    assert.deepEqual(carryPublished({ hub: "2026-10-01T00:00:00.000Z" }, existing).hub, "2026-11-05T00:00:00.000Z");
+  });
   test("a tool with no evidence is flagged as unrecorded, not as proven unused", () => {
     const f = findUnused([tools[0]!], [], [], {}, {}, now);
     assert.equal(f[0]!.evidence, "none");
@@ -205,6 +225,7 @@ describe("write plan", () => {
     assert.equal(planWrites({ "alerts/sync-a": { id: "sync-a", title: "old", snoozeUntil: later } }, ex(later), now).length, 0);   // nothing else changed: no write
     assert.equal(DESKS.lookahead, "family"); assert.ok(SENSITIVE_AGENTS.has("lookahead"));
     assert.equal(DESKS.gordo, "family"); assert.ok(SENSITIVE_AGENTS.has("gordo"));   // Gordo, hobbies guide (Kev, 15 Nov 2026): KDTW wing
+    assert.equal(DESKS["carmel-partner"], "recruiting"); assert.ok(!SENSITIVE_AGENTS.has("carmel-partner"));   // Carmel's Partner (Kev, 19 Nov 2026): client work, next to Casey
   });
   test("batches hold at most 50", () => {
     assert.deepEqual(chunk(Array.from({ length: 120 }, (_, i) => i)).map((c) => c.length), [50, 50, 20]);

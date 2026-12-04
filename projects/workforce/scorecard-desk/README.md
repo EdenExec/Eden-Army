@@ -6,7 +6,7 @@ Built 12-13 Nov 2026 for Kev's Friday Power Hour. Each recruiter has their own p
 
 | Recruiter | Page |
 |---|---|
-| Max | https://claude.ai/artifact/MvpqWmBvj7wks23DHGTRTg |
+| ~~Max~~ (off the team, 20 Nov 2026: retired, not updated) | https://claude.ai/artifact/MvpqWmBvj7wks23DHGTRTg |
 | Evan | https://claude.ai/artifact/51f2KEWNnjdfx1aatb7aMp |
 | Noah | https://claude.ai/artifact/XasPUYY2HLNvtrxUKEEwq7 |
 | Andrew | https://claude.ai/artifact/KxYG5DKTi7A3jZogUhTmxy |
@@ -24,6 +24,7 @@ Sharing (Kev, Share menu): each page with its one person as **Contributor** (Nic
 - `prefill/<weekOf>`: dials, rps, days_at_15, resumes, ptcs, ftis, mps, window. Dean writes from `scorecard-prefill.ts` + CloudTalk outbound.
 - `weeks/<weekOf>`: the recruiter's answers. Fields: wins, grew, prospect, cv[21] (one Next week only), lived_out, nominee, wr[8] (Must Dos: 0 Poor, 1 Fine, 2 Good, 3 Excellent), w[8] (true when Good or Excellent), d[35] (card order; Showed up sharp is shown first), numbers_note, self_score, align, autopsy, next_week, wip, jos.
 - `candor/<their user id>`: {<weekOf>: {burnout, need, resolve}}. Rules: only the owner (Kev) and the writer read it. Dean copies only burnout to the card.
+- Kev's view (20 Nov): Kev opening a recruiter's desk sees that recruiter's candor and can type in it; it saves to the recruiter's record (`by: 'kev'` on that week). The page lists candor/, which only the owner can, and uses the newest record that is not Kev's. A recruiter with no record yet falls back to Kev's own record. Before this fix Kev's typing went to `candor/<Kev's id>` on each desk; the compile must use the recruiter's record, never Kev's.
 - Rules: root read interact / write admin; weeks read+write interact; candor read+write owner, candor/{self} read+write interact. Checked 13 Nov with as_level probes.
 
 ## Compile (Friday after the survey)
@@ -42,3 +43,6 @@ Add the name to `build.py`, run `python3 build.py template.html out`, publish `o
 - Sharing must be **Contributor**, not Viewer: a viewer can't read meta/week, so the page says "This week's scorecard isn't open yet" (Andrew, 13 Nov).
 - Checks (pull newly finished scorecards into the Round Table and rewrite `queue/<weekOf>` = leadership order by stamp time): 8:01, 9:01, 10:01 PT (weekly), 10:15, 10:25, 10:35, 10:50 (one-shots; cron can't run under an hour apart, so the 10:01 run re-arms them each week), 12:05 final (everyone, stamped or not).
 - On demand: the Round Table's "Refresh scorecards" button fires the scheduled task "Refresh scorecards (Round Table button)" through Kev's Claude Code Remote connector.
+
+## Past weeks (20 Nov 2026)
+Each desk has a "Past weeks" picker (weeks/* older than meta/week, newest first). A past week opens read-only with its prefill numbers; "Back to this week" returns to the live card. Candor shows in the past view on Kev's page only. Saves always target the live week (the flush reads the live objects, so a pending save cannot land on a past week). Rebuild with `python3 build.py template.html out`.

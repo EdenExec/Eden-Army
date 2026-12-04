@@ -29,7 +29,7 @@ export const DEFAULT_EXPECTED_EVERY_HOURS = 96;
 
 export type Desk = "centre" | "recruiting" | "finance" | "family" | "projects" | "other";
 export const DESKS: Record<string, Desk> = {
-  radar: "centre", scout: "recruiting", casey: "recruiting", ember: "recruiting", q: "recruiting", dean: "recruiting", host: "finance",
+  radar: "centre", scout: "recruiting", casey: "recruiting", ember: "recruiting", "carmel-partner": "recruiting", q: "recruiting", dean: "recruiting", host: "finance",
   tally: "finance", docket: "finance", pm: "projects", atlas: "family", "housing-architect": "family", keys: "family", hale: "family", jethro: "family", barnabas: "family", lookahead: "family", gordo: "family",
 };
 /** Hidden or blanked under the Screen-share switch: finance, family and the coaching desk. */
@@ -45,7 +45,9 @@ export type RunResult = { routine: string; agent?: string; lastRunAt?: string; o
 /** A ticket as the sync reads it from the tickets collection. The SLA and the game need ask, createdAt, doneAt and result too. */
 export type TicketLite = { id: string; agent: string; status: string; pickedAt?: string; priority?: string; ask?: string; createdAt?: string; updatedAt?: string; doneAt?: string; result?: { summary?: string; link?: string } | null;
   /** Short title the runner writes (8 words or fewer), the project it belongs to, why it is blocked, and what is waiting for Kev's Approve. */
-  title?: string; project?: string; blockedOn?: string; proposed?: { exact?: string } | null };
+  title?: string; project?: string; blockedOn?: string; proposed?: { exact?: string } | null;
+  /** The agent that filed the ticket (Hawk files to Radar every night); filing one is hearing from that agent. */
+  createdBy?: string };
 /** An ask an agent posted to the recruiters on the Team Hub (`team_asks`); only `from` and the times matter here. */
 export type AskLite = { id?: string; from?: string; createdAt?: string };
 /** A row of the actions collection (Kev's Done / Follow up / Zzz taps). */
@@ -239,6 +241,8 @@ export function lastHeardOf(id: string, input: SyncInput): string | null {
   const times = [input.heard?.[id], nf?.updated,
     ...input.qc.filter((q) => q.employee === id).map((q) => q.createdAt),
     ...(input.tickets ?? []).filter((t) => t.agent === id).flatMap((t) => [t.createdAt, t.pickedAt, t.doneAt, t.updatedAt]),
+    // A ticket the agent filed to someone else (Hawk to Radar, Q to Casey) is hearing from it too: only its createdAt is the filer's.
+    ...(input.tickets ?? []).filter((t) => t.createdBy === id && t.agent !== id).map((t) => t.createdAt),
     ...(input.asks ?? []).filter((x) => x.from === id).map((x) => x.createdAt)];   // doneAt and replies are the recruiter's, not the agent's
   let best: number | null = null;
   for (const v of times) {
@@ -359,7 +363,21 @@ export function qcApprovalsByDay(qc: QcItem[], now: Date): Record<string, number
   return out;
 }
 
-export function buildFeed(input: SyncInput, tools: Tool[] = [], seen: Record<string, string> = {}, activity: Record<string, string> = {}, priorRecords?: Partial<Records> | null): Feed {
+/** Tool page dates carried between runs (Q, sync patrol 26 Nov 2026: the runner pasted the artifact list once on 25 Nov and dated 10 tools,
+ *  then every hourly run without the list set tools/* again and wiped the dates). A run's fresh dates win when newer; a tool the run did not
+ *  date keeps the pagePublished its document already holds. Never invents a date. */
+export function carryPublished(published: Record<string, string>, existing: Record<string, { data?: unknown }>): Record<string, string> {
+  const out = { ...published };
+  for (const [key, doc] of Object.entries(existing)) {
+    if (!key.startsWith("tools/")) continue;
+    const prior = (doc.data as { pagePublished?: unknown } | undefined)?.pagePublished;
+    const id = key.slice(6);
+    if (typeof prior === "string" && (!out[id] || out[id]! < prior)) out[id] = prior;
+  }
+  return out;
+}
+
+export function buildFeed(input: SyncInput, tools: Tool[] = [], seen: Record<string, string> = {}, activity: Record<string, string> = {}, priorRecords?: Partial<Records> | null, published: Record<string, string> = {}): Feed {
   const alerts = buildAlerts(input);
   const agents = buildAgents(input, alerts);
   const unused = findUnused(tools, input.routines, input.qc, seen, activity, input.now);
@@ -380,7 +398,7 @@ export function buildFeed(input: SyncInput, tools: Tool[] = [], seen: Record<str
   for (const a of alerts) docs[`alerts/${a.id}`] = a;
   for (const t of tools) {
     const r = t.routineId ? input.routines.find((x) => x.id === t.routineId) : undefined;
-    docs[`tools/${t.id}`] = { ...t, noTrigger: !!r && r.trigger_id === null, waitingOnKev: !!t.qcId && input.qc.some((q) => q.id === t.qcId && q.status === "pending"), lastActivity: activity[t.id] ?? null };
+    docs[`tools/${t.id}`] = { ...t, noTrigger: !!r && r.trigger_id === null, waitingOnKev: !!t.qcId && input.qc.some((q) => q.id === t.qcId && q.status === "pending"), lastActivity: activity[t.id] ?? null, ...(published[t.id] ? { pagePublished: published[t.id] } : {}) };
   }
   docs["reports/unused"] = { asOf: at, findings: unused, note: "Evidence is Office clicks plus any activity Radar supplied. 'none' means no use was recorded, not proof of no use." };
   const ledger = input.ledger ?? [];

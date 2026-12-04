@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-01-849ee1",
+  "status": "pending",
+  "createdAt": "2026-12-01T22:49:23.219Z",
+  "employee": "radar",
+  "kind": "write_external",
+  "summary": "Add 16 Carmel power-hour holds, 8-31 Dec",
+  "detail": "Replaces QC 2026-12-01-14d79c (8 one-hour holds), per Kev's note on the Office strip, 1 Dec 3:39pm MT: 'time blocking Carmel pwr hours next week 12/8 thru end of year every morning 7:30-9:10am MT'. Busy holds titled 'Carmel Power Hour' on Kev's primary Google Calendar, 7:30-9:10 Mountain (6:30-8:10 Pacific as the calendar shows), weekdays: Tue 8, Wed 9, Fri 11, Mon 14, Tue 15, Wed 16, Thu 17, Fri 18, Mon 21, Tue 22, Wed 23, Thu 24, Mon 28, Tue 29, Wed 30, Thu 31 Dec. Skipped: Thu 10 (C12 Combined Forum, all day) and Fri 25 (Christmas). Overlaps to know: Mondays 8:00-8:45 MT Sales Kickoff (accepted); the last 10 minutes overlap the 9:00 EDEN ZOOM POWER HOUR (and Wed Headhunter Training / Gut Check - Carmel). Thu 24 and Thu 31 are holiday eves."
+}

@@ -1,0 +1,65 @@
+<title>Boise Drive Listening</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;1,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: Kev's drive audio, personal
+   IDEA a printed KDTW listening sheet with a player on top
+   PICTURE the player, large, then the Back to Work card
+   COLOUR white or cream ground, black ink, greys
+   TYPE Montserrat throughout
+   LAYOUT one column, player first; tables below */
+:root{--bg:#ffffff;--ink:#111111;--muted:#5a5a5a;--rule:#d9d6cf;--card:#f6f3ec}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#141414;--ink:#f1efe9;--muted:#a8a59e;--rule:#3a3936;--card:#1d1c1a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141414;--ink:#f1efe9;--muted:#a8a59e;--rule:#3a3936;--card:#1d1c1a;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.org{font-weight:700;letter-spacing:.04em;font-size:14px}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.05;letter-spacing:-.02em;font-weight:700;font-style:italic;margin:6px 0 8px}
+.sub{color:var(--muted);margin:0 0 28px}
+.player{background:var(--card);border:1px solid var(--rule);padding:20px;margin-bottom:28px}
+.player p{margin:0 0 12px;font-weight:600}
+audio{width:100%}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+.task{border:2px solid var(--ink);padding:20px;margin-bottom:36px}
+.task h2{margin-top:0}
+h2{font-size:20px;font-weight:700;margin:36px 0 12px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--rule)}
+th{font-weight:700}
+ul{padding-left:20px}
+li{margin-bottom:6px}
+footer{margin-top:48px;padding-top:12px;border-top:1px solid var(--rule);font-size:13px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+<div class="wrap">
+<div class="org">KDTW GROUP</div>
+<h1>Boise Drive Listening</h1>
+<p class="sub">Construction knowledge for a headhunter. Wednesday 2 December 2026. Kev's own episodes; episode 1 for the team is on its own page.</p>
+
+<div class="player">
+<p>Dirt to Lease-Up: the multifamily podium job, and who is hired at each stage. 33 minutes.</p>
+<audio controls preload="metadata" src="files/dirt-to-lease-up.mp3"></audio>
+<div class="note">Atlas and Cole, ElevenLabs voices.</div>
+</div>
+
+<div class="player">
+<p>Power Hungry: data centers, mission-critical power and the electrical labor squeeze. 31 minutes.</p>
+<audio controls preload="metadata" src="files/power-hungry.mp3"></audio>
+<div class="note">Free cloud voices (flatter). ElevenLabs credits are held in reserve for G's episodes until the 8 December reset.</div>
+</div>
+
+<h2>Episode 1, for the team</h2>
+<p>Before the Signature: closing the offer, and nuclear and power generation. <a href="https://claude.ai/artifact/Rp515mFc9mKJQqfP8YoUyi">Open its page</a>.</p>
+
+<h2>One line from each</h2>
+<div class="scroll"><table>
+<tr><th>Episode</th><th>Remember</th></tr>
+<tr><td>Dirt to Lease-Up</td><td>Every apartment building is a clock, and if you know the time, you know who's hiring.</td></tr>
+<tr><td>Power Hungry</td><td>On a data center, the power is the job, and the people who can prove it works are the scarcest seat on the site.</td></tr>
+</table></div>
+
+<footer><span>Atlas</span><span>KDTW GROUP</span></footer>
+</div>
