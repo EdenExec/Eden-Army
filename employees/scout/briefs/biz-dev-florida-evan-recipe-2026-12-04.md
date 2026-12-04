@@ -3,8 +3,8 @@
 List title: **Biz Dev Florida Evan**. Built from free search only (no credits). Build and export it in ZoomInfo Sales (Advanced Search, then Lists) so the export uses bulk credits, per Kev's 17 Nov rule. I did not create a GTM Studio audience, because GTM Studio exports asked for enrichment credits last time.
 
 ## Companies
-- 66 names from Evan. 63 matched to ZoomInfo Florida records, 64 ids counting the second Tandem record. The match file is `biz-dev-florida-evan-companies-2026-12-04.csv` (name, ZoomInfo company ID, city, employees).
-- Not found: Brooks & Freund. Marand Builders shows only a Virginia HQ. CAMCON (Miami group, 16 employees), Williams Company and Stellar are ambiguous: check the Note column.
+- 66 names from Evan. 64 matched to a ZoomInfo Florida record (65 ids, counting the second Tandem record). Two did not: Brooks & Freund (no match) and Marand Builders (Virginia HQ only). The match file is `biz-dev-florida-evan-companies-2026-12-04.csv` (name, ZoomInfo company ID, city, employees).
+- Check these: CAMCON (Miami group, 16 employees), Williams Company and Stellar are ambiguous. See the Note column.
 
 ## Sales Advanced Search
 1. Company: paste or upload the company names (or ids) from the CSV. Use ZoomInfo company names, not Evan's spellings, where they differ.
