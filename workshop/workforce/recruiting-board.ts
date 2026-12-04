@@ -47,7 +47,7 @@ export type Person = { slug: string; name: string; full: string; role: string; g
 
 /** Roster: Dean's seven (team-and-baseline.md) plus Kunji and Kyle, who Kev named on 23 Oct 2026. Kyle has no Crelate user until he starts (2 Nov). */
 export const ROSTER: Person[] = [
-  { slug: "max", name: "Max", full: "Max Betcher", role: "Headhunter", group: "recruiter", ids: ["89fa787a-070f-43a8-b3df-60de080410bb"] },
+  { slug: "max", name: "Max", full: "Max Betcher", role: "Headhunter", group: "recruiter", ids: ["89fa787a-070f-43a8-b3df-60de080410bb"], hidden: true }, // Kev, 4 Dec 2026: "max needs to be offboarded he quit"; off the board and the scorecard prefill
   { slug: "evan", name: "Evan", full: "Evan MacArthur", role: "Headhunter", group: "recruiter", ids: ["82fcd797-7b12-4612-a235-62de080301fa"] },
   { slug: "noah", name: "Noah", full: "Noah Fields", role: "Headhunter", group: "recruiter", ids: ["29b91eae-fc26-4455-b304-62de0803002e"] },
   { slug: "andrew", name: "Andrew", full: "Andrew Johnson", role: "Headhunter", group: "recruiter", ids: ["9c963c7a-ac1a-4f90-82e4-f6dd0803ea2d"] },
