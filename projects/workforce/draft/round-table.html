@@ -1578,6 +1578,8 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
     var box = h('div', { class: 'past' }, h('h3', { text: 'Earlier weeks' })), byId = {};
     (list || []).forEach(function (c) { byId[c.id] = c; });
     var weeks = pastWeeks(list, nowWk), filled = weeks.filter(function (w) { return hasData(byId[w]); });
+    /* Kev, 4 Dec: "should auto add as soon as this week is saved." This week's bar joins the trend as soon as its card has anything saved, and moves with every tick. */
+    var nowCard = cardView(nowWk) || byId[nowWk]; if (hasData(nowCard)) { byId[nowWk] = nowCard; filled.push(nowWk); }
     if (!S.share) { var ps = pipStrip(list, nowWk); if (ps) box.appendChild(ps); }
     if (filled.length) {
       var sp = h('div', { class: 'spark', role: 'img', 'aria-label': 'Card score by week: ' + filled.map(function (w) { return nice(w) + ' ' + cardScore(byId[w]) + '%'; }).join(', ') });
