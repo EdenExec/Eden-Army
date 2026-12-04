@@ -496,7 +496,8 @@ body.scmode{--bg:#f6f4ef;--card:#fff;--ink:#121212;--mut:#5e5a53;--line:#dedad1;
    sc/<uid> = {person, name, weeks: {<weekOf>: answers}}   cd/<uid> = {<weekOf>: {burnout, need, resolve, updated}}   (layout: projects/workforce/round-table.md) */
 var SCV = (function(){
 'use strict';
-var ROSTER=[['max','Max','MB'],['evan','Evan','EM'],['noah','Noah','NF'],['andrew','Andrew','AJ'],['bridger','Bridger','BS'],['nick','Nick','NL']];
+/* Max resigned (Kev, 4 Dec 2026): off the scorecard picker and the folder shelf. His past cards stay as history. */
+var ROSTER=[['evan','Evan','EM'],['noah','Noah','NF'],['andrew','Andrew','AJ'],['bridger','Bridger','BS'],['nick','Nick','NL']];
 var PERSON={slug:'',name:'',init:''};
 var PILLARS=['Righteousness','Winning','Accountability','Discipline','Transparency','Growth','Execution'];
 var WEEKLY=['Audit your inventory','Build your own book','Autopsy your week','Grew toward my next role','Replied in a timely manner','Took training seriously','Sharp all week','Push your job orders forward'];
@@ -1021,7 +1022,7 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
      The order is computed live from sc (people stamped this week, by stamp time). When a person's week is stamped, the page
      merges it into people/{slug}/cards/{weekOf} by the rules of projects/workforce/scorecard-desk/compile.py, one write per card,
      only when something changed (survey_src and stamp are compared, so a write never triggers another). */
-  var SC_ROSTER = [['max', 'Max'], ['evan', 'Evan'], ['noah', 'Noah'], ['andrew', 'Andrew'], ['bridger', 'Bridger'], ['nick', 'Nick']];
+  var SC_ROSTER = [['evan', 'Evan'], ['noah', 'Noah'], ['andrew', 'Andrew'], ['bridger', 'Bridger'], ['nick', 'Nick']];
   S.sc = null; S.scMeta = null; S.cd = null; S.cdUnsub = null;
   function ptTime(iso) { var t = Date.parse(iso || ''); return isFinite(t) ? new Date(t).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/Los_Angeles' }) + ' PT' : ''; }
   function ptDayTime(iso) { var t = Date.parse(iso || ''); return isFinite(t) ? new Date(t).toLocaleDateString('en-US', { weekday: 'short', timeZone: 'America/Los_Angeles' }) + ' ' + ptTime(iso) : 'time unknown'; }

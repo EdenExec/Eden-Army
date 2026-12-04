@@ -123,6 +123,7 @@ On The Eden Daily the pillars are hidden in plain sight: a hairline frame whose 
 - `employees/dean/skills/new-hire-setup.md`
 - `employees/dean/skills/coaching-notes.md`
 - `employees/dean/skills/ship-and-report.md`
+- `employees/dean/skills/offboarding-notice.md`
 
 ## Memory
 
