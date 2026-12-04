@@ -202,7 +202,7 @@ fieldset{border:1px solid var(--rule);padding:8px 10px;display:grid;gap:8px;marg
 </div>
 
 <section class="band" id="sched" aria-labelledby="scht">
-  <div class="sch-h"><div><h2 id="scht">Interview schedule</h2><p class="note" id="schs" style="margin:2px 0 0">Who is meeting whom, this week and next.</p></div>
+  <div class="sch-h"><div><h2 id="scht">Interview schedule</h2><p class="note" id="schs" style="margin:2px 0 0">Who is meeting whom over the next three weeks, with time off and holidays.</p></div>
     <div class="row"><label for="schf" class="note">Show <select id="schf"><option value="all">All searches</option><option value="role">This search only</option></select></label>
     <button class="btn g" type="button" id="schp" aria-label="Earlier week">&larr; Earlier</button><button class="btn g" type="button" id="scht0">This week</button><button class="btn g" type="button" id="schn" aria-label="Later week">Later &rarr;</button></div></div>
   <div id="schg"></div>
@@ -375,10 +375,10 @@ function renderSched(){if(!$("schg"))return;const only=$("schf").value==="role"&
     if(p.meet_at){const w=wall(p.meet_at,tz);return {p,tz,day:w.slice(0,10),sort:Date.parse(p.meet_at),time:hm(p.meet_at,tz)+" "+tzLab(tz)}}
     return {p,tz,day:p.meet_day,sort:Date.parse(p.meet_day+"T23:00:00Z"),time:p.meet_time||"Time TBD"}});
   const holds=[];S.roles.filter(r=>(!only||r.id===cur)&&r.status!=="closed").forEach(r=>(r.holds||[]).forEach(h=>holds.push(Object.assign({role:r.id},h))));
-  const lastDay=new Date(base);lastDay.setUTCDate(lastDay.getUTCDate()+13);
+  const lastDay=new Date(base);lastDay.setUTCDate(lastDay.getUTCDate()+20);
   const inWin=evs.filter(e=>e.day>=dayKey(base)&&e.day<=dayKey(lastDay));
-  let h="";for(let w=0;w<2;w++){const ws=new Date(base);ws.setUTCDate(ws.getUTCDate()+w*7);const we=new Date(ws);we.setUTCDate(we.getUTCDate()+4);
-    const lab=(wkOff+w===0?"This week":wkOff+w===1?"Next week":wkOff+w===-1?"Last week":"Week of")+" · "+ws.toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"})+" to "+we.toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"});
+  let h="";for(let w=0;w<3;w++){const ws=new Date(base);ws.setUTCDate(ws.getUTCDate()+w*7);const we=new Date(ws);we.setUTCDate(we.getUTCDate()+4);
+    const lab=(wkOff+w===0?"This week":wkOff+w===1?"Next week":wkOff+w===2?"In two weeks":wkOff+w===-1?"Last week":"Week of")+" · "+ws.toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"})+" to "+we.toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"});
     h+=`<div class="wk"><div class="wkl">${esc(lab)}</div>`;
     for(let i=0;i<5;i++){const d=new Date(ws);d.setUTCDate(d.getUTCDate()+i);const k=dayKey(d);const de=evs.filter(e=>e.day===k).sort((a,b)=>a.sort-b.sort);
       const dh=holds.filter(x=>x.from<=k&&(x.to||x.from)>=k);
@@ -389,7 +389,7 @@ function renderSched(){if(!$("schg"))return;const only=$("schf").value==="role"&
     h+=`</div>`}
   $("schg").innerHTML=h;
   const wait=S.pipeline.filter(p=>(!only||p.role===cur)&&p.stage!=="Closed"&&p.stage!=="Decline"&&!p.meet_at&&!p.meet_day&&(p.hot||p.sched_status==="Needs time")).length;
-  $("schs").textContent=`${inWin.length} interview${inWin.length===1?"":"s"} on the calendar for these two weeks`+(only?` for ${roleTitle(cur)}`:" across all searches")+".";
+  $("schs").textContent=`${inWin.length} interview${inWin.length===1?"":"s"} on the calendar for these three weeks`+(only?` for ${roleTitle(cur)}`:" across all searches")+".";
   $("schw").textContent=wait?`${wait} more waiting on a time (see the Hot list)`:""}
 function shortRole(id){const r=S.roles.find(x=>x.id===id);if(!r)return "";return r.title.replace(/\s*\(.*\)$/,"").replace(/^Analyst, /,"").replace(/^Associate, Development Execution & Capital Projects/,"Dev Execution").replace(/^Senior Analyst, /,"Sr ")}
 $("schf").addEventListener("change",renderSched);$("schp").addEventListener("click",()=>{wkOff--;renderSched()});$("schn").addEventListener("click",()=>{wkOff++;renderSched()});$("scht0").addEventListener("click",()=>{wkOff=0;renderSched()});
