@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:45:00Z",
+  "updated": "2026-12-06T21:00:00Z",
   "on": "Ticket t-202611161914-jnvs: drafted (not sent) reply to Brian Skenandore, Vesta Search, re Luis Marin and data center openings. Held for Kev: seat fit and what to share on data center roles. Nothing sent, booked, spent or published. Not committed.",
   "doc": "employees/host/drafts/2026-11-16-brian-skenandore-luis-marin.md",
   "ticket": "t-202611161914-jnvs",
@@ -31,9 +31,10 @@
     "2026-10-27-ea8985"
   ],
   "runway": {
-    "ticket": "t-202611222115-rnwy",
-    "png": "projects/lookahead/runway-block/weekly/2026-11-22.png",
-    "received": "Runway 22 Nov to 16 Jan. Mine only on Kev's say via Radar: Lincoln return travel research once Kev picks a day (no booking); possible Christmas-break travel (15 to 31 Dec) is Kev's call via Radar. Open: Family decision by 30 Nov. Nothing booked or sent."
+    "ticket": "t-202612061420-hwrw",
+    "png": "projects/lookahead/runway-block/weekly/2026-12-06.png",
+    "json": "projects/lookahead/runway-block/weekly/2026-12-06.json",
+    "received": "Runway 6 Dec to 30 Jan built from Hawk's list (Hawk's push refused). New: Tue 26 Jan Family. Dropped: Thu 3 Dec. Christmas-break travel (15 to 31 Dec) is undecided: Kev and Ally decide at tonight's stand-up. Research only on Kev's say via Radar; no booking. Open decisions: none. Nothing sent, booked or published. Not committed."
   },
   "status": "Host desk check-in Thu 3 Dec 12:45pm PT (ticket t-202612031220-shst). Superhuman tools not available this session, so no inbox sweep; status only. Nothing sent, booked, spent or published. Not committed.",
   "due": [
