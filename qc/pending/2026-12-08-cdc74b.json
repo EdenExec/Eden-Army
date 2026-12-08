@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-08-cdc74b",
+  "status": "pending",
+  "createdAt": "2026-12-08T07:05:55.532Z",
+  "employee": "host",
+  "kind": "send_message",
+  "summary": "Email Jorge Sardiñas: Thu 12/10 is now a 45-min meeting with Lee at 10:30am ET; skills test moves to remote Zoom",
+  "detail": "Superhuman draft in reply on Jorge's thread (thread 1a20e364ba83d502, draft draft001f7dab0f566343), from kev@edenexec.com to sardinas315@gmail.com. Per the 7 Dec Carmel call with Brandy: in-person exam cut; Jorge meets Lee 45 min (original 10:30 start kept, A); assessment done remotely over Zoom, details to follow from Brandy's instructions. Text: Hi Jorge, Quick update on Thursday, 12/10. Elaine is traveling, so we're moving the skills assessment off the in-person day. It will be done remotely over Zoom instead, and I'll send details and timing separately. Thursday is now a 45-minute meeting in person with Lee Bloch, starting at 10:30 am ET at the New York office. Let me know that still works. If you have any questions, call me at 503-545-7075. Kevin",
+  "recipients": [
+    "sardinas315@gmail.com"
+  ]
+}
