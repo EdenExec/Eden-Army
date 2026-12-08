@@ -1,9 +1,8 @@
 {
-  "task": "Disable Max Betcher's Crelate access (ticket t-202611161914-mxqr): runbook written, QC item 2026-11-16-d1c1a4 queued",
-  "since": "2026-11-16T20:45:00Z",
-  "state": "blocked",
-  "blockedOn": "Kev: approve QC 2026-11-16-d1c1a4 (write_external, deactivate Max in Crelate) and name who inherits his open jobs",
-  "next": "After approval: Kev/admin deactivates in Crelate UI; Q verifies read-only that Max shows inactive; then scorecard/CloudTalk roster follow-ups. Also pending: Recruiter kit QC tap, Crelate clean-out method, Hawk calendar, Contributor sharing",
-  "updated": "2026-11-16T20:45:00Z",
-  "updatedAt": "2026-12-08T19:55:00Z"
+  "task": "Evan's BD Bucket - Florida: done, loaded into Crelate (Job #8924, 314 on it).",
+  "since": "2026-12-08T19:55:00Z",
+  "state": "done",
+  "blockedOn": null,
+  "next": "Kev's scorecard metric choice (t-202611201552-kvmt); phase-2 clipboards decision.",
+  "updated": "2026-12-08T19:55:00Z"
 }
