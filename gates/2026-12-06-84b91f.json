@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-06-84b91f",
+  "subject": "Finance and Revenue benches, 6 Dec 2026 (QuickBooks via runner pull, unchanged since 4 Dec)",
+  "preparer": "tally",
+  "checker": "docket",
+  "status": "passed",
+  "items": [
+    {
+      "label": "EPG revenue month to date, 1-6 Dec 2026 (QuickBooks, cash basis)",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks P&L, cash basis, EPG company, 2026-12-01 to 2026-12-06, Total income line",
+      "recomputed": 0,
+      "ok": true,
+      "note": "QuickBooks runner pull 6 Dec 06:44 PT (EPG realm 9341457227667312, cash basis, read-only); Docket has no QuickBooks tools this session, so this re-adds the runner figures, not an independent QBO read: Dec 1-6 total income 0.00 (expenses 9,315.40)"
+    },
+    {
+      "label": "EPG revenue year to date, 1 Jan-6 Dec 2026 (QuickBooks, cash basis)",
+      "claimed": 590228,
+      "unit": "usd",
+      "source": "QuickBooks P&L, cash basis, EPG company, 2026-01-01 to 2026-12-06, Total income line",
+      "recomputed": 590228,
+      "ok": true,
+      "note": "QuickBooks runner pull 6 Dec 06:44 PT (EPG realm 9341457227667312, cash basis, read-only); Docket has no QuickBooks tools this session, so this re-adds the runner figures, not an independent QBO read: Sales 530,878 + Services 59,350 = 590,228.00; net income -47,254.78"
+    },
+    {
+      "label": "EPG cash on hand 6 Dec 2026 (QuickBooks, cash basis)",
+      "claimed": 76357.96,
+      "unit": "usd",
+      "source": "QuickBooks balance sheet, cash basis, as of 2026-12-06: total of Bank accounts",
+      "recomputed": 76357.96,
+      "ok": true,
+      "note": "QuickBooks runner pull 6 Dec 06:44 PT (EPG realm 9341457227667312, cash basis, read-only); Docket has no QuickBooks tools this session, so this re-adds the runner figures, not an independent QBO read: savings 9560 32,263.57 + Chase Checking 44,094.39 = 76,357.96 (unchanged since 4 Dec); 150,000 long-term loans not netted"
+    },
+    {
+      "label": "EPG open AR in QuickBooks 6 Dec 2026",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks A/R aging summary as of 2026-12-06, total outstanding",
+      "recomputed": 0,
+      "ok": true,
+      "note": "QuickBooks runner pull 6 Dec 06:44 PT (EPG realm 9341457227667312, cash basis, read-only); Docket has no QuickBooks tools this session, so this re-adds the runner figures, not an independent QBO read: no AR account on the balance sheet, 0.00 (books cash basis; real receivables live in Cash Pulse)"
+    },
+    {
+      "label": "EPG open AR 31+ days in QuickBooks 6 Dec 2026",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks A/R aging summary as of 2026-12-06, buckets 31 days and older",
+      "recomputed": 0,
+      "ok": true,
+      "note": "QuickBooks runner pull 6 Dec 06:44 PT (EPG realm 9341457227667312, cash basis, read-only); Docket has no QuickBooks tools this session, so this re-adds the runner figures, not an independent QBO read: no AR account, 31+ buckets 0.00"
+    },
+    {
+      "label": "EPG open AP 6 Dec 2026",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks A/P aging summary as of 2026-12-06, total outstanding",
+      "recomputed": 0,
+      "ok": true,
+      "note": "QuickBooks runner pull 6 Dec 06:44 PT (EPG realm 9341457227667312, cash basis, read-only); Docket has no QuickBooks tools this session, so this re-adds the runner figures, not an independent QBO read: no AP account on the balance sheet, 0.00"
+    },
+    {
+      "label": "EPG customers with sales month to date (QuickBooks, cash basis)",
+      "claimed": 0,
+      "unit": "count",
+      "source": "QuickBooks Sales by Customer, cash basis, 2026-12-01 to 2026-12-06: number of customers listed",
+      "recomputed": 0,
+      "ok": true,
+      "note": "QuickBooks runner pull 6 Dec 06:44 PT (EPG realm 9341457227667312, cash basis, read-only); Docket has no QuickBooks tools this session, so this re-adds the runner figures, not an independent QBO read: no December income, no customers 1-6 Dec"
+    },
+    {
+      "label": "EPG owed past due, Cash Pulse placements, as of 6 Dec 2026",
+      "claimed": 188400,
+      "unit": "usd",
+      "source": "EPG Cash Pulse artifact LxaFb1CvQgqcsrMn5KXie7, placements dataset: sum of amount owed where status is open and due date is before 2026-12-06",
+      "recomputed": 188400,
+      "ok": true,
+      "note": "Re-derived by Docket from revenue-rows.json (identical to finance-rows.json; vs HEAD only status day-counts changed, +2 each), Cash Pulse placements v7 rows of 17 Oct, split as of 6 Dec: 7 open rows due before 6 Dec: 55,000+35,200+37,000+19,000+7,500+5,000+29,700; days late 116/53/53/53/51/51/5 confirmed"
+    },
+    {
+      "label": "EPG owed invoiced not yet due, Cash Pulse, as of 6 Dec 2026",
+      "claimed": 6750,
+      "unit": "usd",
+      "source": "EPG Cash Pulse placements dataset: sum of amount owed where status is open and due date is on or after 2026-12-06",
+      "recomputed": 6750,
+      "ok": true,
+      "note": "Re-derived by Docket from revenue-rows.json (identical to finance-rows.json; vs HEAD only status day-counts changed, +2 each), Cash Pulse placements v7 rows of 17 Oct, split as of 6 Dec: 1 open row due on/after 6 Dec (62057, due 23 Dec)"
+    },
+    {
+      "label": "EPG coming, starts not yet invoiced, Cash Pulse",
+      "claimed": 187100,
+      "unit": "usd",
+      "source": "EPG Cash Pulse placements dataset: sum of amount owed where status is upcoming, excluding the Megawatt General Superintendent row moved to 2027 by Kev on 23 Oct",
+      "recomputed": 187100,
+      "ok": true,
+      "note": "Re-derived by Docket from revenue-rows.json (identical to finance-rows.json; vs HEAD only status day-counts changed, +2 each), Cash Pulse placements v7 rows of 17 Oct, split as of 6 Dec: 5 upcoming rows 33,000+33,300+33,300+42,500+45,000; Megawatt 45,000 excluded (moved to 2027). Flag: 62062 Swinerton start 28 Nov has passed and is still not invoiced on 17 Oct data; Cash Pulse rows are 7 weeks stale"
+    }
+  ],
+  "createdAt": "2026-12-06T14:45:26.941Z",
+  "doc": "projects/virtual-office/benches/revenue.json",
+  "checkedBy": "docket",
+  "closedAt": "2026-12-06T14:46:30.555Z"
+}
