@@ -9,19 +9,19 @@ toc: false
 
 ## Executive summary
 
-You will set up your own lead-gen agent in Claude and run your own lead lists from search to Crelate.
+You two now run lead gen for the whole team. You will set up your own lead-gen agent in Claude and run lead lists from search to Crelate.
 
 The agent builds lists from free ZoomInfo searches and gives you the exact steps to export in ZoomInfo Sales with bulk credits. You click Export. The agent cleans the export into an Eden sheet. Q loads it into a Crelate bucket after Kev approves.
 
 The process is proven. On 8 Dec 2026 it loaded Evan's BD Bucket - Florida: 314 people, 212 new to Crelate, 0 errors.
 
-Setup takes about 20 minutes. Three layers keep enrichment and AI credits from ever being used.
+The goal is to use all 8,000 ZoomInfo bulk credits Eden has every month. Setup takes about 20 minutes. Three layers make sure only bulk credits are spent, never enrichment or AI credits.
 
 | Layer | What it does | Who sets it |
 |---|---|---|
 | 1. Agent rules | The agent only uses three free ZoomInfo tools and never exports | Built in |
 | 2. Tool switches | Every other ZoomInfo tool is turned off in your connector | You, in Part 2 |
-| 3. Credit cap | ZoomInfo itself blocks AI and enrichment spending on your seat | Kev or the ZoomInfo admin, Part 3 |
+| 3. AI credits at 0 | ZoomInfo itself blocks AI and enrichment spending on your seats | Kev or the ZoomInfo admin, Part 3 |
 
 Layers 2 and 3 are the hard locks. Layer 1 is instructions, which are not a lock by themselves.
 
@@ -31,8 +31,8 @@ Layers 2 and 3 are the hard locks. Layer 1 is instructions, which are not a lock
 |---|---|---|
 | Ref prefix on your sheets | EV- | NF- |
 | Crelate bucket owner | Evan MacArthur | Noah Fields |
-| ZoomInfo seat | Your own login | Your own login |
-| Weekly bulk-credit cap | Kev sets it | Kev sets it |
+| ZoomInfo seats | Two of Eden's four seats | The other two |
+| Bulk credits a month | About 4,000 (2,000 a seat) | About 4,000 (2,000 a seat) |
 
 Noah: this replaces the old eden-scout package. If eden-scout is installed, remove it under Skills first.
 
@@ -56,23 +56,29 @@ Noah: this replaces the old eden-scout package. If eden-scout is installed, remo
 
 Tool names may read slightly differently on your screen. If you are unsure whether a tool is free, leave it off and ask Kev.
 
-## Part 3: Cap your credits at ZoomInfo
+## Part 3: Use every bulk credit, never an AI credit
 
-Ask Kev or the ZoomInfo admin to do this once. It is the real lock.
+Eden has four ZoomInfo seats. Each carries 2,000 bulk credits a month, resetting on the 1st. You each use two seats, about 4,000 credits a month each. There is no cap on bulk credits: the goal is to use them all.
+
+| Rule | How |
+|---|---|
+| Bounce between your seats | Export on your first seat until its bulk credits hit the bottom, then switch to your second |
+| Pace it | About 1,000 credits a week each. Unused credits on the 1st are lost |
+| Talk about usage | After every export, tell the other one: seat, list, rows, credits left. Your agent writes the line |
+
+Ask Kev or the ZoomInfo admin to do this once on each seat. It is the real lock against the wrong kind of credit.
 
 | Setting | Value |
 |---|---|
 | Where | ZoomInfo Admin Portal, Users, User Management, your seat |
 | AI credit limit | 0 |
-| Data credit limit | Your weekly bulk-credit allowance. Kev sets the number. |
+| Bulk (data) credits | No limit |
 
-If the admin cannot set a limit on your seat, tell Kev. Until it is set, only export lists you have checked on the confirmation screen.
+If the admin cannot set AI credits to 0, tell Kev. Until it is set, read the confirmation screen on every export.
 
 ## Part 4: Connect Drive
 
-Connect the Google Drive connector with your Eden login. Ask Kev to share the Leads Buckets folder with you as Editor. Finished sheets are saved there, and Q reads them from there.
-
-<!-- pagebreak -->
+Connect the Google Drive connector with your Eden login. You already have the Leads Buckets folder. Finished sheets are saved there, and Q reads them from there.
 
 ## Part 5: Prove it is safe
 
@@ -94,7 +100,7 @@ Start a chat with "Use eden-lead-gen." and a brief. The package has five ready b
 | Step | The agent does | You do |
 |---|---|---|
 | 1. Brief | Asks for anything missing | Answer. Name the bucket |
-| 2. Count | Matches companies and counts for free | Review the size against your cap |
+| 2. Count | Matches companies and counts for free | Review the size. Say which seat it goes on |
 | 3. Crelate check | Writes a free sheet of the names (no phones) | Send Q the Crelate check (Part 7). Q names the people Eden already has with a mobile |
 | 4. Recipe | Writes the Sales recipe with exact filters | Build the search in ZoomInfo Sales and save it |
 | 5. List | Waits | Add results to a list. Delete bad rows and the people Q named. Write down the row count |
@@ -102,6 +108,7 @@ Start a chat with "Use eden-lead-gen." and a brief. The package has five ready b
 | 7. Clean | Runs its cleaning script: removes client staff and duplicates, tiers rows, sets state and time zone, flags DNC and likely subs | Review the flags |
 | 8. Sheet | Builds the sheet in Drive | Review it |
 | 9. Hand-off | Writes the Crelate load request | Send it to Q (Part 7) |
+| 10. Usage | Writes the usage line | Send it to the other recruiter |
 
 Step 3 is optional under 50 rows. On the Florida list it would have saved about 95 credits: 30% of the export bought numbers Eden already had.
 
@@ -131,9 +138,10 @@ Kev approves each load with two taps. A 300-row load takes about 10 minutes once
 
 | When | Do |
 |---|---|
-| Monday | Agree this week's lists and cap with Kev. Run the counts (free) |
+| Monday | Split the week's lists with each other. Check credits left on all four seats. Run the counts (free) |
 | Tuesday to Thursday | Crelate check, export, clean, hand-off. One list at a time |
-| Friday by noon | Last exports of the week. Nothing on the Sabbath, Friday sunset to Saturday sunset |
+| Friday by noon | Last exports of the week. Send each other the week's usage. Nothing on the Sabbath, Friday sunset to Saturday sunset |
+| Last week of the month | Spend what is left on all four seats before the 1st |
 | Any day | Tag and work your buckets in Crelate |
 
 ## The export rule you never skip
