@@ -1,1 +1,2 @@
 - 2026-11-11: 2026-11-11 (Kev): the Williams family lives in Boise (moved early Nov 2026). They are NOT moving to Florida; that was an error. Boise office lease at 3320 N. Milwaukee St Suite 170 is for the long haul.
+- 2026-12-08: 2026-12-08 (Kev): client contracts and fee agreements are built as Google Docs and filed in that client's folder on the Eden shared drive (e.g. Baker Concrete folder 1_LNO-LeEZ63Mzd4qmk4a_qq132qKYrjN), not as local Word/PDF files. Ask Radar for the folder if unsure.
