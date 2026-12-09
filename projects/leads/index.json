@@ -441,12 +441,6 @@
       "stage": "landed"
     },
     {
-      "title": null,
-      "landedAt": null,
-      "phonesAt": null,
-      "crelateAt": null,
-      "movedAt": null,
-      "note": "",
       "file": "2026-10-26-pb-south-demo-to-vertical-superintendent-miami.csv",
       "rows": 97,
       "tiers": {
@@ -459,6 +453,12 @@
       "driveUrl": null,
       "status": "ok",
       "errors": 0,
+      "title": null,
+      "landedAt": null,
+      "phonesAt": null,
+      "crelateAt": null,
+      "movedAt": null,
+      "note": "",
       "stage": "staged"
     },
     {
@@ -480,6 +480,25 @@
       "status": "ok",
       "errors": 0,
       "stage": "landed"
+    },
+    {
+      "file": "2026-10-27-pb-south-field-operations-leader-backups-miami-moss-referral.csv",
+      "rows": 2,
+      "tiers": {
+        "1": 2
+      },
+      "built": "2026-10-27",
+      "discreet": false,
+      "driveUrl": null,
+      "status": "ok",
+      "errors": 0,
+      "title": null,
+      "landedAt": null,
+      "phonesAt": null,
+      "crelateAt": null,
+      "movedAt": null,
+      "note": "",
+      "stage": "staged"
     },
     {
       "title": "EL-027 · 2026-10-27 · PB South · Field Operations Leader backups, Miami · 7 leads",
@@ -520,6 +539,25 @@
       "status": "ok",
       "errors": 0,
       "stage": "landed"
+    },
+    {
+      "file": "2026-10-27-pb-south-mep-project-executive-miami-moss-referral.csv",
+      "rows": 5,
+      "tiers": {
+        "1": 5
+      },
+      "built": "2026-10-27",
+      "discreet": false,
+      "driveUrl": null,
+      "status": "ok",
+      "errors": 0,
+      "title": null,
+      "landedAt": null,
+      "phonesAt": null,
+      "crelateAt": null,
+      "movedAt": null,
+      "note": "",
+      "stage": "staged"
     },
     {
       "title": "EL-025 · 2026-10-27 · PB South · MEP Project Executive, Miami · 16 leads",
@@ -814,6 +852,66 @@
       "stage": "landed"
     },
     {
+      "title": null,
+      "landedAt": null,
+      "phonesAt": null,
+      "crelateAt": null,
+      "movedAt": null,
+      "note": "",
+      "file": "2026-12-08-biz-dev-florida-evan.csv",
+      "rows": 396,
+      "tiers": {
+        "1": 208,
+        "2": 170,
+        "3": 18
+      },
+      "built": "2026-12-08",
+      "discreet": false,
+      "driveUrl": null,
+      "status": "ok",
+      "errors": 0,
+      "stage": "staged"
+    },
+    {
+      "file": "citadel-supertall-leads-2026-10-27.csv",
+      "rows": 116,
+      "tiers": {
+        "1": 53,
+        "2": 63
+      },
+      "built": "2026-10-27",
+      "discreet": false,
+      "driveUrl": null,
+      "status": "ok",
+      "errors": 0,
+      "title": null,
+      "landedAt": null,
+      "phonesAt": null,
+      "crelateAt": null,
+      "movedAt": null,
+      "note": "",
+      "stage": "staged"
+    },
+    {
+      "file": "citadel-supertall-moss-referral-2026-10-27.csv",
+      "rows": 15,
+      "tiers": {
+        "Moss": 15
+      },
+      "built": "2026-10-27",
+      "discreet": false,
+      "driveUrl": null,
+      "status": "ok",
+      "errors": 0,
+      "title": null,
+      "landedAt": null,
+      "phonesAt": null,
+      "crelateAt": null,
+      "movedAt": null,
+      "note": "",
+      "stage": "staged"
+    },
+    {
       "title": "20 · Pool · Estimating + Procurement, South FL · 63 leads",
       "landedAt": "2026-10-21",
       "phonesAt": null,
@@ -834,6 +932,47 @@
       "status": "ok",
       "errors": 0,
       "stage": "landed"
+    },
+    {
+      "file": "xl-additions-web.csv",
+      "rows": 13,
+      "tiers": {
+        "1": 10,
+        "2": 3
+      },
+      "built": "",
+      "discreet": false,
+      "driveUrl": null,
+      "status": "ok",
+      "errors": 0,
+      "title": null,
+      "landedAt": null,
+      "phonesAt": null,
+      "crelateAt": null,
+      "movedAt": null,
+      "note": "",
+      "stage": "staged"
+    },
+    {
+      "file": "xl-additions-zi.csv",
+      "rows": 356,
+      "tiers": {
+        "1": 129,
+        "2": 210,
+        "3": 17
+      },
+      "built": "",
+      "discreet": false,
+      "driveUrl": null,
+      "status": "ok",
+      "errors": 0,
+      "title": null,
+      "landedAt": null,
+      "phonesAt": null,
+      "crelateAt": null,
+      "movedAt": null,
+      "note": "",
+      "stage": "staged"
     }
   ]
 }

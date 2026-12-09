@@ -111,4 +111,14 @@ describe("load", () => {
     await load(makeApi("k", again.f, 0), [row({})], chk, opts, S);
     assert.deepEqual(again.calls.filter((c) => c.method !== "GET"), []);
   });
+  test("--add-only puts existing people on the bucket and writes nothing else, and creates nobody", async () => {
+    const { f, calls } = fakeCrelate({ contacts: { blank: {} } });
+    const S = emptyState();
+    const res = await load(makeApi("k", f, 0), [row({ Ref: "A" }), row({ Ref: "B" })], [
+      { ref: "A", status: "match-linkedin", crelateId: "blank", crelateHasMobile: false, dnc: false },
+      { ref: "B", status: "new", crelateId: null, crelateHasMobile: false, dnc: false },
+    ], { ...opts, addOnly: true }, S);
+    assert.equal(calls.filter((c) => c.method === "PATCH" || c.path === "contacts/bulk" || c.path === "notes").length, 0);
+    assert.deepEqual([res.onBucket, res.created, res.errors], [1, 0, 1]);
+  });
 });

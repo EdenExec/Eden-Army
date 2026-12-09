@@ -6,7 +6,7 @@
 //   node workshop/workforce/crelate-bucket.ts load <sheet.csv> --check <check.json> --qc <id> --job "<bucket name>" --owner-id <crelate user id> --state <state.json>
 //       Writes to Crelate. Refused unless QC <id> is in qc/approved (Kev's two taps). Creates the bucket job in Leads / Buckets, creates
 //       new contacts with one lead-load note, fills a blank mobile only on people already in Crelate (nothing else changes), and puts
-//       everyone on the bucket at its first stage. Checkpointed in <state.json>: a re-run never creates anyone twice.
+//       everyone on the bucket at its first stage. --add-only: existing contacts only; creates nobody and changes no field. Checkpointed in <state.json>: a re-run never creates anyone twice.
 //
 // Prints counts only. Phone numbers, emails and names never reach stdout, logs or the repo; sheets and state files live in the scratchpad.
 import "../lib/env.ts";
@@ -118,7 +118,7 @@ export async function check(call: Call, rows: Row[]): Promise<CheckRow[]> {
 
 export function emptyState(): State { return { jobId: null, contact: {}, dupe: {}, mobile: {}, onJob: {}, note: {}, companies: {}, errors: [] }; }
 
-export async function load(call: Call, rows: Row[], checked: CheckRow[], opts: { job: string; ownerId: string; date: string; source: string }, S: State, save: () => void = () => {}) {
+export async function load(call: Call, rows: Row[], checked: CheckRow[], opts: { job: string; ownerId: string; date: string; source: string; addOnly?: boolean }, S: State, save: () => void = () => {}) {
   const byRef = new Map(checked.map((c) => [c.ref, c]));
   const err = (ref: string, step: string, e: unknown) => { S.errors.push({ ref, step, e: String(e).slice(0, 200) }); save(); };
   if (!S.jobId) {
@@ -143,6 +143,7 @@ export async function load(call: Call, rows: Row[], checked: CheckRow[], opts: {
     const matched = c.status.startsWith("match");
     let existing = matched || !!S.dupe[ref];
     let cid: string | null = matched ? c.crelateId : S.dupe[ref] ?? S.contact[ref] ?? null;
+    if (!existing && opts.addOnly) { err(ref, "check", "not in Crelate; add-only load creates nobody"); continue; }
     if (!existing && !cid) {
       try {
         const co = await companyId(r.Company ?? "");
@@ -154,7 +155,8 @@ export async function load(call: Call, rows: Row[], checked: CheckRow[], opts: {
         S.dupe[ref] = cid = e.duplicateOf; existing = true; save(); // Crelate already holds this person under another match
       }
     }
-    if (existing && r.Mobile && !S.mobile[ref]) {
+    if (existing && opts.addOnly && !cid) { err(ref, "check", "add-only load needs a Crelate id for every row"); continue; }
+    if (existing && !opts.addOnly && r.Mobile && !S.mobile[ref]) {
       try {
         const had = hasMobile((await call("GET", `contacts/${cid}`)).Data);
         if (!had) await call("PATCH", `contacts/${cid}`, { entity: { PhoneNumbers_Mobile: { Value: r.Mobile, IsPrimary: false } } });
@@ -198,7 +200,7 @@ async function main(argv: string[]) {
     if (!chk || !qc || !job || !owner || !state) throw new Error("load needs --check --qc --job --owner-id --state");
     if (!isApproved("qc", qc)) throw new Error(`QC ${qc} is not approved. Nothing written. Kev approves with two taps in the Command Center.`);
     const S: State = existsSync(state) ? { ...emptyState(), ...JSON.parse(readFileSync(state, "utf8")) } : emptyState();
-    const res = await load(call, rows, JSON.parse(readFileSync(chk, "utf8")), { job, ownerId: owner, date: new Date().toISOString().slice(0, 10), source: flag("source") ?? "ZoomInfo" }, S, () => writeFileSync(state, JSON.stringify(S, null, 1)));
+    const res = await load(call, rows, JSON.parse(readFileSync(chk, "utf8")), { job, ownerId: owner, date: new Date().toISOString().slice(0, 10), source: flag("source") ?? "ZoomInfo", addOnly: argv.includes("--add-only") }, S, () => writeFileSync(state, JSON.stringify(S, null, 1)));
     console.log({ job, ...res, errorSteps: S.errors.map((x) => `${x.ref}:${x.step}`).slice(0, 20) });
   } else throw new Error(`Unknown command "${cmd}" (check or load)`);
 }
