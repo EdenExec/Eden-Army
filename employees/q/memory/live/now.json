@@ -1,8 +1,8 @@
 {
-  "task": "Evan's BD Bucket - Florida: done, loaded into Crelate (Job #8924, 314 on it).",
-  "since": "2026-12-08T19:55:00Z",
+  "task": "Ledger cleanup (t-202612091500-5zyc): 4 closed, 5 yes/no for Kev, 3 back to Radar.",
+  "since": "2026-12-09T14:45:00Z",
   "state": "done",
   "blockedOn": null,
-  "next": "Kev's scorecard metric choice (t-202611201552-kvmt); phase-2 clipboards decision.",
-  "updated": "2026-12-08T19:55:00Z"
+  "next": "Kev's 5 yes/no in employees/q/drafts/ledger-cleanup-2026-12-09.md; Kev's scorecard metric choice (t-202611201552-kvmt); phase-2 clipboards decision.",
+  "updated": "2026-12-09T15:05:00Z"
 }
