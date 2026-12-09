@@ -18,8 +18,8 @@
 | Routines | EOD check-out, weekdays (Friday walks the week-review taps) | `trig_01W4kTyfCd7VhMkvt5LDRZ9s` |
 | Routines | EOW agent reports, Friday 1:50pm | `trig_019qLwVnxBotcrE3J9gZh4YE` |
 | Routines | Friday week review, 3:50pm | `trig_01C69u4TUwZweJPjPjwoz9Yr` |
-| Routines | Stand Up Tomorrow, Sunday to Thursday; Saturday builds the Sunday Edition | `trig_016GSTsKArqZBPRZc2ZzFaTj` |
-| Routines | Office ticket runner, hourly at :43 (Kev created it 22 Oct with the repo and every connector; playbook `ticket-runner.md`). Radar's earlier copy `trig_011ZgL3VQ6xsdJiLeSCoaA1H` is disabled: it had no repo or connectors | `trig_01ErM2iYRtdYp2ZqvRcF8EVh` |
+| Routines | Stand Up Tomorrow, Sunday to Thursday (calendar holds, leads, plain-text Doc for the brief; the paper PDF and its artifact were retired 9 Dec 2026); Saturday builds the Sunday Edition | `trig_016GSTsKArqZBPRZc2ZzFaTj` |
+| Routines | Office ticket runner, hourly at :43 from 6am to 10pm Pacific, Sunday to Friday (overnight and Saturday runs cut 9 Dec 2026 by Q's usage audit; Kev created it 22 Oct with the repo and every connector; playbook `ticket-runner.md`). Radar's earlier copy `trig_011ZgL3VQ6xsdJiLeSCoaA1H` is disabled: it had no repo or connectors | `trig_01ErM2iYRtdYp2ZqvRcF8EVh` |
 | Routines left alone | Eden Life Hub sync + backup (2am), Hub sync Workshop (2:15am), Daily candidate submission log, Revenue dashboard refresh | owned by the chat projects |
 | Repo | Radar's own files | github.com/EdenExec/Agent-Builder, `employees/radar/` |
 - **Eden-Core-Values** (Google Doc `1b17pmgnzvhiBO4TkmH_JJNSp407bgrVjfMHbKSBdFmg`): the Seven Pillars with tenets and verses, Mission and Vision (blank), 1/3/5-year traction, the Mission Made Simple worksheet, the six Recruiter Must-Dos, "At Eden we", and "Leaders are Readers. Learners are Earners." Kev, 6 October 2026: "whenever we talk core values, this is what I'm referencing now." Read it before any core values work.
