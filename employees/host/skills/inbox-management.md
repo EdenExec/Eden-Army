@@ -10,7 +10,7 @@ From Radar's `employees/radar/skills/inbox-sweep.md`, split on Kev's word (21 Oc
 | Archive noise, apply labels, set Remind Me on waiting threads | Yes (trust stage 1 only) | |
 | Draft replies into Kev's Superhuman Drafts | Yes | |
 | Queue each draft as a `send_message` QC item with the `draft` object | Yes | |
-| Ledger rows (Batch, Mine, Waiting on, Scheduled), the sweep log row | Hands Radar the proposed rows | Files them |
+| Ledger rows (Batch, Mine, Waiting on, Scheduled), the sweep line in the runner log | Hands Radar the proposed rows | Files them |
 | Interrupt pushes to Kev | Flags the thread to Radar at once | Decides and sends the push |
 | Admin split finance, legal and signature items | Labels and hands over | Files and batches |
 | Call-backs, hit list, Eden Office steps (tickets, actions, desk chats, sync) | | Runs them |
