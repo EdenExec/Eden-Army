@@ -37,6 +37,10 @@ cover: false
 | 8 | Extracurriculars and interests beyond the GPA | | |
 | 9 | San Francisco office four days a week | | |
 
+## Open with
+
+Start with: What do you know about Carmel? (Get the candidate talking first.)
+
 ## Disqualifiers (ask early)
 
 - [ ] Not local to San Francisco and no clear plan to be there (Caroldean's DQ questions in UKG screen for this)
