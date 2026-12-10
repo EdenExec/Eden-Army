@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-10-8c41d1",
+  "status": "pending",
+  "createdAt": "2026-12-10T17:54:56.250Z",
+  "employee": "q",
+  "kind": "write_external",
+  "summary": "Load VMG - Superintendent Refresh (12_10_26) into Crelate (469 existing contacts, owner Andrew)",
+  "detail": "Kev's ask on 10 Dec, relayed by Scout: a Crelate bucket for Andrew, same pattern as Baker (QC 2026-12-08-408353). Kev corrected the name on 10 Dec (12_10_27 was a typo). This supersedes QC 2026-12-10-8e0bfb, which nobody has tapped. Kev, please reject that one. Source: Drive sheet '2026-12-09 · VMG · GC + MEP Superintendents · DMV · 469 Crelate leads' (1rMXXOFqnC3NS31LVUTdONRtNfoGkQ1PGkuqwcduAB_8). All 469 rows are existing Crelate contacts (469 unique ids, all confirmed present; tiers 102 / 241 / 126; VMG staff, other Eden clients, electrical-only and homebuilder/civil removed). 49 rows are Clark Construction staff, included because Kev said 'folks we already have'. Exact change in Crelate, nothing else: (1) Create one Job named 'VMG - Superintendent Refresh (12_10_26)', owner Andrew Johnson, in workflow status 'Leads / Buckets' (not an active-JO column). (2) Add each of the 469 existing contacts at the first stage (Dawg Pound), skipping anyone already on it. (3) Create no contacts and change no owner, status, tags, notes, phones or any other field. (4) Report counts only. The 503 new ZoomInfo leads are not part of this."
+}
