@@ -1,68 +1,68 @@
 {
   "id": "finance",
   "owner": "Tally",
-  "source": "QuickBooks (EPG), QuickBooks via runner pull 7 Dec (~06:47 PT, read-only), and EPG Cash Pulse; gate 2026-12-07-385e4a (passed 10/10, Docket blind check 7 Dec) (books not closed)",
-  "asOf": "2026-12-07T15:00:00Z",
+  "source": "QuickBooks (EPG), QuickBooks via runner pull 9 Dec (by 06:48 PT, read-only), and EPG Cash Pulse; gate 2026-12-09-ff0150 (passed, Docket 11 of 11) (books not closed)",
+  "asOf": "2026-12-09T14:48:00Z",
   "tiles": [
     {
       "label": "Cash on hand",
       "value": "$76,358",
-      "source": "QuickBooks balance sheet, cash basis, as of 7 Dec, QuickBooks via runner pull 7 Dec (~06:47 PT, read-only): CHASE BUS PREM SAV (9560) $32,263.57 + EPG Chase Checking $44,094.39 = $76,357.96. Identical to the 4 Dec and 6 Dec pulls: no bank movement since. Long-term business loans $150,000 (cash basis balance sheet). Books not closed.",
-      "asOf": "2026-12-07",
+      "source": "QuickBooks balance sheet, cash basis, as of 9 Dec, QuickBooks via runner pull 9 Dec (by 06:48 PT, read-only): CHASE BUS PREM SAV (9560) $32,263.57 + EPG Chase Checking $44,094.39 = $76,357.96. Identical to the 4 to 8 Dec pulls: no bank movement since. Long-term business loans $150,000 (cash basis balance sheet). Books not closed.",
+      "asOf": "2026-12-09",
       "needsGate": false,
-      "gate": "2026-12-07-385e4a"
+      "gate": "2026-12-09-ff0150"
     },
     {
       "label": "Owed to us · past due",
-      "value": "$188,400 · 7 invoices, oldest 117 days late",
-      "source": "EPG Cash Pulse invoice list (Hub Rev Report), placements rows updated 17 Oct (placements v7, 51 days old), split by due date as of 7 Dec; read by Tally. Not booked in QuickBooks yet. Cash Pulse rows are 51 days old: starts and invoices since then (for example PB South and Swinerton) are not reflected, so statuses may be stale. Cash Pulse invoice rows unchanged since 17 Oct; only days late moved. Past due = status open and due before 7 Dec. Kev, 23 Oct: the discreet client is paying soon, VMG is on the fence about its candidate (at risk), PB South always pays late. Row 62059 has a $2,000 gap to check (Docket; the Hub note says its rate was entered as 22.0, should be 22%). Same totals as 4 and 6 Dec; nothing rolled past due since (next open invoice due is VMG 62067 on 9 Dec, not yet invoiced, due out by 9 Dec; PB South 62057 is due 23 Dec).",
-      "asOf": "2026-12-07",
+      "value": "$188,400 · 7 invoices, oldest 119 days late",
+      "source": "EPG Cash Pulse invoice list (Hub Rev Report), placements rows updated 17 Oct (placements v7, 53 days old), split by due date as of 9 Dec; read by Tally. Not booked in QuickBooks yet. Cash Pulse rows are 53 days old: starts and invoices since then (for example PB South and Swinerton) are not reflected, so statuses may be stale. Cash Pulse invoice rows unchanged since 17 Oct; only days late moved. Past due = status open and due before 9 Dec. Kev, 23 Oct: the discreet client is paying soon, VMG is on the fence about its candidate (at risk), PB South always pays late. Row 62059 has a $2,000 gap to check (Docket; the Hub note says its rate was entered as 22.0, should be 22%). Same totals as 4 to 8 Dec; nothing rolled past due since (nothing newly past due; next open invoice due is VMG 62067 today, 9 Dec, not yet invoiced, due out today; PB South 62057 is due 23 Dec).",
+      "asOf": "2026-12-09",
       "needsGate": false,
-      "gate": "2026-12-07-385e4a"
+      "gate": "2026-12-09-ff0150"
     },
     {
       "label": "Owed to us · invoiced, not yet due",
       "value": "$6,750 · 1 invoice",
-      "source": "EPG Cash Pulse invoice list (Hub Rev Report), placements rows updated 17 Oct (placements v7, 51 days old), split by due date as of 7 Dec; read by Tally. Not booked in QuickBooks yet. Cash Pulse rows are 51 days old: starts and invoices since then (for example PB South and Swinerton) are not reflected, so statuses may be stale. Cash Pulse invoice rows unchanged since 17 Oct; only days late moved. Invoiced not yet due = status open and due on or after 7 Dec: PB South Assistant Superintendent, due 23 Dec. Same totals as 4 and 6 Dec; nothing rolled past due since (next open invoice due is VMG 62067 on 9 Dec, not yet invoiced, due out by 9 Dec; PB South 62057 is due 23 Dec).",
-      "asOf": "2026-12-07",
+      "source": "EPG Cash Pulse invoice list (Hub Rev Report), placements rows updated 17 Oct (placements v7, 53 days old), split by due date as of 9 Dec; read by Tally. Not booked in QuickBooks yet. Cash Pulse rows are 53 days old: starts and invoices since then (for example PB South and Swinerton) are not reflected, so statuses may be stale. Cash Pulse invoice rows unchanged since 17 Oct; only days late moved. Invoiced not yet due = status open and due on or after 9 Dec: PB South Assistant Superintendent, due 23 Dec. Same totals as 4 to 8 Dec; nothing rolled past due since (nothing newly past due; next open invoice due is VMG 62067 today, 9 Dec, not yet invoiced, due out today; PB South 62057 is due 23 Dec).",
+      "asOf": "2026-12-09",
       "needsGate": false,
-      "gate": "2026-12-07-385e4a"
+      "gate": "2026-12-09-ff0150"
     },
     {
       "label": "Coming · starts not yet invoiced",
       "value": "$187,100 · 5 placements (+$45,000 Megawatt start moved to 2027)",
-      "source": "EPG Cash Pulse invoice list (Hub Rev Report), placements rows updated 17 Oct (placements v7, 51 days old), split by due date as of 7 Dec; read by Tally. Not booked in QuickBooks yet. Cash Pulse rows are 51 days old: starts and invoices since then (for example PB South and Swinerton) are not reflected, so statuses may be stale. Cash Pulse invoice rows unchanged since 17 Oct; only days late moved. Excludes the Megawatt General Superintendent ($45,000, Kev moved it to 2027 on 23 Oct; the status in Cash Pulse is still upcoming). All five were due to start by 9 Nov, so they may be invoiced by now. Flag (Docket, 1 Dec): the Swinerton LA Superintendent ($33,000) row is still \"upcoming\", but its start was 29 Oct and its 28 Nov date is the invoice due date, now 9 days past; Cash Pulse not changed.",
-      "asOf": "2026-12-07",
+      "source": "EPG Cash Pulse invoice list (Hub Rev Report), placements rows updated 17 Oct (placements v7, 53 days old), split by due date as of 9 Dec; read by Tally. Not booked in QuickBooks yet. Cash Pulse rows are 53 days old: starts and invoices since then (for example PB South and Swinerton) are not reflected, so statuses may be stale. Cash Pulse invoice rows unchanged since 17 Oct; only days late moved. Excludes the Megawatt General Superintendent ($45,000, Kev moved it to 2027 on 23 Oct; the status in Cash Pulse is still upcoming). All five were due to start by 9 Nov, so they may be invoiced by now. Flag (Docket, 1 Dec): the Swinerton LA Superintendent ($33,000) row is still \"upcoming\", but its start was 29 Oct and its 28 Nov date is the invoice due date, now 11 days past; Cash Pulse not changed.",
+      "asOf": "2026-12-09",
       "needsGate": false,
-      "gate": "2026-12-07-385e4a"
+      "gate": "2026-12-09-ff0150"
     },
     {
       "label": "Open AR in QuickBooks",
       "value": "$0",
-      "source": "QuickBooks balance sheet, cash basis, as of 7 Dec, QuickBooks via runner pull 7 Dec (~06:47 PT, read-only): no Accounts Receivable line, $0 open, 31+ days $0. The Cash Pulse invoices above are not booked (Joel); this is not a real zero.",
-      "asOf": "2026-12-07",
+      "source": "QuickBooks balance sheet, cash basis, as of 9 Dec, QuickBooks via runner pull 9 Dec (by 06:48 PT, read-only): no Accounts Receivable line, $0 open, 31+ days $0. The Cash Pulse invoices above are not booked (Joel); this is not a real zero.",
+      "asOf": "2026-12-09",
       "needsGate": false,
-      "gate": "2026-12-07-385e4a"
+      "gate": "2026-12-09-ff0150"
     },
     {
       "label": "Open AP",
       "value": "$0",
-      "source": "QuickBooks balance sheet, cash basis, as of 7 Dec, QuickBooks via runner pull 7 Dec (~06:47 PT, read-only): no Accounts Payable line, $0 open.",
-      "asOf": "2026-12-07",
+      "source": "QuickBooks balance sheet, cash basis, as of 9 Dec, QuickBooks via runner pull 9 Dec (by 06:48 PT, read-only): no Accounts Payable line, $0 open.",
+      "asOf": "2026-12-09",
       "needsGate": false,
-      "gate": "2026-12-07-385e4a"
+      "gate": "2026-12-09-ff0150"
     },
     {
       "label": "Books to clean up (Joel)",
       "value": "4 items",
-      "source": "Carried from 23 Oct: Aug to Oct invoices not booked; Jul and Sep receipts not booked as income; Sep payroll still open; equity split looks off. QuickBooks via runner pull 7 Dec (~06:47 PT, read-only): AR still $0, December and November income $0, YTD income $590,228 unchanged since 4 Dec. All four items stand.",
-      "asOf": "2026-12-07",
+      "source": "Carried from 23 Oct: Aug to Oct invoices not booked; Jul and Sep receipts not booked as income; Sep payroll still open; equity split looks off. QuickBooks via runner pull 9 Dec (by 06:48 PT, read-only): AR still $0, December and November income $0, YTD income $590,228 unchanged since 4 Dec. All four items stand.",
+      "asOf": "2026-12-09",
       "needsGate": false
     },
     {
       "label": "Cash flow detail",
       "value": "EPG Cash Pulse (past its 30-day window, not refreshed)",
-      "source": "https://claude.ai/artifact/LxaFb1CvQgqcsrMn5KXie7. Last published 16 Oct, data as of 17 Oct (51 days). Not refreshed; no figures changed.",
+      "source": "https://claude.ai/artifact/LxaFb1CvQgqcsrMn5KXie7. Last published 16 Oct, data as of 17 Oct (53 days). Not refreshed; no figures changed.",
       "asOf": "2026-10-17",
       "needsGate": false
     }

@@ -1,1 +1,8 @@
-{"task":"Disable Max Betcher's Crelate access (ticket t-202611161914-mxqr): runbook written, QC item 2026-11-16-d1c1a4 queued","since":"2026-11-16T20:45:00Z","state":"blocked","blockedOn":"Kev: approve QC 2026-11-16-d1c1a4 (write_external, deactivate Max in Crelate) and name who inherits his open jobs","next":"After approval: Kev/admin deactivates in Crelate UI; Q verifies read-only that Max shows inactive; then scorecard/CloudTalk roster follow-ups. Also pending: Recruiter kit QC tap, Crelate clean-out method, Hawk calendar, Contributor sharing","updated":"2026-11-16T20:45:00Z"}
+{
+  "task": "Ledger cleanup (t-202612091500-5zyc): 4 closed, 5 yes/no for Kev, 3 back to Radar.",
+  "since": "2026-12-09T14:45:00Z",
+  "state": "done",
+  "blockedOn": null,
+  "next": "Kev's 5 yes/no in employees/q/drafts/ledger-cleanup-2026-12-09.md; Kev's scorecard metric choice (t-202611201552-kvmt); phase-2 clipboards decision.",
+  "updated": "2026-12-09T15:05:00Z"
+}

@@ -8,6 +8,8 @@ Kev, 4 Nov: "We own all 4 seats. All credits are ours." November is the first mo
 
 **Update, 12 Nov 2026 (Kev): exports move to BPO.** "Move it all to BPO, I've already asked my rep, we're good." From now on Scout builds the list (free search, ZoomInfo audience or upload CSV) and hands it to the BPO team, who export, clean and load into Crelate the same night. Scout no longer asks Kev or Noah to click Export. Noah helps set this up when he is back from Hawaii. Everything below still applies to building and costing the list.
 
+**Update, 8 Dec 2026 (Kev): Evan and Noah run lead gen for the team.** "I want to push us to be using all 8k monthly bulk credits on ZoomInfo. As long as Evan and Noah are communicating on usage, we are good." Evan and Noah each use two of the four seats (about 4,000 bulk credits a month each), bounce between their two until each hits the bottom, and tell each other their usage after every export. No per-person credit cap. Their playbook is `projects/team-hub/lead-gen-for-evan` (eden-lead-gen); Q loads their sheets into Crelate buckets. Scout supports them with market maps and briefs and no longer drives exports.
+
 ## The four seats
 
 Eden owns all four ZoomInfo seats on the "ZoomInfo Logins" Drive sheet Docket found (do not quote the sheet itself here or anywhere else; it holds plain-text passwords Kev should move to a password manager). Confirm the four seat names/logins from that sheet before the first rotation and record them (names only, no passwords) in `employees/scout/memory/live/seats.md`. Each seat carries 2,000 download credits a month, resetting on the 1st. Total: 8,000 credits a month across all four.

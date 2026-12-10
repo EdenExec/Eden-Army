@@ -18,10 +18,11 @@
  {
   "id": "eden-daily",
   "name": "The Eden Daily",
-  "kind": "artifact",
+  "kind": "doc",
   "owner": "radar",
-  "url": "https://claude.ai/artifact/SRhJMZYDkt2agmh4yDGtfd",
-  "expectedEveryDays": 1
+  "url": "https://drive.google.com/drive/folders/1DvqQIdEi0gt9AEImtR20_T3HdQAa8AaN",
+  "expectedEveryDays": 1,
+  "note": "Paper artifact retired 9 Dec 2026; the day is now the plain-text Doc \"Eden Daily delivered - <day>\" in this folder."
  },
  {
   "id": "day-board",

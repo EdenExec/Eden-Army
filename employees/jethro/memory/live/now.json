@@ -1,1 +1,16 @@
-{"task": "Sync patrol 6 Dec: check-in recorded after 96 h window lapsed (last heard Tue 1 Dec). Open: C12 Forum prep pack for Tue 15 Dec due Sun 13 Dec (48 h before), not started this session. 30-day check-back on 17 Nov Forum changes due about 17 Dec. Weekly journaling prompts for Sun 6 Dec to Fri 11 Dec were due to Radar by Fri 4 Dec; handover not verified.", "since": "2026-12-06T06:45:00-08:00", "lastHeard": "2026-12-06T06:45:00-08:00", "state": "idle", "blockedOn": null, "updated": "2026-12-06T06:45:00-08:00", "counts": {"openAsks": 0, "qcPending": 0, "ledgerRowsProposed": 0, "checkBacksDue": 0}, "waitingOnKev": "Nothing confirmed. Possible asks for Sunday lab review: confirm Dec coaching bookings (Micah, Dr Bob) and the Forum issue to bring; not verified or queued.", "note": "Status 6 Dec: desk live, routine not paused. Not verified this session: Notion/Drive state, journaling prompt handover, Dec coaching bookings. Nothing sent, booked or spent."}
+{
+  "task": "Sync patrol 6 Dec: check-in recorded after 96 h window lapsed (last heard Tue 1 Dec). Open: C12 Forum prep pack for Tue 15 Dec due Sun 13 Dec (48 h before), not started this session. 30-day check-back on 17 Nov Forum changes due about 17 Dec. Weekly journaling prompts for Sun 6 Dec to Fri 11 Dec were due to Radar by Fri 4 Dec; handover not verified.",
+  "since": "2026-12-06T06:45:00-08:00",
+  "lastHeard": "2026-12-06T06:45:00-08:00",
+  "state": "idle",
+  "blockedOn": null,
+  "updated": "2026-12-09T07:00:00-08:00",
+  "counts": {
+    "openAsks": 0,
+    "qcPending": 0,
+    "ledgerRowsProposed": 0,
+    "checkBacksDue": 0
+  },
+  "waitingOnKev": "Nothing confirmed. Possible asks for Sunday lab review: confirm Dec coaching bookings (Micah, Dr Bob) and the Forum issue to bring; not verified or queued.",
+  "note": "Ticket t-202612091500-xhhg: ledger cleanup 9 Dec done, 1 closed, 2 prepped for Kev (a private item, see Notion link). Nothing sent."
+}

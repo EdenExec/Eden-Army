@@ -1,0 +1,33 @@
+# Starters who need a scorecard
+
+Dean reads this every Thursday (`employees/dean/skills/scorecard-prep.md`). One row per person joining. Names, roles and dates only. Move a row to "Set up" once all five checks pass; delete nothing.
+
+## Coming
+
+| Person | Slug | Role | Start | First scorecard | Card type | Still needed |
+|---|---|---|---|---|---|---|
+| Austin Miller | austin | Recruiter (A, Kev to confirm) | January 2027, date TBD (ask Nick) | First Friday after start | Recruiter | Folder, picker, Crelate id, CloudTalk seat |
+| Riley Hilgart | riley | Recruiting coordinator (back-end support) | January 2027, date TBD (ask Nick) | First Friday after start | Coordinator (fields below; Kev to confirm) | Kev's yes on the fields; then the coordinator card on the page (Q) |
+| Others joining in January | | | | | | Kev or Nick to name them |
+
+## Set up
+
+| Person | Slug | Role | Start | Set up on | Gaps |
+|---|---|---|---|---|---|
+| Evan Mitsch | evanm | Headhunter | 8 Dec 2026 | 9 Dec 2026 (folder, picker, board roster) | Crelate user id not on the board yet (Q); CloudTalk ext 1007 |
+
+## Riley's coordinator scorecard (proposed, Kev to confirm)
+
+From `projects/workforce/playbooks/riley-backend-support.md` section 5. Weekly, Friday to Thursday:
+
+| Field | Measure | Source |
+|---|---|---|
+| Check-ins on time | Due vs done (day before start, week 1, day 30, 60, 90) | Crelate tasks |
+| Next action on every deal | Deals with action, owner and date at Thursday | Crelate / board |
+| Debriefs within 24 hours | Interviews debriefed vs held | Crelate activities |
+| Partner gatekeeping | Partner submittals logged and answered same day; bypasses (target 0) | Partner inbox log |
+| Interviews scheduled and confirmed | Count | Crelate |
+| Crelate hygiene | Calls logged same day, next touch set | Crelate |
+| Retention flags raised | Count, raised to the recruiter same day | Notes |
+
+Plus the same written sections the recruiters have (wins, autopsy, next week, core value lived out) and Kev's coach box. No RPs, dials or RP meter on her card.
