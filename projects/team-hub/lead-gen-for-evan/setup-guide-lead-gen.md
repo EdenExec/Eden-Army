@@ -108,7 +108,8 @@ Start a chat with "Use eden-lead-gen." and a brief. The package has five ready b
 | 7. Clean | Runs its cleaning script: removes client staff and duplicates, tiers rows, sets state and time zone, flags DNC and likely subs | Review the flags |
 | 8. Sheet | Builds the sheet in Drive | Review it |
 | 9. Hand-off | Writes the Crelate load request | Send it to Q (Part 7) |
-| 10. Usage | Writes the usage line | Send it to the other recruiter |
+| 10. Tag | Reminds you | Tag the whole list in Crelate the same day it loads |
+| 11. Usage | Writes the usage line | Send it to the other recruiter |
 
 Step 3 is optional under 50 rows. On the Florida list it would have saved about 95 credits: 30% of the export bought numbers Eden already had.
 
@@ -128,7 +129,8 @@ What the load does:
 | The bucket | One Crelate job with your bucket name, owned by you, in Leads / Buckets. It stays off the recruiting board |
 | People already in Crelate | Added to the bucket. A blank mobile is filled. Nothing else on their record changes |
 | New people | Created with name, title, company, mobile, direct, work email, LinkedIn, city and state, and one note with the source, time zone and any DNC flag |
-| Stage and tags | Everyone lands at Dawg Pound. No tags: you tag them |
+| Stage and tags | Everyone lands at Dawg Pound. Q never tags |
+| Your job after | Tag the entire list in Crelate the same day: select all on the job, apply the tagging-protocol tags |
 
 Kev approves each load with two taps. A 300-row load takes about 10 minutes once he does.
 

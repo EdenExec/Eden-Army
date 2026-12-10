@@ -27,7 +27,7 @@ On 8 Dec, 95 of 314 already had a mobile in Crelate. That is about 30% of the ex
 6. Find the owner's Crelate user id from a job they own (`jobs?name=<their name>`, read `Owners`).
 7. `node workshop/workforce/crelate-bucket.ts load <sheet.csv> --check <check.json> --qc <id> --job "<bucket name>" --owner-id <id> --state <scratch>/state.json`
 8. Verify: `contacts?job_ids=<job>&total_count=true` equals the row count; the job reads Leads / Buckets.
-9. Close the ticket with counts, tell the recruiter (through Radar or Scout) the job number.
+9. Close the ticket with counts, tell the recruiter (through Radar or Scout) the job number, and every time add: "Please tag the whole list in Crelate today, per the tagging protocol." Kev, 10 Dec 2026: the bucket owner tags the whole list after the load, so the loader never tags.
 
 ## What the loader does, and the lessons in it
 
