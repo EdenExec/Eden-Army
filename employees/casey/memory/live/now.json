@@ -1,8 +1,8 @@
 {
-  "task": "Ledger cleanup 9 Dec (t-202612091500-kkil): 58 stale Waiting-on rows triaged; 27 closed in Notion, 28 yes/no for Kev, 1 misrouted (Hoffman placements sheet to Tally), 2 left as Kev decided",
-  "since": "2026-12-09T06:50:00-08:00",
+  "task": "Day review 9 Dec (t-202612100100-cogb): Crelate logging check for VMG/Hoffman/Carmel meetings, 10 new JOs on the Hub + Scout queue, action-item report",
+  "since": "2026-12-09T18:00:00-07:00",
   "state": "idle",
-  "blockedOn": "Kev: 28 yes/no lines in drafts/ledger-cleanup-2026-12-09.md (Brad Moore close, Joey Walker call to Nick, Borten and Ben Davis invoices first); say post it for the Bridger Hoffman ask (Mason/Alex); approve Max owners (drafts/2026-11-17-max-reassignment-proposal-v2.md); Alex surname",
-  "status": "Casey: ledger cleanup done; Kev's yes/no list in drafts/ledger-cleanup-2026-12-09.md. Board loose ends to check at next live Hub session: Dani Arevalo outcome and Hibiscus night super (PB South).",
-  "updated": "2026-12-09T06:50:00-08:00"
+  "blockedOn": "Kev: where Peter sent the Panthers stadium + data center work (not found in email/Wispr/Plaud/Drive/Crelate/Hub); name leads on 10 new JOs; who Hoffman Speaker 5 is; Bobby replacement (HS14) a separate search?; paste Hannah Durak + Brandy Fulton notes into Crelate",
+  "status": "Casey: report in projects/team-hub/jo-meetings/2026-12-09-day-review.md",
+  "updated": "2026-12-09T18:40:00-07:00"
 }
