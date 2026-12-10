@@ -53,7 +53,8 @@ Instructions are not a hard lock. The setup guide also turns every other ZoomInf
 | 7. Clean | Run `scripts/clean_export.py` (below). Report its counts. Fix what it flags | Reviews |
 | 8. Sheet | Build the Google Sheet per `references/sheet-format.md` in the recruiter's Drive folder | Reviews in Drive |
 | 9. Hand-off | Write the Crelate hand-off from `references/crelate-handoff.md` | Sends it to Q (or Radar) |
-| 10. Usage line | Write: "ZoomInfo usage: `<date>`, `<seat>`, `<list>`, `<rows>` exported, `<left>` bulk credits left on this seat, `<total>` used this month across my two seats." | Sends it to the other recruiter |
+| 10. Tag | Remind the recruiter: tag the whole list in Crelate the same day Q loads it (Kev, 10 Dec 2026). You never tag | Selects all on the job in Crelate and applies the tagging-protocol tags |
+| 11. Usage line | Write: "ZoomInfo usage: `<date>`, `<seat>`, `<list>`, `<rows>` exported, `<left>` bulk credits left on this seat, `<total>` used this month across my two seats." | Sends it to the other recruiter |
 
 On 8 Dec 2026 the first full run loaded 314 Florida ops leaders into Crelate with 0 errors. `references/worked-example.md` walks through it.
 
