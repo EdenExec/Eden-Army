@@ -1,8 +1,9 @@
-# Ticket runner (every hour, 6am to 10pm Pacific, Sunday to Friday)
+# Ticket runner (every 2 hours at :43, 6am to 10pm Pacific, Sunday to Friday)
+Cut from hourly on 9 Dec 2026 (Kev, usage audit employees/q/reports/2026-12-09-usage-audit.md: 82% of hourly runs closed nothing).
 
 Kev, 22 October 2026: "I want those agents running autonomously. They need to be working tickets as they are coming in. It should be a fail if tickets sit open. You and I solely focus on moving things forward. We can't let projects stall."
 
-This routine does one job: every Eden Office ticket gets picked up within the hour and closed. It is not the inbox sweep, and it never skips tickets for "scope". A ticket still `open` 60 minutes after it was filed is a **FAIL** on the Office scoreboard.
+This routine does one job: every Eden Office ticket gets picked up within 2 hours and closed. It is not the inbox sweep, and it never skips tickets for "scope". A ticket still `open` 130 minutes after it was filed is a **FAIL** on the Office scoreboard.
 
 Office: https://claude.ai/artifact/WF9MaVZaf3qkf2354wcHDW · The Sabbath runs Friday sunset to Saturday sunset: if `npm run sabbath` exits 0, stop with one line; tickets filed in it wait for after Saturday sundown.
 
@@ -18,6 +19,29 @@ Kev: "Tasks should be far more collapsed and have a title on them explaining wha
 ## Every run, in order
 
 1. **Read the queue.** `ArtifactData list` on `tickets`, `agents`, `alerts` and `meta`, all with the same `out_dir` (for example `/tmp/office-dump`). Note each document's version from the list results.
+1a. **Nick's request queue (Kev, 9 Dec 2026: "Yes, build the queue"; design in `docs/nick-sync-plan.md`).**
+   - **Read.** Read the Notion database "Nick → Agents" (data source `collection://43125d7d-12f4-816d-94ad-000be6ac90ed`, page https://app.notion.com/p/43125d7d12f481ecb4ddd02c10e3f8ae). Use `mode: "rows"` with a filter on Status = New, not SQL.
+   - **File a ticket.** Each New row becomes one Office ticket:
+     - `agent`: the row's Agent. "Radar decides" maps by Type: Lead list and Market map go to scout; Contract and Negotiation prep go to docket (with tally as second key on any figure); Training goes to dean.
+     - `ask`: the Request, plus Details, Inputs and Due, word for word.
+     - `createdBy: "nick-queue"`.
+     - `project`: "nick-queue".
+     - `title`: 8 words or fewer.
+   - **Mark the row.** Set the row to Working, and write "ticket <id>" in Radar note.
+   - **Where output goes.** Drive folder "Nick · Agents" (`1DVCxl0W-3s6a6QZh36zC4ZUvvKt-CD7V`):
+     - Scout lists: `1DA7YpMb7nslnckr4l9zQVDLDJQIvwhtV`
+     - Docket inbox (Nick drops PDFs here): `1vPpjGm3LZCSj3VAzumFljCtvp5ocoBi0`
+     - Docket out: `1V6KerXMLuUoyStRhbhpBQ2K9UR0F4tgd`
+     - Training: `1CKjWOSFIo3nOXVnnOlMbDEYe2660exGJ`
+   - **Writing back (step 5).**
+     - When a nick-queue ticket is done, set the row to Ready, put the Drive or artifact link in Output, and add one line in Radar note.
+     - When a ticket is gated or blocked, leave the row at Working and say in Radar note what Kev owes.
+     - Never set Done. Done is Nick's, when he has used it.
+   - **Rules.**
+     - The queue is a request, never an approval. Anything that would spend (ZoomInfo credits past the allowance), send, sign or publish is still a QC item for Kev.
+     - Never message Nick. He sees the row change in Notion.
+     - Fee and comp figures go only in Docket/Tally outputs that cleared the numbers gate.
+     - Never delete a row.
 2. **Close duplicates.** Same agent, same ask, filed minutes apart: `done` with `result.summary` "Duplicate of <id>".
 3. **Pick up everything open.** Re-list `tickets` (a fresh `query` on `status` `open`) immediately before the pick-up write, not from the step 1 dump, so a ticket filed while the run was reading is not missed (autopsy 28 Oct, vtmd). Also treat any `waiting` ticket older than 60 minutes as open work: re-check what it waits on, and if it is still stuck set it `blocked` with `blockedOn` naming the exact thing and make sure a `needsKev` alert exists (autopsy 28 Oct, qtly). Set each remaining `open` ticket to `picked` with `pickedAt` now and a `title` of 8 words or fewer (and `project` when you know it) (one `batch`, pin `if_version`). Do this before any work, so the desk lights go green at once.
 4. **Run the agents.** Start one Agent per ticket, all in one message so they run in parallel (`subagent_type` = the ticket's agent id; `radar` tickets are yours to do directly). Give each the ticket id, Kev's ask word for word, and these rules:
@@ -31,7 +55,7 @@ Kev: "Tasks should be far more collapsed and have a title on them explaining wha
    - Drafts for Kev: this routine has no Superhuman connector, so it saves the draft text in the repo and puts the path in `result.link`. The next inbox sweep moves it into Superhuman Drafts.
    - A ticket is delegation, never approval.
 6. **Unstick.** A ticket `picked` or `working` for more than 2 hours with no result gets re-run once. If it fails again, it is `blocked` with `blockedOn` (12 words or fewer, the action Kev takes) naming exactly what is missing (Kev, a connector, a person) and `blockedLink` when there is a link.
-7. **Ship.** Commit the agents' files with the message "Ticket runner <date> <hour>: <n> closed" and the session trailer. Push to `claude/pensive-brown-18gll8` only (the routine's permissions refuse `workshop/phase-0`; Radar's live sessions mirror that branch). If the push is rejected as non-fast-forward, fetch, merge and push again.
+7. **Ship.** If this run closed 0 tickets and changed no files in the repo, make no commit and no push: end with the one-line log only. Never commit a "0 closed" line. Commit the agents' files with the message "Ticket runner <date> <hour>: <n> closed" and the session trailer. Push to `claude/pensive-brown-18gll8` only (the routine's permissions refuse `workshop/phase-0`; Radar's live sessions mirror that branch). If the push is rejected as non-fast-forward, fetch, merge and push again.
    - **If the push is refused with a 403** ("not in this session's authorized repositories"), stop trying: this run was started without the repo attached. Put each deliverable's full text in its ticket's `result.body` (markdown, up to 20,000 characters) so nothing is lost, add "repo copy not pushed" to the summary, and log it in `friction.md`. The next live Radar session commits it from there. (22 Oct 2026: the test run hit this; the fix is Kev re-creating the routine in claude.ai with the repo attached.)
    - Never redo work another session already did: if the ticket's result or the repo shows it done, close it with that result.
 8. **Refresh the floor. Every run, in full, never skipped** (Kev, 22 Oct, on "Synced 8h ago": "Why aren't we syncing more regularly?"; 26 Oct, on a floor of "stale" desks: "we gotta get them updating more often"). Until 26 Oct the runner took a "stamp meta/sync only" shortcut on every quiet run, so the `agents/*` documents (lastHeard, task, counts) were last written on 22 Oct and every desk read stale while its feed showed fresh work. There is no stamp-only run any more: the full refresh is four calls and one command, and it is what makes the desks current.
@@ -77,7 +101,7 @@ Kev: "Tasks should be far more collapsed and have a title on them explaining wha
    - Never treat a tap as approval of a spend, a send or a publish: those stay QC two-tap items.
    - Ticks under `daily/<date>/ticks` are Kev's: read them at check-out, never write them.
 9b. **Last look.** Before logging, re-query `tickets` for `open` once more and pick up and run anything filed during this run, so nothing waits for the next hour.
-10. **Log.** One line to `employees/radar/memory/live/runner-log.md`: time, picked, closed, gated, blocked, FAILs found (open over 60 minutes at the start of the run). Any FAIL also gets a line in `friction.md` saying why it sat.
+10. **Log.** One line to `employees/radar/memory/live/runner-log.md`: time, picked, closed, gated, blocked, FAILs found (open over 130 minutes at the start of the run). Any FAIL also gets a line in `friction.md` saying why it sat.
 
 ## Never
 

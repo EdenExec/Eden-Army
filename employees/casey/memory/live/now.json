@@ -1,8 +1,8 @@
 {
-  "task": "Sync patrol 1 Dec (t-202612010820-scas): routine check-in from repo only; no board writes (no live Hub access), no sends or spends",
-  "since": "2026-12-01T08:50:00-08:00",
+  "task": "Day review 9 Dec (t-202612100100-cogb): Crelate logging check for VMG/Hoffman/Carmel meetings, 10 new JOs on the Hub + Scout queue, action-item report",
+  "since": "2026-12-09T18:00:00-07:00",
   "state": "idle",
-  "blockedOn": "Kev: approve Max owners (drafts/2026-11-17-max-reassignment-proposal-v2.md); say post it for the Bridger Hoffman ask; Alex surname. Also t-202611091617-scli (Lead Log phone dates) still open",
-  "status": "Casey: desk alive, idle; live memory read, nothing new due; board-keeping pass and 16-17 Nov voice-note items still awaiting Kev's three answers, run at next live Hub session.",
-  "updated": "2026-12-01T08:50:00-08:00"
+  "blockedOn": "Kev: where Peter sent the Panthers stadium + data center work (not found in email/Wispr/Plaud/Drive/Crelate/Hub); name leads on 10 new JOs; who Hoffman Speaker 5 is; Bobby replacement (HS14) a separate search?; paste Hannah Durak + Brandy Fulton notes into Crelate",
+  "status": "Casey: report in projects/team-hub/jo-meetings/2026-12-09-day-review.md",
+  "updated": "2026-12-09T18:40:00-07:00"
 }
