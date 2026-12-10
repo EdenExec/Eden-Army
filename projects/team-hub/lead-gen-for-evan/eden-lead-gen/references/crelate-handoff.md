@@ -29,14 +29,17 @@ Q replies with counts and refs only. The recruiter deletes those people from the
 - **Already in Crelate:** added to the bucket. If their mobile is blank, the sheet's mobile is added. Nothing else on their record changes: not the owner, status, notes or tags.
 - **New:** a contact is created with name, title, company, mobile, direct, work email, LinkedIn, city and state, plus one note: "Eden lead load `<date>` (ZoomInfo)", the time zone, and "ZoomInfo DNC flag on mobile" when Phone notes says DNC.
 - Everyone lands on the bucket at the first stage, **Dawg Pound**.
-- No tags. The recruiter tags in Crelate.
+- No tags. The bucket owner tags the whole list in Crelate right after (below).
 - Q reports counts only: created, already in Crelate, mobiles filled, errors.
 
-### After the load
+### After the load: tag the whole list (required)
+
+Kev, 10 Dec 2026: every list loaded into Crelate gets tagged, and the bucket owner does it.
 
 1. Open the job in Crelate (Q gives the job number). Everyone is at Dawg Pound.
-2. Tag and work the list the way you work any bucket.
-3. Respect the DNC note: it is a ZoomInfo flag, not a Crelate block. Kev decides the calling rule for each list.
+2. **Tag the entire list right away** in Crelate: select all on the job, then apply the tags Eden's tagging protocol calls for. Do it the same day as the load.
+3. Tell Q or Radar "tagged" so the ticket can show it. Then work the list the way you work any bucket.
+4. Respect the DNC note: it is a ZoomInfo flag, not a Crelate block. Kev decides the calling rule for each list.
 
 ## What makes a load go wrong
 
@@ -46,3 +49,4 @@ Q replies with counts and refs only. The recruiter deletes those people from the
 | Client staff on the sheet | Re-run `clean_export.py` with the current client list |
 | Two people share one ref | Refs are unique per row; never reuse one |
 | Phones or names pasted into the message | Send the link only |
+| List loaded but never tagged | Tag the whole list in Crelate the same day. Q's tool never tags |
