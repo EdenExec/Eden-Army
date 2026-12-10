@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-06T21:00:00Z",
+  "updated": "2026-12-09T14:55:00Z",
   "on": "Ticket t-202611161914-jnvs: drafted (not sent) reply to Brian Skenandore, Vesta Search, re Luis Marin and data center openings. Held for Kev: seat fit and what to share on data center roles. Nothing sent, booked, spent or published. Not committed.",
-  "doc": "employees/host/drafts/2026-11-16-brian-skenandore-luis-marin.md",
-  "ticket": "t-202611161914-jnvs",
+  "doc": "employees/host/drafts/ledger-cleanup-2026-12-09.md",
+  "ticket": "t-202612091500-eyc3",
   "waitingOnKev": [
     "Brian Skenandore reply: pick seat-fit option (A/B/C) and data center option (1/2), then paste into Superhuman Drafts",
     "Newsletter: OK to name people on Eden University sign-offs (Dean's pick: yes, name and module only)",
@@ -36,13 +36,14 @@
     "json": "projects/lookahead/runway-block/weekly/2026-12-06.json",
     "received": "Runway 6 Dec to 30 Jan built from Hawk's list (Hawk's push refused). New: Tue 26 Jan Family. Dropped: Thu 3 Dec. Christmas-break travel (15 to 31 Dec) is undecided: Kev and Ally decide at tonight's stand-up. Research only on Kev's say via Radar; no booking. Open decisions: none. Nothing sent, booked or published. Not committed."
   },
-  "status": "Host desk check-in Thu 3 Dec 12:45pm PT (ticket t-202612031220-shst). Superhuman tools not available this session, so no inbox sweep; status only. Nothing sent, booked, spent or published. Not committed.",
+  "status": "Ledger cleanup 9 Dec (ticket t-202612091500-eyc3): 6 stale rows reviewed, 4 closed in Notion, 3 yes/no lines for Kev, 0 misrouted. Nothing sent, booked, spent or published. Not committed.",
   "due": [
     "Mon 30 Nov items have passed: week LinkedIn drafts for the Boise State intern (comms-arm; each post a QC publish item) and the Family decision (30 Nov): confirm with Radar whether either moved; Christmas-break travel research (15 to 31 Dec) only on Kev's say via Radar",
     "Next live session: inbox sweep, drafts into Superhuman only"
   ],
-  "updatedAt": "2026-12-08T02:05:00Z",
+  "updatedAt": "2026-12-09T14:55:00Z",
   "recent": [
+    "9 Dec: ledger cleanup, 4 of 6 stale rows closed, 3 yes/no for Kev (t-202612091500-eyc3)",
     "8 Dec: Evan's lead-gen setup guide passed the design check and was sent to Kev (t-202612080200-evlg)"
   ]
 }

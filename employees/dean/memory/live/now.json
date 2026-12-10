@@ -8,14 +8,34 @@
     "projects/workforce/hiring/riley-backend-support.md"
   ],
   "page": "https://claude.ai/artifact/4Nasro5TiVN8G5Wta6k2jT",
-  "updated": "2026-11-29T14:45:00Z",
+  "updated": "2026-12-09T14:50:00Z",
   "blockedOn": "Kev: Sadie/Rex/Presley hires, WIP & PIPE style, Drive read of Bran's guide, Riley week-2 rehearsal and track",
   "on": "Recorded trainings plan done (Eden 101 + Eden U library); waiting on Kev for dates and Drive folder OK",
-  "updatedAt": "2026-11-29T14:45:00Z",
+  "updatedAt": "2026-12-09T14:50:00Z",
   "last": "Role playbooks v1 drafted under projects/workforce/playbooks/ (7 files + README)",
   "open": [
     "Eden 101 recording: dates (1 and 3 Dec proposed), Drive folder OK, room, GPS refresh"
   ],
-  "lastRun": "2026-11-29T14:45:00Z",
-  "note": "Sun 29 Nov check-in: live memory read. Due this week: Wed 2 Dec Headhunter Training page; Fri 4 Dec weekly scorecard (Crelate pull, 42-box cards) and Sunday 6 Dec lab review with 2-3 asks. Still waiting on Kev: Eden 101 recording dates (1 and 3 Dec proposed), Drive folder OK, Sadie/Rex/Presley hires. Nothing sent or committed."
+  "lastRun": "2026-12-09T14:50:00Z",
+  "note": "Sun 29 Nov check-in: live memory read. Due this week: Wed 2 Dec Headhunter Training page; Fri 4 Dec weekly scorecard (Crelate pull, 42-box cards) and Sunday 6 Dec lab review with 2-3 asks. Still waiting on Kev: Eden 101 recording dates (1 and 3 Dec proposed), Drive folder OK, Sadie/Rex/Presley hires. Nothing sent or committed.",
+  "rosterNote_2026-12-09": {
+    "source": "Radar 2.0 session, commit 99a3a7af (Kev, 9 Dec): Max and Kyle Cockell archived; Evan Mitsch added",
+    "rule": "When the Thursday-open (trig_01E441PtzdchCurA953f9d2m) and Friday 7:50 numbers (trig_01XHQhkPGAZyn5n2XAQHvL95) tasks fire, follow the live roster in workshop/workforce/recruiting-board.ts, not the names in the stored prompts: skip Max (and his desk page), add evanm.",
+    "evanm": {
+      "name": "Evan Mitsch",
+      "cloudtalkId": 613031,
+      "ext": "1007",
+      "crelateUserId": null,
+      "numbers": "dials only until a Crelate user id exists; leave Crelate fields out, never zeros"
+    },
+    "promptEdits": "Stored prompts still name Max; not edited from a peer message alone. Awaiting Kev's yes to edit them.",
+    "thursdayPrep": "trig_01NaVkbNtxn2SevtMcwrjcFD fires here Thu 4:55pm MT; playbook employees/dean/skills/scorecard-prep.md"
+  },
+  "ledgerCleanup_2026-12-09": {
+    "ticket": "t-202612091500-4t64",
+    "state": "done",
+    "result": "13 rows: 8 closed in Notion, 3 for Kev, 2 misrouted to Radar (Max callbacks to Ember, Cody/Rhaven to Q)",
+    "file": "employees/dean/drafts/ledger-cleanup-2026-12-09.md",
+    "next": "Intern Tracks deck draft by Fri 11 Dec if Kev says yes (or silent)"
+  }
 }
