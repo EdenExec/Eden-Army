@@ -1,9 +1,9 @@
 {
-  "task": "Check-in 6 Dec 2026 (sync patrol t-202612060620-shar): desk refreshed",
-  "status": "6 Dec 2026 06:48 PT: memory, Desk, QC queue and runner log reviewed. No change since 1 Dec: no new Kev taps or notes, no Marlowe items in QC. Hot-tub pick still waits on Kev's 3 answers; eden-ranch-idaho brief done (land ~2028); workshop patch with Barny, gated on Kev; orangery board parked until an Unsplash key lands. The 4 Dec lab-review decks were not built (no projects/eden-ranch-idaho/status/ file): fourth missed Friday in a row, so nothing for Kev's Sunday review tonight. Nothing published, sent, spent or committed.",
+  "task": "Check-in 10 Dec 2026 (sync patrol t-202612100820-shar): desk refreshed",
+  "status": "10 Dec 2026 08:50 PT: live memory and git log reviewed. No change since 6 Dec: no new Kev taps or notes, no Marlowe commits or QC items. Open: hot-tub pick waits on Kev's 3 answers; eden-ranch-idaho brief done (land ~2028); orangery board parked until an Unsplash key lands; workshop patch with Barny, gated on Kev. The 7 Dec status decks were not built (no projects/eden-ranch-idaho/status/ yet); due Fri 11 Dec 1:50pm PT. Nothing published, sent, spent or committed.",
   "state": "idle",
-  "lastHeard": "2026-12-06T14:48:00Z",
-  "updated": "2026-12-06T14:48:00Z",
+  "lastHeard": "2026-12-10T08:50:00-08:00",
+  "updated": "2026-12-10T08:50:00-08:00",
   "counts": {
     "waitingOnKev": 3,
     "openProjects": 2,
@@ -11,7 +11,7 @@
     "inFlight": 0
   },
   "focus": "Portable 4-person hot tub for the rental backyard, moves to the forever house later",
-  "ticket": "t-202612060620-shar",
+  "ticket": "t-202612100820-shar",
   "recommendation": "120V plug-and-play rotomolded tub first; wood-fired (Goodland) second if burning is allowed",
   "waitingOnKev": [
     "Where is the rental (Vancouver WA, Florida, other)?",
@@ -30,7 +30,7 @@
     "state": "closed for Marlowe; awaiting Barny to apply and republish with Kev's yes",
     "checked": "2026-11-19: git apply --check passes"
   },
-  "next": "Mon 7 Dec: build projects/eden-ranch-idaho/status/2026-12-07.md and the hot-tub status deck, open a status card on the Desk, and put the 3 hot-tub questions to Kev as one-tap choices in that card (default if silent: 120V plug-and-play tub on a ground pad, pending landlord OK). Done well before Fri 11 Dec 1:50pm PT.",
-  "lastRun": "2026-12-06T14:48:00Z",
+  "next": "By Fri 11 Dec 1:50pm PT: build projects/eden-ranch-idaho/status/2026-12-11.md and the hot-tub status deck, open a status card on the Desk, and put the 3 hot-tub questions to Kev as one-tap choices in that card (default if silent: 120V plug-and-play tub on a ground pad, pending landlord OK).",
+  "lastRun": "2026-12-10T08:50:00-08:00",
   "nextDue": "2026-12-11T21:50:00Z"
 }
