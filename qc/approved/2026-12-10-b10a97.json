@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-10-b10a97",
+  "status": "approved",
+  "createdAt": "2026-12-10T18:37:26.575Z",
+  "employee": "q",
+  "kind": "write_external",
+  "summary": "Load VMG - Mid Atlantic Superintendent Market Mapping (12_10_26) into Crelate (346 leads, owner Andrew)",
+  "detail": "Kev's ask on 10 Dec: 'Here's the next batch with cell phone numbers - can you get a 2nd bucket going for Mid Atlantic Superintendent market mapping.' Source: Kev's Drive sheet 'VMG New Supers - 12_26' (1LJbykBUZcYqJy7OEI1mH40xgZiVI9A0c6KE4_KjqrHA), a ZoomInfo export of 347 rows. Cleaned with eden-lead-gen clean_export.py to 346 (1 duplicate removed, 0 Eden-client staff; MD 168, VA 140, DC 38; 341 with a mobile; 16 Clark Construction rows included, same call as Andrew's first bucket). Home street address and other personal fields are dropped. Read-only Crelate check: 18 already in Crelate (11 of them are also on Andrew's first VMG bucket #8927, all 18 already have a mobile), 45 name-only, 283 new, 0 errors. PLEASE CHECK: the name and owner were chosen by Q to match Andrew's first bucket. Say if either should change. Exact change in Crelate, nothing else: (1) Create one Job 'VMG - Mid Atlantic Superintendent Market Mapping (12_10_26)', owner Andrew Johnson, in workflow status 'Leads / Buckets'. (2) For people already in Crelate (including any Crelate's duplicate check catches), add them to the bucket and fill the mobile only if blank. Change nothing else. (3) Create everyone else as a contact with name, title, company, mobile, direct, work email, LinkedIn, city and state, plus one note 'Eden lead load 2026-12-10 (ZoomInfo)' with the time zone. (4) Everyone goes on the bucket at Dawg Pound. No tags (Andrew tags the whole list the same day, per Kev's rule). (5) Report counts only.",
+  "decidedAt": "2026-12-10T18:43:17.521Z",
+  "note": "Kev approved in the Command Center (two taps) at 2026-12-10T18:42:58.104Z, action sync-qc-2026-12-10-b10a97"
+}
