@@ -16,8 +16,9 @@ Role templates only. No candidate names, phones, emails or pay. Drafted 20 Nov 2
 | 3 | Analyst, Acquisitions & Development, NY | Lee and Elaine | From intake notes, confirm with the HA | Draft |
 | 4 | Marina Shores Project Engineer, Long Beach | Bob Robinson, Ryan Molina | From Bob's spec email; JD file exists but unread | Draft |
 | 5 | Development Execution & Capital Projects, Santa Monica | Eric Snow | Stub from intake notes | Do not use until Eric confirms |
+| 6 | Investor Relations Analyst (Investor Services), SF | Gabi Papesh | From the 7 Dec 2026 intake call | Draft; Kev screens personally, no second recruiter |
 
-Not built: Design Associate (Sarah Converse runs her own screens; Eden only keeps the candidate warm), Investor Relations and IR Analyst (offer out or not posted), Director of Capital Projects and Senior Associate, Investor Services (filled or at offer).
+Not built: Design Associate (Sarah Converse runs her own screens; Eden only keeps the candidate warm), Investor Relations (Gabby, offer out or restart pending), Director of Capital Projects and Senior Associate, Investor Services (filled or at offer).
 
 ## How a filled scorecard gets back to the hiring authority (proposal)
 
