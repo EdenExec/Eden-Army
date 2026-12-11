@@ -1,64 +1,64 @@
 {
   "id": "revenue",
   "owner": "Tally + Docket",
-  "source": "QuickBooks (EPG), QuickBooks pull 10 Dec (by 06:50 PT, read-only, by Tally), and EPG Cash Pulse; gate 2026-12-10-723560 (passed, 11 of 11; checked blind by the Tally-run subagent acting as Docket) (books not closed)",
-  "asOf": "2026-12-10T14:50:00Z",
+  "source": "QuickBooks (EPG), QuickBooks pull 11 Dec (by 06:47 PT, read-only, by Tally), and EPG Cash Pulse; gate 2026-12-11-963f10 (passed, 11 of 11; checked blind by the Tally-run subagent acting as Docket) (books not closed)",
+  "asOf": "2026-12-11T14:47:00Z",
   "tiles": [
     {
       "label": "Revenue · month to date",
       "value": "Not yet booked ($0 in QuickBooks)",
-      "source": "QuickBooks P&L, 1 Dec to 10 Dec, QuickBooks pull 10 Dec (by 06:50 PT, read-only, by Tally): December month to date $0 income booked; $9,315.40 of expenses booked; net -$9,315.40. Basis: the P&L tool does not state one; with QuickBooks AR and AP both $0, cash and accrual agree. November income also $0 (October $250). Unchanged since the 4 Dec refresh. Books not closed.",
-      "asOf": "2026-12-10",
+      "source": "QuickBooks P&L, 1 Dec to 11 Dec, QuickBooks pull 11 Dec (by 06:47 PT, read-only, by Tally): December month to date $0 income booked; $9,315.40 of expenses booked; net -$9,315.40. Basis: the P&L tool does not state one; with QuickBooks AR and AP both $0, cash and accrual agree. November income also $0 (October $250). Unchanged since the 4 Dec refresh (re-pulled 11 Dec). Books not closed.",
+      "asOf": "2026-12-11",
       "needsGate": false,
-      "gate": "2026-12-10-723560"
+      "gate": "2026-12-11-963f10"
     },
     {
       "label": "Revenue · year to date (QuickBooks-booked)",
       "value": "$590,228",
-      "source": "QuickBooks P&L 1 Jan to 10 Dec, QuickBooks pull 10 Dec (by 06:50 PT, read-only, by Tally) (re-pulled today): Sales $530,878 + Services $59,350 = $590,228. Year-to-date net income -$47,254.78, which ties to the cash-basis balance sheet. Basis: not stated by the P&L tool; AR and AP are $0, so cash and accrual agree. Unchanged since 4 Dec. Books not closed.",
-      "asOf": "2026-12-10",
+      "source": "QuickBooks P&L 1 Jan to 11 Dec, QuickBooks pull 11 Dec (by 06:47 PT, read-only, by Tally) (re-pulled 11 Dec): Sales $530,878 + Services $59,350 = $590,228. Year-to-date net income -$47,254.78, which ties to the cash-basis balance sheet. Basis: not stated by the P&L tool; AR and AP are $0, so cash and accrual agree. Unchanged since 4 Dec. Books not closed.",
+      "asOf": "2026-12-11",
       "needsGate": false,
-      "gate": "2026-12-10-723560"
+      "gate": "2026-12-11-963f10"
     },
     {
       "label": "Top customers · month to date",
       "value": "None booked yet",
-      "source": "QuickBooks Sales by Customer, 1 Dec to 10 Dec, cash basis, QuickBooks pull 10 Dec (by 06:50 PT, read-only, by Tally): no December sales recorded, so no top 5 until Joel books invoices.",
-      "asOf": "2026-12-10",
+      "source": "QuickBooks Sales by Customer, 1 Dec to 11 Dec, cash basis, QuickBooks pull 11 Dec (by 06:47 PT, read-only, by Tally): no December sales recorded, so no top 5 until Joel books invoices.",
+      "asOf": "2026-12-11",
       "needsGate": false,
-      "gate": "2026-12-10-723560"
+      "gate": "2026-12-11-963f10"
     },
     {
       "label": "Owed to us · past due",
-      "value": "$188,400 · 7 invoices, oldest 120 days late",
-      "source": "EPG Cash Pulse invoice list (Hub Rev Report), placements rows updated 17 Oct (placements v7, 54 days old), split by due date as of 10 Dec; read by Tally. Not booked in QuickBooks yet. Cash Pulse rows are 54 days old: starts and invoices since then (for example PB South and Swinerton) are not reflected, so statuses may be stale. Cash Pulse invoice rows unchanged since 17 Oct; only days late moved. Past due = status open and due before 10 Dec. Kev, 23 Oct: the discreet client is paying soon, VMG is on the fence about its candidate (at risk), PB South always pays late. Row 62059 has a $2,000 gap to check (Docket; the Hub note says its rate was entered as 22.0, should be 22%). Same totals as 4 to 9 Dec; nothing newly past due. VMG 62067 (due 9 Dec) and PB South 62068 (due today, 10 Dec) are still \"upcoming\" (not invoiced) in Cash Pulse, and QuickBooks shows no open AR, so neither shows as sent or paid in either source. PB South 62057 is due 23 Dec.",
-      "asOf": "2026-12-10",
+      "value": "$188,400 · 7 invoices, oldest 121 days late",
+      "source": "EPG Cash Pulse invoice list (Hub Rev Report), placements rows updated 17 Oct (placements v7, 55 days old), split by due date as of 11 Dec; read by Tally. Not booked in QuickBooks yet. Cash Pulse rows are 55 days old: starts and invoices since then (for example PB South and Swinerton) are not reflected, so statuses may be stale. Cash Pulse invoice rows unchanged since 17 Oct; only days late moved. Past due = status open and due before 11 Dec. Kev, 23 Oct: the discreet client is paying soon, VMG is on the fence about its candidate (at risk), PB South always pays late. Row 62059 has a $2,000 gap to check (Docket; the Hub note says its rate was entered as 22.0, should be 22%). Same totals as 4 to 10 Dec; nothing newly past due (only days late moved). VMG 62067 (due 9 Dec) and PB South 62068 (due 10 Dec, now 1 day past) are still \"upcoming\" (not invoiced) in Cash Pulse, and QuickBooks shows no open AR, so neither shows as sent or paid in either source. PB South 62057 is due 23 Dec.",
+      "asOf": "2026-12-11",
       "needsGate": false,
-      "gate": "2026-12-10-723560"
+      "gate": "2026-12-11-963f10"
     },
     {
       "label": "Owed to us · invoiced, not yet due",
       "value": "$6,750 · 1 invoice",
-      "source": "EPG Cash Pulse invoice list (Hub Rev Report), placements rows updated 17 Oct (placements v7, 54 days old), split by due date as of 10 Dec; read by Tally. Not booked in QuickBooks yet. Cash Pulse rows are 54 days old: starts and invoices since then (for example PB South and Swinerton) are not reflected, so statuses may be stale. Cash Pulse invoice rows unchanged since 17 Oct; only days late moved. Invoiced not yet due = status open and due on or after 10 Dec: PB South Assistant Superintendent, due 23 Dec. Same totals as 4 to 9 Dec; nothing newly past due. VMG 62067 (due 9 Dec) and PB South 62068 (due today, 10 Dec) are still \"upcoming\" (not invoiced) in Cash Pulse, and QuickBooks shows no open AR, so neither shows as sent or paid in either source. PB South 62057 is due 23 Dec.",
-      "asOf": "2026-12-10",
+      "source": "EPG Cash Pulse invoice list (Hub Rev Report), placements rows updated 17 Oct (placements v7, 55 days old), split by due date as of 11 Dec; read by Tally. Not booked in QuickBooks yet. Cash Pulse rows are 55 days old: starts and invoices since then (for example PB South and Swinerton) are not reflected, so statuses may be stale. Cash Pulse invoice rows unchanged since 17 Oct; only days late moved. Invoiced not yet due = status open and due on or after 11 Dec: PB South Assistant Superintendent, due 23 Dec. Same totals as 4 to 10 Dec; nothing newly past due (only days late moved). VMG 62067 (due 9 Dec) and PB South 62068 (due 10 Dec, now 1 day past) are still \"upcoming\" (not invoiced) in Cash Pulse, and QuickBooks shows no open AR, so neither shows as sent or paid in either source. PB South 62057 is due 23 Dec.",
+      "asOf": "2026-12-11",
       "needsGate": false,
-      "gate": "2026-12-10-723560"
+      "gate": "2026-12-11-963f10"
     },
     {
       "label": "Coming · starts not yet invoiced",
       "value": "$187,100 · 5 placements (+$45,000 Megawatt start moved to 2027)",
-      "source": "EPG Cash Pulse invoice list (Hub Rev Report), placements rows updated 17 Oct (placements v7, 54 days old), split by due date as of 10 Dec; read by Tally. Not booked in QuickBooks yet. Cash Pulse rows are 54 days old: starts and invoices since then (for example PB South and Swinerton) are not reflected, so statuses may be stale. Cash Pulse invoice rows unchanged since 17 Oct; only days late moved. Excludes the Megawatt General Superintendent ($45,000, Kev moved it to 2027 on 23 Oct; the status in Cash Pulse is still upcoming). Two of the five are now at or past their invoice due date with no invoice recorded: VMG 62067 ($42,500, due 9 Dec) and PB South 62068 ($45,000, due 10 Dec). Flag (Docket, 1 Dec): the Swinerton LA Superintendent ($33,000) row is still \"upcoming\", but its start was 29 Oct and its 28 Nov date is the invoice due date, now 12 days past; Cash Pulse not changed.",
-      "asOf": "2026-12-10",
+      "source": "EPG Cash Pulse invoice list (Hub Rev Report), placements rows updated 17 Oct (placements v7, 55 days old), split by due date as of 11 Dec; read by Tally. Not booked in QuickBooks yet. Cash Pulse rows are 55 days old: starts and invoices since then (for example PB South and Swinerton) are not reflected, so statuses may be stale. Cash Pulse invoice rows unchanged since 17 Oct; only days late moved. Excludes the Megawatt General Superintendent ($45,000, Kev moved it to 2027 on 23 Oct; the status in Cash Pulse is still upcoming). Two of the five are now past their invoice due date with no invoice recorded: VMG 62067 ($42,500, due 9 Dec) and PB South 62068 ($45,000, due 10 Dec, 1 day past). Flag (Docket, 1 Dec): the Swinerton LA Superintendent ($33,000) row is still \"upcoming\", but its start was 29 Oct and its 28 Nov date is the invoice due date, now 13 days past; Cash Pulse not changed.",
+      "asOf": "2026-12-11",
       "needsGate": false,
-      "gate": "2026-12-10-723560"
+      "gate": "2026-12-11-963f10"
     },
     {
       "label": "Cash on hand",
       "value": "$76,358",
-      "source": "QuickBooks balance sheet, cash basis, as of 10 Dec, QuickBooks pull 10 Dec (by 06:50 PT, read-only, by Tally): CHASE BUS PREM SAV (9560) $32,263.57 + EPG Chase Checking $44,094.39 = $76,357.96. Identical to the 4 to 9 Dec pulls: no bank movement since. Long-term business loans $150,000 (cash basis balance sheet). Books not closed.",
-      "asOf": "2026-12-10",
+      "source": "QuickBooks balance sheet, cash basis, as of 11 Dec, QuickBooks pull 11 Dec (by 06:47 PT, read-only, by Tally): CHASE BUS PREM SAV (9560) $32,263.57 + EPG Chase Checking $44,094.39 = $76,357.96. Identical to the 4 to 10 Dec pulls: no bank movement since. Long-term business loans $150,000 (cash basis balance sheet). Books not closed.",
+      "asOf": "2026-12-11",
       "needsGate": false,
-      "gate": "2026-12-10-723560"
+      "gate": "2026-12-11-963f10"
     }
   ]
 }

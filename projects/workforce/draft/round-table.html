@@ -942,7 +942,7 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
     if (showRev) { us.appendChild(h('td', { class: 'n na', text: 'not synced' })); us.appendChild(h('td', { class: 'n na', text: 'not synced' })); }
     if (S.lbView !== 'last') us.appendChild(h('td', { class: 'dir', text: delta(B.team.this.rps, B.team.last_same.rps) }));
     tb.appendChild(us);
-    (B.leadership || []).forEach(function (p, i) { tb.appendChild(row(p, '', 'lead' + (i === 0 ? ' gap' : ''), i === 0 ? 'Leadership · not in the goal' : '')); });
+    /* Kev, 10 Dec: "remove leadership from this grid." Nick and Kev stay in board/current for their own folders and the cards; the leaderboard lists recruiters only. */
     body.appendChild(h('div', { class: 'scroll' }, h('table', { class: 'golf' }, h('thead', null, thead), tb)));
     body.appendChild(sectionNote('Ranked by ' + ((lbCols().concat([['revenue', 'billed this quarter'], ['pct', 'percent to $25k']]).filter(function (x) { return x[0] === k; })[0] || ['', 'RPs'])[1]) + ' (tap a column to re-rank). Counted by Dean’s rules: RPs are calls logged; MPs, resumes, PTCs, submittals and FTIs are unique contacts per person. Trend is RPs against last week to the same point; within 5 percent reads Level. ' +
       (showRev ? 'Billed QTD and % to $25k come from the Hub Rev Report recruiter and split columns; not synced until the full Rev Report export is supplied. Never estimated here.' : 'Revenue columns are hidden while screen-share is on.')));
