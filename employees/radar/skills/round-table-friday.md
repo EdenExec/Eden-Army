@@ -17,7 +17,7 @@ Everything Kev taps saves to `people/<slug>/cards/<Monday>`. Weeks are keyed by 
 1. `npm run recruiting-board -- --out projects/workforce/board/current.json` (read-only; prints counts only).
 2. Write `board/current` on the Round Table with ArtifactData `set`, using `file_path` set to that file and pinned to the version you read. Every folder's card refreshes its Crelate strip and watch list from it.
 3. `npm run scorecard-rows -- --week <this Monday> --out <scratch>/rows.json`, then push `rows.json` as one ArtifactData batch. If this week's rows already exist, read them first and pin `if_version`.
-4. Commit `projects/workforce/board/current.json` with the message "Round Table: Friday 9:55 Crelate pull". Push to `claude/loving-ritchie-p7y4sc` (the live shared branch; `pensive-brown-18gll8` went stale 8 Dec 2026).
+4. Commit `projects/workforce/board/current.json` with the message "Round Table: Friday 9:55 Crelate pull". Push to `claude/pensive-brown-18gll8` (the live shared branch; an 11 Dec mix-up briefly had this pointed at `loving-ritchie-p7y4sc` instead, now reverted).
 5. Post one line to Kev: the team's RPs against 375 (5 x 75), the biggest mover, and anyone already on a watch.
 
 ## 2. End of day Friday (5:07pm PT): cards to Kev as a PDF, with any PIP

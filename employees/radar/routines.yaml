@@ -7,7 +7,7 @@
 # check-out; the Sunday Edition is built by the stand-up routine's Saturday-night run, after sundown, when the Sabbath
 # (Friday sunset to Saturday sunset) has ended. The hourly sweep took over the retired "Calendar Auto-Fill" trigger (its original prompt is kept in
 # docs/retired-routines.md).
-branch: claude/loving-ritchie-p7y4sc
+branch: claude/pensive-brown-18gll8
 routines:
   - id: brief
     name: "Radar · 5:30 brief"
