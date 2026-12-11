@@ -124,6 +124,8 @@ var DAILY_ORDER=[6,0,1,2,3,4,5];
 var RATE=['Poor','Fine','Good','Excellent'];
 var BOXES=43;
 var PAGES=['Wins','Core values','Must Dos','Daily boxes','Numbers','Candor','Score & finish'];
+/* Kev, 11 Dec 2026: Candor right behind Wins "so that we can jump right into the tough convos". Display order only; page indices (done, skip, STAMP_TABS) are unchanged. */
+var ORDER=[0,5,1,2,3,4,6];
 var $=function(id){return document.getElementById(id)};
 function h(t,a){var e=document.createElement(t);if(a)for(var k in a){if(k==='text')e.textContent=a[k];else if(k==='class')e.className=a[k];else e.setAttribute(k,a[k])}for(var i=2;i<arguments.length;i++){var c=arguments[i];if(c==null)continue;e.appendChild(typeof c==='string'?document.createTextNode(c):c)}return e}
 var OC=null,OCID=null,L={},PW=[],viewing=null,liveSave=null,CD={},db=null,uid=null,meta=null,pre=null,A={},C={},cur=0,locked=false,canWrite=true,timers={},busy={},pend={};
@@ -225,8 +227,8 @@ function pageCandor(){return h('section',null,h('h2',{text:'Candor'}),h('p',{cla
 var BUILD=[pageWins,pageValues,pageMust,pageDaily,pageNumbers,pageCandor,pageFinal];
 function done(i){if(i===0)return !!(A.wins&&A.grew);if(i===1)return A.cv.some(Boolean)&&!!A.lived_out;if(i===2)return A.wr.every(function(x){return x!=null});if(i===3)return A.d.some(Boolean);if(i===4)return false;if(i===6)return A.self_score!=null&&!!A.align&&!!A.autopsy&&!!A.next_week;if(i===5)return C.burnout!=null;return true}
 function skip(i){return !!viewing&&i===5&&PERSON.slug!=='kev'&&!OC}
-function step(i,d){var j=i+d;while(j>=0&&j<PAGES.length&&skip(j))j+=d;return j}
-function renderNav(){var n=$('nav');n.innerHTML='';PAGES.forEach(function(p,i){if(skip(i))return;var b=h('button',{type:'button','aria-current':String(i===cur)},(i+1)+' '+p,(i===6&&A.stamp)?h('span',{class:'dot stampdot','aria-label':'stamped'}):done(i)?h('span',{class:'dot','aria-label':'done'}):null);b.onclick=function(){go(i)};n.appendChild(b)});updHeadStamp();updStamp()}
+function step(i,d){var j=ORDER.indexOf(i)+d;while(j>=0&&j<ORDER.length&&skip(ORDER[j]))j+=d;return j<0?-1:j>=ORDER.length?PAGES.length:ORDER[j]}
+function renderNav(){var n=$('nav');n.innerHTML='';ORDER.forEach(function(i,pos){var p=PAGES[i];if(skip(i))return;var b=h('button',{type:'button','aria-current':String(i===cur)},(pos+1)+' '+p,(i===6&&A.stamp)?h('span',{class:'dot stampdot','aria-label':'stamped'}):done(i)?h('span',{class:'dot','aria-label':'done'}):null);b.onclick=function(){go(i)};n.appendChild(b)});updHeadStamp();updStamp()}
 function go(i){cur=i;stampEl=null;scoreEl=null;if(!viewing)try{localStorage.setItem('sc-tab-'+PERSON.slug,(meta&&meta.weekOf||'')+'|'+i)}catch(e){}renderNav();var c=$('pages');c.innerHTML='';c.appendChild(BUILD[i]());
   var f=h('div',{class:'foot'});if(step(i,-1)>=0){var b=h('button',{type:'button',class:'ghost',text:'Back'});b.onclick=function(){go(step(i,-1))};f.appendChild(b)}else f.appendChild(h('span'));
   if(step(i,1)<PAGES.length){var nx=h('button',{type:'button',text:'Next: '+PAGES[step(i,1)]});nx.onclick=function(){go(step(i,1));window.scrollTo(0,0)};f.appendChild(nx)}else f.appendChild(h('span',{class:'note',text:viewing?'Read-only.':'That’s it. Everything saves as you go.'}));

@@ -17,7 +17,7 @@ Built 12-13 Nov 2026 for Kev's Friday Power Hour. Each recruiter has their own p
 Sharing (Kev, Share menu): each page with its one person as **Contributor** (Nick's with Nick; Kev owns his). Nobody else. The whole company fills these in at the Friday Scorecard Power Hour, 10:00 PT / 11:00 MT.
 
 ## The flow (Kev, 12 Nov)
-10:00 PT / 11:00 MT, about 15 minutes: Wins → the seven core values in sequence → Must Dos (Poor to Excellent) → daily boxes → numbers (prefilled) → Candor (Kev only) → Score & finish (self score, 10-5-3-1, autopsy, next week I will, WIP and JOs, then initials + "Finish the week"). Open Thursday 5:00 PM PT through Sunday 5:00 PM PT (Kev, 13 Nov); after that the page shows "Scorecards have closed for the week. See leadership for help."
+10:00 PT / 11:00 MT, about 15 minutes: Wins → Candor (Kev, 11 Dec: right behind Wins "so that we can jump right into the tough convos") → the seven core values in sequence → Must Dos (Poor to Excellent) → daily boxes → numbers (prefilled) → Score & finish (self score, 10-5-3-1, autopsy, next week I will, WIP and JOs, then initials + "Finish the week"). Open Thursday 5:00 PM PT through Sunday 5:00 PM PT (Kev, 13 Nov); after that the page shows "Scorecards have closed for the week. See leadership for help."
 
 ## Data (per page)
 - `meta/week`: weekOf (the Monday, same key as the Round Table card), weekLabel, window, lockAt. Dean writes.
