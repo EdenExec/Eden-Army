@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-10-723560",
+  "subject": "Finance and Revenue benches, 10 Dec 2026 (QuickBooks pull by Tally)",
+  "preparer": "tally",
+  "checker": "docket",
+  "status": "passed",
+  "items": [
+    {
+      "label": "EPG revenue month to date, 1-10 Dec 2026 (QuickBooks)",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), Tally pull 10 Dec ~06:50 PT: P&L 2026-12-01 to 2026-12-10, Total income",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Docket blind re-add 10 Dec; QuickBooks not reachable from Docket's session, so the source figure itself is NOT re-verified, only the arithmetic (no income lines in the pull)"
+    },
+    {
+      "label": "EPG expenses month to date, 1-10 Dec 2026 (QuickBooks)",
+      "claimed": 9315.4,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), Tally pull 10 Dec ~06:50 PT: P&L 2026-12-01 to 2026-12-10, Total expenses",
+      "recomputed": 9315.4,
+      "ok": true,
+      "note": "Docket blind re-add 10 Dec; QuickBooks not reachable from Docket's session, so the source figure itself is NOT re-verified, only the arithmetic: 4000+257.12+250+1004.95+3803.33 = 9315.40"
+    },
+    {
+      "label": "EPG revenue year to date, 1 Jan-10 Dec 2026 (QuickBooks)",
+      "claimed": 590228,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), Tally pull 10 Dec ~06:50 PT: P&L 2026-01-01 to 2026-12-10, Total income (Sales + Services)",
+      "recomputed": 590228,
+      "ok": true,
+      "note": "Docket blind re-add 10 Dec; QuickBooks not reachable from Docket's session, so the source figure itself is NOT re-verified, only the arithmetic: 530878+59350 = 590228"
+    },
+    {
+      "label": "EPG cash on hand 10 Dec 2026 (QuickBooks, cash basis)",
+      "claimed": 76357.96,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), Tally pull 10 Dec ~06:50 PT: balance sheet cash basis as of 2026-12-10, Bank accounts",
+      "recomputed": 76357.96,
+      "ok": true,
+      "note": "Docket blind re-add 10 Dec; QuickBooks not reachable from Docket's session, so the source figure itself is NOT re-verified, only the arithmetic: 32263.57+44094.39 = 76357.96"
+    },
+    {
+      "label": "EPG open AR in QuickBooks 10 Dec 2026",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), Tally pull 10 Dec: A/R aging summary as of 2026-12-10",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Docket blind re-add 10 Dec; QuickBooks not reachable from Docket's session, so the source figure itself is NOT re-verified, only the arithmetic"
+    },
+    {
+      "label": "EPG open AR 31+ days in QuickBooks 10 Dec 2026",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), Tally pull 10 Dec: A/R aging 31 days and older",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Docket blind re-add 10 Dec; QuickBooks not reachable from Docket's session, so the source figure itself is NOT re-verified, only the arithmetic; follows from AR 0"
+    },
+    {
+      "label": "EPG open AP 10 Dec 2026",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), Tally pull 10 Dec: A/P aging summary as of 2026-12-10",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Docket blind re-add 10 Dec; QuickBooks not reachable from Docket's session, so the source figure itself is NOT re-verified, only the arithmetic"
+    },
+    {
+      "label": "EPG customers with sales month to date (QuickBooks, cash basis)",
+      "claimed": 0,
+      "unit": "count",
+      "source": "QuickBooks (EPG), Tally pull 10 Dec: Sales by Customer 1-10 Dec, cash basis",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Docket blind re-add 10 Dec; QuickBooks not reachable from Docket's session, so the source figure itself is NOT re-verified, only the arithmetic"
+    },
+    {
+      "label": "EPG owed past due, Cash Pulse placements, as of 10 Dec 2026",
+      "claimed": 188400,
+      "unit": "usd",
+      "source": "EPG Cash Pulse placements rows (saved 17 Oct): status open, due before 10 Dec",
+      "recomputed": 188400,
+      "ok": true,
+      "note": "Docket read placements asset (dataset v7, updated 17 Oct) itself: open & due<2026-12-10: 62046 55000+62059 35200+62060 37000+62061 19000+62063 7500+62064 5000+62056 29700 = 188400, 7 rows, days late 120/57/57/57/55/55/9"
+    },
+    {
+      "label": "EPG owed invoiced not yet due, Cash Pulse, as of 10 Dec 2026",
+      "claimed": 6750,
+      "unit": "usd",
+      "source": "EPG Cash Pulse placements rows (saved 17 Oct): status open, due on or after 10 Dec",
+      "recomputed": 6750,
+      "ok": true,
+      "note": "Docket read placements: open & due>=2026-12-10: 62057 6750 (due 23 Dec), 1 row"
+    },
+    {
+      "label": "EPG coming, starts not yet invoiced, Cash Pulse",
+      "claimed": 187100,
+      "unit": "usd",
+      "source": "EPG Cash Pulse placements rows (saved 17 Oct): status upcoming, excluding Megawatt moved to 2027",
+      "recomputed": 187100,
+      "ok": true,
+      "note": "Docket read placements: upcoming excl 62054 Megawatt (moved to 2027, 45000): 62062 33000+62065 33300+62066 33300+62067 42500+62068 45000 = 187100"
+    }
+  ],
+  "createdAt": "2026-12-10T14:46:12.917Z",
+  "doc": "projects/virtual-office/benches/revenue.json",
+  "checkedBy": "docket",
+  "closedAt": "2026-12-10T14:48:10.715Z"
+}

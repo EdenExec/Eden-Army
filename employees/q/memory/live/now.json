@@ -1,1 +1,8 @@
-{"task":"Disable Max Betcher's Crelate access (ticket t-202611161914-mxqr): runbook written, QC item 2026-11-16-d1c1a4 queued","since":"2026-11-16T20:45:00Z","state":"blocked","blockedOn":"Kev: approve QC 2026-11-16-d1c1a4 (write_external, deactivate Max in Crelate) and name who inherits his open jobs","next":"After approval: Kev/admin deactivates in Crelate UI; Q verifies read-only that Max shows inactive; then scorecard/CloudTalk roster follow-ups. Also pending: Recruiter kit QC tap, Crelate clean-out method, Hawk calendar, Contributor sharing","updated":"2026-11-16T20:45:00Z"}
+{
+  "task": "Round Table board/current stale since 2 Dec (t-202612110001-scbq): regenerated and written (v61 to v62); sync-patrol now checks its age.",
+  "since": "2026-12-11T00:50:00Z",
+  "state": "done",
+  "blockedOn": null,
+  "next": "Kev/Radar: check the Mon-Thu and Fri Crelate refresh triggers (trig_01XcZWno2PBTayqAtetPXXiY, trig_01RkbwYPyLvPJz6X7GG9vA6Z); prompts are outside the repo. Prior: Kev's 5 yes/no in employees/q/drafts/ledger-cleanup-2026-12-09.md.",
+  "updated": "2026-12-11T00:55:00Z"
+}

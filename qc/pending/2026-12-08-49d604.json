@@ -1,9 +1,0 @@
-{
-  "id": "2026-12-08-49d604",
-  "status": "pending",
-  "createdAt": "2026-12-08T19:27:37.889Z",
-  "employee": "q",
-  "kind": "write_external",
-  "summary": "URGENT: load Evan's BD Bucket - Florida into Crelate (314 Florida GC ops leaders)",
-  "detail": "Kev's go, 8 Dec, relayed by Scout: 'add these to a new list titled Evan's BD Bucket - Florida, Evan will tag them himself in Crelate', 'to confirm, I want these put directly into Crelate', and 'I don't care about do not call lists. Have Q build the list in Crelate ASAP.' Source: Drive sheet 'Evan's BD Bucket - Florida' (1ar-fChM0-ICsMoSNEme4t10PUjbYQ13MpThHtK4BimY), 314 rows. Exact change in Crelate, nothing else: (1) Create one Job named \"Evan's BD Bucket - Florida\" in workflow status 'Leads / Buckets' (not an active-JO column, so not on the board). (2) Dedupe each row against Crelate by LinkedIn URL, then name plus company. Existing person: add to the bucket and fill Mobile only if it is blank; never change owner, status, notes or any other field. (3) Everyone else: create a Contact with Name, Title, Company, LinkedIn, City, State, Time Zone, Mobile, Direct and Business email, plus one note 'Eden lead load 2026-12-08 (ZoomInfo)' and, on the 163 flagged rows, 'ZoomInfo DNC flag on mobile'. All mobiles load, per Kev. (4) Add every row to the bucket at its first stage. No tags. (5) Report counts only: created, matched, skipped. Phone numbers stay in Crelate and the Drive sheet, never in chat or the repo. Exact counts follow on the ticket once the read-only dry run finishes."
-}

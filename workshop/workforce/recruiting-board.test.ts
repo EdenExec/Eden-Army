@@ -153,14 +153,21 @@ describe("the Monday week and today (the Command Center's recruiter leaderboard,
 describe("the board document", () => {
   const rows = [act("rp", "bridger", "2026-10-19T17:00:00Z"), act("rp", "kunji", "2026-10-19T18:00:00Z")];
   const board = buildBoard({ nowMs: NOW, counts: countActivities(rows, jobs, [], W), jobsRead: 2, stageJobsRead: 2, fetchedActivities: 2 });
-  test("goals: 75 RPs and 100 MPs a week per recruiter with a standard; Kyle (start TBD) is not in it yet", () => {
+  test("goals: 75 RPs and 100 MPs a week per recruiter with a standard; a starter (Evan Mitsch, before his start date) is not in it yet", () => {
     assert.equal(board.goals.recruiters_in_goal, 4);   // Evan, Noah, Andrew, Bridger (Max offboarded 4 Dec 2026, Kunji hidden)
     assert.equal(board.goals.rps_team_week, 75 * 4);
     assert.equal(board.goals.mps_team_week, 100 * 4);
     assert.equal(board.goals.accelerator_team_quarter, 25000 * 4);
-    assert.equal(board.recruiters.find((p) => p.slug === "kyle")!.status, "starts");
-    assert.equal(board.recruiters.find((p) => p.slug === "kyle")!.start, "tbd");
+    assert.equal(board.recruiters.find((p) => p.slug === "evanm")!.status, "starts");
+    assert.equal(board.recruiters.find((p) => p.slug === "evanm")!.start, "2026-12-08");
+    assert.equal(board.recruiters.find((p) => p.slug === "kyle"), undefined);   // archived 9 Dec 2026
   });
+  test("roster 11 Dec 2026: Max and Kyle are off the board, Evan Mitsch is on it", () => {
+    const visible = ROSTER.filter((p) => !p.hidden).map((p) => p.slug);
+    assert.ok(!visible.includes("max") && !visible.includes("kyle"));
+    assert.ok(visible.includes("evanm"));
+  });
+
   test("a hidden person (Kunji, Kev 29 Oct) is off the board and out of the totals", () => {
     assert.equal(board.recruiters.find((p) => p.slug === "kunji"), undefined);
     assert.equal(board.team.this.rps, 1);
@@ -224,7 +231,7 @@ describe("Rev Report (optional export of the 2026 Rev Report tab)", () => {
     const b = buildBoard({ nowMs: NOW, counts: countActivities([], jobs, [], W), rev, jobsRead: 0, stageJobsRead: 0, fetchedActivities: 0 });
     assert.equal(b.recruiters.find((p) => p.slug === "andrew")!.pct_to_accelerator, 30);
     assert.equal(b.recruiters.find((p) => p.slug === "noah")!.revenue_qtd, 0);
-    assert.equal(b.recruiters.find((p) => p.slug === "kyle")!.revenue_qtd, null);   // no Crelate user yet
+    assert.equal(b.recruiters.find((p) => p.slug === "evanm")!.revenue_qtd, 0);      // has a Crelate user now (10 Dec), no revenue yet
     assert.ok(b.notes.some((x) => /Zed/.test(x)));
   });
   test("a file with no header row is refused", () => {
@@ -322,6 +329,11 @@ describe("RPs by day over two Monday weeks (the Team pulse, 30 Oct 2026)", () =>
     assert.equal(x.persons.max!.four.rps, 2);
     assert.equal(x.persons.max!.four.ptcs, 2);                          // k1 twice counts once
     assert.equal(x.persons.max!.monWeek.rps, 1);
+  });
+  test("Evan Mitsch has his Crelate user id, distinct from Evan MacArthur", () => {
+    const e = ROSTER.find((p) => p.slug === "evanm")!;
+    assert.deepEqual(e.ids, ["91cd96f0-87b1-414c-a0fc-b51b006df544"]);
+    assert.ok(!ROSTER.some((p) => p.slug !== "evanm" && p.ids.some((i) => e.ids.includes(i))));
   });
   test("Kunji stays off the board", () => {
     assert.ok(ROSTER.find((p) => p.slug === "kunji")!.hidden);

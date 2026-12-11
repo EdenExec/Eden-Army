@@ -1,5 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Round Table</title>
+<meta name="claude:search" content="A team scorecard room for a recruiting desk. Folders per person hold weekly scorecards, cards and notes, with a live leaderboard and an RP meter on top. Former team members sit in a collapsed archive. Also known as a weekly round table or sales scorecard board.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -73,6 +74,7 @@ a{color:inherit}
 
 /* landing: closed folders */
 .group{display:flex;flex-direction:column;gap:10px}
+.group.archive>summary{cursor:pointer;list-style:none}.group.archive>summary::-webkit-details-marker{display:none}.group.archive>summary .eyebrow::before{content:'▸ '}.group.archive[open]>summary .eyebrow::before{content:'▾ '}.group.archive .folder{opacity:.72}
 .shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
 .folder{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;cursor:pointer;
   background:var(--paper);border:1px solid var(--line);box-shadow:var(--lift);padding:20px 16px 16px;margin-top:10px;min-height:76px;min-width:0}
@@ -496,8 +498,9 @@ body.scmode{--bg:#f6f4ef;--card:#fff;--ink:#121212;--mut:#5e5a53;--line:#dedad1;
    sc/<uid> = {person, name, weeks: {<weekOf>: answers}}   cd/<uid> = {<weekOf>: {burnout, need, resolve, updated}}   (layout: projects/workforce/round-table.md) */
 var SCV = (function(){
 'use strict';
-/* Max resigned (Kev, 4 Dec 2026): off the scorecard picker and the folder shelf. His past cards stay as history. */
-var ROSTER=[['evan','Evan','EM'],['noah','Noah','NF'],['andrew','Andrew','AJ'],['bridger','Bridger','BS'],['nick','Nick','NL']];
+/* Max resigned (Kev, 4 Dec 2026): off the scorecard picker; his folder sits in the Archive (Kev, 9 Dec). Past cards stay as history.
+   Evan Mitsch joined 8 Dec 2026 (slug evanm); first scorecard Fri 11 Dec. Two Evans, so the 4th item is the full name the picker shows. */
+var ROSTER=[['evan','Evan','EM','Evan MacArthur'],['evanm','Evan M.','EMi','Evan Mitsch'],['noah','Noah','NF'],['andrew','Andrew','AJ'],['bridger','Bridger','BS'],['nick','Nick','NL']];
 var PERSON={slug:'',name:'',init:''};
 var PILLARS=['Righteousness','Winning','Accountability','Discipline','Transparency','Growth','Execution'];
 var WEEKLY=['Audit your inventory','Build your own book','Autopsy your week','Grew toward my next role','Replied in a timely manner','Took training seriously','Sharp all week','Push your job orders forward'];
@@ -620,12 +623,12 @@ function go(i){cur=i;stampEl=null;scoreEl=null;try{localStorage.setItem('sc-tab-
 
 /* who is this: the profile's first name against the roster; otherwise a one-time picker. Kept in sc/<uid>.person; only Kev changes it. */
 function rosterBy(slug){var r=ROSTER.filter(function(x){return x[0]===slug})[0];return r?{slug:r[0],name:r[1],init:r[2]}:null}
-function matchName(name){var f=String(name||'').trim().split(/\s+/)[0].toLowerCase().replace(/[^a-z]/g,'');if(!f)return null;var hit=ROSTER.filter(function(r){return r[1].toLowerCase()===f});return hit.length===1?hit[0]:null}
+function matchName(name){var full=String(name||'').trim().toLowerCase().replace(/\s+/g,' ');var byFull=ROSTER.filter(function(r){return r[3]&&r[3].toLowerCase()===full});if(byFull.length===1)return byFull[0];var f=full.split(' ')[0].replace(/[^a-z]/g,'');if(!f)return null;var hit=ROSTER.filter(function(r){return (r[3]||r[1]).split(' ')[0].toLowerCase()===f});return hit.length===1?hit[0]:null}
 function picker(){return new Promise(function(res){
   var pages=$('sc-pages'),nav=$('sc-nav');pages.innerHTML='';nav.hidden=true;var chosen=null;
   var grid=h('div',{class:'pick',role:'group','aria-label':'Your name'});
   var ok=h('button',{type:'button',class:'stampbtn',id:'sc-claim',text:'That’s me'});ok.disabled=true;
-  ROSTER.forEach(function(r){var b=h('button',{type:'button',class:'rt','aria-pressed':'false','data-slug':r[0],text:r[1]});b.onclick=function(){chosen=r;Array.prototype.forEach.call(grid.children,function(x){x.setAttribute('aria-pressed',String(x===b))});ok.disabled=false;ok.classList.add('lit');ok.textContent='That’s me: '+r[1]};grid.appendChild(b)});
+  ROSTER.forEach(function(r){var b=h('button',{type:'button',class:'rt','aria-pressed':'false','data-slug':r[0],text:r[3]||r[1]});b.onclick=function(){chosen=r;Array.prototype.forEach.call(grid.children,function(x){x.setAttribute('aria-pressed',String(x===b))});ok.disabled=false;ok.classList.add('lit');ok.textContent='That’s me: '+(r[3]||r[1])};grid.appendChild(b)});
   ok.onclick=function(){if(!chosen)return;nav.hidden=false;res(chosen)};
   pages.appendChild(h('section',null,h('h2',{text:'Which one is you?'}),h('p',{class:'note',text:'Pick your name once. The page remembers you after that; only Kev can change it.'}),grid,ok));
 })}
@@ -735,7 +738,7 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
     { span: '5 years', work: 'Example: lead searches end to end', life: 'Example headline' },
     { span: '3 years', work: 'Example: a named client portfolio', life: 'Example headline' },
     { span: '1 year', work: 'Example: 75 RPs every week', life: 'Example headline' }] }]; }
-  EX.max = { person: person('max', 'Max', 'Headhunter', 'headhunter', 1, 'green', 'Example: 75 RPs or on pace, no overdue deliverable.'), scorecards: rows([[70,3,1,0,5,6,3,6,1,9,2,38],[74,4,0,0,6,7,4,8,1,10,1,39],[78,5,2,0,6,8,4,9,2,12,2,40],[81,5,1,0,7,8,5,9,2,11,3,40],[77,4,1,0,6,7,4,8,1,10,2,39]]),
+  EX.max = { person: person('max', 'Max', 'Former headhunter', 'archive', 1, 'green', 'Example: 75 RPs or on pace, no overdue deliverable.'), scorecards: rows([[70,3,1,0,5,6,3,6,1,9,2,38],[74,4,0,0,6,7,4,8,1,10,1,39],[78,5,2,0,6,8,4,9,2,12,2,40],[81,5,1,0,7,8,5,9,2,11,3,40],[77,4,1,0,6,7,4,8,1,10,2,39]]),
     coaching: coach('Example: four submittals went out within two days of the PTC.', 'Example: run the RP block before noon on Tuesday and Thursday.', 'Example: what would make the morning block easier to hold?', 'Example: run Thursday\'s RP block before noon and log every call.', 'Execution', 'Example: RPs above the four-week average, PTCs level.'),
     money: unsetMoney(), goals: tenFive(), deliverables: [dl('d1', 'Friday 42-box card', plusDays(2), 'open'), dl('d2', 'Wednesday takeaway', plusDays(-5), 'done'), jo('j1', 'Example role A', 'Example metro', 'lead', plusDays(-6)), jo('j2', 'Example role B', 'Example metro', 'co-lead', plusDays(-17))] };
   EX.evan = { person: person('evan', 'Evan', 'Headhunter', 'headhunter', 2, 'amber', 'Example: a deliverable is due within two days with no update. This week is partial.'), scorecards: rows([[60,2,0,0,7,6,5,3,2,2,0,35],[68,3,0,1,8,7,6,4,2,3,1,37],[72,4,0,0,8,8,7,4,3,2,0,38],[77,5,0,0,9,8,8,5,3,2,0,40],[41,2,0,0,5,4,4,2,1,1,0,null]], true),
@@ -748,13 +751,17 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
     coaching: coach('Example: referrals held steady all five weeks.', 'Example: move voicemail volume into live conversations.', 'Example: what is the first call you dread?', 'Example: ten live RPs before ten o\'clock.', 'Accountability', 'Example: RPs below the four-week average.'),
     money: unsetMoney(), goals: tenFive(), deliverables: [dl('d1', 'Friday 42-box card', plusDays(2), 'open'), jo('j1', 'Example role E', 'Example metro', 'lead', plusDays(-15))] };
   EX.bridger = { person: person('bridger', 'Bridger', 'Headhunter, remote', 'headhunter', 5, 'grey', 'Example: the Crelate pull failed, so no light is computed.'), scorecards: [], coaching: [], money: unsetMoney(), goals: [], deliverables: [dl('d1', 'Friday 42-box card', plusDays(2), 'open')] };
-  EX.kyle = { person: person('kyle', 'Kyle Cockell', 'Incoming, accelerated ramp', 'incoming', 6, 'none', 'Not started. The light begins once the first full week is logged.'), scorecards: [], coaching: [], money: unsetMoney(), goals: [],
+  EX.kyle = { person: person('kyle', 'Kyle Cockell', 'Former incoming recruiter', 'archive', 6, 'none', 'Not started. The light begins once the first full week is logged.'), scorecards: [], coaching: [], money: unsetMoney(), goals: [],
     deliverables: [dl('d1', 'Systems checkpoint (proposed date)', '2026-11-06', 'open'), dl('d2', 'Pace checkpoint (proposed date)', '2026-11-13', 'open'), dl('d3', '10-5-3-1 workbook', '2026-10-26', 'open')] };
   EX.nick = { person: person('nick', 'Nick', 'Operations', 'ops', 7, 'none', 'No light until Kev sets standards for this seat.'), scorecards: rows([[27,1,3,2,0,0,3,0,1,2,0,null],[30,2,2,1,0,0,2,0,1,1,0,null]]), coaching: [], money: unsetMoney(), goals: [], deliverables: [] };
   var EX_ORDER = ['max', 'evan', 'noah', 'andrew', 'bridger', 'kyle', 'nick'];
 
   /* ---------------- derived views (display arithmetic only; no pay figure is ever computed here) ---------------- */
   function bySlug(slug) { return S.people.filter(function (p) { return p.id === slug; })[0]; }
+  /* Archive (Kev, 9 Dec 2026): a person whose people/{slug}.group is 'archive' is a former team member. Their folder and history stay,
+     but they drop off the board, the leaderboard and the WIP slots even when board/current is older than the change. */
+  function isArchived(slug) { var p = bySlug(slug); return !!(p && p.group === 'archive'); }
+  function liveRecruiters(B) { return ((B && B.recruiters) || []).filter(function (p) { return !isArchived(p.slug); }); }
   function sortedRows(list) { return (list || []).slice().sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); }); }
   function avg(list, k) { var v = list.map(function (r) { return r[k]; }).filter(isNum); return v.length ? v.reduce(function (a, b) { return a + b; }, 0) / v.length : null; }
   function fmt(n) { return n == null ? '–' : (Math.round(n * 10) / 10).toString(); }
@@ -839,7 +846,7 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
       h('span', { class: 'board-meta' }, h('span', { class: 'sync', text: stampText(B) }), B.week.partial ? h('span', { class: 'chip warn', text: 'Week in progress' }) : null)));
     box.appendChild(boardCells(B));
     var G = B.goals;
-    box.appendChild(h('div', { class: 'board-note', text: 'Totals are the recruiters (Max, Evan, Noah, Andrew, Bridger, and Kunji’s activity); the goal counts ' + G.recruiters_in_goal + ' of them at ' + G.rps_week + ' RPs a week. Nick and Kev sit below the line on the leaderboard. This week is compared with last week to the same point in the week, and last week in full is shown beneath. Weeks run Sunday to Saturday, Pacific. MPs are Crelate’s MP activity; the 20-a-day meaningful connections are also kept on the call sheet, which Crelate does not see. Source: ' + B.source + '.' }));
+    box.appendChild(h('div', { class: 'board-note', text: 'Totals are the active recruiters on the leaderboard; the goal counts ' + G.recruiters_in_goal + ' of them at ' + G.rps_week + ' RPs a week. Nick and Kev sit below the line on the leaderboard. This week is compared with last week to the same point in the week, and last week in full is shown beneath. Weeks run Sunday to Saturday, Pacific. MPs are Crelate’s MP activity; the 20-a-day meaningful connections are also kept on the call sheet, which Crelate does not see. Source: ' + B.source + '.' }));
     return box;
   }
   /* leaderboard views (Kev, 26 Oct): this week live, last week in full, and the trend (this week against last week to the same point).
@@ -859,7 +866,7 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
      People are matched to recruiters by first name. 'this' is Monday to the pull; 'last' is the same Monday to Friday weekdays last week. */
   function phoneOf(p) { var d = S.phones; if (!d || !Array.isArray(d.people)) return null; var f = String(p.name || '').split(' ')[0].toLowerCase(); return d.people.filter(function (x) { return String(x.name || '').split(' ')[0].toLowerCase() === f; })[0] || null; }
   function dialsOf(p, which) { var x = phoneOf(p), w = x ? (which === 'last' ? x.prior : x.week) : null; return w && isNum(w.dials) ? w.dials : null; }
-  function teamDials(which) { var n = 0, any = false; (S.board ? S.board.recruiters : []).forEach(function (p) { if (p.status !== 'active') return; var v = dialsOf(p, which); if (v != null) { n += v; any = true; } }); return any ? n : null; }
+  function teamDials(which) { var n = 0, any = false; liveRecruiters(S.board).forEach(function (p) { if (p.status !== 'active') return; var v = dialsOf(p, which); if (v != null) { n += v; any = true; } }); return any ? n : null; }
   function phonesCurrent() { var d = S.phones, B = S.board; if (!d || !d.weekOf || !B || !B.week || !B.week.start) return true; var t = new Date(B.week.start + 'T12:00:00'); t.setDate(t.getDate() + 1); return ymd(t) === d.weekOf; }
   function lbCols() { var c = BKEYS.slice(); if (S.phones && Array.isArray(S.phones.people)) c.splice(1, 0, ['dials', 'Dials']); return c; }
   function lbValue(p, k) {
@@ -883,7 +890,7 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
       old ? h('span', { class: 'chip warn', text: 'No pull yet this week' }) : stale ? h('span', { class: 'chip warn', text: 'Not live · needs a fresh pull' }) : h('span', { class: 'chip ok', text: 'Live' }),
       h('span', { class: 'stamp', id: 'lb-ago', text: 'Crelate pulled ' + (B.as_of || 'at an unknown time') + ' · ' + agoText(mins) })));
     body.appendChild(h('p', { class: 'stamp', text: S.lbView === 'last' ? (B.last_week ? B.last_week.label : 'Last week') + ', in full.' : S.lbView === 'trend' ? 'Each number is ' + (B.week ? B.week.label : 'this week') + '; beneath it is ' + (B.last_week ? B.last_week.label : 'last week') + ' to the same point in the week, and the change.' : (B.week ? B.week.label : 'This week') + (B.week && B.week.partial ? ', so far.' : '.') }));
-    var started = B.recruiters.filter(function (p) { return p.status === 'active'; }), notYet = B.recruiters.filter(function (p) { return p.status !== 'active'; });
+    var started = liveRecruiters(B).filter(function (p) { return p.status === 'active'; }), notYet = liveRecruiters(B).filter(function (p) { return p.status !== 'active'; });
     started = started.slice().sort(function (a, b) { return (lbValue(b, k) - lbValue(a, k)) || ((per(b).rps || 0) - (per(a).rps || 0)); });
     var showRev = !S.share;
     var cols = lbCols().map(function (x) { return [x[0], x[1]]; });
@@ -935,7 +942,7 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
     if (showRev) { us.appendChild(h('td', { class: 'n na', text: 'not synced' })); us.appendChild(h('td', { class: 'n na', text: 'not synced' })); }
     if (S.lbView !== 'last') us.appendChild(h('td', { class: 'dir', text: delta(B.team.this.rps, B.team.last_same.rps) }));
     tb.appendChild(us);
-    (B.leadership || []).forEach(function (p, i) { tb.appendChild(row(p, '', 'lead' + (i === 0 ? ' gap' : ''), i === 0 ? 'Leadership · not in the goal' : '')); });
+    /* Kev, 10 Dec: "remove leadership from this grid." Nick and Kev stay in board/current for their own folders and the cards; the leaderboard lists recruiters only. */
     body.appendChild(h('div', { class: 'scroll' }, h('table', { class: 'golf' }, h('thead', null, thead), tb)));
     body.appendChild(sectionNote('Ranked by ' + ((lbCols().concat([['revenue', 'billed this quarter'], ['pct', 'percent to $25k']]).filter(function (x) { return x[0] === k; })[0] || ['', 'RPs'])[1]) + ' (tap a column to re-rank). Counted by Dean’s rules: RPs are calls logged; MPs, resumes, PTCs, submittals and FTIs are unique contacts per person. Trend is RPs against last week to the same point; within 5 percent reads Level. ' +
       (showRev ? 'Billed QTD and % to $25k come from the Hub Rev Report recruiter and split columns; not synced until the full Rev Report export is supplied. Never estimated here.' : 'Revenue columns are hidden while screen-share is on.')));
@@ -984,7 +991,7 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
       }
     }
     var note = (B.notes || []).filter(function (n) { return /not on an active JO/.test(n); })[0];
-    body.appendChild(sectionNote((note ? note + ' ' : '') + 'Each recruiter’s work is counted once per contact inside a JO, so these lines add up to the leaderboard totals for Max through Kev. Source: ' + B.source + ', ' + (B.as_of || '') + '.'));
+    body.appendChild(sectionNote((note ? note + ' ' : '') + 'Each recruiter’s work is counted once per contact inside a JO, so these lines add up to the leaderboard totals. Source: ' + B.source + ', ' + (B.as_of || '') + '.'));
     det.appendChild(body); return det;
   }
   function latestWip(slug) {
@@ -996,7 +1003,7 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
     det.appendChild(h('summary', null, h('span', { class: 'eyebrow', text: 'WIP reports · one slot per recruiter' })));
     var body = h('div', { class: 'lb-body' });
     body.appendChild(h('p', { class: 'sub', text: 'Each recruiter’s weekly WIP report is filed in their slot the day it arrives. Nothing has arrived yet, so the slots are empty. A slot shows the newest report, its week and the date received.' }));
-    var grid = h('div', { class: 'wip' }), list = B ? B.recruiters : [];
+    var grid = h('div', { class: 'wip' }), list = liveRecruiters(B);
     list.forEach(function (p) {
       var r = latestWip(p.slug), link = r ? safeUrl(r.url) : '';
       var s = h('div', { class: 'slot' + (r ? ' full' : '') }, h('span', { class: 'who', text: p.name }));
@@ -1022,7 +1029,7 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
      The order is computed live from sc (people stamped this week, by stamp time). When a person's week is stamped, the page
      merges it into people/{slug}/cards/{weekOf} by the rules of projects/workforce/scorecard-desk/compile.py, one write per card,
      only when something changed (survey_src and stamp are compared, so a write never triggers another). */
-  var SC_ROSTER = [['evan', 'Evan'], ['noah', 'Noah'], ['andrew', 'Andrew'], ['bridger', 'Bridger'], ['nick', 'Nick']];
+  var SC_ROSTER = [['evan', 'Evan'], ['evanm', 'Evan M.'], ['noah', 'Noah'], ['andrew', 'Andrew'], ['bridger', 'Bridger'], ['nick', 'Nick']];
   S.sc = null; S.scMeta = null; S.cd = null; S.cdUnsub = null;
   function ptTime(iso) { var t = Date.parse(iso || ''); return isFinite(t) ? new Date(t).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/Los_Angeles' }) + ' PT' : ''; }
   function ptDayTime(iso) { var t = Date.parse(iso || ''); return isFinite(t) ? new Date(t).toLocaleDateString('en-US', { weekday: 'short', timeZone: 'America/Los_Angeles' }) + ' ' + ptTime(iso) : 'time unknown'; }
@@ -1176,8 +1183,9 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
       return box;
     }
     var groups = [['headhunter', 'Headhunters'], ['incoming', 'Incoming'], ['lead', 'Leadership'], ['ops', 'Operations']];
-    var known = groups.map(function (g) { return g[0]; });
+    var known = groups.map(function (g) { return g[0]; }).concat(['archive']);
     groups.push(['other', 'Other']);
+    groups.push(['archive', 'Archive · former team']);
     groups.forEach(function (g) {
       var list = S.people.filter(function (p) { return g[0] === 'other' ? known.indexOf(p.group) < 0 : p.group === g[0]; }).sort(function (a, b) { return (a.sort || 99) - (b.sort || 99) || String(a.name).localeCompare(String(b.name)); });
       if (!list.length) return;
@@ -1186,6 +1194,13 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
         var b = h('button', { class: 'folder', type: 'button', 'data-slug': p.id, 'aria-label': (p.name || p.id) + ', ' + (LIGHTS[p.light] || LIGHTS.none) }, h('span', { class: 'fname', text: p.name || p.id }), led(p.light));
         shelf.appendChild(b);
       });
+      if (g[0] === 'archive') {
+        var ad = h('details', { class: 'group archive' }); if (S.det.archive) ad.setAttribute('open', '');
+        ad.addEventListener('toggle', function () { S.det.archive = ad.open; });
+        ad.appendChild(h('summary', null, h('span', { class: 'eyebrow', text: g[1] + ' · ' + list.length })));
+        ad.appendChild(h('p', { class: 'sub', text: 'Former team members. Their folders keep every card, scorecard and note; they are off the board, the leaderboard and the Friday scorecard.' }));
+        ad.appendChild(shelf); box.appendChild(ad); return;
+      }
       box.appendChild(h('section', { class: 'group' }, h('div', { class: 'eyebrow', text: g[1] }), shelf));
     });
     box.appendChild(h('div', { class: 'legend' }, h('span', { class: 'eyebrow', text: 'Light' }), lightWord('green'), lightWord('amber'), lightWord('red'), lightWord('grey'), lightWord('none')));

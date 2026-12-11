@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-11-963f10",
+  "subject": "Finance and Revenue benches, 11 Dec 2026 (QuickBooks pull by Tally)",
+  "preparer": "tally",
+  "checker": "docket",
+  "status": "passed",
+  "items": [
+    {
+      "label": "EPG revenue month to date, 1-11 Dec 2026 (QuickBooks)",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), Tally pull 11 Dec ~06:45 PT: P&L 2026-12-01 to 2026-12-11, Total income",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Docket blind pull 11 Dec, QuickBooks (Eden Partner Group) read directly this session, read-only: P&L 2026-12-01..2026-12-11 Total Income $0.00, no income lines"
+    },
+    {
+      "label": "EPG expenses month to date, 1-11 Dec 2026 (QuickBooks)",
+      "claimed": 9315.4,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), Tally pull 11 Dec ~06:45 PT: P&L 2026-12-01 to 2026-12-11, Total expenses (4000 + 257.12 + 250 + 1004.95 + 3803.33)",
+      "recomputed": 9315.4,
+      "ok": true,
+      "note": "Docket blind pull 11 Dec, QuickBooks (Eden Partner Group) read directly this session, read-only: P&L 2026-12-01..2026-12-11 Total Expenses $9,315.40 = contract labor 4000 + gen business 257.12 (15.01+242.11) + loan interest 250 + rent 1004.95 + internet 3803.33"
+    },
+    {
+      "label": "EPG revenue year to date, 1 Jan-11 Dec 2026 (QuickBooks)",
+      "claimed": 590228,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), Tally pull 11 Dec ~06:45 PT: P&L 2026-01-01 to 2026-12-11, Total income (Sales 530878 + Services 59350)",
+      "recomputed": 590228,
+      "ok": true,
+      "note": "Docket blind pull 11 Dec, QuickBooks (Eden Partner Group) read directly this session, read-only: P&L 2026-01-01..2026-12-11 Total Income $590,228.00 = Sales 530878 + Services 59350; Dec 1-11 adds 0"
+    },
+    {
+      "label": "EPG cash on hand 11 Dec 2026 (QuickBooks, cash basis)",
+      "claimed": 76357.96,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), Tally pull 11 Dec ~06:45 PT: balance sheet cash basis as of 2026-12-11, Bank accounts (32263.57 + 44094.39)",
+      "recomputed": 76357.96,
+      "ok": true,
+      "note": "Docket blind pull 11 Dec, QuickBooks (Eden Partner Group) read directly this session, read-only: balance sheet cash basis as of 2026-12-11, Bank Accounts $76,357.96 = Chase savings 9560 32263.57 + EPG Chase checking 44094.39"
+    },
+    {
+      "label": "EPG open AR in QuickBooks 11 Dec 2026",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), Tally pull 11 Dec ~06:45 PT: A/R aging summary as of 2026-12-11 (accrual only)",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Docket blind pull 11 Dec, QuickBooks (Eden Partner Group) read directly this session, read-only: A/R aging summary (accrual) as of 2026-12-11 returned no outstanding receivables; cash-basis BS AR also 0. Note: QuickBooks AR 0 while Cash Pulse shows $195,150 open, invoices not in QuickBooks"
+    },
+    {
+      "label": "EPG open AR 31+ days in QuickBooks 11 Dec 2026",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), Tally pull 11 Dec ~06:45 PT: A/R aging 31 days and older",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Docket blind pull 11 Dec, QuickBooks (Eden Partner Group) read directly this session, read-only: A/R aging as of 2026-12-11 empty, so 31+ bucket 0"
+    },
+    {
+      "label": "EPG open AP 11 Dec 2026",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), Tally pull 11 Dec ~06:45 PT: A/P aging summary as of 2026-12-11",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Docket blind pull 11 Dec, QuickBooks (Eden Partner Group) read directly this session, read-only: A/P aging summary as of 2026-12-11 returned no outstanding payables"
+    },
+    {
+      "label": "EPG customers with sales month to date (QuickBooks, cash basis)",
+      "claimed": 0,
+      "unit": "count",
+      "source": "QuickBooks (EPG), Tally pull 11 Dec ~06:45 PT: Sales by Customer 1-11 Dec, cash basis",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Docket blind pull 11 Dec, QuickBooks (Eden Partner Group) read directly this session, read-only: Sales by Customer cash basis 2026-12-01..2026-12-11 returned no customer sales"
+    },
+    {
+      "label": "EPG owed past due, Cash Pulse placements, as of 11 Dec 2026",
+      "claimed": 188400,
+      "unit": "usd",
+      "source": "EPG Cash Pulse placements rows (saved 17 Oct, dataset v7): status open, due before 11 Dec",
+      "recomputed": 188400,
+      "ok": true,
+      "note": "Docket read Cash Pulse itself: placements collection empty; saved dataset asset 50f4552a (17 Oct, 42 rows) open & due<2026-12-11: 62046 55000 + 62059 35200 + 62060 37000 + 62061 19000 + 62063 7500 + 62064 5000 + 62056 29700 = 188400 (7 rows). 62059 open 35200 is gross; eden_net 33200 after 2000 bonus"
+    },
+    {
+      "label": "EPG owed invoiced not yet due, Cash Pulse, as of 11 Dec 2026",
+      "claimed": 6750,
+      "unit": "usd",
+      "source": "EPG Cash Pulse placements rows (saved 17 Oct, dataset v7): status open, due on or after 11 Dec",
+      "recomputed": 6750,
+      "ok": true,
+      "note": "Docket read saved dataset asset 50f4552a: open & due>=2026-12-11: 62057 6750 (due 23 Dec), 1 row"
+    },
+    {
+      "label": "EPG coming, starts not yet invoiced, Cash Pulse",
+      "claimed": 187100,
+      "unit": "usd",
+      "source": "EPG Cash Pulse placements rows (saved 17 Oct, dataset v7): status upcoming, excluding Megawatt 62054 moved to 2027",
+      "recomputed": 187100,
+      "ok": true,
+      "note": "Docket read saved dataset asset 50f4552a: upcoming excl 62054 Megawatt 45000 (moved to 2027): 62062 33000 + 62065 33300 + 62066 33300 + 62067 42500 + 62068 45000 = 187100. Flag: 62062, 62067, 62068 due dates already passed (28 Nov, 9 Dec, 10 Dec) yet still not invoiced"
+    }
+  ],
+  "createdAt": "2026-12-11T14:47:53.859Z",
+  "doc": "projects/virtual-office/benches/revenue.json",
+  "checkedBy": "docket",
+  "closedAt": "2026-12-11T14:49:35.952Z"
+}

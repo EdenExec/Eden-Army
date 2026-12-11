@@ -1,8 +1,8 @@
 {
-  "task": "Sync patrol 1 Dec (t-202612010820-scas): routine check-in from repo only; no board writes (no live Hub access), no sends or spends",
-  "since": "2026-12-01T08:50:00-08:00",
+  "task": "Mine past searches on 28 stale JOs (t-202612110248-mpst): board notes written to the Hub",
+  "since": "2026-12-11T18:00:00-08:00",
   "state": "idle",
-  "blockedOn": "Kev: approve Max owners (drafts/2026-11-17-max-reassignment-proposal-v2.md); say post it for the Bridger Hoffman ask; Alex surname. Also t-202611091617-scli (Lead Log phone dates) still open",
-  "status": "Casey: desk alive, idle; live memory read, nothing new due; board-keeping pass and 16-17 Nov voice-note items still awaiting Kev's three answers, run at next live Hub session.",
-  "updated": "2026-12-01T08:50:00-08:00"
+  "blockedOn": "Kev: yes on the JO master wiring (sheet = master, Casey syncs to Hub, builders read committed export; Q rebuilds carousel and partner builders); Keep/Close on Behind the scenes; CONFIRM lines; VMG invite to Vannessa unsent",
+  "status": "Casey: 28 JO board notes written 11 Dec; results in employees/casey/memory/live/mine-past-searches-2026-12-11.md; Casey: review sheet https://docs.google.com/spreadsheets/d/1XIkHSB5m0xLpuhIXYyHU-VmqzlH8G6gs6k9r1IQarC8/edit ; after review load approved list into Hub",
+  "updated": "2026-12-11T02:57:22.803Z"
 }
