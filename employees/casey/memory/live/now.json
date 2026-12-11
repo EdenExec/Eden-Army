@@ -1,8 +1,8 @@
 {
-  "task": "JO reset for Fri 11 Dec review (t-202612110130-jodk): old copies archived; new review sheet built",
-  "since": "2026-12-10T18:30:00-07:00",
+  "task": "Mine past searches on 28 stale JOs (t-202612110248-mpst): board notes written to the Hub",
+  "since": "2026-12-11T18:00:00-08:00",
   "state": "idle",
   "blockedOn": "Kev: yes on the JO master wiring (sheet = master, Casey syncs to Hub, builders read committed export; Q rebuilds carousel and partner builders); Keep/Close on Behind the scenes; CONFIRM lines; VMG invite to Vannessa unsent",
-  "status": "Casey: review sheet https://docs.google.com/spreadsheets/d/1XIkHSB5m0xLpuhIXYyHU-VmqzlH8G6gs6k9r1IQarC8/edit ; after review load approved list into Hub",
-  "updated": "2026-12-10T19:05:00-07:00"
+  "status": "Casey: 28 JO board notes written 11 Dec; results in employees/casey/memory/live/mine-past-searches-2026-12-11.md; Casey: review sheet https://docs.google.com/spreadsheets/d/1XIkHSB5m0xLpuhIXYyHU-VmqzlH8G6gs6k9r1IQarC8/edit ; after review load approved list into Hub",
+  "updated": "2026-12-11T02:57:22.803Z"
 }
