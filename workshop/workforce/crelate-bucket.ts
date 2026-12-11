@@ -122,8 +122,14 @@ export async function load(call: Call, rows: Row[], checked: CheckRow[], opts: {
   const byRef = new Map(checked.map((c) => [c.ref, c]));
   const err = (ref: string, step: string, e: unknown) => { S.errors.push({ ref, step, e: String(e).slice(0, 200) }); save(); };
   if (!S.jobId) {
-    const words = opts.job.replace(/[^A-Za-z0-9 -]/g, " ").split(/\s+/).filter((w) => w.length > 3).slice(-3).join(" "); // apostrophes 500 the name filter
-    const hit = ((await call("GET", `jobs?name=${encodeURIComponent(words)}&limit=50`)).Data ?? []).find((j: any) => j.Name === opts.job);
+    // The name filter 500s on an apostrophe and 400s on an empty value: search on the longest plain word, page, compare exactly.
+    const word = opts.job.replace(/[^A-Za-z0-9 ]/g, " ").split(/\s+/).filter(Boolean).sort((a, b) => b.length - a.length)[0] ?? "";
+    let hit: any = null;
+    for (let off = 0; word && !hit && off < 1000; off += 100) {
+      const page = ((await call("GET", `jobs?name=${encodeURIComponent(word)}&limit=100&offset=${off}`)).Data ?? []) as any[];
+      hit = page.find((j) => j.Name === opts.job) ?? null;
+      if (page.length < 100) break;
+    }
     S.jobId = hit ? hit.Id : (await call("POST", "jobs", { entity: { Name: opts.job, Owners: [{ Id: opts.ownerId, IsPrimary: true }], WorkflowTypeId: { Id: RECRUITING } } })).Data;
     save();
   }
