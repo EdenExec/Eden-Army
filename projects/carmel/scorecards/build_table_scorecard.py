@@ -233,34 +233,53 @@ def build(key, out_dir, cand=None):
                 ["Hiring manager", r["ha"]], ["Recommendation", r["rec"]]],
           [Inches(1.6), W - Inches(1.6)], header=False, bold_first_col=True)
     para(doc, OFF_LIMITS, size=9, bold=True, before=6, after=2)
+    filled = bool(cand.get("scores"))
+    if filled:
+        para(doc, "Draft scores and evidence are drawn from the screen transcript and resume, for the screener to confirm "
+                  "or change. A person makes the recommendation; no score decides.", size=8.5, italic=True, after=2)
+        heading(doc, "Screen summary")
+        para(doc, cand.get("summary", ""), size=9, after=2)
+        if cand.get("screener_view"):
+            p = para(doc, "", size=9, after=2)
+            set_font(p.add_run("Screener's view: "), 9, bold=True)
+            set_font(p.add_run(cand["screener_view"]), 9)
 
     heading(doc, "Must-haves")
     n = len(r["must"])
     rows = [["#", "Must-have", "Score (1–5)", "Evidence (short)"]]
-    rows += [[str(i + 1), m, "", ""] for i, m in enumerate(r["must"])]
-    rows += [["", "Total", f"__ / {n * 5}", ""]]
+    sc = cand.get("scores") or [None] * n
+    ev = cand.get("evidence") or [""] * n
+    rows += [[str(i + 1), m, "" if sc[i] is None else str(sc[i]), ev[i]] for i, m in enumerate(r["must"])]
+    got = [x for x in sc if x is not None]
+    total = f"{sum(got)} / {len(got) * 5}" + (f" ({n - len(got)} not covered)" if len(got) < n else "") if got else f"__ / {n * 5}"
+    rows += [["", "Total", total, ""]]
     t = table(doc, rows, [Inches(0.35), Inches(3.4), Inches(0.9), Inches(2.45)])
     for c in t.rows[-1].cells:
         for run in c.paragraphs[0].runs:
             run.bold = True
 
     heading(doc, "Quick checks")
-    table(doc, [["Item", "Answer"]] + [q.split("|") for q in QUICK], [Inches(2.8), Inches(4.3)])
+    qa = cand.get("quick", {})
+    table(doc, [["Item", "Answer"]] + [[q.split("|")[0], qa.get(q.split("|")[0], q.split("|")[1])] for q in QUICK],
+          [Inches(2.8), Inches(4.3)])
 
     if cand.get("read"):
         heading(doc, "Resume read (before the call)")
         table(doc, [["What the resume shows", "Check on the call"]] + [x.split("|") for x in cand["read"]], [Inches(3.55), Inches(3.55)])
 
-    heading(doc, "Questions to ask")
-    allq = list(cand.get("probes", [])) + r["qs"]
+    heading(doc, "Follow-ups for the next round" if filled else "Questions to ask")
+    allq = list(cand.get("follow_ups", [])) if filled else list(cand.get("probes", [])) + r["qs"]
     for i, q in enumerate(allq, 1):
         para(doc, f"{i}. {q}", size=9, after=1)
 
     heading(doc, "Strengths / Gaps")
-    table(doc, [["Strengths", "Gaps"]] + [["", ""]] * 3, [Inches(3.55), Inches(3.55)])
+    stg, gps = cand.get("strengths", []), cand.get("gaps", [])
+    k = max(3, len(stg), len(gps)) if not filled else max(1, len(stg), len(gps))
+    table(doc, [["Strengths", "Gaps"]] + [[(stg + [""] * k)[i], (gps + [""] * k)[i]] for i in range(k)],
+          [Inches(3.55), Inches(3.55)])
 
     heading(doc, "Next steps")
-    table(doc, [["Next step", "Owner", "Date"]] + [["", "", ""]] * 2,
+    table(doc, [["Next step", "Owner", "Date"]] + (cand.get("next") or [["", "", ""]] * 2),
           [Inches(4.3), Inches(1.6), Inches(1.2)])
 
     para(doc, FOOTER, size=8.5, italic=True, before=8)
