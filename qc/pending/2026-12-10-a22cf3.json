@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-10-a22cf3",
+  "status": "pending",
+  "createdAt": "2026-12-10T19:45:47.697Z",
+  "employee": "q",
+  "kind": "write_external",
+  "summary": "Load 3 VMG Refresh buckets into Crelate (Maryland Leader 192, Baltimore Senior PM 407, Blacksburg Superintendent 221; existing contacts)",
+  "detail": "Kev's ask on 10 Dec, relayed by Scout: organize Peter's three new VMG roles into 'VMG Refresh' buckets, same pattern as Baker and Andrew (add-only). Source: Drive folder 'JO Sync · 10 Dec 2026 · Master list and buckets' (1-HHibmV5FWPNh06TPYF-6H0wJ7FmvOOJ). (1) 'VMG - Maryland Leader Refresh (12_10_26)', sheet 1k99jFDrMVfRktdGACdAE3EEsrVZe1ofeomHvfRj6hR8, 192 rows, 31 Clark. (2) 'VMG - Baltimore Senior PM Refresh (12_10_26)', sheet 1PjaO7zKxgm4FDJ8wXL1U8g5cknWsQG7JpREWzI4cSMQ, 407 rows, 21 Clark. (3) 'VMG - Blacksburg Superintendent Refresh (12_10_26)', sheet 1fxT1pde0j5B0DUHKvgLtMmRoZAGkDl3i3DXUGpDnQxQ, 221 rows, 1 Clark. Every row is an existing Crelate contact with its id: 820 unique ids, no overlap between sheets, 0 Eden-client staff. Clark rows are included and flagged in each sheet's Note (Peter wants careful outreach). OWNER IS A PLACEHOLDER: all three jobs are owned by Kevin Williams until Kev and Nick assign the real owners at the JO sync. Exact change in Crelate, nothing else: create the three Jobs in workflow status 'Leads / Buckets' (not active-JO columns), owner Kevin Williams. Add each sheet's existing contacts to its job at the first stage (Dawg Pound), skipping anyone already on it. Create no contacts and change no owner, status, tags, notes, phones or any other field. Report counts only. Tagging: the real owner tags each whole list the same day they're assigned."
+}
