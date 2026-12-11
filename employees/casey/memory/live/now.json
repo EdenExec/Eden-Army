@@ -1,8 +1,8 @@
 {
-  "task": "Day review 9 Dec (t-202612100100-cogb): Crelate logging check for VMG/Hoffman/Carmel meetings, 10 new JOs on the Hub + Scout queue, action-item report",
-  "since": "2026-12-09T18:00:00-07:00",
+  "task": "JO reset for Fri 11 Dec review (t-202612110130-jodk): old copies archived; new review sheet built",
+  "since": "2026-12-10T18:30:00-07:00",
   "state": "idle",
-  "blockedOn": "Kev: where Peter sent the Panthers stadium + data center work (not found in email/Wispr/Plaud/Drive/Crelate/Hub); name leads on 10 new JOs; who Hoffman Speaker 5 is; Bobby replacement (HS14) a separate search?; paste Hannah Durak + Brandy Fulton notes into Crelate",
-  "status": "Casey: report in projects/team-hub/jo-meetings/2026-12-09-day-review.md",
-  "updated": "2026-12-09T18:40:00-07:00"
+  "blockedOn": "Kev: yes on the JO master wiring (sheet = master, Casey syncs to Hub, builders read committed export; Q rebuilds carousel and partner builders); Keep/Close on Behind the scenes; CONFIRM lines; VMG invite to Vannessa unsent",
+  "status": "Casey: review sheet https://docs.google.com/spreadsheets/d/1XIkHSB5m0xLpuhIXYyHU-VmqzlH8G6gs6k9r1IQarC8/edit ; after review load approved list into Hub",
+  "updated": "2026-12-10T19:05:00-07:00"
 }
