@@ -53,7 +53,7 @@ export const ROSTER: Person[] = [
   { slug: "andrew", name: "Andrew", full: "Andrew Johnson", role: "Headhunter", group: "recruiter", ids: ["9c963c7a-ac1a-4f90-82e4-f6dd0803ea2d"] },
   { slug: "bridger", name: "Bridger", full: "Bridger Stainbrook", role: "Headhunter, remote", group: "recruiter", ids: ["83f31e94-56a1-435a-8974-bbde0802ba1a"] },
   { slug: "kunji", name: "Kunji", full: "Kunji Elder", role: "Trainee", group: "recruiter", ids: ["8efc5cf2-d953-408f-8eb9-a4de08032ef2"], inGoal: false, hidden: true }, // Kev, 29 Oct 2026: "remove Kunj for the time being"; off the board until Kev says
-  { slug: "evanm", name: "Evan M.", full: "Evan Mitsch", role: "Headhunter", group: "recruiter", ids: [], start: "2026-12-08" }, // started 8 Dec 2026 (CloudTalk ext 1007); Crelate user id still to add, so the board shows "no Crelate user" until then
+  { slug: "evanm", name: "Evan M.", full: "Evan Mitsch", role: "Headhunter", group: "recruiter", ids: ["91cd96f0-87b1-414c-a0fc-b51b006df544"], start: "2026-12-08" }, // started 8 Dec 2026 (CloudTalk ext 1007); Crelate user id added 10 Dec 2026 (evanM@edenexec.com)
   { slug: "kyle", name: "Kyle", full: "Kyle Cockell", role: "Incoming, Boise", group: "recruiter", ids: [], start: "tbd", hidden: true }, // Kev, 9 Dec 2026: archived with Max (former team); off the board
   { slug: "nick", name: "Nick", full: "Nick Leckwold", role: "Operations", group: "leadership", ids: ["6964a256-20dd-4756-abfc-dedd08004293", "f3559cdc-f847-486d-2c61-cba1d7f2dc08"] },
   { slug: "kev", name: "Kev", full: "Kevin Williams", role: "Founder", group: "leadership", ids: ["b3f4a630-5dd1-44a0-cc82-08f8b9f2dc08"] },
