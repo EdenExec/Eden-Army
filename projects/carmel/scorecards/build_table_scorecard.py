@@ -201,6 +201,8 @@ def table(doc, rows, widths, header=True, bold_first_col=False):
     t.alignment = WD_TABLE_ALIGNMENT.LEFT
     t.autofit = False
     borders(t)
+    for j, w in enumerate(widths):
+        t.columns[j].width = w  # sets the grid column so LibreOffice, Word and Google Docs keep the widths
     for i, row in enumerate(rows):
         for j, val in enumerate(row):
             c = t.cell(i, j)
@@ -224,7 +226,7 @@ def build(key, out_dir, cand=None):
     st = doc.styles["Normal"]; st.font.name = FONT; st.font.size = Pt(9.5)
 
     para(doc, f"Interview Scorecard: {r['role']}", size=16, bold=True, after=2)
-    para(doc, "Eden Partner Group · Carmel Partners · Draft for Kev", size=8.5, after=1)
+    para(doc, "Eden Partner Group · Carmel Partners" + ("" if cand.get("scores") else " · Draft for Kev"), size=8.5, after=1)
     for ln in r["lines"]:
         para(doc, ln, size=8.5, after=1)
 
