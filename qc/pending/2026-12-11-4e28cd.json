@@ -1,9 +1,0 @@
-{
-  "id": "2026-12-11-4e28cd",
-  "status": "pending",
-  "createdAt": "2026-12-11T17:50:09.433Z",
-  "employee": "q",
-  "kind": "write_external",
-  "summary": "URGENT: load Evan's 2 VMG GC buckets into Crelate (PMs and Sr PMs 483, APMs PEs and Sr PEs 474; ZoomInfo leads with mobiles)",
-  "detail": "Kev's ask on 11 Dec, relayed by Scout: 'get those uploaded to Crelate right now for Evan'. Source: Evan's ZoomInfo export of the GC pool (bulk credits), split into two Drive sheets in folder 1-HHibmV5FWPNh06TPYF-6H0wJ7FmvOOJ: (1) 'VMG - GC PMs and Sr PMs (12_11_26)', sheet 1A4mHcbx4jnmYK8Tj4YLNoHErfn_rOQQvmLvIsodgBuA, 483 rows (MD 213, VA 172, DC 98), 472 with a mobile. (2) 'VMG - GC APMs, PEs and Sr PEs (12_11_26)', sheet 1RNUrohpbdSCt6NHZnmfA9a-PgHyAdz3apm_A97SfrCU, 474 rows (VA 212, MD 174, DC 88), 463 with a mobile. Checked: 0 Clark, 0 VMG or Eden-client staff, no person on both sheets. Exact change in Crelate, nothing else: create two Jobs with those names, owner Evan MacArthur, in workflow status 'Leads / Buckets'. Each row is matched to Crelate by LinkedIn, then name plus company. Matched people are added to their bucket at Dawg Pound, with the mobile filled only if blank and nothing else changed. New people are created (name, title, company, mobile, direct, work email, LinkedIn, city, state, plus one note 'Eden lead load 2026-12-11 (ZoomInfo)' with time zone) and added at Dawg Pound. If Crelate refuses a create as an exact duplicate (same email or phone), the existing record is added instead. HELD FOR KEV, NOT MERGED: rows that share a name with a Crelate contact at a different company (Scout's sheet marks about 49 as 'Possible match') are not loaded. Q lists their refs for Kev to decide. No tags: Evan tags each whole list the same day. Report counts only: created, already in Crelate, mobiles filled, held for Kev, errors."
-}
