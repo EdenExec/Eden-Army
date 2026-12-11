@@ -5,6 +5,7 @@ Done means a recruiter opens one sheet and starts dialing, with nothing to look 
 ## Steps
 
 1. **Read the job.** Title, metro, company type the client wants people from, must-haves, and the client's own name. If the job order is thin, write the three questions for Radar and build the obvious list anyway.
+1b. **Mine past searches first (Kev, 11 Dec 2026).** Search Crelate open and closed jobs for the same role family and market. Anyone whose latest stage is Recruiter Call or later goes at the top of the sheet as Tier 1, Fit note "From past searches", with the source job number. Carmel applicants are counted, never named, and one client's name never travels to another client. Details: `employees/casey/skills/hub-board.md`.
 2. **Plan the pull.** Titles from the Eden title tags plus their real-world variants (`zoominfo-search`), metro plus a commute radius or the wide net, company types in Tier 1 and Tier 2. Write the plan in the sheet's notes tab before pulling.
 3. **Pull** from ZoomInfo, one title per call, two pages each (`zoominfo-search`). Add the LinkedIn Boolean string for the same bucket (`linkedin-search`) for the recruiter to run in Recruiter.
 4. **Exclude clients** before anything else (`memory/seed/clients.md`): Moss names to a "Moss · referral asks only" tab, Baker rows named "Baker" in Note (Kev, 5 and 13 Nov: no client is discreet; one client never sees another's name), every other active client removed unless Kev made an exception.
