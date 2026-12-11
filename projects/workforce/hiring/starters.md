@@ -8,6 +8,8 @@ Dean reads this every Thursday (`employees/dean/skills/scorecard-prep.md`). One 
 |---|---|---|---|---|---|---|
 | Austin Miller | austin | Recruiter (A, Kev to confirm) | January 2027, date TBD (ask Nick) | First Friday after start | Recruiter | Folder, picker, Crelate id, CloudTalk seat |
 | Riley Hilgart | riley | Recruiting coordinator (back-end support) | January 2027, date TBD (ask Nick) | First Friday after start | Coordinator (fields below; Kev to confirm) | Kev's yes on the fields; then the coordinator card on the page (Q) |
+| Henry (last name to confirm) | henry | Recruiter / BD with Noah (A) | 1 Jan 2027 (offer signed 11 Dec) | First Friday after start | Recruiter | Folder, picker, Crelate id, CloudTalk seat |
+| Sadie Kienzle | sadie | Operations / executive assistant (intern) | Started; scorecard from her first full week | Next Friday | Operations (draft in projects/workforce/2026-12-11/scorecard-review-actions.md; Kev and Nick to confirm) | Kev's yes on fields; then the operations card on the page (Q); folder; picker |
 | Others joining in January | | | | | | Kev or Nick to name them |
 
 ## Set up
