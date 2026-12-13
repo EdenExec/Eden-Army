@@ -44,7 +44,7 @@ try {
   const t = board.team.this;
   console.log(`Board written to ${out}`);
   console.log(`As of ${board.as_of} · ${board.week.label} · ${board.goals.recruiters_counted} recruiters counted, ${board.goals.recruiters_in_goal} in the goal`);
-  console.log(`Team this week: RPs ${t.rps} (goal ${board.goals.rps_team_week}), MPs ${t.mps}, resumes ${t.resumes}, PTCs ${t.ptcs}, submittals ${t.subs}, FTIs ${t.ftis}, offers ${t.offers}`);
+  console.log(`Team this week: RPs ${t.rps} (goal ${board.goals.rps_team_week}), MPs ${t.mps}, resumes ${t.resumes}, PTCs ${t.ptcs}, submittals ${t.subs}, FTIs ${t.ftis}, industry intel ${t.industry}, flip marketing ${t.flips}, offers ${t.offers}`);
   console.log(`Active JOs with activity: ${board.jos.length} of ${board.jos_meta.active_total}`);
   console.log(`Revenue: hub ${board.revenue.hub.status}; per recruiter ${board.revenue.recruiters.status}`);
   for (const n of board.notes) console.log(`Note: ${n}`);

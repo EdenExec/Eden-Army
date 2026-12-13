@@ -719,7 +719,7 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
   var EX = {};
   function monday(weeksAgo) { var d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - ((d.getDay() + 6) % 7) - 7 * weeksAgo); return ymd(d); }
   function plusDays(n) { var d = new Date(); d.setDate(d.getDate() + n); return ymd(d); }
-  var KEYS = ['rps', 'rp_days', 'mps', 'jos', 'resumes', 'screens', 'ptcs', 'subs', 'ftis', 'referrals', 'lvms', 'boxes'];
+  var KEYS = ['rps', 'rp_days', 'mps', 'jos', 'resumes', 'screens', 'ptcs', 'subs', 'ftis', 'industry', 'flips', 'referrals', 'lvms', 'boxes'];
   function rows(arr, partialLast) {
     return arr.map(function (v, i) {
       var back = arr.length - 1 - i, r = { id: monday(back), week_of: monday(back), partial: !!(partialLast && back === 0), source: 'Example, not from Crelate', pillar: ['Execution', 'Discipline', 'Winning', 'Growth', 'Accountability'][i % 5] };
@@ -770,7 +770,7 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
     if (ref === 0) return cur === 0 ? 'Level' : 'Up';
     var d = (cur - ref) / ref; return d >= .05 ? 'Up' : d <= -.05 ? 'Down' : 'Level';
   }
-  var MEASURES = [['rps', 'RPs', 'Standard ' + STD_RPS + ' a week'], ['mps', 'MPs'], ['jos', 'JOs'], ['resumes', 'Resumes'], ['screens', 'Screens'], ['ptcs', 'PTCs'], ['subs', 'Submittals'], ['ftis', 'FTIs'], ['referrals', 'Referrals'], ['lvms', 'LVMs']];
+  var MEASURES = [['rps', 'RPs', 'Standard ' + STD_RPS + ' a week'], ['mps', 'MPs'], ['jos', 'JOs'], ['resumes', 'Resumes'], ['screens', 'Screens'], ['ptcs', 'PTCs'], ['subs', 'Submittals'], ['ftis', 'FTIs'], ['industry', 'Industry intel'], ['flips', 'Flip marketing'], ['referrals', 'Referrals'], ['lvms', 'LVMs']];
 
   /* ---------------- renderers ---------------- */
   function led(l) { return h('span', { class: 'led', 'data-l': LIGHTS[l] ? l : 'none', role: 'img', 'aria-label': LIGHTS[l] || LIGHTS.none }); }
@@ -778,7 +778,7 @@ return {start:function(use){run(use).catch(function(e){try{banner('Something wen
 
 
   /* ---------------- the board (Kev, 23 Oct 2026) ---------------- */
-  var BKEYS = [['rps', 'RPs'], ['mps', 'MPs'], ['resumes', 'Resumes'], ['ptcs', 'PTCs'], ['subs', 'Submittals'], ['ftis', 'FTIs'], ['offers', 'Offers']];
+  var BKEYS = [['rps', 'RPs'], ['mps', 'MPs'], ['resumes', 'Resumes'], ['ptcs', 'PTCs'], ['subs', 'Submittals'], ['ftis', 'FTIs'], ['industry', 'Industry intel'], ['flips', 'Flip marketing'], ['offers', 'Offers']];
   var JO_COLS = [['rps', 'RPs'], ['resumes', 'Resumes'], ['ptcs', 'PTCs'], ['ftis', 'FTIs']];
   function snapshot() { try { var el = document.getElementById('board-snapshot'); return el ? JSON.parse(el.textContent) : null; } catch (e) { return null; } }
   function pickBoard(live) {

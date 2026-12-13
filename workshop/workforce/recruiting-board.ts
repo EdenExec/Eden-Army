@@ -19,12 +19,16 @@ export const VERBS = {
   ptcs: "92c42981-6c7b-4525-a7fd-4d7e86f3dc08",
   subs: "b92f0a4a-42f1-464a-c7ce-55ed88f3dc08",
   ftis: "edd73b17-5cfe-402c-6377-d9afafefdc08",
+  // Looked up read-only 13 Dec 2026 via GET activitytypes (Industry Info, Flip Marketing). Kev, 11 Dec 2026: track both per person.
+  industry: "89ac4b33-e222-4058-19ee-b0afafefdc08",
+  flips: "8be8695b-aa56-4df4-d24e-8a60af68dd08",
 } as const;
 
-export type MetricKey = "rps" | "mps" | "resumes" | "ptcs" | "subs" | "ftis" | "offers";
-export const METRICS: MetricKey[] = ["rps", "mps", "resumes", "ptcs", "subs", "ftis", "offers"];
+export type MetricKey = "rps" | "mps" | "resumes" | "ptcs" | "subs" | "ftis" | "industry" | "flips" | "offers";
+export const METRICS: MetricKey[] = ["rps", "mps", "resumes", "ptcs", "subs", "ftis", "industry", "flips", "offers"];
 const VERB_TO_METRIC: Record<string, Exclude<MetricKey, "offers">> = {
   [VERBS.rp]: "rps", [VERBS.mp]: "mps", [VERBS.resumes]: "resumes", [VERBS.ptcs]: "ptcs", [VERBS.subs]: "subs", [VERBS.ftis]: "ftis",
+  [VERBS.industry]: "industry", [VERBS.flips]: "flips",
 };
 
 /** Board columns that hold active job orders (pipeline cleanup, 21 Oct 2026). Filled is read only to catch offers and placements. */
@@ -190,7 +194,7 @@ export type Client = ReturnType<typeof makeClient>;
 /* ---------------------------------------------------------------- counting */
 
 export type Counts = Record<MetricKey, number>;
-const zero = (): Counts => ({ rps: 0, mps: 0, resumes: 0, ptcs: 0, subs: 0, ftis: 0, offers: 0 });
+const zero = (): Counts => ({ rps: 0, mps: 0, resumes: 0, ptcs: 0, subs: 0, ftis: 0, industry: 0, flips: 0, offers: 0 });
 const ownerSlug = new Map<string, string>();
 for (const p of ROSTER) for (const id of p.ids) ownerSlug.set(id, p.slug);
 
@@ -207,6 +211,8 @@ type Bucket = { counts: Counts; seen: Set<string>; byDay: Record<string, number>
 const bucket = (): Bucket => ({ counts: zero(), seen: new Set(), byDay: {} });
 function addTo(b: Bucket, metric: Exclude<MetricKey, "offers">, a: ActivityRow, who: string, day: string | null) {
   if (metric === "rps") { b.counts.rps++; if (day) b.byDay[day] = (b.byDay[day] ?? 0) + 1; return; }
+  // Industry Info and Flip Marketing count every activity (Dean's ticket t-202612112025-inqt), not unique contacts
+  if (metric === "industry" || metric === "flips") { b.counts[metric]++; return; }
   // unique contacts per recruiter; with no contact on the activity, fall back to counting the activity
   const key = `${metric}|${who}|${a.ParentId?.Id ?? "act:" + a.Id}`;
   if (b.seen.has(key)) return;
@@ -462,6 +468,7 @@ export function buildBoard(inp: BoardInput) {
       rps: "Recruiting calls logged, counted as activities.",
       mps: "Crelate MP activity, unique contacts per recruiter. Kev's 20-a-day meaningful-connection goal is applied to it; meaningful connections are also tallied on the call sheet, which Crelate does not see.",
       resumes: "Resumes received, unique contacts.", ptcs: "Presented to client, unique contacts.", subs: "Submittal and Files, unique contacts.", ftis: "First-time interviews, unique contacts.",
+      industry: "Industry Info activities logged (Kev, 11 Dec 2026), counted as activities.", flips: "Flip Marketing activities logged, counted as activities.",
       offers: "Contacts moved into an Offer stage on a job, by the person who moved them.",
     },
     team, desk,
