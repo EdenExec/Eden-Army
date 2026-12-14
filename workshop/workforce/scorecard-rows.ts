@@ -12,7 +12,7 @@ const writes = [...(board.recruiters ?? []), ...(board.leadership ?? [])].map((r
   const days = [1, 2, 3, 4, 5].map((dow) => Object.entries(r.rp_by_day ?? {}).find(([d]) => new Date(`${d}T12:00:00Z`).getUTCDay() === dow)?.[1] ?? 0);
   return { op: "set", collection: `people/${r.slug}/scorecards`, doc_id: week, data: {
     week_of: week, partial: !!board.week?.partial, source: `Crelate API v3, ${board.as_of ?? "pull time unknown"}`,
-    rps: t.rps ?? 0, rp_days: r.rp_days_at_15 ?? 0, rp_by_day: days, mps: t.mps ?? 0, resumes: t.resumes ?? 0, ptcs: t.ptcs ?? 0, subs: t.subs ?? 0, ftis: t.ftis ?? 0,
+    rps: t.rps ?? 0, rp_days: r.rp_days_at_15 ?? 0, rp_by_day: days, mps: t.mps ?? 0, resumes: t.resumes ?? 0, ptcs: t.ptcs ?? 0, subs: t.subs ?? 0, ftis: t.ftis ?? 0, industry: t.industry ?? 0, flips: t.flips ?? 0,
   } };
 });
 writeFileSync(out, JSON.stringify(writes, null, 2) + "\n");

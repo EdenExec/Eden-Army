@@ -69,6 +69,18 @@ describe("counting (Dean's rules)", () => {
     assert.equal(r.persons.noah!.this.ftis, 2);
     assert.equal(r.persons.max!.this.mps, 1);
   });
+  test("Industry Info and Flip Marketing count every activity per person, even on the same contact", () => {
+    const x = countActivities([
+      act("industry", "noah", "2026-10-20T17:00:00Z", { contact: "same" }), act("industry", "noah", "2026-10-21T17:00:00Z", { contact: "same" }),
+      act("flips", "noah", "2026-10-20T18:00:00Z", { contact: null }), act("flips", "evan", "2026-10-20T18:00:00Z"),
+      act("industry", "noah", "2026-10-14T17:00:00Z"),                                                                  // last week
+    ], jobs, [], W);
+    assert.equal(x.persons.noah!.this.industry, 2);
+    assert.equal(x.persons.noah!.this.flips, 1);
+    assert.equal(x.persons.evan!.this.flips, 1);
+    assert.equal(x.persons.noah!.lastFull.industry, 1);
+    assert.equal(x.persons.noah!.this.rps, 0);
+  });
   test("every owner on the roster is credited, as owner_ids does", () => {
     assert.equal(r.persons.kev!.this.ptcs, 1);
     assert.equal(r.persons.evan!.this.ptcs, 1);

@@ -1,8 +1,8 @@
 {
-  "task": "Round Table board/current stale since 2 Dec (t-202612110001-scbq): regenerated and written (v61 to v62); sync-patrol now checks its age.",
-  "since": "2026-12-11T00:50:00Z",
+  "task": "t-202612112025-inqt: Industry Info and Flip Marketing added per person to the board counts, scorecard prefill, scorecard-rows, board UI and Dean's spec (activities, not unique contacts). VerbIds read from GET activitytypes.",
+  "since": "2026-12-13T14:40:00Z",
   "state": "done",
   "blockedOn": null,
-  "next": "Kev/Radar: check the Mon-Thu and Fri Crelate refresh triggers (trig_01XcZWno2PBTayqAtetPXXiY, trig_01RkbwYPyLvPJz6X7GG9vA6Z); prompts are outside the repo. Prior: Kev's 5 yes/no in employees/q/drafts/ledger-cleanup-2026-12-09.md.",
-  "updated": "2026-12-11T00:55:00Z"
+  "next": "Uncommitted in repo. Regenerate the board before the scorecard opens Thu 17 Dec 5pm PT. 3 unrelated npm test failures (office tools.json eden-daily link, barnabas compiled subagent stale).",
+  "updated": "2026-12-13T14:55:00Z"
 }

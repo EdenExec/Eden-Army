@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-11-5a15dc",
+  "status": "pending",
+  "createdAt": "2026-12-11T15:43:53.070Z",
+  "employee": "q",
+  "kind": "write_external",
+  "summary": "Load 3 VMG Refresh buckets into Crelate, Clark removed (Maryland Leader 161, Baltimore Senior PM 386, Blacksburg Superintendent 221; existing contacts)",
+  "detail": "Kev's ask (10 Dec, via Scout) to organize Peter's three new VMG roles into VMG Refresh buckets, with Kev's change on 11 Dec: remove the Clark leads from the Senior PM and PX lists 'to make sure we're safe'. This supersedes QC 2026-12-10-a22cf3, which nobody has tapped. Kev, please reject that one. Sources (Drive folder 'JO Sync · 10 Dec 2026 · Master list and buckets', 1-HHibmV5FWPNh06TPYF-6H0wJ7FmvOOJ): (1) 'VMG - Maryland Leader Refresh (12_10_26)', sheet 1kfuQ_NllWNorCwjoHvCgjwfJbOxBkY2Px-WX_x1flgA, 161 rows, 0 Clark (31 removed). (2) 'VMG - Baltimore Senior PM Refresh (12_10_26)', sheet 1e8wr5-eFpF1ATqYz2C4Wv9OTRE1oRRAgeZCq2lrdusc, 386 rows, 0 Clark (21 removed). (3) 'VMG - Blacksburg Superintendent Refresh (12_10_26)', sheet 1fxT1pde0j5B0DUHKvgLtMmRoZAGkDl3i3DXUGpDnQxQ, 221 rows, unchanged, 1 Clark superintendent left in (Kev's rule covered Sr PM and PX only. Say if it should go). 768 existing Crelate contacts in all, every id confirmed present, no overlap, 0 Eden-client staff. OWNER IS A PLACEHOLDER: Kevin Williams owns all three until Kev and Nick assign the real owners at the JO sync. Exact change in Crelate, nothing else: create the three Jobs in workflow status 'Leads / Buckets', owner Kevin Williams. Add each sheet's existing contacts to its job at the first stage (Dawg Pound), skipping anyone already on it. Create no contacts and change no owner, status, tags, notes, phones or any other field. Report counts only."
+}

@@ -41,11 +41,11 @@ const recruiters = ROSTER.filter((p) => p.group === "recruiter" && !p.hidden && 
 const leaders = flag.all ? ROSTER.filter((p) => p.group === "leadership" && p.ids.length) : [];
 const rows = recruiters.map((p) => {
   const c = counts.persons[p.slug]!;
-  return { name: p.name, rps: c.this.rps, days_at_15: Math.min(5, daysAtGoal(c.rpsByDay)), ftis: c.this.ftis, mps: c.this.mps, ptcs: c.this.ptcs, resumes: c.this.resumes, submittals: c.this.subs };
+  return { name: p.name, rps: c.this.rps, days_at_15: Math.min(5, daysAtGoal(c.rpsByDay)), ftis: c.this.ftis, mps: c.this.mps, ptcs: c.this.ptcs, resumes: c.this.resumes, submittals: c.this.subs, industry_intel: c.this.industry, flip_marketing: c.this.flips };
 });
-const leadRows = leaders.map((p) => { const c = counts.persons[p.slug]!; return { name: p.name, rps: c.this.rps, days_at_15: Math.min(5, daysAtGoal(c.rpsByDay)), ftis: c.this.ftis, mps: c.this.mps, ptcs: c.this.ptcs, resumes: c.this.resumes, submittals: c.this.subs }; });
-const team = rows.reduce((t, r) => ({ rps: t.rps + r.rps, ftis: t.ftis + r.ftis, mps: t.mps + r.mps, ptcs: t.ptcs + r.ptcs, resumes: t.resumes + r.resumes, submittals: t.submittals + r.submittals }),
-  { rps: 0, ftis: 0, mps: 0, ptcs: 0, resumes: 0, submittals: 0 });
+const leadRows = leaders.map((p) => { const c = counts.persons[p.slug]!; return { name: p.name, rps: c.this.rps, days_at_15: Math.min(5, daysAtGoal(c.rpsByDay)), ftis: c.this.ftis, mps: c.this.mps, ptcs: c.this.ptcs, resumes: c.this.resumes, submittals: c.this.subs, industry_intel: c.this.industry, flip_marketing: c.this.flips }; });
+const team = rows.reduce((t, r) => ({ rps: t.rps + r.rps, ftis: t.ftis + r.ftis, mps: t.mps + r.mps, ptcs: t.ptcs + r.ptcs, resumes: t.resumes + r.resumes, submittals: t.submittals + r.submittals, industry_intel: t.industry_intel + r.industry_intel, flip_marketing: t.flip_marketing + r.flip_marketing }),
+  { rps: 0, ftis: 0, mps: 0, ptcs: 0, resumes: 0, submittals: 0, industry_intel: 0, flip_marketing: 0 });
 const result = {
   source: "Crelate API v3, read-only, board counting rules",
   window: `${weekStart} 00:00 to ${ptDate(toMs - 1)} ${toMs < ptMidnightUtc(addDays(weekEnd, 1)) ? "(so far)" : "23:59"} Pacific`,
@@ -53,6 +53,6 @@ const result = {
 };
 if (flag.out) { mkdirSync(dirname(flag.out), { recursive: true }); writeFileSync(flag.out, JSON.stringify(result, null, 2) + "\n"); }
 console.log(`Scored week ${result.window}`);
-console.log("Name     RPs  Days15  FTIs  MPs  PTCs  Resumes  Subs");
-for (const r of rows) console.log(`${r.name.padEnd(8)} ${String(r.rps).padStart(4)} ${String(r.days_at_15).padStart(7)} ${String(r.ftis).padStart(5)} ${String(r.mps).padStart(4)} ${String(r.ptcs).padStart(5)} ${String(r.resumes).padStart(8)} ${String(r.submittals).padStart(5)}`);
-console.log(`Team     ${String(team.rps).padStart(4)}         ${String(team.ftis).padStart(5)} ${String(team.mps).padStart(4)} ${String(team.ptcs).padStart(5)} ${String(team.resumes).padStart(8)} ${String(team.submittals).padStart(5)}`);
+console.log("Name     RPs  Days15  FTIs  MPs  PTCs  Resumes  Subs  Industry  Flips");
+for (const r of rows) console.log(`${r.name.padEnd(8)} ${String(r.rps).padStart(4)} ${String(r.days_at_15).padStart(7)} ${String(r.ftis).padStart(5)} ${String(r.mps).padStart(4)} ${String(r.ptcs).padStart(5)} ${String(r.resumes).padStart(8)} ${String(r.submittals).padStart(5)} ${String(r.industry_intel).padStart(9)} ${String(r.flip_marketing).padStart(6)}`);
+console.log(`Team     ${String(team.rps).padStart(4)}         ${String(team.ftis).padStart(5)} ${String(team.mps).padStart(4)} ${String(team.ptcs).padStart(5)} ${String(team.resumes).padStart(8)} ${String(team.submittals).padStart(5)} ${String(team.industry_intel).padStart(9)} ${String(team.flip_marketing).padStart(6)}`);
