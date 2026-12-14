@@ -1,1 +1,2 @@
 - 2026-10-19: 2026-10-19: ZoomInfo company names for clients: PB South = 'Promethean Builders'; VMG = 'Vertical Mechanical Group' (vmgmech.com, Sterling VA; the other 'VMG Mechanical' in Apopka FL is a different 15-person firm). Exclude all of these on every list.
+- 2026-12-14: Carmel role facts and Kev's correction (no VP Fund Management search; VP Construction NYC backfills Kyle Becker; Dev Associate is Santa Monica, Eric Snow's role, best profile = GC project engineer who moved into development with finance/MBA/MRED): employees/scout/memory/live/carmel-roles.md
