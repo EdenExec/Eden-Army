@@ -9,7 +9,7 @@ Tally owns the time log for Kev's Carmel Partners work. Carmel's Partner and Rad
 - **Weeks run Sunday to Saturday** (changed 30 Nov 2026). `week` is the Sunday's date, for example `2026-12-06` for Mon 7 to Fri 11 Dec.
 
 ## What counts as a source
-1. The **Stream Deck Carmel timer** (start and stop times). Round each block to the nearest quarter hour (Kev, 8 Dec 2026); write the real times in `source`.
+1. The **Stream Deck Carmel timer** (start and stop times). **No rounding: log the exact timer numbers** (Kev, 14 Dec 2026, replacing the 8 Dec quarter-hour rule; Carmel's Partner was told the same). Use the hours Kev reads off the deck or the `hours` column in `carmel-hours.csv`; write the real start and stop times in `source`. If Kev's number and the CSV differ by a hundredth or two, keep Kev's and mention it. Never round a Carmel line up or down. The timer file is `/Users/EDEN/Documents/Carmel Hours/carmel-hours.csv` on Kev's Mac (read-only for Tally; needs the Mac attached under Remote Control with cloud sessions allowed).
 2. Kev's own words in chat ("8 minute call with Kyle", "45 min call with Duane").
 3. His calendar and sent mail, only to draft a line Kev confirms.
 
