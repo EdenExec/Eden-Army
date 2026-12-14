@@ -131,6 +131,34 @@ ROLES = {
             "How do you work with supers, subs and design day to day?",
             "Why a project running into 2029? What would keep you on it?"],
     ),
+    "dcp": dict(
+        role="Director, Capital Projects (San Francisco)",
+        ha="Adam Mayer, Capital Expenditures",
+        lines=["From Adam's sync with Brandy and Kev, 2 Dec 2026. Carmel's thesis has moved to buying existing "
+               "assets and renovating; Adam is a team of one running two projects. Not a pure construction "
+               "manager: the seat needs repositioning vision and the soft skills to sell it.",
+               "Process: Kev screen > Adam > Kim Hoxuma, Dwayne Carlson, a construction manager and a "
+               "development director. Target: accepted offer in January."],
+        rec="Advance to Adam / Hold / Decline",
+        must=["Repositioning vision: has decided where capital goes on an existing asset to drive return "
+              "(rent premium, NOI, exit value) and where to hold back",
+              "Value-add renovation of existing multifamily, interiors and amenities, through occupied-unit "
+              "or turnover programs",
+              "Runs capex projects end to end: scope, budget, bids, design team and vendors, schedule, closeout",
+              "Sells the plan internally: asset management, acquisitions and investment committee, with the "
+              "numbers to back it",
+              "Leads designers and vendors: sets the design standard and holds the line on cost",
+              "Director level and self-directed: can carry projects with a lean team from day one",
+              "Location and timing: San Francisco office (confirm), travel to the portfolio, notice, a January start"],
+        qs=["Walk me through an existing asset you repositioned: what did you spend on, what did you skip, and what did it return?",
+            "Tell me about an occupied-unit or turnover renovation program: scope, pace, budget, resident impact.",
+            "How do you build a capex budget and hold it? Give a change you fought or accepted, and why.",
+            "Tell me about a plan you sold to asset management, acquisitions or an investment committee. What pushback came, and how did you answer it?",
+            "How do you work with designers? Give a finish or amenity you cut, or kept, on return.",
+            "What team did you have, and what would you carry alone here with a lean team?",
+            "San Francisco office, travel to the portfolio, notice and a January start: how does that fit?",
+            "What are you looking for in base and total pay?"],
+    ),
     "dev": dict(
         role="Associate, Development Execution & Capital Projects (Santa Monica)",
         ha="Eric Snow (reports to Eric; Joe, Director, is the day-to-day player-coach)",
