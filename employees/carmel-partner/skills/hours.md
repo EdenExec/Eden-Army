@@ -8,7 +8,7 @@ The **Hours** tab on the Carmel Tracker (https://claude.ai/artifact/GTjZyx5ZNEn7
 
 | Collection | One document per | Fields |
 |---|---|---|
-| `hours` | Time entry | date, week (Monday id), person (`kev`, `michael`, `admin`), hours (0.25 steps), rate (optional per-line override; else the person default), role_id (a `roles` id or `account`), task, note, status, source, created_by, created_at |
+| `hours` | Time entry | date, week (Monday id), person (`kev`, `michael`, `admin`), hours (exact, as Kev gives it or as the timer shows; never rounded), rate (optional per-line override; else the person default), role_id (a `roles` id or `account`), task, note, status, source, created_by, created_at |
 | `rates` | Person, plus `_tiers` | person, label, rate (default $/h, picked by Kev from the tiers), updated_at; `_tiers.tiers` = the three rate options Kev set (24 Nov) |
 | `weeks` | Billing week (id = Monday, `YYYY-MM-DD`) | week, status (`open`/`closed`), submitted {person: ISO}, closed_at, billable_hours {person: h} |
 
@@ -23,6 +23,10 @@ Rates live only in the tracker database. Never write a rate into the repo, a tic
 | Admin (TBD) | Same as Michael. Kev names the person on the rates form | `logged` to `submitted` |
 
 Only `included` and `submitted` lines are billed.
+
+## No rounding (Kev, 14 Dec 2026)
+
+Log the exact number Kev gives or the Stream Deck timer shows, to two decimals (minutes converted, so 53 min is 0.88). Never round to the quarter hour, up or down. This replaces the earlier "round down to the quarter hour" (30 Nov) and "nearest quarter hour" (8 Dec) rules. Lines from 6 to 14 Dec were restored to their exact numbers on 14 Dec.
 
 ## The week
 
