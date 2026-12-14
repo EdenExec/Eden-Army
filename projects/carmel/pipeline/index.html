@@ -1,4 +1,4 @@
-<title>Carmel Hiring Pipeline</title>
+<title>Carmel Hub</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
@@ -86,7 +86,7 @@ dialog label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
 .crumbs>button[aria-current=step]{color:var(--ink);border-bottom:2px solid var(--ink)}
 .crumbs>button:disabled{cursor:default;opacity:.45}
 .crumbs .navb{margin-left:auto;display:flex;gap:6px}
-.deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;align-items:flex-start;transition:height .25s}
+.deck{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;align-items:flex-start;transition:height .25s}
 .deck::-webkit-scrollbar{display:none}
 .slide{flex:0 0 100%;scroll-snap-align:start;min-width:0}
 .mapw{margin:14px 0 10px}
@@ -148,7 +148,7 @@ fieldset{border:1px solid var(--rule);padding:8px 10px;display:grid;gap:8px;marg
   <div class="mast"><span>CARMEL PARTNERS</span><span>Carmel Partners &amp; Eden Partner Group · open searches</span></div>
   <nav class="crumbs" aria-label="Steps"><button type="button" data-go="0" id="cr0">Offices</button><span>›</span><button type="button" data-go="1" id="cr1">Office</button><span>›</span><button type="button" data-go="2" id="cr2">Pipeline</button>
     <div class="srch" role="search"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg><input id="q" type="search" placeholder="Search candidates, contacts, jobs" autocomplete="off" aria-label="Search candidates, contacts and jobs" aria-controls="qres" aria-expanded="false"><ul class="sres" id="qres" role="listbox" hidden></ul></div>
-    <span class="navb"><button class="btn" type="button" id="hotb">Hot list</button><button class="btn g" type="button" id="prev" aria-label="Previous">&larr;</button><button class="btn g" type="button" id="next" aria-label="Next">&rarr;</button></span></nav>
+    <span class="navb"><button class="btn g edit" type="button" id="addr">+ New role</button><button class="btn" type="button" id="hotb">Hot list</button><button class="btn g" type="button" id="prev" aria-label="Previous">&larr;</button><button class="btn g" type="button" id="next" aria-label="Next">&rarr;</button></span></nav>
 </div>
 <div class="deck" id="deck">
 <section class="slide" id="s0" aria-label="Offices">
@@ -212,6 +212,18 @@ fieldset{border:1px solid var(--rule);padding:8px 10px;display:grid;gap:8px;marg
 
 <div id="rep" aria-hidden="true" style="position:fixed;left:-20000px;top:0;width:1056px;height:816px;background:#fff;color:#141414;padding:40px 48px;font:12px/1.4 Montserrat,Arial,sans-serif"></div>
 <dialog id="hot" aria-labelledby="hott"><div class="hh"><div><h2 id="hott" style="margin:0">Hot list</h2><p class="note" id="hots" style="margin:2px 0 0"></p></div><button class="btn g" type="button" id="hotx">Close</button></div><ol class="hl" id="hl"></ol><p class="note">Scheduling calls only. Tick a call once the time is set or proposed; it drops off the list. Phone numbers stay in Eden's private hit list, never on this page.</p></dialog>
+<dialog id="rold" aria-labelledby="rdt"><form id="rf" method="dialog">
+  <h2 id="rdt" style="margin:0">Add a new role</h2><p class="note" style="margin:0">A new job order. It shows on the map and its office right away, with an empty board.</p>
+  <label for="rt">Role title<input id="rt" autocomplete="off" required placeholder="Senior Analyst, Asset Management (NY)"></label>
+  <div class="row"><label for="ro">Office<select id="ro"></select></label><label for="rs">Site<input id="rs" autocomplete="off" placeholder="New York, Santa Monica"></label><label for="rc">Active cap<input id="rc" type="number" min="1" max="50" value="12" style="width:6em"></label></div>
+  <div class="row"><label for="rd">Department<input id="rd" autocomplete="off"></label><label for="rh">Hiring authority<input id="rh" autocomplete="off" placeholder="Name(s)"></label></div>
+  <label for="rj">Job description link<input id="rj" type="url" autocomplete="off" placeholder="https://"></label>
+  <label for="rk">Carmel careers link<input id="rk" type="url" autocomplete="off" placeholder="https://"></label>
+  <label for="rsc">Scorecard link (optional)<input id="rsc" type="url" autocomplete="off" placeholder="https://"></label>
+  <label for="rx">First to-do for Eden (optional)<input id="rx" autocomplete="off" placeholder="Intake call with the hiring authority"></label>
+  <p class="note" id="rmsg"></p>
+  <div class="row"><button class="btn" value="add">Add role</button><button class="btn g" value="cancel" formnovalidate>Cancel</button></div>
+</form></dialog>
 <dialog id="addd" aria-labelledby="adt"><form id="af" method="dialog">
   <h2 id="adt" style="margin:0">Add a candidate</h2><p class="note" id="arole" style="margin:0"></p>
   <label for="an">Name<input id="an" autocomplete="off" required></label>
@@ -239,7 +251,7 @@ fieldset{border:1px solid var(--rule);padding:8px 10px;display:grid;gap:8px;marg
 const STAGES=[["Screen","Recruiter screen"],["HM Zoom","Hiring manager Zoom"],["Model test","Assessment"],["In person","On site"],["Finalist","Final 5"],["Offer","1 to 2"],["Decline","Not moving forward"]];
 const LANES=[["Priority","Top 5, move fast",5],["Backup","5 to 7, move as needed",7],["New","Applicants to review",0],["Hold","Outside the cap",0]];
 const OWNERS=[["ha","Hiring authority"],["cand","Candidate"],["mike","Eden (Michael)"],["kev","Eden (Kev)"],["none","No one yet"]];
-const OFF=[{id:"sf",name:"San Francisco",sub:"Headquarters · 1000 Sansome Street",x:4.41,y:46.76,cls:"r"},{id:"la",name:"Los Angeles",sub:"Santa Monica and Long Beach",x:11.37,y:62.06,cls:"r"},{id:"den",name:"Denver",sub:"No open searches with Eden",x:34.21,y:38.97,cls:""},{id:"ny",name:"New York",sub:"New York office",x:87.18,y:35.14,cls:"l"}];
+const OFF=[{id:"sf",name:"San Francisco",sub:"Headquarters · 1000 Sansome Street",x:4.41,y:46.76,cls:"r"},{id:"la",name:"Los Angeles",sub:"Santa Monica and Long Beach",x:11.37,y:62.06,cls:"r"},{id:"den",name:"Denver",sub:"Denver office",x:34.21,y:38.97,cls:""},{id:"ny",name:"New York",sub:"New York office",x:87.18,y:35.14,cls:"l"}];
 let slide=0,office=null;
 const S={pipeline:[],roles:[]};let db=null,canWrite=true,cur=null,editing=null,loaded=false;
 const $=id=>document.getElementById(id);
@@ -252,7 +264,7 @@ function ownerLabel(o){const r=role();return o==="ha"?(r.ha||"Hiring authority")
 function openRoles(o){return S.roles.filter(r=>r.office===o&&r.status!=="closed")}
 function counts(id){const a=S.pipeline.filter(p=>p.role===id&&p.stage!=="Closed"&&p.stage!=="Decline");return {all:a.length,act:a.filter(p=>p.lane==="Priority"||p.lane==="Backup").length,fin:a.filter(p=>["Finalist","Offer"].includes(p.stage)).length}}
 function go(n){slide=Math.max(0,Math.min(2,n));if(slide>=1&&!office)slide=0;if(slide===2&&!cur)slide=1;const el=$("s"+slide);$("deck").scrollTo({left:el.offsetLeft,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});size();crumbs()}
-function size(){$("deck").style.height=$("s"+slide).offsetHeight+"px"}
+function size(){const d=$("deck");d.style.height=$("s"+slide).offsetHeight+"px";d.scrollTop=0}
 function crumbs(){for(let i=0;i<3;i++){const b=$("cr"+i);b.toggleAttribute("aria-current",i===slide);if(i===slide)b.setAttribute("aria-current","step");b.disabled=(i===1&&!office)||(i===2&&!cur)}
   $("cr1").textContent=office?(OFF.find(o=>o.id===office)||{}).name:"Office";$("cr2").textContent=cur?(role().title||"Pipeline"):"Pipeline";$("prev").disabled=slide===0;$("next").disabled=slide===2||(slide===0&&!office)||(slide===1&&!cur)}
 function renderMap(){const tot=S.roles.filter(r=>r.status!=="closed").length;
@@ -293,6 +305,18 @@ $("af").addEventListener("submit",async e=>{const v=e.submitter&&e.submitter.val
   const d={role:cur,name,stage:$("as").value,lane:$("al").value,owner:$("ao").value,next:$("ax").value.trim(),notes:$("anotes").value.trim(),rank:50,hm_done:$("as").value!=="Screen",source:"Added on the pipeline",updated_at:new Date().toISOString(),created_at:new Date().toISOString()};
   try{await db.doc("pipeline/"+id).set(d);$("addd").close();$("msg").textContent="Added "+name+"."}catch(err){$("amsg").textContent="Could not add ("+(err&&err.code||"error")+")."}});
 let dragId=null;
+function openRole(){if(!canWrite)return;["rt","rs","rd","rh","rj","rk","rsc","rx"].forEach(k=>$(k).value="");$("rc").value=12;$("rmsg").textContent="";
+  $("ro").innerHTML=OFF.map(o=>`<option value="${o.id}">${esc(o.name)}</option>`).join("");$("ro").value=office||"ny";$("rold").showModal();setTimeout(()=>$("rt").focus(),30)}
+$("addr").addEventListener("click",openRole);
+$("rf").addEventListener("submit",async e=>{const v=e.submitter&&e.submitter.value;if(v!=="add")return;e.preventDefault();if(!db){$("rmsg").textContent="Not connected; reload the page.";return}
+  const title=$("rt").value.trim();if(!title){$("rmsg").textContent="Enter a role title.";return}
+  const ofc=$("ro").value,link=k=>{const u=$(k).value.trim();return /^https:\/\//.test(u)?u:""};
+  for(const k of ["rj","rk","rsc"]){const u=$(k).value.trim();if(u&&!/^https:\/\//.test(u)){$("rmsg").textContent="Links must start with https://";return}}
+  let base=(ofc+"-"+title.toLowerCase().replace(/\(.*?\)/g,"").replace(/[^a-z0-9]+/g,"-")).replace(/^-|-$/g,"").replace(/-+$/,"").slice(0,48),id=base,n=2;while(S.roles.some(r=>r.id===id))id=base+"-"+n++;
+  const site=$("rs").value.trim()||(OFF.find(o=>o.id===ofc)||{}).name||"",now=new Date().toISOString(),todo=$("rx").value.trim();
+  const d={title,office:ofc,site,dept:$("rd").value.trim(),ha:$("rh").value.trim(),cap:Math.max(1,Math.min(50,parseInt($("rc").value,10)||12)),status:"open",
+    jd_url:link("rj"),careers_url:link("rk"),scorecard_url:link("rsc"),holds:[],todos:todo?[{owner:"kev",text:todo}]:[],source:"Added on the hub",created_at:now,updated_at:now};
+  try{await db.doc("roles/"+id).set(d);$("rold").close();if(!S.roles.some(r=>r.id===id))S.roles.push(Object.assign({},d,{id}));cur=id;office=ofc;render();go(2);$("msg").textContent="Added the role "+title+"."}catch(err){$("rmsg").textContent="Could not add ("+(err&&err.code||"error")+")."}});
 $("board").addEventListener("dragstart",e=>{const b=e.target.closest(".c");if(!b||!canWrite)return;dragId=b.dataset.id;b.classList.add("drag");try{e.dataTransfer.setData("text/plain",dragId);e.dataTransfer.effectAllowed="move"}catch(_){}});
 $("board").addEventListener("dragend",e=>{dragId=null;document.querySelectorAll(".c.drag,.cell.over").forEach(x=>x.classList.remove("drag","over"))});
 $("board").addEventListener("dragover",e=>{const c=e.target.closest(".cell");if(!c||!dragId)return;e.preventDefault();document.querySelectorAll(".cell.over").forEach(x=>x!==c&&x.classList.remove("over"));c.classList.add("over")});
