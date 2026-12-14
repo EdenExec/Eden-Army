@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-14-de9ee0",
+  "status": "pending",
+  "createdAt": "2026-12-14T23:48:34.318Z",
+  "employee": "q",
+  "kind": "write_external",
+  "summary": "Load 2 Pinard call lists into Crelate for Andrew (Priority 40, Large 160; existing contacts)",
+  "detail": "Kev's ask, relayed by Scout on 14 Dec: two Crelate lists for Andrew to call from, for Jon Pinard's search (medical and multifamily PMs and Supers, central NJ plus Westchester NY). Source: Kev's Drive sheet 'Jon Pinard · PMs and Supers NJ + Westchester · 160 (40 priority)' (1Z0ETuHMe7We-PfmB9SOrWFneuPjkzeH5PEFnRf8rDR4). All 160 are existing Crelate contacts (160 unique ids, all confirmed present, 0 Eden-client staff). Exact change in Crelate, nothing else: (1) Create Job 'Pinard - Priority Calls NJ-Westchester PMs and Supers (12_14_26)' with the 40 'Priority + Large' rows. (2) Create Job 'Pinard - Large List NJ-Westchester PMs and Supers (12_14_26)' with all 160 rows (the 40 sit on both). Both owned by Andrew Johnson, in workflow status 'Leads / Buckets', people at the first stage (Dawg Pound), skipping anyone already on a list. Create no contacts and change no owner, status, tags, notes, phones or any other field. Report counts and the two job links. Andrew tags both lists the same day."
+}
