@@ -159,6 +159,32 @@ ROLES = {
             "San Francisco office, travel to the portfolio, notice and a January start: how does that fit?",
             "What are you looking for in base and total pay?"],
     ),
+    "ir": dict(
+        role="Analyst, Investor Relations (San Francisco)",
+        ha="Gabi Papesh, Investor Relations",
+        lines=["From Gabi's intake with Kev, 7 Dec 2026. Entry-level seat: analyst work plus real admin "
+               "(scheduling for Liz, calendar, the group inbox, electronic filing). Fundraising starts 4 Jan "
+               "(Fund 10, OZ, Core Plus); target hire by end of January.",
+               "Process: Kev shortlist with scorecards > weekly screen-share with Gabi > Gabi's Zoom > "
+               "30 minutes with an analyst > timed deck test (typos, numbers, one slide) > on-site."],
+        rec="Advance to Gabi / Hold / Decline",
+        must=["Smart, curious, eager, with grit; glad to do admin as well as analyst work",
+              "Interest in real estate (prior real estate exposure is a bonus); entry level",
+              "Strong GPA plus real extracurriculars (clubs, competitions, leadership)",
+              "Writes concisely and factually; resume and any sample read as their own, not AI-padded",
+              "Uses AI (Claude, Copilot) with judgment: checks the output and decides for themselves",
+              "Detail and number sense without the computer: catches typos, checks that figures add up",
+              "Bachelor's level preferred; a master's is fine only for a clearly strong candidate",
+              "Location: San Francisco office four days a week; local, or a firm plan to be"],
+        qs=["Why investor relations, and why real estate? What have you done to learn about it?",
+            "This seat is half admin: scheduling, the group inbox, filing. How do you feel about that, and how do you keep it tidy?",
+            "Tell me about a club, team or competition where you carried real weight. What did you own?",
+            "Walk me through something you wrote that went to a manager or client. How did you keep it short?",
+            "How do you use AI tools today? Tell me about a time the output was wrong and how you caught it.",
+            "Tell me about a time you caught a mistake in numbers or a document before it went out.",
+            "San Francisco office four days a week from the start: how does that fit? When could you start?",
+            "What are you looking for in base and total pay?"],
+    ),
     "dev": dict(
         role="Associate, Development Execution & Capital Projects (Santa Monica)",
         ha="Eric Snow (reports to Eric; Joe, Director, is the day-to-day player-coach)",
