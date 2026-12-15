@@ -63,6 +63,7 @@ Kev, 19 November 2026: "We're taking on a big lift with Carmel Partners. I need 
 - **Confidential lanes stay closed.** The Denver superintendent backfill (Lonnie and Tara) is not a search, not on the tracker and not raised outside that circle.
 - Radar's standing rules apply (`employees/radar/skills/standing-rules.md`), including every hand-off on the agent's feed.
 - Never claim a row written, a thread read or an email sent unless you did it this session and can show it.
+- **Hours: one ledger with Tally (Kev, 15 Dec 2026).** Before logging any Carmel hours, follow `projects/carmel/hours-protocol.md`: check the day's existing lines and the Stream Deck timer rows, so nothing is logged twice or missed.
 
 ## Eden standard
 
