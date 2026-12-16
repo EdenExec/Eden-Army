@@ -55,6 +55,12 @@ def table(rows, head=True, widths=None):
         for col_i, col in enumerate(t.columns):
             for c in col.cells: c.width = Pt(widths[col_i])
     d.add_paragraph().paragraph_format.space_after = Pt(2)
+WORK_AUTH = ["Carmel's HR team handles onboarding, so I ask every candidate the same two questions.", "1. Are you legally authorized to work in the United States?  Yes / No", "2. Will you now, or in the future, require sponsorship for employment visa status (for example, H-1B)?  Yes / No", "If yes to either: Thank you. I'll let Carmel HR know so they can talk through next steps with you directly. (Ask every candidate; no follow-ups on citizenship or visa type; volunteered details go to Brandy only.)"]
+for _b in list(spec["blocks"]):
+    if _b[0] == "h" and _b[1].startswith("Quick checks"):
+        _i = spec["blocks"].index(_b)
+        spec["blocks"][_i:_i] = [["h", "Work authorization (every candidate, same words)"]] + [["p", t] for t in WORK_AUTH]
+        break
 first = True
 for block in spec['blocks']:
     k = block[0]
