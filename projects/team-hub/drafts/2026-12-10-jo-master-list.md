@@ -97,7 +97,7 @@ Shared sheet with Crelate lead-bucket links (Scout): https://docs.google.com/spr
 |---|---|---|---|---|---|
 | **New** | Director of Capital Projects (passive headhunt) | To confirm | **Needs owner** | — | 12-09 |
 | **New** | Development Associate (Eric Snow's team, passive headhunt) | To confirm | **Needs owner** | — | 12-09 |
-| **New** | VP, Fund Management (backfill, passive headhunt) | New York NY | **Needs owner** | — | 12-09 |
+| **New** | VP, Construction (backfill for Kyle Becker, Senior VP Construction; passive headhunt) | New York NY | **Needs owner** | — | 12-09 |
 | **New** | Superintendent, Columbia Square (passive headhunt) | New York NY | **Needs owner** | — | 12-09 |
 
 ## Moss · 7 active

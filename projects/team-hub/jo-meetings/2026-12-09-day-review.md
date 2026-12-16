@@ -25,7 +25,7 @@ I can only read Crelate, so the notes below are for you or a recruiter to paste.
 
 ### Paste: Brandy Fulton (Carmel), 9 Dec
 
-> Gut check with Brandy and Stephanie Effros. Decision: candidate no's are reviewed in this standing gut check. Kev emails Stephanie a DQ list after each hiring-manager check-in. Two templates (keep-warm and simple thank-you); Stephanie decides. UKG auto-DQ email may not be firing; Brandy checking, and a UKG expert consult is being arranged. NY analyst: remote skills test while Elaine is in Australia is unresolved (Brandy). Sarah's design finalists onsite in SF 15-16 Dec (Stephanie books). Eden starts passive headhunts on: Director of Capital Projects, Development Associate (Eric Snow), VP Fund Management NYC (backfill), NYC Superintendent (Columbia Square). Kev sends a pipeline report by EOD Fri 11 Dec.
+> Gut check with Brandy and Stephanie Effros. Decision: candidate no's are reviewed in this standing gut check. Kev emails Stephanie a DQ list after each hiring-manager check-in. Two templates (keep-warm and simple thank-you); Stephanie decides. UKG auto-DQ email may not be firing; Brandy checking, and a UKG expert consult is being arranged. NY analyst: remote skills test while Elaine is in Australia is unresolved (Brandy). Sarah's design finalists onsite in SF 15-16 Dec (Stephanie books). Eden starts passive headhunts on: Director of Capital Projects, Development Associate (Eric Snow), VP Construction NYC (backfill for Kyle Becker, Senior VP Construction), NYC Superintendent (Columbia Square). Kev sends a pipeline report by EOD Fri 11 Dec.
 
 ## 2. New JOs: on the Team Hub board now
 
@@ -41,7 +41,7 @@ I added 10 rows today, all active and all queued for Scout. None has an owner ye
 | Hoffman | CSA PE backfill | Texas |
 | Carmel | Director of Capital Projects (passive) | To confirm |
 | Carmel | Development Associate, Eric Snow (passive) | To confirm |
-| Carmel | VP Fund Management backfill (passive) | New York |
+| Carmel | VP Construction backfill for Kyle Becker (passive) | New York |
 | Carmel | Superintendent, Columbia Square (passive) | New York |
 
 These VMG roles from the sync were already on the board, so I didn't add them again: 2 PMs (replacements), VDC, chief estimator, and 6 APMs (sits under PE/APM). One open question: is "Bobby's replacement" (High School 14, $20M, VA) a separate search? I left it off.
