@@ -54,3 +54,7 @@ Fridays:
 
 Playbook: employees/radar/skills/round-table-friday.md. Scripts: `npm run scorecard-rows`, `npm run card-pdf`.
 
+## Adding a person (new hire or anyone rejoining)
+
+Step by step: `employees/dean/skills/add-a-team-member.md`. There is no separate scorecard artifact per person since 13 Nov 2026 — everyone's folder lives inside the one Round Table artifact, and the starter tracker is `projects/workforce/hiring/starters.md`.
+
