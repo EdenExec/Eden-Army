@@ -170,8 +170,9 @@ var HUB=(function(){
 var $=function(id){return document.getElementById(id)};
 function h(t,a){var e=document.createElement(t);if(a)for(var k in a){if(k==='text')e.textContent=a[k];else if(k==='class')e.className=a[k];else if(k.slice(0,2)==='on')e[k]=a[k];else e.setAttribute(k,a[k])}for(var i=2;i<arguments.length;i++){var c=arguments[i];if(c==null||c===false)continue;e.appendChild(typeof c==='string'?document.createTextNode(c):c)}return e}
 var SLUG='kev',NAME='Kev';
-var FOLDERS=[['home','Home'],['sc','Scorecard'],['goals','Goals & Plans'],['edu','Continued Education'],['rev','Revenue & commission'],['pto','PTO']];
-var db=null,uid=null,canWrite=false,G={},GP={},GY=String(new Date().getFullYear()+(new Date().getMonth()===11?1:0)),EDU={},LEAD={edu:{},rev:{},pto:{}},REV=[],PTO=[],folder='home',gpart=-1,loaded=false,T={};
+var CRO=SLUG==='nick'||SLUG==='kev'; /* Kev, 17 Dec: top-down command center on Nick's and Kev's desks. */ /* Kev, 17 Dec: Nick's revenue folder is company-wide revenue, read from the CRO lens. */
+var FOLDERS=[['home','Home']].concat(CRO?[['cc','Command center']]:[]).concat([['sc','Scorecard'],['goals','Goals & Plans'],['edu','Continued Education'],['rev',CRO?'Company revenue':'Revenue & commission'],['pto','PTO']]).concat(CRO?[['rvw','Leadership review']]:[]);
+var db=null,uid=null,canWrite=false,G={},GP={},GY=String(new Date().getFullYear()+(new Date().getMonth()===11?1:0)),EDU={},LEAD={edu:{},rev:{},pto:{}},CO=null,COP=null,COF=null,COE=null,TEAM={},SUG=[],MODS=[],LVL=null,REV=[],PTO=[],folder='home',gpart=-1,loaded=false,T={};
 var H={owner:false,scState:'Loading…',scHot:false};
 function snap(x){return x&&x.exists!==false?(x.data?x.data():x):null}
 function copy(o){return JSON.parse(JSON.stringify(o||{}))}
@@ -276,17 +277,19 @@ var TRACKS=[
  {k:'401',hide:1,b:'401',t:'401',s:'Being written with Kev. Chapters land here when they’re ready.',c:[]}
 ];
 /* Kev, 17 Dec: hide 301 and 401 from the guys until they're fully baked. The owner sees them, and so does Nick on his own desk (Kev, 17 Dec). */
+function mergeMods(){TRACKS.forEach(function(t){t.c=t.c.filter(function(c){return !c[2]})});MODS.forEach(function(m){var t=TRACKS.filter(function(x){return x.k===m.track})[0];if(t&&!t.c.some(function(c){return c[0]===m.code}))t.c.push([m.code,m.title,1])})}
 function shown(){return TRACKS.filter(function(t){return !t.hide||H.owner||SLUG==='nick'})}
 function tdone(t){return t.c.length&&t.c.every(function(c){return EDU[c[0]]})}
 function tcount(t){return t.c.filter(function(c){return EDU[c[0]]}).length}
-function badges(){var b=$('badges');if(!b)return;b.innerHTML='';shown().forEach(function(t){if(!tdone(t))return;var ok=!!LEAD.edu[t.k];b.appendChild(h('span',{class:'bdg'+(ok?'':' pend'),title:t.t+(ok?' · signed off':' · waiting on leadership sign-off'),text:t.b}))})}
+function badges(){var b=$('badges');if(!b)return;b.innerHTML='';if(LVL&&LVL.level)b.appendChild(h('span',{class:'chip',style:'background:var(--chip);align-self:center;margin-right:4px',text:'Level · '+LVL.level}));shown().forEach(function(t){if(!tdone(t))return;var ok=!!LEAD.edu[t.k];b.appendChild(h('span',{class:'bdg'+(ok?'':' pend'),title:t.t+(ok?' · signed off':' · waiting on leadership sign-off'),text:t.b}))})}
 function pageEdu(){var s=h('section',null,h('h2',{text:'Continued Education'}),h('p',{class:'note',text:'Tick each chapter as you finish it: the Wednesday session plus its drill or proof. Finish a track and its badge goes on your name; leadership’s sign-off makes it solid.'}));
   shown().forEach(function(t){var n=tcount(t),pc=t.c.length?Math.round(n/t.c.length*100):0,ok=!!LEAD.edu[t.k];
-    var w=h('div',{class:'trk'},h('h3',null,h('span',{style:'font-size:15px;color:var(--ink);font-weight:800',text:t.t}),h('span',{text:t.c.length?n+' of '+t.c.length+(tdone(t)?(ok?' · signed off':' · waiting on sign-off'):''):'Coming'})),h('p',{class:'note',style:'margin:2px 0 4px',text:t.s+(t.hide?' Hidden from the team until it’s ready; only Kev and Nick see it.':'')}));
+    var w=h(CRO?'details':'div',{class:'trk'},h(CRO?'summary':'div',{style:CRO?'cursor:pointer;list-style-position:outside':''},h('h3',{style:'display:inline-flex;width:calc(100% - 20px)'},h('span',{style:'font-size:15px;color:var(--ink);font-weight:800',text:t.t}),h('span',{text:t.c.length?n+' of '+t.c.length+(tdone(t)?(ok?' · signed off':' · waiting on sign-off'):''):'Coming'})),h('p',{class:'note',style:'margin:2px 0 4px',text:t.s+(t.hide?' Hidden from the team until it’s ready; only Kev and Nick see it.':'')})));
+    if(CRO){w.appendChild(sugBox('Continued Education · '+t.t))}
     if(t.c.length)w.appendChild(h('div',{class:'prog'},h('i',{style:'width:'+pc+'%'})));
     t.c.forEach(function(c){var on=!!EDU[c[0]];var b=h('button',{class:'bx',type:'button','aria-pressed':String(on),'aria-label':c[0]+' '+c[1],text:on?'✓':''});if(!canWrite)b.disabled=true;
       b.onclick=function(){if(EDU[c[0]])delete EDU[c[0]];else EDU[c[0]]=today();saveDoc('edu/progress',{items:EDU},'edu');render()};
-      w.appendChild(h('div',{class:'chk'},b,h('div',null,h('span',{text:c[0]+'  '+c[1]}),on?h('small',{text:'Done '+dlabel(EDU[c[0]])}):null)))});
+      w.appendChild(h('div',{class:'chk'},b,h('div',null,h('span',{text:c[0]+'  '+c[1]}),c[2]?h('small',{text:'Added by leadership'}):null,on?h('small',{text:'Done '+dlabel(EDU[c[0]])}):null)))});
     if(H.owner&&tdone(t))w.appendChild(h('button',{type:'button',class:'btn sm'+(ok?' ghost':''),text:ok?'Signed off · undo':'Sign off '+t.b,onclick:function(){if(ok)delete LEAD.edu[t.k];else LEAD.edu[t.k]={at:new Date().toISOString()};saveDoc('lead/edu',LEAD.edu,'le');render()}}));
     s.appendChild(w)});
   return s}
@@ -325,6 +328,90 @@ function pageRev(){var yr=String(new Date().getFullYear());var cl=REV.filter(fun
       s.appendChild(h('div',{class:'item'},h('div',null,h('b',{text:(r.candidate||'')+' · '+(r.client||'')}),h('small',{text:[r.role,r.status,dlabel(r.date)].filter(Boolean).join(' · ')}),r.note?h('small',{text:r.note}):null,acts),right))})}
   list('Closed deals',cl);list('Pipeline',pi);return s}
 
+
+
+/* ---------- Command center (Nick and Kev; Kev, 17 Dec: "a top down command center for Nick") ----------
+   co/offices: Dean's office roll-up of the week's Crelate and CloudTalk numbers and scorecard stamps.
+   co/edu: every desk's continued-education progress. team/levels: each person's level and office (Nick sets).
+   cur/modules: modules Nick adds; Dean deploys them to every desk. sug/<id>: edit suggestions for the leadership review. */
+var LEVELS=['90-day','101','201','301','401'],OFFICES=['Vancouver','Boise'];
+var DEFOFF={evan:'Vancouver',noah:'Vancouver',andrew:'Vancouver',bridger:'Vancouver',kev:'Boise',nick:'Boise',evanm:'Boise'};
+var NAMES={evan:'Evan',noah:'Noah',andrew:'Juice',bridger:'Bridger',kev:'Kev',nick:'Nick',evanm:'Evan M'};
+function det(title,sub,open,body){var d=h('details',{class:'trk'});if(open)d.open=true;d.appendChild(h('summary',{style:'cursor:pointer'},h('h3',{style:'display:inline-flex;width:calc(100% - 20px)'},h('span',{style:'font-size:15px;color:var(--ink);font-weight:800',text:title}),h('span',{text:sub||''}))));d.appendChild(body);return d}
+function sugBox(where){var w=h('div',{class:'row',style:'margin:6px 0 10px'});var b=h('button',{type:'button',class:'btn sm ghost',text:'Suggest an edit'});
+  b.onclick=function(){w.innerHTML='';var ta=h('textarea',{placeholder:'What should be added or changed?'});var sv=h('button',{type:'button',class:'btn sm',text:'Send to leadership review'});
+    sv.onclick=function(){var t=(ta.value||'').trim();if(!t)return;var r={id:nid('s'),where:where,text:t,by:SLUG==='kev'?'Kev':'Nick',at:new Date().toISOString(),status:'New'};sv.disabled=true;
+      Promise.resolve(db.doc('sug/'+r.id).set(r)).then(function(){SUG.push(r);w.innerHTML='';w.appendChild(h('p',{class:'note',style:'margin:0',text:'Sent to the leadership review.'}))}).catch(function(){sv.disabled=false})};
+    w.appendChild(h('div',{style:'width:100%'},ta,h('div',{class:'row',style:'margin-top:6px'},sv)))};
+  w.appendChild(b);return w}
+function officeOf(sl){return (TEAM[sl]&&TEAM[sl].office)||DEFOFF[sl]||'Boise'}
+function officeBlock(){var w=h('div');var F=COF||{};var P=F.people||{};
+  if(!F.updated){w.appendChild(h('p',{class:'note',text:'Office numbers fill in when Dean runs the week’s roll-up.'}));return w}
+  w.appendChild(h('p',{class:'note',text:'Week of '+(F.weekLabel||F.weekOf||'')+(F.window?' · '+F.window:'')+'. Crelate and CloudTalk, rolled up by office.'}));
+  OFFICES.forEach(function(o){var ppl=Object.keys(P).filter(function(k){return officeOf(k)===o});if(!ppl.length)return;
+    var sum=function(f){return ppl.reduce(function(a,k){return a+(Number(P[k][f])||0)},0)};var st=ppl.filter(function(k){return P[k].stamped}).length;
+    var g=h('div',{class:'nums'});function n(v,l,r){g.appendChild(h('div',{class:'n'},h('b',{text:String(v)}),h('span',{text:l}),r?h('i',{text:r}):null))}
+    n(sum('dials'),'Dials');n(sum('rps'),'RPs',Math.round(sum('rps')/ppl.length)+' per person');n(sum('resumes'),'Resumes');n(sum('ptcs'),'PTCs');n(sum('ftis'),'FTIs');n(st+' of '+ppl.length,'Scorecards in');
+    var tb=h('tbody');ppl.sort(function(a,b){return (P[b].rps||0)-(P[a].rps||0)}).forEach(function(k){var x=P[k];tb.appendChild(h('tr',null,h('td',{class:'l',text:x.name||k}),h('td',{text:String(x.dials==null?'–':x.dials)}),h('td',{text:String(x.rps==null?'–':x.rps)}),h('td',{text:String(x.days_at_15==null?'–':x.days_at_15)}),h('td',{text:String(x.resumes==null?'–':x.resumes)}),h('td',{text:String(x.ftis==null?'–':x.ftis)}),h('td',{text:x.stamped?'✓':'–'})))});
+    var tbl=h('div',{class:'scroll'},h('table',null,h('thead',null,h('tr',null,h('th',{class:'l',text:'Person'}),h('th',{text:'Dials'}),h('th',{text:'RPs'}),h('th',{text:'Days 15'}),h('th',{text:'Res'}),h('th',{text:'FTIs'}),h('th',{text:'Card'}))),tb));
+    w.appendChild(det(o+' office',ppl.length+' people · '+sum('rps')+' RPs',true,h('div',null,g,tbl)))});return w}
+H.officeBlock=function(){return CRO?officeBlock():null};
+function teamBlock(){var w=h('div');var E=(COE&&COE.people)||{};var names=Object.assign({},DEFOFF);delete names.kev;var ids=Object.keys(names).concat(Object.keys(E).filter(function(k){return !(k in names)&&k!=='kev'}));
+  w.appendChild(h('p',{class:'note',text:'Set each person’s level and office; move them along when their track is done. Progress comes from their desks'+(COE&&COE.updated?' (synced '+new Date(COE.updated).toLocaleDateString('en-US',{month:'short',day:'numeric'})+')':'')+'.'}));
+  ids.forEach(function(k){var t=TEAM[k]||{},e=(E[k]&&E[k].items)||{},nm=(E[k]&&E[k].name)||NAMES[k]||k;var lv=t.level||'90-day';
+    var tr=TRACKS.filter(function(x){return x.b===lv.replace('-day','')||x.k===lv.replace('-day','')})[0];var done=tr?tr.c.filter(function(c){return e[c[0]]}).length:0,tot=tr?tr.c.length:0;
+    var sl=h('select',{'aria-label':nm+' level'});LEVELS.forEach(function(L){var o=h('option',{value:L,text:L});if(L===lv)o.selected=true;sl.appendChild(o)});
+    var of=h('select',{'aria-label':nm+' office'});OFFICES.forEach(function(L){var o=h('option',{value:L,text:L});if(L===officeOf(k))o.selected=true;of.appendChild(o)});
+    function setT(f,v){TEAM[k]=Object.assign({},TEAM[k]||{level:lv,office:officeOf(k)},(function(){var o={};o[f]=v;return o})(),{at:new Date().toISOString()});saveDoc('team/levels',TEAM,'tl');render()}
+    sl.onchange=function(){setT('level',sl.value)};of.onchange=function(){setT('office',of.value)};
+    var nx=LEVELS[LEVELS.indexOf(lv)+1];
+    w.appendChild(h('div',{class:'item'},h('div',{style:'flex:1'},h('b',{text:nm}),h('small',{text:lv+' track · '+done+' of '+tot+' chapters'}),h('div',{class:'prog'},h('i',{style:'width:'+(tot?Math.round(done/tot*100):0)+'%'})),
+      h('div',{class:'row',style:'margin-top:6px'},sl,of,nx?h('button',{type:'button',class:'btn sm'+(tot&&done===tot?'':' ghost'),text:'Move to '+nx,onclick:function(){setT('level',nx)}}):null))))});
+  return w}
+function modBlock(){var w=h('div');w.appendChild(h('p',{class:'note',text:'Add a learning module to a track. It shows on your desk now and goes out to everyone’s desk at the next sync.'}));
+  var r={track:'101'};var tk=h('select',{'aria-label':'Track'});TRACKS.forEach(function(t){tk.appendChild(h('option',{value:t.k,text:t.t}))});tk.value='101';tk.onchange=function(){r.track=tk.value};
+  var cd=h('input',{type:'text',placeholder:'Code, e.g. 3.11'}),tt=h('input',{type:'text',placeholder:'Module title'});var msg=h('p',{class:'note req',hidden:'hidden'});
+  var add=h('button',{type:'button',class:'btn',text:'Add module',onclick:function(){var c=(cd.value||'').trim(),t=(tt.value||'').trim();if(!c||!t){msg.hidden=false;msg.textContent='Add a code and a title.';return}
+    MODS=MODS.filter(function(m){return m.code!==c});MODS.push({track:r.track,code:c,title:t,by:SLUG==='kev'?'Kev':'Nick',added:today()});saveDoc('cur/modules',{list:MODS},'cm');mergeMods();render()}});
+  w.appendChild(h('div',{class:'form'},h('div',{class:'two'},h('label',{class:'f'},h('span',{text:'Track'}),tk),h('label',{class:'f'},h('span',{text:'Code'}),cd),h('label',{class:'f'},h('span',{text:'Title'}),tt)),msg,add));
+  MODS.forEach(function(m){w.appendChild(h('div',{class:'item'},h('div',null,h('b',{text:m.code+'  '+m.title}),h('small',{text:'Track '+m.track+' · added '+dlabel(m.added)+' by '+m.by})),h('button',{type:'button',class:'btn sm ghost',text:'Remove',onclick:function(){MODS=MODS.filter(function(x){return x.code!==m.code});saveDoc('cur/modules',{list:MODS},'cm');mergeMods();render()}})))});
+  return w}
+function pageCC(){var s=h('section',null,h('h2',{text:'Command center'}),h('p',{class:'note',text:'Top down: offices, people and the curriculum. Open a section to work in it.'}));
+  s.appendChild(det('Offices this week',COF&&COF.weekLabel?'Week of '+COF.weekLabel:'',true,officeBlock()));
+  var D=(CO&&CO.deals)||[],yr=String(new Date().getFullYear());var byO={};D.forEach(function(r){if(r.kind!=='closed'||r.status==='Fell off'||String(r.date||'').slice(0,4)!==yr)return;var o=officeOf(r.slug||'');byO[o]=(byO[o]||0)+credit(r)});
+  s.appendChild(det('Revenue by office',yr,false,h('div',null,OFFICES.map(function(o){return h('div',{class:'item'},h('b',{text:o}),h('div',{class:'amt',text:money(byO[o]||0)}))}).concat([h('p',{class:'note',text:'Full detail is in Company revenue.'})]).reduce(function(a,e){a.appendChild(e);return a},h('div')))));
+  s.appendChild(det('Team ramps and levels','',false,teamBlock()));
+  s.appendChild(det('Curriculum: add a learning module',MODS.length+' added',false,modBlock()));
+  var nw=SUG.filter(function(x){return x.status==='New'}).length;
+  s.appendChild(det('Suggest an edit',nw+' waiting in leadership review',false,sugBox('Command center')));
+  return s}
+function pageRvw(){var s=h('section',null,h('h2',{text:'Leadership review'}),h('p',{class:'note',text:'Concepts and edits to add, sent from anywhere on this desk. Kev marks each one; Dean folds accepted ones into Eden University and the desks.'}),sugBox('General'));
+  if(!SUG.length){s.appendChild(h('p',{class:'note',text:'Nothing waiting.'}));return s}
+  SUG.slice().sort(function(a,b){return String(b.at).localeCompare(String(a.at))}).forEach(function(x){var acts=h('div',{class:'row',style:'margin-top:6px'});
+    ['Accepted','Parked','Declined'].forEach(function(v){acts.appendChild(h('button',{type:'button',class:'btn sm'+(x.status===v?'':' ghost'),text:v,onclick:function(){x.status=x.status===v?'New':v;Promise.resolve(db.doc('sug/'+x.id).set(copy(x))).then(render)}}))});
+    s.appendChild(h('div',{class:'item'},h('div',{style:'flex:1'},h('b',{text:x.text}),h('small',{text:[x.where,x.by,dlabel((x.at||'').slice(0,10))].filter(Boolean).join(' · ')}),acts),h('span',{class:'chip',style:'background:var(--chip)',text:x.status||'New'})))});
+  return s}
+
+/* ---------- Company revenue, CRO view (Nick's desk only) ----------
+   co/summary is written by Dean from every desk's reported deals: recruiter, candidate, client, role, date, fee, share, status, kind.
+   Commission is never copied here. */
+function pageCo(){var w=h('div'),yr=String(new Date().getFullYear()),D=(CO&&CO.deals)||[];
+  var s=h('section',null,h('h2',{text:'Company revenue · '+yr}),h('p',{class:'note',text:CO&&CO.updated?'Every recruiter’s reported deals, rolled up '+new Date(CO.updated).toLocaleString('en-US',{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+'. Fees and shares only; commission stays on each person’s own desk.':'The roll-up fills in after the first Friday the team reports deals on their desks.'}));
+  var cl=D.filter(function(r){return r.kind==='closed'&&r.status!=='Fell off'&&String(r.date||'').slice(0,4)===yr}),pi=D.filter(function(r){return r.kind!=='closed'}),fo=D.filter(function(r){return r.kind==='closed'&&r.status==='Fell off'&&String(r.date||'').slice(0,4)===yr});
+  var tot=cl.reduce(function(a,r){return a+credit(r)},0),pip=pi.reduce(function(a,r){return a+credit(r)},0),uninv=cl.filter(function(r){return r.status==='Offer accepted'||r.status==='Started'}).reduce(function(a,r){return a+credit(r)},0);
+  var g=h('div',{class:'nums'});function n(v,l,r){g.appendChild(h('div',{class:'n'},h('b',{text:v}),h('span',{text:l}),r?h('i',{text:r}):null))}
+  n(money(tot),'Revenue '+yr,cl.length+' placement'+(cl.length===1?'':'s'));n(money(cl.length?tot/cl.length:0),'Average fee');n(money(pip),'Pipeline',pi.length+' open');n(money(uninv),'Not yet invoiced','Accepted or started');s.appendChild(g);
+  if(fo.length)s.appendChild(h('p',{class:'note',text:fo.length+' fell off this year ('+money(fo.reduce(function(a,r){return a+credit(r)},0))+').'}));
+  function by(key,title){var m={};cl.forEach(function(r){var k=r[key]||'—';m[k]=m[k]||{n:0,v:0,p:0};m[k].n++;m[k].v+=credit(r)});pi.forEach(function(r){var k=r[key]||'—';m[k]=m[k]||{n:0,v:0,p:0};m[k].p+=credit(r)});
+    var ks=Object.keys(m).sort(function(a,b){return m[b].v-m[a].v});if(!ks.length)return;var mx=Math.max.apply(null,ks.map(function(k){return m[k].v}))||1;
+    s.appendChild(h('h2',{style:'margin-top:22px',text:title}));
+    ks.forEach(function(k){s.appendChild(h('div',{class:'item'},h('div',{style:'flex:1'},h('b',{text:k}),h('small',{text:m[k].n+' placed · '+money(m[k].p)+' in pipeline'}),h('div',{class:'prog'},h('i',{style:'width:'+Math.round(m[k].v/mx*100)+'%'}))),h('div',{class:'amt',text:money(m[k].v)})))})}
+  by('recruiter','By recruiter');by('client','By client');
+  function list(t,arr){if(!arr.length)return;s.appendChild(h('h2',{style:'margin-top:22px',text:t}));arr.slice().sort(function(a,b){return String(b.date||'').localeCompare(String(a.date||''))}).slice(0,25).forEach(function(r){
+    s.appendChild(h('div',{class:'item'},h('div',null,h('b',{text:(r.client||'')+' · '+(r.role||r.candidate||'')}),h('small',{text:[r.recruiter,r.candidate,r.status,dlabel(r.date)].filter(Boolean).join(' · ')})),h('div',{class:'amt'},h('div',{text:money(credit(r))}),Number(r.share)<100?h('small',{text:r.share+'% of '+money(r.fee)}):null)))})}
+  list('Pipeline',pi);list('Closed this year',cl);
+  w.appendChild(s);var mine=pageRev();mine.querySelector('h2').textContent='My own deals & commission';w.appendChild(mine);return w}
+
 /* ---------- PTO ---------- */
 function ptoStatus(p){return LEAD.pto[p.id]||'Requested'}
 function offDays(){var m={};PTO.forEach(function(p){var st=ptoStatus(p);if(st==='Declined')return;var a=new Date(p.start+'T12:00:00'),b=new Date((p.end||p.start)+'T12:00:00');for(var d=new Date(a);d<=b;d.setDate(d.getDate()+1)){var k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');if(m[k]!=='off')m[k]=st==='Approved'?'off':'req'}});return m}
@@ -341,6 +428,20 @@ function ptoForm(done){var r={start:'',end:'',kind:'PTO',note:''};
     r.id=nid('p');r.created=new Date().toISOString();sv.disabled=true;status('Saving…');
     Promise.resolve(db.doc('pto/'+r.id).set(copy(r))).then(function(){status('Saved '+stamp());PTO.push(copy(r));done&&done(r)}).catch(function(e){sv.disabled=false;msg.hidden=false;msg.textContent='Did not save ('+((e&&e.code)||'error')+').'})}});
   return h('div',{class:'form'},h('b',{text:'Request time off'}),h('div',{class:'two'},di('start','First day off'),di('end','Last day off'),h('label',{class:'f','for':'pt-kind'},h('span',{text:'Type'}),kd)),h('label',{class:'f','for':'pt-note'},h('span',{text:'Note (optional)'}),nt),msg,h('div',{class:'row'},sv,h('button',{type:'button',class:'btn ghost',text:'Cancel',onclick:function(){done&&done(null)}})))}
+
+/* Kev, 17 Dec: Nick sees everyone's PTO use and requests from the COO lens. co/pto is written by Dean from every desk: {updated, items:[{person, start, end, kind, status}]}. */
+function workdays(a,b){var n=0,d=new Date(a+'T12:00:00'),e=new Date((b||a)+'T12:00:00');for(;d<=e;d.setDate(d.getDate()+1)){var w=d.getDay();if(w&&w<6)n++}return n}
+function pageTeamPto(){var I=(COP&&COP.items)||[],t=today(),yr=String(new Date().getFullYear()),s=h('section',null,h('h2',{text:'Team time off'}),h('p',{class:'note',text:COP&&COP.updated?'Everyone’s requests from their desks, rolled up '+new Date(COP.updated).toLocaleString('en-US',{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+'. Kev approves on each person’s desk.':'The roll-up fills in once the team starts requesting time off on their desks.'}));
+  var up=I.filter(function(p){return (p.end||p.start)>=t&&p.status!=='Declined'}).sort(function(a,b){return String(a.start).localeCompare(String(b.start))});
+  var soon=up.filter(function(p){return p.start<=new Date(Date.now()+42*86400000).toISOString().slice(0,10)});
+  var g=h('div',{class:'nums'});function n(v,l,r){g.appendChild(h('div',{class:'n'},h('b',{text:v}),h('span',{text:l}),r?h('i',{text:r}):null))}
+  n(String(soon.length),'Out in the next 6 weeks');n(String(I.filter(function(p){return p.status==='Requested'&&(p.end||p.start)>=t}).length),'Waiting on approval');s.appendChild(g);
+  s.appendChild(h('h2',{style:'margin-top:18px',text:'Coming up'}));
+  if(!up.length)s.appendChild(h('p',{class:'note',text:'Nobody has time off booked.'}));
+  up.forEach(function(p){s.appendChild(h('div',{class:'item'},h('div',null,h('b',{text:(p.person||'')+' · '+dlabel(p.start)+(p.end&&p.end!==p.start?' to '+dlabel(p.end):'')}),h('small',{text:[p.kind,workdays(p.start,p.end)+' workday'+(workdays(p.start,p.end)===1?'':'s')].filter(Boolean).join(' · ')})),h('span',{class:'chip '+(p.status==='Approved'?'ok':''),style:p.status==='Approved'?'':'background:var(--chip)',text:p.status||'Requested'})))});
+  var used={};I.forEach(function(p){if(p.status!=='Approved'||String(p.start).slice(0,4)!==yr||p.kind==='Out of office, still working')return;used[p.person]=(used[p.person]||0)+workdays(p.start,p.end)});
+  var ks=Object.keys(used).sort();if(ks.length){s.appendChild(h('h2',{style:'margin-top:22px',text:'Approved days off, '+yr}));ks.forEach(function(k){s.appendChild(h('div',{class:'item'},h('b',{text:k}),h('div',{class:'amt',text:used[k]+' day'+(used[k]===1?'':'s')})))})}
+  return s}
 var ptoOpen=false;
 function ptoList(only){var t=today(),arr=PTO.filter(function(p){return only?(p.end||p.start)>=t:true}).sort(function(a,b){return String(a.start).localeCompare(String(b.start))});var w=h('div');
   if(!arr.length){w.appendChild(h('p',{class:'note',text:only?'Nothing coming up.':'No requests yet.'}));return w}
@@ -371,14 +472,14 @@ function pageHome(){var s=h('div');
   var next=PTO.filter(function(p){return (p.end||p.start)>=today()&&ptoStatus(p)!=='Declined'}).sort(function(a,b){return String(a.start).localeCompare(String(b.start))})[0];
   var cur=shown().filter(function(t){return t.c.length&&!tdone(t)})[0];
   var yr=String(new Date().getFullYear()),pl=REV.filter(function(r){return r.kind==='closed'&&r.status!=='Fell off'&&String(r.date||'').slice(0,4)===yr}).length;
-  var tiles=[['sc','Scorecard',H.scState,H.scHot],['goals','Goals & Plans','10-5-3-1 · '+GY+' · '+gp+'% filled in'],['edu','Continued Education',cur?cur.t+' · '+tcount(cur)+' of '+cur.c.length:'All tracks done'],['rev','Revenue & commission',pl+' placement'+(pl===1?'':'s')+' in '+yr],['pto','PTO',next?'Next: '+dlabel(next.start)+' · '+ptoStatus(next):'Nothing booked']];
+  var tiles=[['sc','Scorecard',H.scState,H.scHot],['goals','Goals & Plans','10-5-3-1 · '+GY+' · '+gp+'% filled in'],['edu','Continued Education',cur?cur.t+' · '+tcount(cur)+' of '+cur.c.length:'All tracks done'],['rev',CRO?'Company revenue':'Revenue & commission',CRO&&CO&&CO.deals?CO.deals.filter(function(r){return r.kind==='closed'&&r.status!=='Fell off'&&String(r.date||'').slice(0,4)===yr}).length+' company placements in '+yr:pl+' placement'+(pl===1?'':'s')+' in '+yr],['pto','PTO',next?'Next: '+dlabel(next.start)+' · '+ptoStatus(next):'Nothing booked']];
   var g=h('div',{class:'tiles'});tiles.forEach(function(t){g.appendChild(h('button',{type:'button',class:'tile'+(t[3]?' hot':''),onclick:function(){go(t[0])}},h('b',{text:t[1]}),h('span',{text:t[2]})))});
   s.appendChild(g);return s}
 function nav(){var n=$('folders');n.innerHTML='';FOLDERS.forEach(function(f){n.appendChild(h('button',{type:'button','aria-current':String(f[0]===folder),text:f[1],onclick:function(){go(f[0])}}))})}
 function render(){nav();badges();var fx=$('fx'),sc=$('fsc');$('doc').textContent=folder==='home'?'Your desk':FOLDERS.filter(function(f){return f[0]===folder})[0][1];
   sc.hidden=folder!=='sc';fx.hidden=folder==='sc';if(folder==='sc')return;fx.innerHTML='';fx.appendChild(h('div',{id:'fxmsg',class:'banner',hidden:'hidden'}));
   if(!loaded&&folder!=='home'){fx.appendChild(h('p',{class:'note',text:'Loading…'}));return}
-  fx.appendChild(folder==='home'?pageHome():folder==='goals'?pageGoals():folder==='edu'?pageEdu():folder==='rev'?pageRev():pagePto())}
+  fx.appendChild(folder==='home'?pageHome():folder==='goals'?pageGoals():folder==='edu'?pageEdu():folder==='cc'?pageCC():folder==='rvw'?pageRvw():folder==='rev'?(CRO?pageCo():pageRev()):(CRO?(function(){var w=h('div');w.appendChild(pageTeamPto());w.appendChild(pagePto());return w})():pagePto()))}
 function go(f){folder=f;gpart=-1;revOpen=null;ptoOpen=false;try{localStorage.setItem('hub-f-'+SLUG,f)}catch(e){}render();window.scrollTo(0,0)}
 async function loadAll(){
   async function one(p){try{return snap(await db.doc(p).get())}catch(e){return null}}
@@ -387,7 +488,8 @@ async function loadAll(){
   EDU=copy((await one('edu/progress')||{}).items);
   LEAD.edu=copy(await one('lead/edu'));LEAD.rev=copy(await one('lead/rev'));LEAD.pto=copy(await one('lead/pto'));
   ['edu','rev','pto'].forEach(function(k){delete LEAD[k].updated});
-  REV=await coll('rev');PTO=await coll('pto');loaded=true;render()}
+  REV=await coll('rev');PTO=await coll('pto');if(CRO){CO=await one('co/summary');COP=await one('co/pto');COF=await one('co/offices');COE=await one('co/edu');TEAM=copy(await one('team/levels'));delete TEAM.updated;SUG=await coll('sug')}
+  MODS=((await one('cur/modules'))||{}).list||[];LVL=await one('lead/level');mergeMods();loaded=true;render()}
 H.boot=function(d,u,cw){db=d;uid=u;canWrite=!!cw;try{var f=localStorage.getItem('hub-f-'+SLUG);if(f&&FOLDERS.some(function(x){return x[0]===f}))folder=f}catch(e){}render();loadAll()};
 H.refresh=function(){if(folder==='home'||folder==='sc')render()};
 H.fail=function(t){$('fx').innerHTML='';$('fx').appendChild(h('div',{class:'banner',text:t}));$('folders').innerHTML=''};
@@ -440,6 +542,8 @@ function fld(store,key,label,help,req,type){
 function bx(arrName,i,label,short){var on=!!A[arrName][i];var b=h('button',{class:'bx'+(short?' short':''),type:'button','aria-pressed':String(on),'aria-label':label,text:on?'✓':''});if(locked)b.disabled=true;b.onclick=function(){var one=arrName==='cv'&&i%3===2&&!A.cv[i];if(one){for(var k=2;k<21;k+=3)A.cv[k]=false}A[arrName][i]=!A[arrName][i];if(one){save('a');renderNav();go(cur);return}b.setAttribute('aria-pressed',String(A[arrName][i]));b.textContent=A[arrName][i]?'✓':'';save('a');if(arrName!=='cv')updScore();renderNav()};return b}
 
 function pageNumbers(){
+  var ob=HUB.officeBlock&&HUB.officeBlock();if(ob){var os=h('section',null,h('h2',{text:'Offices this week'}),ob);var wrap=h('div');wrap.appendChild(os);var mine=pageNumbersMine();wrap.appendChild(mine);return wrap}return pageNumbersMine()}
+function pageNumbersMine(){
   var s=h('section',null,h('h2',{text:'Your numbers'}),h('p',{class:'note',text:pre&&pre.window?'Crelate and CloudTalk, '+pre.window+'. Read them, don’t retype them.':'Numbers load from Crelate before the Power Hour.'}));
   if(pre){var g=h('div',{class:'nums'});
     function n(v,l,r){g.appendChild(h('div',{class:'n'},h('b',{text:v==null?'–':String(v)}),h('span',{text:l}),r?h('i',{text:r}):null))}

@@ -57,3 +57,11 @@ Kev: "When they go to their individual artifacts, it should be a hub that has mu
 - Dean never reads or reports rev, goals income answers or anything under data/users. Revenue and commission stay between the recruiter and Kev.
 - **Live 17 Dec 2026 ~8:40 AM PT (Kev: "lets take these live for all of the guys").** All six desks republished from hub-template.html with the new rules and runtime contract 0.2.110 (the version the test ran on). Rebuild: `python3 build.py hub-template.html hubout`. `template.html` is now the old scorecard-only page, kept for reference.
 - Evan M (evanm) has a new desk: https://claude.ai/artifact/SJT2qqTEq5n644tk3DpUmL. Kev shares it with him as Contributor. His scorecard is still on the Round Table this week (no meta/week seeded here), so his Scorecard folder reads "not open yet" until Kev moves him to the desk flow; the Thursday seed and Friday pull tasks don't include him yet.
+
+## Leader view: Nick and Kev (Kev's comments on Nick's desk, 17 Dec 2026)
+- `CRO` flag = slug nick or kev. Adds a **Command center** folder: offices this week (co/offices), revenue by office, team ramps and levels (team/levels: level 90-day to 401, office), curriculum modules (cur/modules), suggest an edit (sug/<id>). Adds a **Leadership review** folder: suggestions with Accepted, Parked or Declined.
+- Revenue folder becomes **Company revenue** (co/summary: every desk's deals, fees and shares only, never commission) with their own deals below. PTO folder opens on **Team time off** (co/pto).
+- The scorecard Numbers tab opens on the office view for leaders.
+- Extra rules on Nick's and Kev's desks only: team, sug, cur read and write interact.
+- Recruiter desks read cur/modules (merged into tracks, "Added by leadership") and lead/level (Level chip under the name).
+- Dean's sync (manual until Kev picks a schedule): every desk's rev → co/summary (strip comm), pto + lead/pto → co/pto, edu/progress → co/edu (with slug), Round Table scpre + stamps → co/offices, on both leader desks; Nick's cur/modules → every desk's cur/modules; team/levels → each desk's lead/level. Office default: Vancouver = evan, noah, andrew, bridger; Boise = kev, nick, evanm.
