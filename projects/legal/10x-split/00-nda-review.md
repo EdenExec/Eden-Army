@@ -20,3 +20,6 @@ Analysis only, not legal advice.
 7. Evidence line for section 4: records made at the time (ATS entry dates) show what a Party already had.
 8. Title consistency: "Founding Partner / President" here, "Founder & President" on the Carmel and Baker documents.
 9. Put it on EPG letterhead as a Google Doc, like the 1099 offers.
+
+## On letterhead (17 Dec 2026)
+Google Doc 17J1MzgdbDdsBp2L2pyJuLnafuaKIWp89jX27UEw7HF0, 1099 Partners folder. Copied word for word from the PDF; the five fixes above are NOT applied yet.
