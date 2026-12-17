@@ -275,14 +275,14 @@ var TRACKS=[
  {k:'301',hide:1,b:'301',t:'301 · Pod leader',s:'Year 2 on, by invitation',c:[['5.1','Leading a pod: daily stand-up, weekly plan, Friday review'],['5.2','Coaching others: scorecards, one-to-ones'],['5.3','Quality control: submittal QC, Crelate audits, depth-chart checks'],['5.4','Lead generation operations'],['5.5','Commission and payroll process (process only)'],['5.6','Running a hiring class'],['5.7','Account leadership: RPO clients, weekly client calls']]},
  {k:'401',hide:1,b:'401',t:'401',s:'Being written with Kev. Chapters land here when they’re ready.',c:[]}
 ];
-/* Kev, 17 Dec: hide 301 and 401 from the guys until they're fully baked. Only the owner sees them. */
-function shown(){return TRACKS.filter(function(t){return !t.hide||H.owner})}
+/* Kev, 17 Dec: hide 301 and 401 from the guys until they're fully baked. The owner sees them, and so does Nick on his own desk (Kev, 17 Dec). */
+function shown(){return TRACKS.filter(function(t){return !t.hide||H.owner||SLUG==='nick'})}
 function tdone(t){return t.c.length&&t.c.every(function(c){return EDU[c[0]]})}
 function tcount(t){return t.c.filter(function(c){return EDU[c[0]]}).length}
 function badges(){var b=$('badges');if(!b)return;b.innerHTML='';shown().forEach(function(t){if(!tdone(t))return;var ok=!!LEAD.edu[t.k];b.appendChild(h('span',{class:'bdg'+(ok?'':' pend'),title:t.t+(ok?' · signed off':' · waiting on leadership sign-off'),text:t.b}))})}
 function pageEdu(){var s=h('section',null,h('h2',{text:'Continued Education'}),h('p',{class:'note',text:'Tick each chapter as you finish it: the Wednesday session plus its drill or proof. Finish a track and its badge goes on your name; leadership’s sign-off makes it solid.'}));
   shown().forEach(function(t){var n=tcount(t),pc=t.c.length?Math.round(n/t.c.length*100):0,ok=!!LEAD.edu[t.k];
-    var w=h('div',{class:'trk'},h('h3',null,h('span',{style:'font-size:15px;color:var(--ink);font-weight:800',text:t.t}),h('span',{text:t.c.length?n+' of '+t.c.length+(tdone(t)?(ok?' · signed off':' · waiting on sign-off'):''):'Coming'})),h('p',{class:'note',style:'margin:2px 0 4px',text:t.s+(t.hide?' Hidden from the team until it’s ready; only you see it.':'')}));
+    var w=h('div',{class:'trk'},h('h3',null,h('span',{style:'font-size:15px;color:var(--ink);font-weight:800',text:t.t}),h('span',{text:t.c.length?n+' of '+t.c.length+(tdone(t)?(ok?' · signed off':' · waiting on sign-off'):''):'Coming'})),h('p',{class:'note',style:'margin:2px 0 4px',text:t.s+(t.hide?' Hidden from the team until it’s ready; only Kev and Nick see it.':'')}));
     if(t.c.length)w.appendChild(h('div',{class:'prog'},h('i',{style:'width:'+pc+'%'})));
     t.c.forEach(function(c){var on=!!EDU[c[0]];var b=h('button',{class:'bx',type:'button','aria-pressed':String(on),'aria-label':c[0]+' '+c[1],text:on?'✓':''});if(!canWrite)b.disabled=true;
       b.onclick=function(){if(EDU[c[0]])delete EDU[c[0]];else EDU[c[0]]=today();saveDoc('edu/progress',{items:EDU},'edu');render()};
