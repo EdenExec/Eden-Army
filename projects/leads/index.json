@@ -873,6 +873,27 @@
       "stage": "landed"
     },
     {
+      "title": "EL-038 · 2026-12-17 · SAK · Concrete PM, Portland OR · 192 leads",
+      "landedAt": "2026-12-17",
+      "phonesAt": null,
+      "crelateAt": null,
+      "movedAt": null,
+      "note": "",
+      "file": "2026-12-17-sak-portland-concrete-pm.csv",
+      "rows": 192,
+      "tiers": {
+        "1": 30,
+        "2": 121,
+        "3": 41
+      },
+      "built": "2026-12-17",
+      "discreet": false,
+      "driveUrl": "https://docs.google.com/spreadsheets/d/1eYRdw0F4dozykDT4THNn5fH2UAwkGrkj4iUaYToetM8/edit",
+      "status": "ok",
+      "errors": 0,
+      "stage": "landed"
+    },
+    {
       "title": null,
       "landedAt": "2026-12-16",
       "phonesAt": null,

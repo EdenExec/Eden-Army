@@ -1,0 +1,1 @@
+- 2026-12-17: SAK (SAK Builders, Swinerton's concrete arm, Sumner WA) needs concrete PMs in Portland. EL-038, 192 leads (T1 30), sheet 1eYRdw0F4dozykDT4THNn5fH2UAwkGrkj4iUaYToetM8. Seed Oscar Gutierrez (Largo, APM). Largo has an Oregon op. Pure concrete-sub pool in PDX is thin; volume is self-perform GCs. Pence Kelly + Promethean rows removed.
