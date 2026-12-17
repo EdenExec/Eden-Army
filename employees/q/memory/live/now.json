@@ -1,8 +1,8 @@
 {
-  "task": "t-202612112025-inqt: Industry Info and Flip Marketing added per person to the board counts, scorecard prefill, scorecard-rows, board UI and Dean's spec (activities, not unique contacts). VerbIds read from GET activitytypes.",
-  "since": "2026-12-13T14:40:00Z",
+  "task": "t-202612090826-qsum: closed. Stand Up Tomorrow (trig_016GSTsKArqZBPRZc2ZzFaTj) model switch to claude-opus-5-5 confirmed by Kev's Done tap 14 Dec 2026 4:54pm PT. Live routine config not readable from here, so not independently verified. employees/radar/routines.yaml already lists claude-opus-5-5; no repo note listed the switch as pending.",
+  "since": "2026-12-15T00:00:00Z",
   "state": "done",
   "blockedOn": null,
-  "next": "Uncommitted in repo. Regenerate the board before the scorecard opens Thu 17 Dec 5pm PT. 3 unrelated npm test failures (office tools.json eden-daily link, barnabas compiled subagent stale).",
-  "updated": "2026-12-13T14:55:00Z"
+  "next": "Uncommitted in repo. Regenerate the board before the scorecard opens Thu 17 Dec 5pm PT (t-202612112025-inqt). 3 unrelated npm test failures (office tools.json eden-daily link, barnabas compiled subagent stale).",
+  "updated": "2026-12-15T00:00:00Z"
 }
