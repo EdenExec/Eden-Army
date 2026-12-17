@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-27T17:55:41.327Z",
-  "as_of": "Fri 27 Nov 2026, 9:55 AM PT",
+  "generated_at": "2026-12-17T18:49:11.416Z",
+  "as_of": "Thu 17 Dec 2026, 10:49 AM PT",
   "source": "Crelate API v3, read-only (Crelate stays the system of record)",
   "week": {
-    "start": "2026-11-22",
-    "mon_start": "2026-11-23",
-    "prior_mon_start": "2026-11-16",
-    "four_start": "2026-10-26",
-    "through": "2026-11-27",
+    "start": "2026-12-13",
+    "mon_start": "2026-12-14",
+    "prior_mon_start": "2026-12-07",
+    "four_start": "2026-11-16",
+    "through": "2026-12-17",
     "partial": true,
-    "label": "Sun 22 Nov to Fri 27 Nov",
+    "label": "Sun 13 Dec to Thu 17 Dec",
     "note": "Weeks run Sunday to Saturday, Pacific. A week in progress is compared with last week to the same point, not with last week's full total."
   },
   "last_week": {
-    "start": "2026-11-15",
-    "end": "2026-11-21",
-    "same_point_through": "2026-11-20T17:55:41.327Z",
-    "label": "Sun 15 Nov to Sat 21 Nov"
+    "start": "2026-12-06",
+    "end": "2026-12-12",
+    "same_point_through": "2026-12-10T18:49:11.416Z",
+    "label": "Sun 6 Dec to Sat 12 Dec"
   },
   "goals": {
     "rps_per_day": 15,
@@ -40,135 +40,81 @@
     "ptcs": "Presented to client, unique contacts.",
     "subs": "Submittal and Files, unique contacts.",
     "ftis": "First-time interviews, unique contacts.",
+    "industry": "Industry Info activities logged (Kev, 11 Dec 2026), counted as activities.",
+    "flips": "Flip Marketing activities logged, counted as activities.",
     "offers": "Contacts moved into an Offer stage on a job, by the person who moved them."
   },
   "team": {
     "this": {
-      "rps": 157,
-      "mps": 3,
+      "rps": 377,
+      "mps": 17,
       "resumes": 14,
-      "ptcs": 5,
-      "subs": 4,
-      "ftis": 1,
+      "ptcs": 7,
+      "subs": 2,
+      "ftis": 3,
+      "industry": 2,
+      "flips": 3,
       "offers": 0
     },
     "last_same": {
-      "rps": 301,
-      "mps": 5,
-      "resumes": 17,
-      "ptcs": 12,
-      "subs": 10,
-      "ftis": 8,
+      "rps": 317,
+      "mps": 16,
+      "resumes": 20,
+      "ptcs": 10,
+      "subs": 7,
+      "ftis": 10,
+      "industry": 2,
+      "flips": 14,
       "offers": 0
     },
     "last_full": {
-      "rps": 301,
-      "mps": 5,
-      "resumes": 17,
-      "ptcs": 12,
-      "subs": 10,
-      "ftis": 8,
+      "rps": 403,
+      "mps": 16,
+      "resumes": 28,
+      "ptcs": 13,
+      "subs": 9,
+      "ftis": 12,
+      "industry": 2,
+      "flips": 16,
       "offers": 0
     }
   },
   "desk": {
     "this": {
-      "rps": 176,
-      "mps": 3,
-      "resumes": 17,
-      "ptcs": 21,
-      "subs": 4,
-      "ftis": 4,
+      "rps": 434,
+      "mps": 28,
+      "resumes": 20,
+      "ptcs": 8,
+      "subs": 3,
+      "ftis": 5,
+      "industry": 2,
+      "flips": 4,
       "offers": 0
     },
     "last_same": {
-      "rps": 362,
-      "mps": 12,
-      "resumes": 31,
-      "ptcs": 28,
-      "subs": 11,
-      "ftis": 22,
+      "rps": 341,
+      "mps": 24,
+      "resumes": 24,
+      "ptcs": 20,
+      "subs": 7,
+      "ftis": 16,
+      "industry": 2,
+      "flips": 14,
       "offers": 0
     },
     "last_full": {
-      "rps": 362,
-      "mps": 12,
-      "resumes": 31,
-      "ptcs": 28,
-      "subs": 11,
-      "ftis": 23,
+      "rps": 428,
+      "mps": 25,
+      "resumes": 32,
+      "ptcs": 26,
+      "subs": 9,
+      "ftis": 20,
+      "industry": 2,
+      "flips": 16,
       "offers": 0
     }
   },
   "recruiters": [
-    {
-      "slug": "max",
-      "name": "Max",
-      "role": "Headhunter",
-      "group": "recruiter",
-      "status": "active",
-      "start": null,
-      "in_goal": true,
-      "this": {
-        "rps": 0,
-        "mps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "subs": 0,
-        "ftis": 0,
-        "offers": 0
-      },
-      "last_same": {
-        "rps": 0,
-        "mps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "subs": 0,
-        "ftis": 0,
-        "offers": 0
-      },
-      "last_full": {
-        "rps": 0,
-        "mps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "subs": 0,
-        "ftis": 0,
-        "offers": 0
-      },
-      "mon_week": {
-        "rps": 0,
-        "mps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "subs": 0,
-        "ftis": 0,
-        "offers": 0
-      },
-      "today": {
-        "rps": 0,
-        "mps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "subs": 0,
-        "ftis": 0,
-        "offers": 0
-      },
-      "rp_days_at_15": 0,
-      "rp_by_day": {},
-      "rp_by_day_2w": {},
-      "four_weeks": {
-        "rps": 229,
-        "mps": 2,
-        "resumes": 8,
-        "ptcs": 6,
-        "subs": 3,
-        "ftis": 5,
-        "offers": 0
-      },
-      "revenue_qtd": null,
-      "pct_to_accelerator": null
-    },
     {
       "slug": "evan",
       "name": "Evan",
@@ -178,73 +124,87 @@
       "start": null,
       "in_goal": true,
       "this": {
-        "rps": 44,
-        "mps": 2,
-        "resumes": 2,
+        "rps": 80,
+        "mps": 7,
+        "resumes": 3,
         "ptcs": 2,
         "subs": 0,
         "ftis": 0,
+        "industry": 0,
+        "flips": 3,
         "offers": 0
       },
       "last_same": {
-        "rps": 88,
-        "mps": 2,
-        "resumes": 8,
-        "ptcs": 7,
-        "subs": 3,
-        "ftis": 2,
+        "rps": 70,
+        "mps": 13,
+        "resumes": 7,
+        "ptcs": 3,
+        "subs": 2,
+        "ftis": 3,
+        "industry": 0,
+        "flips": 1,
         "offers": 0
       },
       "last_full": {
-        "rps": 88,
-        "mps": 2,
-        "resumes": 8,
-        "ptcs": 7,
-        "subs": 3,
-        "ftis": 2,
+        "rps": 84,
+        "mps": 13,
+        "resumes": 7,
+        "ptcs": 3,
+        "subs": 2,
+        "ftis": 4,
+        "industry": 0,
+        "flips": 2,
         "offers": 0
       },
       "mon_week": {
-        "rps": 44,
-        "mps": 2,
-        "resumes": 2,
+        "rps": 80,
+        "mps": 7,
+        "resumes": 3,
         "ptcs": 2,
         "subs": 0,
         "ftis": 0,
+        "industry": 0,
+        "flips": 3,
         "offers": 0
       },
       "today": {
-        "rps": 0,
+        "rps": 10,
         "mps": 0,
         "resumes": 0,
         "ptcs": 0,
         "subs": 0,
         "ftis": 0,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
-      "rp_days_at_15": 2,
+      "rp_days_at_15": 3,
       "rp_by_day": {
-        "2026-11-25": 7,
-        "2026-11-24": 17,
-        "2026-11-23": 20
+        "2026-12-17": 10,
+        "2026-12-16": 15,
+        "2026-12-15": 37,
+        "2026-12-14": 18
       },
       "rp_by_day_2w": {
-        "2026-11-25": 7,
-        "2026-11-24": 17,
-        "2026-11-23": 20,
-        "2026-11-20": 5,
-        "2026-11-19": 21,
-        "2026-11-18": 21,
-        "2026-11-17": 20,
-        "2026-11-16": 21
+        "2026-12-17": 10,
+        "2026-12-16": 15,
+        "2026-12-15": 37,
+        "2026-12-14": 18,
+        "2026-12-09": 17,
+        "2026-12-11": 9,
+        "2026-12-10": 21,
+        "2026-12-08": 17,
+        "2026-12-07": 20
       },
       "four_weeks": {
-        "rps": 271,
-        "mps": 14,
-        "resumes": 20,
-        "ptcs": 16,
-        "subs": 5,
-        "ftis": 8,
+        "rps": 299,
+        "mps": 19,
+        "resumes": 25,
+        "ptcs": 22,
+        "subs": 7,
+        "ftis": 9,
+        "industry": 0,
+        "flips": 12,
         "offers": 0
       },
       "revenue_qtd": null,
@@ -259,70 +219,87 @@
       "start": null,
       "in_goal": true,
       "this": {
-        "rps": 37,
-        "mps": 1,
-        "resumes": 7,
-        "ptcs": 0,
+        "rps": 56,
+        "mps": 5,
+        "resumes": 3,
+        "ptcs": 2,
         "subs": 1,
-        "ftis": 0,
+        "ftis": 1,
+        "industry": 1,
+        "flips": 0,
         "offers": 0
       },
       "last_same": {
-        "rps": 25,
-        "mps": 0,
-        "resumes": 2,
-        "ptcs": 3,
+        "rps": 66,
+        "mps": 2,
+        "resumes": 4,
+        "ptcs": 2,
         "subs": 1,
-        "ftis": 3,
+        "ftis": 1,
+        "industry": 0,
+        "flips": 3,
         "offers": 0
       },
       "last_full": {
-        "rps": 25,
-        "mps": 0,
-        "resumes": 2,
+        "rps": 81,
+        "mps": 2,
+        "resumes": 5,
         "ptcs": 3,
         "subs": 1,
-        "ftis": 3,
+        "ftis": 1,
+        "industry": 0,
+        "flips": 3,
         "offers": 0
       },
       "mon_week": {
-        "rps": 37,
-        "mps": 1,
-        "resumes": 7,
-        "ptcs": 0,
+        "rps": 56,
+        "mps": 5,
+        "resumes": 3,
+        "ptcs": 2,
         "subs": 1,
-        "ftis": 0,
+        "ftis": 1,
+        "industry": 1,
+        "flips": 0,
         "offers": 0
       },
       "today": {
-        "rps": 0,
+        "rps": 12,
         "mps": 0,
         "resumes": 0,
         "ptcs": 0,
         "subs": 0,
         "ftis": 0,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "rp_days_at_15": 2,
       "rp_by_day": {
-        "2026-11-25": 7,
-        "2026-11-24": 15,
-        "2026-11-23": 15
+        "2026-12-17": 12,
+        "2026-12-16": 12,
+        "2026-12-15": 17,
+        "2026-12-14": 15
       },
       "rp_by_day_2w": {
-        "2026-11-25": 7,
-        "2026-11-24": 15,
-        "2026-11-23": 15,
-        "2026-11-20": 10,
-        "2026-11-19": 15
+        "2026-12-17": 12,
+        "2026-12-16": 12,
+        "2026-12-11": 9,
+        "2026-12-15": 17,
+        "2026-12-14": 15,
+        "2026-12-10": 16,
+        "2026-12-09": 21,
+        "2026-12-08": 16,
+        "2026-12-07": 19
       },
       "four_weeks": {
-        "rps": 167,
-        "mps": 6,
-        "resumes": 10,
+        "rps": 220,
+        "mps": 3,
+        "resumes": 17,
         "ptcs": 8,
-        "subs": 1,
-        "ftis": 8,
+        "subs": 4,
+        "ftis": 5,
+        "industry": 2,
+        "flips": 7,
         "offers": 0
       },
       "revenue_qtd": null,
@@ -337,71 +314,87 @@
       "start": null,
       "in_goal": true,
       "this": {
-        "rps": 33,
-        "mps": 0,
-        "resumes": 1,
-        "ptcs": 2,
-        "subs": 1,
+        "rps": 55,
+        "mps": 4,
+        "resumes": 2,
+        "ptcs": 0,
+        "subs": 0,
         "ftis": 1,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "last_same": {
-        "rps": 97,
-        "mps": 2,
-        "resumes": 4,
-        "ptcs": 1,
-        "subs": 4,
-        "ftis": 3,
+        "rps": 76,
+        "mps": 0,
+        "resumes": 5,
+        "ptcs": 4,
+        "subs": 2,
+        "ftis": 1,
+        "industry": 2,
+        "flips": 10,
         "offers": 0
       },
       "last_full": {
-        "rps": 97,
-        "mps": 2,
-        "resumes": 4,
-        "ptcs": 1,
-        "subs": 4,
-        "ftis": 3,
+        "rps": 91,
+        "mps": 0,
+        "resumes": 6,
+        "ptcs": 6,
+        "subs": 3,
+        "ftis": 2,
+        "industry": 2,
+        "flips": 11,
         "offers": 0
       },
       "mon_week": {
-        "rps": 33,
-        "mps": 0,
-        "resumes": 1,
-        "ptcs": 2,
-        "subs": 1,
+        "rps": 55,
+        "mps": 4,
+        "resumes": 2,
+        "ptcs": 0,
+        "subs": 0,
         "ftis": 1,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "today": {
-        "rps": 0,
-        "mps": 0,
+        "rps": 4,
+        "mps": 1,
         "resumes": 0,
         "ptcs": 0,
         "subs": 0,
         "ftis": 0,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
-      "rp_days_at_15": 2,
+      "rp_days_at_15": 3,
       "rp_by_day": {
-        "2026-11-24": 15,
-        "2026-11-23": 18
+        "2026-12-17": 4,
+        "2026-12-16": 17,
+        "2026-12-15": 16,
+        "2026-12-14": 18
       },
       "rp_by_day_2w": {
-        "2026-11-24": 15,
-        "2026-11-23": 18,
-        "2026-11-20": 3,
-        "2026-11-19": 23,
-        "2026-11-18": 18,
-        "2026-11-17": 26,
-        "2026-11-16": 27
+        "2026-12-17": 4,
+        "2026-12-16": 17,
+        "2026-12-15": 16,
+        "2026-12-14": 18,
+        "2026-12-11": 9,
+        "2026-12-10": 20,
+        "2026-12-09": 26,
+        "2026-12-08": 19,
+        "2026-12-07": 17
       },
       "four_weeks": {
-        "rps": 338,
-        "mps": 4,
-        "resumes": 11,
-        "ptcs": 8,
-        "subs": 6,
-        "ftis": 4,
+        "rps": 314,
+        "mps": 2,
+        "resumes": 16,
+        "ptcs": 13,
+        "subs": 9,
+        "ftis": 7,
+        "industry": 3,
+        "flips": 30,
         "offers": 0
       },
       "revenue_qtd": null,
@@ -416,139 +409,180 @@
       "start": null,
       "in_goal": true,
       "this": {
-        "rps": 43,
-        "mps": 0,
-        "resumes": 4,
-        "ptcs": 1,
-        "subs": 2,
-        "ftis": 0,
+        "rps": 74,
+        "mps": 1,
+        "resumes": 0,
+        "ptcs": 3,
+        "subs": 0,
+        "ftis": 1,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "last_same": {
-        "rps": 91,
+        "rps": 79,
         "mps": 1,
-        "resumes": 3,
+        "resumes": 1,
         "ptcs": 1,
-        "subs": 2,
-        "ftis": 0,
+        "subs": 1,
+        "ftis": 5,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "last_full": {
-        "rps": 91,
+        "rps": 92,
         "mps": 1,
         "resumes": 3,
         "ptcs": 1,
         "subs": 2,
-        "ftis": 0,
+        "ftis": 5,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "mon_week": {
-        "rps": 43,
-        "mps": 0,
-        "resumes": 4,
-        "ptcs": 1,
-        "subs": 2,
-        "ftis": 0,
+        "rps": 74,
+        "mps": 1,
+        "resumes": 0,
+        "ptcs": 3,
+        "subs": 0,
+        "ftis": 1,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "today": {
-        "rps": 0,
+        "rps": 12,
         "mps": 0,
         "resumes": 0,
         "ptcs": 0,
         "subs": 0,
         "ftis": 0,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "rp_days_at_15": 2,
       "rp_by_day": {
-        "2026-11-24": 19,
-        "2026-11-23": 24
+        "2026-12-17": 12,
+        "2026-12-16": 13,
+        "2026-12-15": 28,
+        "2026-12-14": 21
       },
       "rp_by_day_2w": {
-        "2026-11-24": 19,
-        "2026-11-23": 24,
-        "2026-11-19": 21,
-        "2026-11-20": 7,
-        "2026-11-18": 23,
-        "2026-11-17": 19,
-        "2026-11-16": 21
+        "2026-12-17": 12,
+        "2026-12-16": 13,
+        "2026-12-15": 28,
+        "2026-12-14": 21,
+        "2026-12-11": 5,
+        "2026-12-10": 21,
+        "2026-12-09": 22,
+        "2026-12-08": 22,
+        "2026-12-07": 22
       },
       "four_weeks": {
-        "rps": 231,
+        "rps": 305,
         "mps": 3,
-        "resumes": 11,
-        "ptcs": 7,
-        "subs": 3,
-        "ftis": 3,
+        "resumes": 15,
+        "ptcs": 4,
+        "subs": 7,
+        "ftis": 5,
+        "industry": 1,
+        "flips": 10,
         "offers": 0
       },
       "revenue_qtd": null,
       "pct_to_accelerator": null
     },
     {
-      "slug": "kyle",
-      "name": "Kyle",
-      "role": "Incoming, Boise",
+      "slug": "evanm",
+      "name": "Evan M.",
+      "role": "Headhunter",
       "group": "recruiter",
-      "status": "starts",
-      "start": "tbd",
-      "in_goal": false,
+      "status": "active",
+      "start": "2026-12-08",
+      "in_goal": true,
       "this": {
-        "rps": 0,
+        "rps": 112,
         "mps": 0,
-        "resumes": 0,
+        "resumes": 6,
         "ptcs": 0,
-        "subs": 0,
+        "subs": 1,
         "ftis": 0,
+        "industry": 1,
+        "flips": 0,
         "offers": 0
       },
       "last_same": {
-        "rps": 0,
+        "rps": 26,
         "mps": 0,
-        "resumes": 0,
+        "resumes": 3,
         "ptcs": 0,
-        "subs": 0,
+        "subs": 1,
         "ftis": 0,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "last_full": {
-        "rps": 0,
+        "rps": 55,
         "mps": 0,
-        "resumes": 0,
+        "resumes": 7,
         "ptcs": 0,
-        "subs": 0,
+        "subs": 1,
         "ftis": 0,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "mon_week": {
-        "rps": 0,
+        "rps": 112,
         "mps": 0,
-        "resumes": 0,
+        "resumes": 6,
         "ptcs": 0,
-        "subs": 0,
+        "subs": 1,
         "ftis": 0,
+        "industry": 1,
+        "flips": 0,
         "offers": 0
       },
       "today": {
-        "rps": 0,
+        "rps": 5,
         "mps": 0,
         "resumes": 0,
         "ptcs": 0,
-        "subs": 0,
+        "subs": 1,
         "ftis": 0,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
-      "rp_days_at_15": 0,
-      "rp_by_day": {},
-      "rp_by_day_2w": {},
+      "rp_days_at_15": 3,
+      "rp_by_day": {
+        "2026-12-17": 5,
+        "2026-12-16": 30,
+        "2026-12-15": 44,
+        "2026-12-14": 33
+      },
+      "rp_by_day_2w": {
+        "2026-12-17": 5,
+        "2026-12-16": 30,
+        "2026-12-15": 44,
+        "2026-12-14": 33,
+        "2026-12-11": 11,
+        "2026-12-10": 26,
+        "2026-12-09": 18
+      },
       "four_weeks": {
-        "rps": 0,
+        "rps": 57,
         "mps": 0,
-        "resumes": 0,
+        "resumes": 7,
         "ptcs": 0,
-        "subs": 0,
+        "subs": 1,
         "ftis": 0,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "revenue_qtd": null,
@@ -565,70 +599,86 @@
       "start": null,
       "in_goal": false,
       "this": {
-        "rps": 19,
-        "mps": 0,
-        "resumes": 3,
-        "ptcs": 16,
-        "subs": 0,
-        "ftis": 3,
+        "rps": 57,
+        "mps": 11,
+        "resumes": 6,
+        "ptcs": 0,
+        "subs": 1,
+        "ftis": 1,
+        "industry": 0,
+        "flips": 1,
         "offers": 0
       },
       "last_same": {
-        "rps": 52,
-        "mps": 3,
-        "resumes": 13,
-        "ptcs": 14,
+        "rps": 24,
+        "mps": 8,
+        "resumes": 4,
+        "ptcs": 10,
         "subs": 0,
-        "ftis": 14,
+        "ftis": 6,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "last_full": {
-        "rps": 52,
-        "mps": 3,
-        "resumes": 13,
-        "ptcs": 14,
+        "rps": 25,
+        "mps": 9,
+        "resumes": 4,
+        "ptcs": 12,
         "subs": 0,
-        "ftis": 15,
+        "ftis": 8,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "mon_week": {
-        "rps": 19,
-        "mps": 0,
-        "resumes": 3,
-        "ptcs": 16,
-        "subs": 0,
-        "ftis": 3,
+        "rps": 57,
+        "mps": 11,
+        "resumes": 6,
+        "ptcs": 0,
+        "subs": 1,
+        "ftis": 1,
+        "industry": 0,
+        "flips": 1,
         "offers": 0
       },
       "today": {
-        "rps": 0,
+        "rps": 1,
         "mps": 0,
         "resumes": 0,
         "ptcs": 0,
         "subs": 0,
         "ftis": 0,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
-      "rp_days_at_15": 0,
+      "rp_days_at_15": 2,
       "rp_by_day": {
-        "2026-11-24": 9,
-        "2026-11-23": 10
+        "2026-12-17": 1,
+        "2026-12-16": 16,
+        "2026-12-15": 30,
+        "2026-12-14": 10
       },
       "rp_by_day_2w": {
-        "2026-11-24": 9,
-        "2026-11-23": 10,
-        "2026-11-19": 15,
-        "2026-11-18": 3,
-        "2026-11-17": 15,
-        "2026-11-16": 19
+        "2026-12-17": 1,
+        "2026-12-16": 16,
+        "2026-12-15": 30,
+        "2026-12-14": 10,
+        "2026-12-10": 5,
+        "2026-12-09": 9,
+        "2026-12-08": 10,
+        "2026-12-07": 1
       },
       "four_weeks": {
-        "rps": 162,
-        "mps": 27,
-        "resumes": 36,
-        "ptcs": 44,
-        "subs": 2,
-        "ftis": 33,
+        "rps": 135,
+        "mps": 12,
+        "resumes": 23,
+        "ptcs": 63,
+        "subs": 1,
+        "ftis": 32,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "revenue_qtd": null,
@@ -646,36 +696,44 @@
         "rps": 0,
         "mps": 0,
         "resumes": 0,
-        "ptcs": 0,
+        "ptcs": 1,
         "subs": 0,
-        "ftis": 0,
+        "ftis": 1,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "last_same": {
-        "rps": 9,
-        "mps": 4,
-        "resumes": 1,
-        "ptcs": 2,
-        "subs": 1,
-        "ftis": 0,
-        "offers": 0
-      },
-      "last_full": {
-        "rps": 9,
-        "mps": 4,
-        "resumes": 1,
-        "ptcs": 2,
-        "subs": 1,
-        "ftis": 0,
-        "offers": 0
-      },
-      "mon_week": {
         "rps": 0,
         "mps": 0,
         "resumes": 0,
         "ptcs": 0,
         "subs": 0,
         "ftis": 0,
+        "industry": 0,
+        "flips": 0,
+        "offers": 0
+      },
+      "last_full": {
+        "rps": 0,
+        "mps": 0,
+        "resumes": 0,
+        "ptcs": 1,
+        "subs": 0,
+        "ftis": 0,
+        "industry": 0,
+        "flips": 0,
+        "offers": 0
+      },
+      "mon_week": {
+        "rps": 0,
+        "mps": 0,
+        "resumes": 0,
+        "ptcs": 1,
+        "subs": 0,
+        "ftis": 1,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "today": {
@@ -685,21 +743,22 @@
         "ptcs": 0,
         "subs": 0,
         "ftis": 0,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "rp_days_at_15": 0,
       "rp_by_day": {},
-      "rp_by_day_2w": {
-        "2026-11-18": 4,
-        "2026-11-16": 5
-      },
+      "rp_by_day_2w": {},
       "four_weeks": {
-        "rps": 59,
-        "mps": 11,
-        "resumes": 5,
-        "ptcs": 9,
+        "rps": 9,
+        "mps": 4,
+        "resumes": 1,
+        "ptcs": 4,
         "subs": 1,
-        "ftis": 1,
+        "ftis": 0,
+        "industry": 0,
+        "flips": 0,
         "offers": 0
       },
       "revenue_qtd": null,
@@ -708,12 +767,79 @@
   ],
   "jos": [
     {
+      "id": "f338e9ad-824c-4ac9-b3f6-b50d00f1264c",
+      "num": 8920,
+      "name": "Carmel Long Beach PE",
+      "column": "GO NOW",
+      "this": {
+        "rps": 29,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "last": {
+        "rps": 27,
+        "resumes": 1,
+        "ptcs": 2,
+        "ftis": 0
+      },
+      "people": [
+        "noah",
+        "kev"
+      ]
+    },
+    {
       "id": "6f02f6fb-5f5a-4007-a95e-b4dd0116d971",
       "num": 8809,
       "name": "Hoffman Boise PE's",
       "column": "GO NOW",
       "this": {
-        "rps": 5,
+        "rps": 11,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "last": {
+        "rps": 16,
+        "resumes": 1,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "people": [
+        "evan",
+        "andrew",
+        "bridger",
+        "nick"
+      ]
+    },
+    {
+      "id": "a7e1f23c-9fe6-420d-a024-68de080309bf",
+      "num": 7305,
+      "name": "Megawatt - Supers",
+      "column": "TOP",
+      "this": {
+        "rps": 3,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "last": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "people": [
+        "bridger"
+      ]
+    },
+    {
+      "id": "f35251ab-c666-4ee4-b582-bcde0803c205",
+      "num": 7890,
+      "name": "VMG APMS",
+      "column": "TOP",
+      "this": {
+        "rps": 0,
         "resumes": 0,
         "ptcs": 0,
         "ftis": 0
@@ -725,135 +851,8 @@
         "ftis": 0
       },
       "people": [
-        "bridger"
-      ]
-    },
-    {
-      "id": "1f910dab-7eb5-41b6-8083-a6de0802d019",
-      "num": 7843,
-      "name": "Megawatt - Low Voltage PM",
-      "column": "TOP",
-      "this": {
-        "rps": 3,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 5,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": [
-        "andrew"
-      ]
-    },
-    {
-      "id": "e153d4e5-8579-4781-84d4-b4cc0104ee18",
-      "num": 8426,
-      "name": "Baker - INL Safety Managers - NKF 9/22/26",
-      "column": "TOP",
-      "this": {
-        "rps": 3,
-        "resumes": 1,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 3,
-        "resumes": 1,
-        "ptcs": 4,
-        "ftis": 4
-      },
-      "people": [
-        "noah",
-        "nick"
-      ]
-    },
-    {
-      "id": "583fecb4-62ff-499e-b3b4-62de0804aedc",
-      "num": 7224,
-      "name": "Megawatt - PST and MT",
-      "column": "TOP",
-      "this": {
-        "rps": 1,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 2,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": [
-        "noah",
-        "bridger"
-      ]
-    },
-    {
-      "id": "f35251ab-c666-4ee4-b582-bcde0803c205",
-      "num": 7890,
-      "name": "VMG APMS",
-      "column": "TOP",
-      "this": {
-        "rps": 1,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 1,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": [
-        "andrew"
-      ]
-    },
-    {
-      "id": "a7e1f23c-9fe6-420d-a024-68de080309bf",
-      "num": 7305,
-      "name": "Megawatt - Supers",
-      "column": "TOP",
-      "this": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 4,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": [
-        "bridger"
-      ]
-    },
-    {
-      "id": "902b2547-bf44-4454-87ff-17de08047996",
-      "num": 6184,
-      "name": "Bay Area PMs",
-      "column": "GO NOW",
-      "this": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 3,
-        "resumes": 1,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": [
-        "nick"
+        "evan",
+        "noah"
       ]
     },
     {
@@ -868,62 +867,19 @@
         "ftis": 0
       },
       "last": {
-        "rps": 3,
-        "resumes": 1,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": [
-        "bridger",
-        "nick"
-      ]
-    },
-    {
-      "id": "6fcb5507-0ef3-4db3-bd37-74de0803e67b",
-      "num": 7464,
-      "name": "Megawatt - PM 2",
-      "column": "Typical",
-      "this": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 2,
+        "rps": 4,
         "resumes": 0,
         "ptcs": 0,
         "ftis": 0
       },
       "people": [
-        "nick"
+        "andrew"
       ]
     },
     {
-      "id": "cb02dde1-c7f4-446a-82ed-b1de0803b534",
-      "num": 7866,
-      "name": "MW Supers (EV)",
-      "column": "Typical",
-      "this": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 2,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": [
-        "nick"
-      ]
-    },
-    {
-      "id": "66280ffa-06e2-4375-bdff-f7de0803f365",
-      "num": 8045,
-      "name": "VMG - Chief Estimator",
+      "id": "69a0478a-9786-4ec2-b64e-0cde08025850",
+      "num": 6005,
+      "name": "XL Construction Bay Area Bucket",
       "column": "GO NOW",
       "this": {
         "rps": 0,
@@ -938,55 +894,13 @@
         "ftis": 0
       },
       "people": [
-        "kev"
-      ]
-    },
-    {
-      "id": "d3c7e7f2-3b4d-4cd7-a730-68de0802e0cb",
-      "num": 7303,
-      "name": "Megawatt - Project Exec/ Director of PMO",
-      "column": "TOP",
-      "this": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 1,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": [
         "bridger"
       ]
     },
     {
-      "id": "7ce579f2-c9c0-4c61-ace5-e0de080362ea",
-      "num": 7953,
-      "name": "Megawatt - MEP - Nor CAL",
-      "column": "TOP",
-      "this": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 1,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": [
-        "nick"
-      ]
-    },
-    {
-      "id": "bb2d96af-ae5e-483a-a6e2-f7de0804d7b6",
-      "num": 8047,
-      "name": "Baker - SoFlo MPCs",
+      "id": "cb02dde1-c7f4-446a-82ed-b1de0803b534",
+      "num": 7866,
+      "name": "MW Supers (EV)",
       "column": "Typical",
       "this": {
         "rps": 0,
@@ -1001,13 +915,13 @@
         "ftis": 0
       },
       "people": [
-        "nick"
+        "andrew"
       ]
     },
     {
-      "id": "3ba7bc80-b9f8-4db1-906c-f9de0803102b",
-      "num": 8054,
-      "name": "Megawatt - VP of Texas",
+      "id": "0c253278-e4a7-4dc4-be07-bdde0803ea71",
+      "num": 7892,
+      "name": "Megawatt Low Voltage PM's- Texas",
       "column": "TOP",
       "this": {
         "rps": 0,
@@ -1022,7 +936,49 @@
         "ftis": 0
       },
       "people": [
-        "nick"
+        "andrew"
+      ]
+    },
+    {
+      "id": "66cc230a-c697-41ed-b54d-eede0803d9f2",
+      "num": 8041,
+      "name": "Megawatt - Bay Area Electrical",
+      "column": "TOP",
+      "this": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "last": {
+        "rps": 1,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "people": [
+        "andrew"
+      ]
+    },
+    {
+      "id": "856ae6c4-0cc4-4cd4-a14e-09df08033bf4",
+      "num": 8409,
+      "name": "PB South - MEP Supers",
+      "column": "RETAINED",
+      "this": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "last": {
+        "rps": 1,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "people": [
+        "noah"
       ]
     },
     {
@@ -1045,29 +1001,10 @@
       "people": []
     },
     {
-      "id": "37d2fc57-d073-4aca-a8dc-17de0804544a",
-      "num": 6182,
-      "name": "PB South APMs and PEs",
-      "column": "RETAINED",
-      "this": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": []
-    },
-    {
-      "id": "d7d1df19-a271-4835-b197-53de08032170",
-      "num": 6763,
-      "name": "PB South - PMs and APMs 2",
-      "column": "TOP",
+      "id": "902b2547-bf44-4454-87ff-17de08047996",
+      "num": 6184,
+      "name": "Bay Area PMs",
+      "column": "GO NOW",
       "this": {
         "rps": 0,
         "resumes": 0,
@@ -1102,10 +1039,48 @@
       "people": []
     },
     {
-      "id": "9996f96d-565a-4ed5-b843-68de0802f0b5",
-      "num": 7304,
-      "name": "Megawatt - MEP Managers",
-      "column": "Typical",
+      "id": "583fecb4-62ff-499e-b3b4-62de0804aedc",
+      "num": 7224,
+      "name": "Megawatt - PST and MT",
+      "column": "TOP",
+      "this": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "last": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "people": []
+    },
+    {
+      "id": "d3c7e7f2-3b4d-4cd7-a730-68de0802e0cb",
+      "num": 7303,
+      "name": "Megawatt - Project Exec/ Director of PMO",
+      "column": "TOP",
+      "this": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "last": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "people": []
+    },
+    {
+      "id": "8e7f587e-7d95-4c4f-b6c7-68de08030c0a",
+      "num": 7306,
+      "name": "Megawatt - PMs",
+      "column": "TOP",
       "this": {
         "rps": 0,
         "resumes": 0,
@@ -1140,10 +1115,10 @@
       "people": []
     },
     {
-      "id": "c6a97e64-7c0c-45e7-aa97-74de08035db9",
-      "num": 7463,
-      "name": "PB South - General 2",
-      "column": "RETAINED",
+      "id": "6fcb5507-0ef3-4db3-bd37-74de0803e67b",
+      "num": 7464,
+      "name": "Megawatt - PM 2",
+      "column": "Typical",
       "this": {
         "rps": 0,
         "resumes": 0,
@@ -1159,9 +1134,9 @@
       "people": []
     },
     {
-      "id": "8158a336-3f68-4ea8-bc70-a6de0802cfce",
-      "num": 7842,
-      "name": "Megawatt - Low Voltage GF",
+      "id": "1f910dab-7eb5-41b6-8083-a6de0802d019",
+      "num": 7843,
+      "name": "Megawatt - Low Voltage PM",
       "column": "TOP",
       "this": {
         "rps": 0,
@@ -1178,9 +1153,9 @@
       "people": []
     },
     {
-      "id": "0c253278-e4a7-4dc4-be07-bdde0803ea71",
-      "num": 7892,
-      "name": "Megawatt Low Voltage PM's- Texas",
+      "id": "fd64d477-9d44-4a1c-ac92-b1de0803be27",
+      "num": 7867,
+      "name": "MW Low Volt Executives",
       "column": "TOP",
       "this": {
         "rps": 0,
@@ -1209,27 +1184,6 @@
       },
       "last": {
         "rps": 0,
-        "resumes": 1,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": [
-        "evan"
-      ]
-    },
-    {
-      "id": "0683c27b-fdda-450e-a788-cdde0800ee81",
-      "num": 7934,
-      "name": "PB South - Assistant Superintendents - Project X or WPB",
-      "column": "RETAINED",
-      "this": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 0,
         "resumes": 0,
         "ptcs": 0,
         "ftis": 0
@@ -1237,66 +1191,9 @@
       "people": []
     },
     {
-      "id": "474eb6c5-993e-4e5a-9fa8-d7de08031d0b",
-      "num": 7943,
-      "name": "PB SOUTH- General Super - WPB",
-      "column": "RETAINED",
-      "this": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": []
-    },
-    {
-      "id": "36e41ba2-04ea-4e48-8d3c-dcde08033129",
-      "num": 7946,
-      "name": "VMG- BIM/VDC",
-      "column": "Typical",
-      "this": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": []
-    },
-    {
-      "id": "ade2b671-94c9-4cee-b2ff-e8de0802db63",
-      "num": 7979,
-      "name": "PB South - Gen/Sr Super 7/23",
-      "column": "RETAINED",
-      "this": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": []
-    },
-    {
-      "id": "04e5dfa8-c329-40dc-b653-07df0802ebe3",
-      "num": 8066,
-      "name": "PB South- Miami PX",
+      "id": "7ce579f2-c9c0-4c61-ace5-e0de080362ea",
+      "num": 7953,
+      "name": "Megawatt - MEP - Nor CAL",
       "column": "TOP",
       "this": {
         "rps": 0,
@@ -1313,9 +1210,106 @@
       "people": []
     },
     {
-      "id": "4a1cc5ad-2305-4015-8e79-07df0802fbe5",
-      "num": 8067,
-      "name": "PB South - Construction Executive - 1201 Brickell",
+      "id": "b51ed4f6-5af6-427e-9569-e6de08006a64",
+      "num": 7970,
+      "name": "PB South- APM",
+      "column": "RETAINED",
+      "this": {
+        "rps": 0,
+        "resumes": 1,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "last": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "people": [
+        "evan"
+      ]
+    },
+    {
+      "id": "66280ffa-06e2-4375-bdff-f7de0803f365",
+      "num": 8045,
+      "name": "VMG - Chief Estimator",
+      "column": "GO NOW",
+      "this": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "last": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "people": []
+    },
+    {
+      "id": "bb2d96af-ae5e-483a-a6e2-f7de0804d7b6",
+      "num": 8047,
+      "name": "Baker - SoFlo MPCs",
+      "column": "Typical",
+      "this": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "last": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "people": []
+    },
+    {
+      "id": "3ba7bc80-b9f8-4db1-906c-f9de0803102b",
+      "num": 8054,
+      "name": "Megawatt - VP of Texas",
+      "column": "TOP",
+      "this": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "last": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "people": []
+    },
+    {
+      "id": "54f48988-a7e0-462d-ad76-fede080455a6",
+      "num": 8060,
+      "name": "Megawatt - MPC Bucket",
+      "column": "TOP",
+      "this": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "last": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "people": []
+    },
+    {
+      "id": "b9dedb6a-6ae4-445b-8645-b4c001097236",
+      "num": 8415,
+      "name": "Triton Construction - Miami Super",
       "column": "RETAINED",
       "this": {
         "rps": 0,
@@ -1332,10 +1326,29 @@
       "people": []
     },
     {
-      "id": "476ce384-509c-4603-a939-b4cd0018a388",
-      "num": 8781,
-      "name": "PB South- Field Engineers EVAN",
+      "id": "c258e58c-3531-4c57-8ecf-b4c800f0d6f8",
+      "num": 8424,
+      "name": "Triton Construction - MEP Super/Engineer",
       "column": "RETAINED",
+      "this": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "last": {
+        "rps": 0,
+        "resumes": 0,
+        "ptcs": 0,
+        "ftis": 0
+      },
+      "people": []
+    },
+    {
+      "id": "e153d4e5-8579-4781-84d4-b4cc0104ee18",
+      "num": 8426,
+      "name": "Baker - INL Safety Managers - NKF 9/22/26",
+      "column": "TOP",
       "this": {
         "rps": 0,
         "resumes": 0,
@@ -1354,46 +1367,6 @@
       "id": "e09fc828-de09-4fa0-89ec-b4ce00170b44",
       "num": 8788,
       "name": "Triton - Purchasing + Procurement",
-      "column": "RETAINED",
-      "this": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 1,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": [
-        "nick"
-      ]
-    },
-    {
-      "id": "920cc8ee-e986-41f1-b6c3-b4d400b417bd",
-      "num": 8798,
-      "name": "Pence/Kelly Concrete - Layout & VDC",
-      "column": "Typical",
-      "this": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "last": {
-        "rps": 0,
-        "resumes": 0,
-        "ptcs": 0,
-        "ftis": 0
-      },
-      "people": []
-    },
-    {
-      "id": "05264db8-fab7-4b2e-922d-b4de00dfadb6",
-      "num": 8810,
-      "name": "PB South- Safety Manager - Project X",
       "column": "RETAINED",
       "this": {
         "rps": 0,
@@ -1451,38 +1424,38 @@
   "jos_other": {
     "label": "Not on an active JO (buckets, portals, filled, closed)",
     "this": {
-      "rps": 136,
-      "resumes": 12,
-      "ptcs": 19,
-      "ftis": 3
+      "rps": 357,
+      "resumes": 15,
+      "ptcs": 8,
+      "ftis": 5
     },
     "last": {
-      "rps": 242,
-      "resumes": 18,
-      "ptcs": 21,
-      "ftis": 17
+      "rps": 287,
+      "resumes": 25,
+      "ptcs": 24,
+      "ftis": 19
     }
   },
   "jos_none": {
     "label": "No job attached",
     "this": {
-      "rps": 27,
+      "rps": 34,
       "resumes": 4,
-      "ptcs": 1,
-      "ftis": 1
+      "ptcs": 0,
+      "ftis": 0
     },
     "last": {
-      "rps": 72,
-      "resumes": 9,
-      "ptcs": 3,
-      "ftis": 2
+      "rps": 71,
+      "resumes": 5,
+      "ptcs": 0,
+      "ftis": 1
     }
   },
   "jos_meta": {
     "active_jobs_counted_from": "RETAINED, TOP, GO NOW and Typical columns",
-    "active_total": 60,
-    "with_activity": 37,
-    "jobs_read": 73
+    "active_total": 61,
+    "with_activity": 33,
+    "jobs_read": 74
   },
   "revenue": {
     "hub": {
@@ -1495,11 +1468,11 @@
     }
   },
   "counts_meta": {
-    "activities_read": 1995,
-    "stage_jobs_read": 73
+    "activities_read": 2253,
+    "stage_jobs_read": 74
   },
   "notes": [
     "1 activity row(s) dated in the future were ignored.",
-    "163 of 176 RPs this week (93%) are not on an active JO: 27 have no job attached, 136 sit on buckets, portals or closed jobs."
+    "391 of 434 RPs this week (90%) are not on an active JO: 34 have no job attached, 357 sit on buckets, portals or closed jobs."
   ]
 }
