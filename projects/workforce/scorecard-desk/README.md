@@ -46,3 +46,13 @@ Add the name to `build.py`, run `python3 build.py template.html out`, publish `o
 
 ## Past weeks (20 Nov 2026)
 Each desk has a "Past weeks" picker (weeks/* older than meta/week, newest first). A past week opens read-only with its prefill numbers; "Back to this week" returns to the live card. Candor shows in the past view on Kev's page only. Saves always target the live week (the flush reads the live objects, so a pending save cannot land on a past week). Rebuild with `python3 build.py template.html out`.
+
+## Desk hub (Kev, 17 Dec 2026): test before rollout
+Kev: "When they go to their individual artifacts, it should be a hub that has multiple folders we're tracking long-term." Built as `hub-template.html` (the scorecard code unchanged, plus a folder layer). The live desks stay on `template.html` until Kev says the test works.
+- Test page (Kev's own): https://claude.ai/artifact/SGdEQNYn2WqziqLDfSHtA3. meta/week seeded for the week of 14 Dec.
+- Folders: Home (tiles), Scorecard (the Friday flow), Goals & Plans (the 2027 10-5-3-1 workbook, parts 1 to 6 plus a one-page view), Continued Education (90-day, 101, 201, 301 from the arc's chapter codes; 401 is a placeholder; a finished track puts a badge on the name, dashed until leadership signs off), Revenue & commission, PTO (6-week grid, requests, Kev approves).
+- Score & finish now asks two required questions: the 6-week PTO look-ahead (with "Add a PTO request" inline) and "Any new revenue to report?" (with "Report a closed deal" inline). Stored as `pto_check` and `rev_check` (none or added) in weeks/<weekOf>.
+- Data: goals/<year>; data/users/<uid>/g<year> (the "say no" answer: private even from Kev); edu/progress {items}; rev/<id> {kind closed|pipe, candidate, client, role, date, fee, share, comm, status, note}; pto/<id> {start, end, kind, note}; lead/edu, lead/rev, lead/pto (owner writes: sign-offs, confirmations, approvals).
+- Rules: as the desks, plus goals, edu, rev and pto read and write interact; lead read interact, write owner. Checked 17 Dec with as_level probes.
+- Dean never reads or reports rev, goals income answers or anything under data/users. Revenue and commission stay between the recruiter and Kev.
+- Rollout: build each person from hub-template.html (same PEOPLE list as build.py), republish to each desk's URL with the new capabilities, outside Thu 5 PM to Sun 5 PM PT.
