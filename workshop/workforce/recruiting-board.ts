@@ -22,13 +22,19 @@ export const VERBS = {
   // Looked up read-only 13 Dec 2026 via GET activitytypes (Industry Info, Flip Marketing). Kev, 11 Dec 2026: track both per person.
   industry: "89ac4b33-e222-4058-19ee-b0afafefdc08",
   flips: "8be8695b-aa56-4df4-d24e-8a60af68dd08",
+  // Added 18 Dec 2026 (Dean's audit t-202612181906-scnm, Kev's comment "these are not accurate"): on Kev's scorecard list but never counted.
+  lvms: "18490d01-b81c-4f21-4b94-c66385f3dc08",
+  referrals: "feb978cd-4ce9-47f2-fbfb-5dd45e4cdd08",
+  screens: "2135627c-a762-4ed9-7438-fbafafefdc08",
+  interviews: "c8085118-143b-47d9-775f-35b0afefdc08",
 } as const;
 
-export type MetricKey = "rps" | "mps" | "resumes" | "ptcs" | "subs" | "ftis" | "industry" | "flips" | "offers";
-export const METRICS: MetricKey[] = ["rps", "mps", "resumes", "ptcs", "subs", "ftis", "industry", "flips", "offers"];
+export type MetricKey = "rps" | "mps" | "resumes" | "ptcs" | "subs" | "ftis" | "industry" | "flips" | "lvms" | "referrals" | "screens" | "interviews" | "offers";
+export const METRICS: MetricKey[] = ["rps", "mps", "resumes", "ptcs", "subs", "ftis", "industry", "flips", "lvms", "referrals", "screens", "interviews", "offers"];
 const VERB_TO_METRIC: Record<string, Exclude<MetricKey, "offers">> = {
   [VERBS.rp]: "rps", [VERBS.mp]: "mps", [VERBS.resumes]: "resumes", [VERBS.ptcs]: "ptcs", [VERBS.subs]: "subs", [VERBS.ftis]: "ftis",
   [VERBS.industry]: "industry", [VERBS.flips]: "flips",
+  [VERBS.lvms]: "lvms", [VERBS.referrals]: "referrals", [VERBS.screens]: "screens", [VERBS.interviews]: "interviews",
 };
 
 /** Board columns that hold active job orders (pipeline cleanup, 21 Oct 2026). Filled is read only to catch offers and placements. */
@@ -194,7 +200,7 @@ export type Client = ReturnType<typeof makeClient>;
 /* ---------------------------------------------------------------- counting */
 
 export type Counts = Record<MetricKey, number>;
-const zero = (): Counts => ({ rps: 0, mps: 0, resumes: 0, ptcs: 0, subs: 0, ftis: 0, industry: 0, flips: 0, offers: 0 });
+const zero = (): Counts => ({ rps: 0, mps: 0, resumes: 0, ptcs: 0, subs: 0, ftis: 0, industry: 0, flips: 0, lvms: 0, referrals: 0, screens: 0, interviews: 0, offers: 0 });
 const ownerSlug = new Map<string, string>();
 for (const p of ROSTER) for (const id of p.ids) ownerSlug.set(id, p.slug);
 
@@ -212,7 +218,8 @@ const bucket = (): Bucket => ({ counts: zero(), seen: new Set(), byDay: {} });
 function addTo(b: Bucket, metric: Exclude<MetricKey, "offers">, a: ActivityRow, who: string, day: string | null) {
   if (metric === "rps") { b.counts.rps++; if (day) b.byDay[day] = (b.byDay[day] ?? 0) + 1; return; }
   // Industry Info and Flip Marketing count every activity (Dean's ticket t-202612112025-inqt), not unique contacts
-  if (metric === "industry" || metric === "flips") { b.counts[metric]++; return; }
+  // LVMs and referrals are activity counts too (each voicemail or referral ask is its own act); screens and interviews stay unique per person, like PTCs
+  if (metric === "industry" || metric === "flips" || metric === "lvms" || metric === "referrals") { b.counts[metric]++; return; }
   // unique contacts per recruiter; with no contact on the activity, fall back to counting the activity
   const key = `${metric}|${who}|${a.ParentId?.Id ?? "act:" + a.Id}`;
   if (b.seen.has(key)) return;
