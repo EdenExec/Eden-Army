@@ -12,6 +12,7 @@ Built 12-13 Nov 2026 for Kev's Friday Power Hour. Each recruiter has their own p
 | Andrew | https://claude.ai/artifact/KxYG5DKTi7A3jZogUhTmxy |
 | Bridger | https://claude.ai/artifact/NSGBg83ckHnDyreWuu72xx |
 | Nick | https://claude.ai/artifact/HCRrLRwCbvqA43YAQQPzJi |
+| Evan M | https://claude.ai/artifact/SJT2qqTEq5n644tk3DpUmL |
 | Kev | https://claude.ai/artifact/XNqDbHUQ2DErWeRKVTUVuT |
 
 Sharing (Kev, Share menu): each page with its one person as **Contributor** (Nick's with Nick; Kev owns his). Nobody else. The whole company fills these in at the Friday Scorecard Power Hour, 10:00 PT / 11:00 MT.
@@ -71,3 +72,8 @@ Kev: "When they go to their individual artifacts, it should be a hub that has mu
 Kev, on Juice's desk: "this should be 4 week trends instead of weekly". The Numbers tab reads `prefill/<weekOf>` for the viewed week and the three before it. It shows 4-week totals with the weekly average and this week against the prior three (±10% is steady), the 4-week ratios, and a week-by-week table with a 4-week average. Applied to `hub-template.html` and patched onto every live desk.
 
 Caution: the Bridger, Nick, Kev and Evan M live desks carry another session's edits (pipeline close %, clickable PTO calendar) that are not in `hub-template.html`. Patch the live HTML rather than republishing a template build, until the template catches up.
+
+
+## Evan M on his desk (18 Dec 2026)
+
+Kev: Evan M's scorecard opens Thursday evening through Sunday like the others. From 18 Dec his weekly scorecard runs on his desk, not the Round Table: every Thursday open writes `meta/week` and `prefill/<weekOf>` to all seven desks, Evan M's included, and his card compiles from his desk like the rest.
