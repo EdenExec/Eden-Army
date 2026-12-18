@@ -173,7 +173,8 @@ var $=function(id){return document.getElementById(id)};
 function h(t,a){var e=document.createElement(t);if(a)for(var k in a){if(k==='text')e.textContent=a[k];else if(k==='class')e.className=a[k];else if(k.slice(0,2)==='on')e[k]=a[k];else e.setAttribute(k,a[k])}for(var i=2;i<arguments.length;i++){var c=arguments[i];if(c==null||c===false)continue;e.appendChild(typeof c==='string'?document.createTextNode(c):c)}return e}
 var SLUG='__SLUG__',NAME='__NAME__';
 var CRO=SLUG==='nick'||SLUG==='kev'; /* Kev, 17 Dec: top-down command center on Nick's and Kev's desks. */ /* Kev, 17 Dec: Nick's revenue folder is company-wide revenue, read from the CRO lens. */
-var FOLDERS=[['home','Home']].concat(CRO?[['cc','Command center']]:[]).concat([['sc','Scorecard'],['goals','Goals & Plans'],['edu','Continued Education'],['rev',CRO?'Company revenue':'Revenue & commission'],['pto','PTO']]).concat(CRO?[['rvw','Leadership review']]:[]);
+var PODL={evan:'Vancouver'}[SLUG]; /* Kev, 18 Dec: Evan's leadership sync notes get their own folder. */
+var FOLDERS=[['home','Home']].concat(CRO?[['cc','Command center']]:[]).concat([['sc','Scorecard'],['goals','Goals & Plans'],['edu','Continued Education'],['rev',CRO?'Company revenue':'Revenue & commission'],['pto','PTO']]).concat(PODL?[['notes','Leadership sync']]:[]).concat(CRO?[['rvw','Leadership review']]:[]);
 var db=null,uid=null,canWrite=false,G={},GP={},GY=String(new Date().getFullYear()+(new Date().getMonth()===11?1:0)),EDU={},LEAD={edu:{},rev:{},pto:{}},CO=null,COP=null,COF=null,COE=null,TEAM={},SUG=[],MODS=[],LVL=null,REV=[],PTO=[],folder='home',gpart=-1,loaded=false,T={};
 var H={owner:false,scState:'Loading…',scHot:false};
 function snap(x){return x&&x.exists!==false?(x.data?x.data():x):null}
@@ -476,20 +477,21 @@ var POD={evan:'Vancouver'},NOTES={};
 function podNotes(){var o=POD[SLUG];var ta=h('textarea',{id:'pod-notes',style:'min-height:180px',placeholder:'Dated notes as you go: what you see in the '+o+' pod, wins, worries, people to talk about, what to raise at the next leadership sync.'});ta.value=NOTES.text||'';if(!canWrite)ta.disabled=true;
   ta.oninput=function(){NOTES.text=ta.value;saveDoc('notes/lead',NOTES,'nt')};
   var add=h('button',{type:'button',class:'btn sm ghost',text:'Start today\u2019s entry'});if(!canWrite)add.disabled=true;add.onclick=function(){var d=dlabel(today());ta.value=d+'\n\n'+(ta.value?'\n'+ta.value:'');ta.oninput();ta.focus();ta.setSelectionRange(d.length+1,d.length+1)};
-  return h('section',{style:'margin-top:16px'},h('h2',{text:'Leadership sync notes · '+o+' pod'}),h('p',{class:'note',text:'Your scratch pad for leadership syncs and the pulse of the '+o+' pod. It saves as you type; you and Kev can read it. Newest entry on top.'}),h('label',{class:'vh','for':'pod-notes',text:'Leadership sync notes'}),ta,h('div',{class:'row',style:'margin-top:8px'},add,NOTES.updated?h('small',{class:'note',style:'margin:0',text:'Last saved '+new Date(NOTES.updated).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}):null))}
+  return h('section',null,h('h2',{text:'Leadership sync notes · '+o+' pod'}),h('p',{class:'note',text:'Your scratch pad for leadership syncs and the pulse of the '+o+' pod. It saves as you type; you and Kev can read it. Newest entry on top.'}),h('label',{class:'vh','for':'pod-notes',text:'Leadership sync notes'}),ta,h('div',{class:'row',style:'margin-top:8px'},add,NOTES.updated?h('small',{class:'note',style:'margin:0',text:'Last saved '+new Date(NOTES.updated).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}):null))}
 function pageHome(){var s=h('div');
   var gp=Math.round(PARTS.reduce(function(a,p){return a+gpct(p)},0)/PARTS.length);
   var next=PTO.filter(function(p){return (p.end||p.start)>=today()&&ptoStatus(p)!=='Declined'}).sort(function(a,b){return String(a.start).localeCompare(String(b.start))})[0];
   var cur=shown().filter(function(t){return t.c.length&&!tdone(t)})[0];
   var yr=String(new Date().getFullYear()),pl=REV.filter(function(r){return r.kind==='closed'&&r.status!=='Fell off'&&String(r.date||'').slice(0,4)===yr}).length;
   var tiles=[['sc','Scorecard',H.scState,H.scHot],['goals','Goals & Plans','10-5-3-1 · '+GY+' · '+gp+'% filled in'],['edu','Continued Education',cur?cur.t+' · '+tcount(cur)+' of '+cur.c.length:'All tracks done'],['rev',CRO?'Company revenue':'Revenue & commission',CRO&&CO&&CO.deals?CO.deals.filter(function(r){return r.kind==='closed'&&r.status!=='Fell off'&&String(r.date||'').slice(0,4)===yr}).length+' company placements in '+yr:pl+' placement'+(pl===1?'':'s')+' in '+yr],['pto','PTO',next?'Next: '+dlabel(next.start)+' · '+ptoStatus(next):'Nothing booked']];
+  if(PODL)tiles.push(['notes','Leadership sync',PODL+' pod notes'+(NOTES.updated?' · last saved '+new Date(NOTES.updated).toLocaleDateString('en-US',{month:'short',day:'numeric'}):' · start your first entry')]);
   var g=h('div',{class:'tiles'});tiles.forEach(function(t){g.appendChild(h('button',{type:'button',class:'tile'+(t[3]?' hot':''),onclick:function(){go(t[0])}},h('b',{text:t[1]}),h('span',{text:t[2]})))});
-  s.appendChild(g);if(POD[SLUG])s.appendChild(podNotes());return s}
+  s.appendChild(g);return s}
 function nav(){var n=$('folders');n.innerHTML='';FOLDERS.forEach(function(f){n.appendChild(h('button',{type:'button','aria-current':String(f[0]===folder),text:f[1],onclick:function(){go(f[0])}}))})}
 function render(){nav();badges();var fx=$('fx'),sc=$('fsc');$('doc').textContent=folder==='home'?'Your desk':FOLDERS.filter(function(f){return f[0]===folder})[0][1];
   sc.hidden=folder!=='sc';fx.hidden=folder==='sc';if(folder==='sc')return;fx.innerHTML='';fx.appendChild(h('div',{id:'fxmsg',class:'banner',hidden:'hidden'}));
   if(!loaded&&folder!=='home'){fx.appendChild(h('p',{class:'note',text:'Loading…'}));return}
-  fx.appendChild(folder==='home'?pageHome():folder==='goals'?pageGoals():folder==='edu'?pageEdu():folder==='cc'?pageCC():folder==='rvw'?pageRvw():folder==='rev'?(CRO?pageCo():pageRev()):(CRO?(function(){var w=h('div');w.appendChild(pageTeamPto());w.appendChild(pagePto());return w})():pagePto()))}
+  fx.appendChild(folder==='home'?pageHome():folder==='notes'?podNotes():folder==='goals'?pageGoals():folder==='edu'?pageEdu():folder==='cc'?pageCC():folder==='rvw'?pageRvw():folder==='rev'?(CRO?pageCo():pageRev()):(CRO?(function(){var w=h('div');w.appendChild(pageTeamPto());w.appendChild(pagePto());return w})():pagePto()))}
 function go(f){folder=f;gpart=-1;revOpen=null;ptoOpen=false;try{localStorage.setItem('hub-f-'+SLUG,f)}catch(e){}render();window.scrollTo(0,0)}
 async function loadAll(){
   async function one(p){try{return snap(await db.doc(p).get())}catch(e){return null}}
