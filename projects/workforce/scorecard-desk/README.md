@@ -65,3 +65,9 @@ Kev: "When they go to their individual artifacts, it should be a hub that has mu
 - Extra rules on Nick's and Kev's desks only: team, sug, cur read and write interact.
 - Recruiter desks read cur/modules (merged into tracks, "Added by leadership") and lead/level (Level chip under the name).
 - Dean's sync (manual until Kev picks a schedule): every desk's rev → co/summary (strip comm), pto + lead/pto → co/pto, edu/progress → co/edu (with slug), Round Table scpre + stamps → co/offices, on both leader desks; Nick's cur/modules → every desk's cur/modules; team/levels → each desk's lead/level. Office default: Vancouver = evan, noah, andrew, bridger; Boise = kev, nick, evanm.
+
+## Numbers: 4-week trend (18 Dec 2026)
+
+Kev, on Juice's desk: "this should be 4 week trends instead of weekly". The Numbers tab reads `prefill/<weekOf>` for the viewed week and the three before it. It shows 4-week totals with the weekly average and this week against the prior three (±10% is steady), the 4-week ratios, and a week-by-week table with a 4-week average. Applied to `hub-template.html` and patched onto every live desk.
+
+Caution: the Bridger, Nick, Kev and Evan M live desks carry another session's edits (pipeline close %, clickable PTO calendar) that are not in `hub-template.html`. Patch the live HTML rather than republishing a template build, until the template catches up.

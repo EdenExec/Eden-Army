@@ -52,5 +52,6 @@
       "401 track content",
       "Team-visible PTO feed?"
     ]
-  }
+  },
+  "numbersTrend_2026-12-18": "Kev's Juice-desk comment: Numbers tab is now a 4-week trend (tiles, ratios, week table) on all 7 desks, patched onto each live page 18 Dec 19:15Z. Bridger/Nick/Kev/Evan M live pages carry another session's close % + PTO calendar edits not yet in hub-template.html: patch live pages, don't rebuild from template. Ticket t-202612181917-trwk done; thread resolved."
 }

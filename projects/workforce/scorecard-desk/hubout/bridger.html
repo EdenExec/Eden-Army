@@ -543,15 +543,34 @@ function bx(arrName,i,label,short){var on=!!A[arrName][i];var b=h('button',{clas
 
 function pageNumbers(){
   var ob=HUB.officeBlock&&HUB.officeBlock();if(ob){var os=h('section',null,h('h2',{text:'Offices this week'}),ob);var wrap=h('div');wrap.appendChild(os);var mine=pageNumbersMine();wrap.appendChild(mine);return wrap}return pageNumbersMine()}
+/* Kev, 18 Dec: "this should be 4 week trends instead of weekly". The Numbers tab reads the last four prefill/<weekOf> docs. */
+var TR={};
+function wkAdd(w,d){return new Date(Date.parse(w+'T12:00:00Z')+d*864e5).toISOString().slice(0,10)}
+function trendWeeks(){var w=viewing||(meta&&meta.weekOf);return w?[wkAdd(w,-21),wkAdd(w,-14),wkAdd(w,-7),w]:null}
+function loadTrend(ws){var key=ws.join('|');if(TR[key])return TR[key].data;TR[key]={data:null};
+  Promise.all(ws.slice(0,3).map(function(w){return Promise.resolve(db.doc('prefill/'+w).get()).then(snapData).catch(function(){return null})})).then(function(r){TR[key].data=r;if(cur===4)go(4)},function(){TR[key].data=[null,null,null];if(cur===4)go(4)});return null}
 function pageNumbersMine(){
-  var s=h('section',null,h('h2',{text:'Your numbers'}),h('p',{class:'note',text:pre&&pre.window?'Crelate and CloudTalk, '+pre.window+'. Read them, don’t retype them.':'Numbers load from Crelate before the Power Hour.'}));
-  if(pre){var g=h('div',{class:'nums'});
-    function n(v,l,r){g.appendChild(h('div',{class:'n'},h('b',{text:v==null?'–':String(v)}),h('span',{text:l}),r?h('i',{text:r}):null))}
-    function ratio(a,b,per){return (a!=null&&b)?(per?Math.round(a/b*per)+' per '+per:(Math.round(a/b*100)/100)+' each'):null}
-    n(pre.dials,'Dials');n(pre.rps,'RPs',pre.dials?Math.round(pre.rps/pre.dials*100)+' per 100 dials':null);n(pre.days_at_15,'Days at 15 RPs','of 5');
-    n(pre.resumes,'Resumes',pre.rps?ratio(pre.resumes,pre.rps,100)+' RPs':null);n(pre.ptcs,'PTCs',pre.resumes?ratio(pre.ptcs,pre.resumes,10)+' resumes':null);n(pre.ftis,'FTIs',pre.ptcs?ratio(pre.ftis,pre.ptcs,10)+' PTCs':null);
+  var ws=trendWeeks(),prev=(ws&&db)?loadTrend(ws):[null,null,null],rows=(prev||[null,null,null]).concat([pre]);
+  var s=h('section',null,h('h2',{text:'Your numbers · 4-week trend'}),h('p',{class:'note',text:'Your last four scorecard weeks from Crelate and CloudTalk'+(pre&&pre.window?'; this week is '+pre.window:'')+'. Read them, don’t retype them.'}));
+  if(!pre&&!rows.some(Boolean)){s.appendChild(h('p',{class:'note',text:'Numbers load from Crelate before the Power Hour.'}))}
+  else{
+    function v(r,k){return r&&r[k]!=null?Number(r[k]):null}
+    function tot(k){var t=0,n=0;rows.forEach(function(r){var x=v(r,k);if(x!=null){t+=x;n++}});return n?{t:t,n:n,avg:t/n}:null}
+    function trend(k){var now=v(pre,k),p=rows.slice(0,3).map(function(r){return v(r,k)}).filter(function(x){return x!=null});if(now==null||!p.length)return '';var a=p.reduce(function(x,y){return x+y},0)/p.length;if(!a)return now?' · up':'';var c=Math.round((now-a)/a*100);return c>=10?' · up '+c+'%':c<=-10?' · down '+(-c)+'%':' · steady'}
+    var g=h('div',{class:'nums'});
+    function n(k,l){var T=tot(k);g.appendChild(h('div',{class:'n'},h('b',{text:T?String(T.t):'–'}),h('span',{text:l+' · 4 weeks'}),h('i',{text:T?(Math.round(T.avg*10)/10)+' a week · this week '+(v(pre,k)==null?'–':v(pre,k))+trend(k):(prev?'No data yet':'Loading earlier weeks…')})))}
+    n('dials','Dials');n('rps','RPs');n('resumes','Resumes');n('ptcs','PTCs');n('ftis','FTIs');n('mps','MPs');
     s.appendChild(g);
-    s.appendChild(h('p',{class:'note',text:'The flow we watch: Dial → RP → Resume → PTC → FTI.'}));}
+    var D=tot('dials'),R=tot('rps'),Re=tot('resumes'),P=tot('ptcs'),F=tot('ftis');
+    function rt(a,b,per,lab){return a&&b&&b.t?Math.round(a.t/b.t*per)+' '+lab:null}
+    var rs=[rt(R,D,100,'RPs per 100 dials'),rt(Re,R,100,'resumes per 100 RPs'),rt(P,Re,10,'PTCs per 10 resumes'),rt(F,P,10,'FTIs per 10 PTCs')].filter(Boolean);
+    if(rs.length)s.appendChild(h('p',{class:'note',text:'Over four weeks: '+rs.join(' · ')+'. The flow we watch: Dial → RP → Resume → PTC → FTI.'}));
+    var M=[['dials','Dials'],['rps','RPs'],['days_at_15','Days at 15 RPs'],['resumes','Resumes'],['ptcs','PTCs'],['ftis','FTIs'],['mps','MPs'],['submittals','Submittals']];
+    var hd=h('tr',null,h('th',{class:'l',text:'Week of'}));ws.forEach(function(w,i){hd.appendChild(h('th',{text:fmtWk(w)+(i===3?(viewing?'':' (now)'):'')}))});hd.appendChild(h('th',{text:'4-wk avg'}));
+    var tb=h('tbody');M.forEach(function(m){var tr=h('tr',null,h('td',{class:'l',text:m[1]}));rows.forEach(function(r,i){var x=v(r,m[0]);tr.appendChild(h('td',{style:i===3?'font-weight:800':'',text:x==null?'–':String(x)}))});var T=tot(m[0]);tr.appendChild(h('td',{style:'color:var(--mut)',text:T?String(Math.round(T.avg*10)/10):'–'}));tb.appendChild(tr)});
+    s.appendChild(h('div',{class:'scroll'},h('table',null,h('thead',null,hd),tb)));
+  }
+  s.appendChild(h('div',{style:'height:16px'}));
   s.appendChild(fld('a','numbers_note','Do these look right? If not, what’s off?','Add anything Crelate missed, like a placement.',false));
   return s}
 function pageWins(){return h('section',null,h('h2',{text:'Start with wins'}),h('p',{class:'note',text:'Big or small. This is where the Power Hour starts. Then the core values, the Must Dos, your boxes, and your score.'}),
