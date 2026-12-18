@@ -567,7 +567,7 @@ function pageNumbersMine(){
     function rt(a,b,per,lab){return a&&b&&b.t?Math.round(a.t/b.t*per)+' '+lab:null}
     var rs=[rt(R,D,100,'RPs per 100 dials'),rt(Re,R,100,'resumes per 100 RPs'),rt(P,Re,10,'PTCs per 10 resumes'),rt(F,P,10,'FTIs per 10 PTCs')].filter(Boolean);
     if(rs.length)s.appendChild(h('p',{class:'note',text:'Over four weeks: '+rs.join(' · ')+'. The flow we watch: Dial → RP → Resume → PTC → FTI.'}));
-    var M=[['dials','Dials'],['rps','RPs'],['days_at_15','Days at 15 RPs'],['resumes','Resumes'],['ptcs','PTCs'],['ftis','FTIs'],['mps','MPs'],['submittals','Submittals']];
+    var M=[['dials','Dials'],['rps','RPs'],['days_at_15','Days at 15 RPs'],['resumes','Resumes'],['ptcs','PTCs'],['ftis','FTIs'],['mps','MPs']];
     var hd=h('tr',null,h('th',{class:'l',text:'Week of'}));ws.forEach(function(w,i){hd.appendChild(h('th',{text:fmtWk(w)+(i===3?(viewing?'':' (now)'):'')}))});hd.appendChild(h('th',{text:'4-wk avg'}));
     var tb=h('tbody');M.forEach(function(m){var tr=h('tr',null,h('td',{class:'l',text:m[1]}));rows.forEach(function(r,i){var x=v(r,m[0]);tr.appendChild(h('td',{style:i===3?'font-weight:800':'',text:x==null?'–':String(x)}))});var T=tot(m[0]);tr.appendChild(h('td',{style:'color:var(--mut)',text:T?String(Math.round(T.avg*10)/10):'–'}));tb.appendChild(tr)});
     s.appendChild(h('div',{class:'scroll'},h('table',null,h('thead',null,hd),tb)));
