@@ -473,11 +473,25 @@ H.askRev=function(){return ask('rev_check','Do you have any new revenue to repor
 
 /* ---------- Home and folders ---------- */
 /* Kev, 18 Dec: a running notes box on Evan's home page for leadership syncs and a pulse on the Vancouver pod. notes/lead; Kev reads it too. */
-var POD={evan:'Vancouver'},NOTES={};
-function podNotes(){var o=POD[SLUG];var ta=h('textarea',{id:'pod-notes',style:'min-height:180px',placeholder:'Dated notes as you go: what you see in the '+o+' pod, wins, worries, people to talk about, what to raise at the next leadership sync.'});ta.value=NOTES.text||'';if(!canWrite)ta.disabled=true;
+var POD={evan:'Vancouver'},NOTES={},ALERTS=[],alertOpen=false;
+/* Kev, 18 Dec: a "send out an alert" button for anything that needs leadership to prioritize it. notes/lead/alerts/<id>; open alerts show at the top of this desk for Kev, and Dean carries them to Kev's feed. */
+function openAlerts(){return ALERTS.filter(function(a){return a.status!=='Handled'}).sort(function(a,b){return String(b.at).localeCompare(String(a.at))})}
+function alertBlock(){var w=h('div',{style:'margin-bottom:16px'});
+  if(canWrite&&!alertOpen)w.appendChild(h('button',{type:'button',class:'btn',style:'background:var(--warn);border-color:var(--warn);color:var(--card)',text:'Send out an alert',onclick:function(){alertOpen=true;render()}}));
+  if(alertOpen){var ta=h('textarea',{id:'al-text',placeholder:'What needs to be prioritized, and by when?'});var urg=h('select',{id:'al-urg'});['Today','This week','Next leadership sync'].forEach(function(o){urg.appendChild(h('option',{value:o,text:o}))});
+    var msg=h('p',{class:'note req',hidden:'hidden'});
+    var sv=h('button',{type:'button',class:'btn',text:'Send alert',onclick:function(){var t=(ta.value||'').trim();if(!t){msg.hidden=false;msg.textContent='Say what needs attention.';return}
+      var r={id:nid('al'),text:t,urgency:urg.value,by:NAME,at:new Date().toISOString(),status:'Open'};sv.disabled=true;status('Saving…');
+      Promise.resolve(db.doc('notes/lead/alerts/'+r.id).set(r)).then(function(){ALERTS.push(r);alertOpen=false;status('Alert sent '+stamp());render()}).catch(function(e){sv.disabled=false;msg.hidden=false;msg.textContent='Did not send ('+((e&&e.code)||'error')+'). Tell Kev directly.'})}});
+    w.appendChild(h('div',{class:'form'},h('b',{text:'Alert leadership'}),h('label',{class:'f','for':'al-text'},h('span',{text:'What needs to be prioritized?'}),ta),h('label',{class:'f','for':'al-urg'},h('span',{text:'How soon?'}),urg),msg,h('div',{class:'row'},sv,h('button',{type:'button',class:'btn ghost',text:'Cancel',onclick:function(){alertOpen=false;render()}}))))}
+  openAlerts().forEach(function(a){var acts=h('div',{class:'row',style:'margin-top:6px'});
+    if(H.owner)acts.appendChild(h('button',{type:'button',class:'btn sm ghost',text:'Mark handled',onclick:function(){var u=Object.assign(copy(a),{status:'Handled',handledAt:new Date().toISOString()});Promise.resolve(db.doc('notes/lead/alerts/'+a.id).set(u)).then(function(){ALERTS=ALERTS.filter(function(x){return x.id!==a.id}).concat([u]);render()})}}));
+    w.appendChild(h('div',{class:'banner'},h('b',{text:'Alert · '+(a.urgency||'')+' · '+new Date(a.at).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}),h('div',{class:'sum',text:a.text}),acts))});
+  return w}
+function podNotes(){var o=POD[SLUG];var ab=alertBlock();var ta=h('textarea',{id:'pod-notes',style:'min-height:180px',placeholder:'Dated notes as you go: what you see in the '+o+' pod, wins, worries, people to talk about, what to raise at the next leadership sync.'});ta.value=NOTES.text||'';if(!canWrite)ta.disabled=true;
   ta.oninput=function(){NOTES.text=ta.value;saveDoc('notes/lead',NOTES,'nt')};
   var add=h('button',{type:'button',class:'btn sm ghost',text:'Start today\u2019s entry'});if(!canWrite)add.disabled=true;add.onclick=function(){var d=dlabel(today());ta.value=d+'\n\n'+(ta.value?'\n'+ta.value:'');ta.oninput();ta.focus();ta.setSelectionRange(d.length+1,d.length+1)};
-  return h('section',null,h('h2',{text:'Leadership sync notes · '+o+' pod'}),h('p',{class:'note',text:'Your scratch pad for leadership syncs and the pulse of the '+o+' pod. It saves as you type; you and Kev can read it. Newest entry on top.'}),h('label',{class:'vh','for':'pod-notes',text:'Leadership sync notes'}),ta,h('div',{class:'row',style:'margin-top:8px'},add,NOTES.updated?h('small',{class:'note',style:'margin:0',text:'Last saved '+new Date(NOTES.updated).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}):null))}
+  return h('div',null,ab,h('section',null,h('h2',{text:'Leadership sync notes · '+o+' pod'}),h('p',{class:'note',text:'Your scratch pad for leadership syncs and the pulse of the '+o+' pod. It saves as you type; you and Kev can read it. Newest entry on top.'}),h('label',{class:'vh','for':'pod-notes',text:'Leadership sync notes'}),ta,h('div',{class:'row',style:'margin-top:8px'},add,NOTES.updated?h('small',{class:'note',style:'margin:0',text:'Last saved '+new Date(NOTES.updated).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}):null)))}
 function pageHome(){var s=h('div');
   var gp=Math.round(PARTS.reduce(function(a,p){return a+gpct(p)},0)/PARTS.length);
   var next=PTO.filter(function(p){return (p.end||p.start)>=today()&&ptoStatus(p)!=='Declined'}).sort(function(a,b){return String(a.start).localeCompare(String(b.start))})[0];
@@ -486,6 +500,7 @@ function pageHome(){var s=h('div');
   var tiles=[['sc','Scorecard',H.scState,H.scHot],['goals','Goals & Plans','10-5-3-1 · '+GY+' · '+gp+'% filled in'],['edu','Continued Education',cur?cur.t+' · '+tcount(cur)+' of '+cur.c.length:'All tracks done'],['rev',CRO?'Company revenue':'Revenue & commission',CRO&&CO&&CO.deals?CO.deals.filter(function(r){return r.kind==='closed'&&r.status!=='Fell off'&&String(r.date||'').slice(0,4)===yr}).length+' company placements in '+yr:pl+' placement'+(pl===1?'':'s')+' in '+yr],['pto','PTO',next?'Next: '+dlabel(next.start)+' · '+ptoStatus(next):'Nothing booked']];
   if(PODL)tiles.push(['notes','Leadership sync',PODL+' pod notes'+(NOTES.updated?' · last saved '+new Date(NOTES.updated).toLocaleDateString('en-US',{month:'short',day:'numeric'}):' · start your first entry')]);
   var g=h('div',{class:'tiles'});tiles.forEach(function(t){g.appendChild(h('button',{type:'button',class:'tile'+(t[3]?' hot':''),onclick:function(){go(t[0])}},h('b',{text:t[1]}),h('span',{text:t[2]})))});
+  if(PODL&&openAlerts().length)s.insertBefore(h('div',{class:'banner',style:'cursor:pointer',onclick:function(){go('notes')}},h('b',{text:openAlerts().length+' open alert'+(openAlerts().length===1?'':'s')+' from '+NAME}),' · '+openAlerts()[0].text.slice(0,120)),s.firstChild);
   s.appendChild(g);return s}
 function nav(){var n=$('folders');n.innerHTML='';FOLDERS.forEach(function(f){n.appendChild(h('button',{type:'button','aria-current':String(f[0]===folder),text:f[1],onclick:function(){go(f[0])}}))})}
 function render(){nav();badges();var fx=$('fx'),sc=$('fsc');$('doc').textContent=folder==='home'?'Your desk':FOLDERS.filter(function(f){return f[0]===folder})[0][1];
@@ -498,7 +513,7 @@ async function loadAll(){
   async function coll(p){var o=[];try{var q=db.collection(p);var sn=q.get?await q.get():null;if(sn&&sn.docs)sn.docs.forEach(function(d){var v=d.data?d.data():d;if(v)o.push(Object.assign(copy(v),{id:d.id}))})}catch(e){}return o}
   G=copy(await one('goals/'+GY));if(uid)GP=copy(await one('data/users/'+uid+'/g'+GY));
   EDU=copy((await one('edu/progress')||{}).items);
-  LEAD.edu=copy(await one('lead/edu'));if(POD[SLUG])NOTES=copy(await one('notes/lead'));LEAD.rev=copy(await one('lead/rev'));LEAD.pto=copy(await one('lead/pto'));
+  LEAD.edu=copy(await one('lead/edu'));if(POD[SLUG]){NOTES=copy(await one('notes/lead'));ALERTS=await coll('notes/lead/alerts')}LEAD.rev=copy(await one('lead/rev'));LEAD.pto=copy(await one('lead/pto'));
   ['edu','rev','pto'].forEach(function(k){delete LEAD[k].updated});
   REV=await coll('rev');PTO=await coll('pto');if(CRO){CO=await one('co/summary');COP=await one('co/pto');COF=await one('co/offices');COE=await one('co/edu');TEAM=copy(await one('team/levels'));delete TEAM.updated;SUG=await coll('sug')}
   MODS=((await one('cur/modules'))||{}).list||[];LVL=await one('lead/level');mergeMods();loaded=true;render()}
