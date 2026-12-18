@@ -444,10 +444,12 @@ function pageTeamPto(){var I=(COP&&COP.items)||[],t=today(),yr=String(new Date()
   return s}
 var ptoOpen=false;
 function ptoList(only){var t=today(),arr=PTO.filter(function(p){return only?(p.end||p.start)>=t:true}).sort(function(a,b){return String(a.start).localeCompare(String(b.start))});var w=h('div');
+  /* Kev, 18 Dec: approving from the scorecard step did nothing visible, since render() only redraws the folders. Redraw this list in place too. */
+  function redraw(){if(w.parentNode)w.replaceWith(ptoList(only));render()}
   if(!arr.length){w.appendChild(h('p',{class:'note',text:only?'Nothing coming up.':'No requests yet.'}));return w}
   arr.forEach(function(p){var st=ptoStatus(p);var acts=h('div',{class:'row',style:'margin-top:6px'});
-    if(H.owner){['Approved','Declined'].forEach(function(v){acts.appendChild(h('button',{type:'button',class:'btn sm'+(st===v?'':' ghost'),text:st===v?v:v.replace('ed','e').replace('Decline','Decline'),onclick:function(){if(st===v)delete LEAD.pto[p.id];else LEAD.pto[p.id]=v;saveDoc('lead/pto',LEAD.pto,'lp');render()}}))})}
-    else if(canWrite&&st==='Requested')acts.appendChild(h('button',{type:'button',class:'btn sm ghost',text:'Cancel request',onclick:function(){Promise.resolve(db.doc('pto/'+p.id).delete()).then(function(){PTO=PTO.filter(function(x){return x.id!==p.id});render()})}}));
+    if(H.owner){['Approved','Declined'].forEach(function(v){acts.appendChild(h('button',{type:'button',class:'btn sm'+(st===v?'':' ghost'),text:st===v?v:v.replace('ed','e').replace('Decline','Decline'),onclick:function(){if(st===v)delete LEAD.pto[p.id];else LEAD.pto[p.id]=v;saveDoc('lead/pto',LEAD.pto,'lp');redraw()}}))})}
+    else if(canWrite&&st==='Requested')acts.appendChild(h('button',{type:'button',class:'btn sm ghost',text:'Cancel request',onclick:function(){Promise.resolve(db.doc('pto/'+p.id).delete()).then(function(){PTO=PTO.filter(function(x){return x.id!==p.id});redraw()})}}));
     w.appendChild(h('div',{class:'item'},h('div',null,h('b',{text:dlabel(p.start)+(p.end&&p.end!==p.start?' to '+dlabel(p.end):'')}),h('small',{text:[p.kind,p.note].filter(Boolean).join(' · ')}),acts),h('span',{class:'chip '+(st==='Approved'?'ok':st==='Declined'?'warn':''),style:st==='Requested'?'background:var(--chip)':'',text:st})))});return w}
 function pagePto(){var s=h('section',null,h('h2',{text:'PTO'}),h('p',{class:'note',text:'Block time off here. Kev approves it on this page; plan coverage before you go.'}),sixWeeks());
   if(canWrite&&!H.owner&&!ptoOpen)s.appendChild(h('button',{type:'button',class:'btn',text:'Request time off',onclick:function(){ptoOpen=true;render()}}));
