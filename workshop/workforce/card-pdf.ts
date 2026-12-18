@@ -8,7 +8,7 @@ import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { execFileSync } from "node:child_process";
 
-export type Card = { d?: boolean[]; w?: boolean[]; cv?: boolean[]; kev_score?: number; burnout?: number; pip?: boolean; pip_reason?: string; lived_out?: string; autopsy?: string; wins?: string; next_week?: string; coach_notes?: string; needs?: string; advice?: string; updated?: string; week_of?: string };
+export type Card = { d?: boolean[]; w?: boolean[]; cv?: boolean[]; cvr?: (number | null)[]; kev_score?: number; burnout?: number; pip?: boolean; pip_reason?: string; lived_out?: string; autopsy?: string; wins?: string; next_week?: string; coach_notes?: string; needs?: string; advice?: string; updated?: string; week_of?: string };
 type Person = { id: string; name?: string; role?: string; group?: string; sort?: number };
 type Counts = Partial<Record<"rps" | "mps" | "resumes" | "ptcs" | "subs" | "ftis", number>>;
 type BoardRow = { slug: string; this?: Counts; last_same?: Counts; last_full?: Counts; rp_by_day?: Record<string, number> };
@@ -63,7 +63,7 @@ ${w.length ? `<div class="watch"><b>Watch</b><ul>${w.map((x) => `<li>${esc(x)}</
 <table class=grid><tr><th class=l>Daily</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>✓</th></tr>
 ${DAILY.map((m, i) => `<tr><td class=l>${m}</td>${[0, 1, 2, 3, 4].map((j) => `<td>${tick(c.d?.[i * 5 + j])}</td>`).join("")}<td>${[0, 1, 2, 3, 4].filter((j) => c.d?.[i * 5 + j]).length}/5</td></tr>`).join("")}</table>
 <div class="two"><table class=grid><tr><th class=l>Weekly</th><th>✓</th></tr>${WEEKLY_ORDER.map((i) => `<tr><td class=l>${WEEKLY[i]}${WEEKLY_ASK[i] ? `<small>${WEEKLY_ASK[i].join(" ")}</small>` : ""}</td><td>${tick(c.w?.[i])}</td></tr>`).join("")}</table>
-<table class=grid><tr><th class=l>Core values</th><th>Lived it</th><th>Fell short</th><th>Next wk</th></tr>${PILLARS.map((m, i) => `<tr><td class=l>${m}</td>${[0, 1, 2].map((j) => `<td>${tick(c.cv?.[i * 3 + j])}</td>`).join("")}</tr>`).join("")}</table></div>
+${c.cvr?.some((x) => x != null) ? `<table class=grid><tr><th class=l>Core values</th><th>Set the Example</th><th>Did Fine</th><th>Fell Short</th><th>Failed</th><th>Next wk</th></tr>${PILLARS.map((m, i) => `<tr><td class=l>${m}</td>${[0, 1, 2, 3].map((j) => `<td>${tick(c.cvr?.[i] === j)}</td>`).join("")}<td>${tick(c.cv?.[i * 3 + 2])}</td></tr>`).join("")}</table>` : `<table class=grid><tr><th class=l>Core values</th><th>Lived it</th><th>Fell short</th><th>Next wk</th></tr>${PILLARS.map((m, i) => `<tr><td class=l>${m}</td>${[0, 1, 2].map((j) => `<td>${tick(c.cv?.[i * 3 + j])}</td>`).join("")}</tr>`).join("")}</table>`}</div>
 <div class="three">${fld("Where I lived it out", c.lived_out)}${fld("Autopsy", c.autopsy)}${fld("Wins and blockers", c.wins)}${fld("Next week I will", c.next_week)}${fld("Burn-out (1–10)", typeof c.burnout === "number" ? String(c.burnout) : "")}</div>
 <div class="coach"><b class="eb">Coach · Kev only</b><div class="three">${fld("Coaching notes", c.coach_notes)}${fld("Needs", c.needs)}${fld("Advice", c.advice)}</div>${c.pip ? fld("PIP: why", c.pip_reason) : ""}</div>
 <footer><span>edenpartnergroup.com</span><span>${esc(p.name ?? p.id)}</span><span>EDEN PARTNER GROUP</span></footer></section>`;

@@ -85,6 +85,10 @@ def main():
         src = (a.get(key) or [])[:n]
         if any(src) and not any(card.get(key) or []):
             upd[key] = [bool(x) for x in src] + [False] * (n - len(src))
+    # Kev, 18 Dec: core values rated 0-3 (Set the Example, Did Fine, Fell Short, Failed) from the week of 21 Dec.
+    cvr = (a.get("cvr") or [])[:7]
+    if any(x is not None for x in cvr) and not any(x is not None for x in (card.get("cvr") or [])):
+        upd["cvr"] = list(cvr) + [None] * (7 - len(cvr))
     if any(k in upd for k in ("d", "w")):
         d = upd.get("d", card.get("d") or [])
         w = upd.get("w", card.get("w") or [])

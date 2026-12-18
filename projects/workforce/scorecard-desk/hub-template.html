@@ -50,6 +50,7 @@ button.rt:hover{border-color:var(--ink)}
 button.rt[aria-pressed="true"]{background:var(--sel);border-color:var(--sel);color:var(--selt);font-weight:700}
 button.rt.short[aria-pressed="true"]{background:var(--warn);border-color:var(--warn);color:var(--card)}
 table.rate td:not(.l){width:19%}
+table.rate.cv5 td:not(.l){width:16%}
 @media (max-width:560px){
  section{padding:18px 14px}
  td.l{font-size:13.5px}
@@ -57,6 +58,7 @@ table.rate td:not(.l){width:19%}
  table.rate tr{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:12px 0;border-bottom:1px solid var(--line)}
  table.rate td{border:0;padding:0;width:auto!important}
  table.rate td.l{grid-column:1/-1;padding-bottom:4px}
+ table.rate.cv5 tr{grid-template-columns:repeat(4,1fr) auto}
 }
 .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:14px}
 .n{background:var(--card);padding:12px 14px}
@@ -577,7 +579,18 @@ function pageNumbersMine(){
   return s}
 function pageWins(){return h('section',null,h('h2',{text:'Start with wins'}),h('p',{class:'note',text:'Big or small. This is where the Power Hour starts. Then the core values, the Must Dos, your boxes, and your score.'}),
   fld('a','wins','Biggest win this week','',true),fld('a','grew','How did you get better at your daily work this week?','',true),fld('a','prospect','Which FTI, revenue or notable prospect should we talk about, and why?','',false))}
+/* Kev, 18 Dec: core values are rated Set the Example, Did Fine, Fell Short or Failed from the week of 21 Dec on (A.cvr, 0 to 3); Next week stays a single tick in cv[i*3+2]. Earlier weeks keep Lived it / Fell short. */
+var CVR=['Set the Example','Did Fine','Fell Short','Failed'];
+function cvNew(){var w=viewing||(meta&&meta.weekOf)||'';return w>='2026-12-21'}
 function pageValues(){
+  if(cvNew()){var tb2=h('tbody');PILLARS.forEach(function(p,i){var r=h('tr',null,h('td',{class:'l',text:(i+1)+'. '+p}));CVR.forEach(function(lab,lv){var on=A.cvr[i]===lv;var b=h('button',{class:'rt'+(lv>=2?' short':''),type:'button','aria-pressed':String(on),'aria-label':p+', '+lab,text:lab});if(locked)b.disabled=true;b.onclick=function(){A.cvr[i]=on?null:lv;save('a');renderNav();go(cur)};r.appendChild(h('td',null,b))});var nk=i*3+2,non=!!A.cv[nk];var nb=h('button',{class:'rt',type:'button','aria-pressed':String(non),'aria-label':p+', next week',text:'Next week'});if(locked)nb.disabled=true;nb.onclick=function(){for(var k=2;k<21;k+=3)A.cv[k]=false;A.cv[nk]=!non;save('a');renderNav();go(cur)};r.appendChild(h('td',null,nb));tb2.appendChild(r)});
+    var hd2=h('tr',null,h('th',{class:'l',text:'Core value'}));CVR.forEach(function(l){hd2.appendChild(h('th',{text:l}))});hd2.appendChild(h('th',{text:'Next week'}));
+    return h('section',null,h('h2',{text:'The seven core values'}),
+      h('p',{class:'seq',text:'The seven are a sequence: each one is built on the one before it. Righteousness comes first and Execution comes last, so work down the list in order. Rate each one: Set the Example, Did Fine, Fell Short or Failed. Then tick one value under Next week: the single one you\u2019ll work on.'}),
+      h('div',{class:'scroll'},h('table',{class:'rate cv5'},h('thead',null,hd2),tb2)),
+      h('div',{style:'height:18px'}),
+      fld('a','lived_out','Where you lived one out this week (one real example)','',true),
+      fld('a','nominee','Who on the team lived out a core value this week, and how?','Counts as a Good Guy of the Week nomination.',false))}
   var tb=h('tbody');PILLARS.forEach(function(p,i){tb.appendChild(h('tr',null,h('td',{class:'l',text:(i+1)+'. '+p}),h('td',null,bx('cv',i*3,p+', lived it')),h('td',null,bx('cv',i*3+1,p+', fell short',true)),h('td',null,bx('cv',i*3+2,p+', next week'))))});
   return h('section',null,h('h2',{text:'The seven core values'}),
     h('p',{class:'seq',text:'The seven are a sequence: each one is built on the one before it. Righteousness comes first and Execution comes last, so work down the list in order. For each one, tick Lived it or Fell short. Then tick one value under Next week: the single one you\u2019ll work on.'}),
@@ -632,7 +645,7 @@ function pageCandor(){return h('section',null,h('h2',{text:'Candor'}),h('p',{cla
   fld('c','need','What do you need from leadership to win next week?','',false),
   fld('c','resolve','Anything you’d like resolved, or something we should be talking about?','',false))}
 var BUILD=[pageWins,pageValues,pageMust,pageDaily,pageNumbers,pageCandor,pageFinal];
-function done(i){if(i===0)return !!(A.wins&&A.grew);if(i===1)return A.cv.some(Boolean)&&!!A.lived_out;if(i===2)return A.wr.every(function(x){return x!=null});if(i===3)return A.d.some(Boolean);if(i===4)return false;if(i===6)return A.self_score!=null&&!!A.align&&!!A.autopsy&&!!A.next_week&&!!A.pto_check&&!!A.rev_check;if(i===5)return C.burnout!=null;return true}
+function done(i){if(i===0)return !!(A.wins&&A.grew);if(i===1)return (A.cv.some(Boolean)||A.cvr.some(function(x){return x!=null}))&&!!A.lived_out;if(i===2)return A.wr.every(function(x){return x!=null});if(i===3)return A.d.some(Boolean);if(i===4)return false;if(i===6)return A.self_score!=null&&!!A.align&&!!A.autopsy&&!!A.next_week&&!!A.pto_check&&!!A.rev_check;if(i===5)return C.burnout!=null;return true}
 function skip(i){return !!viewing&&i===5&&PERSON.slug!=='kev'&&!OC}
 function step(i,d){var j=ORDER.indexOf(i)+d;while(j>=0&&j<ORDER.length&&skip(ORDER[j]))j+=d;return j<0?-1:j>=ORDER.length?PAGES.length:ORDER[j]}
 function renderNav(){var n=$('nav');n.innerHTML='';ORDER.forEach(function(i,pos){var p=PAGES[i];if(skip(i))return;var b=h('button',{type:'button','aria-current':String(i===cur)},(pos+1)+' '+p,(i===6&&A.stamp)?h('span',{class:'dot stampdot','aria-label':'stamped'}):done(i)?h('span',{class:'dot','aria-label':'done'}):null);b.onclick=function(){go(i)};n.appendChild(b)});updHeadStamp();updStamp()}
@@ -669,8 +682,8 @@ function backLive(){
   if(!viewing||!liveSave)return;
   A=liveSave.A;C=liveSave.C;pre=liveSave.pre;locked=liveSave.locked;$('wk').textContent=liveSave.wk;var t=liveSave.cur;viewing=null;liveSave=null;
   renderBar();go(t);window.scrollTo(0,0)}
-function normA(){A.cv=arr(A.cv,21);A.w=arr(A.w,8);A.wr=(A.wr&&A.wr.length===8)?A.wr:[null,null,null,null,null,null,null,null];A.d=arr(A.d,35)}
-function start(){A.cv=arr(A.cv,21);A.w=arr(A.w,8);A.wr=(A.wr&&A.wr.length===8)?A.wr:[null,null,null,null,null,null,null,null];A.d=arr(A.d,35);var t=0;try{var v=(localStorage.getItem('sc-tab-'+PERSON.slug)||'').split('|');if(v[0]===meta.weekOf){var n=Number(v[1]);if(n>=0&&n<PAGES.length)t=n}}catch(e){}go(t)}
+function normA(){A.cvr=(A.cvr&&A.cvr.length===7)?A.cvr:[null,null,null,null,null,null,null];A.cv=arr(A.cv,21);A.w=arr(A.w,8);A.wr=(A.wr&&A.wr.length===8)?A.wr:[null,null,null,null,null,null,null,null];A.d=arr(A.d,35)}
+function start(){A.cvr=(A.cvr&&A.cvr.length===7)?A.cvr:[null,null,null,null,null,null,null];A.cv=arr(A.cv,21);A.w=arr(A.w,8);A.wr=(A.wr&&A.wr.length===8)?A.wr:[null,null,null,null,null,null,null,null];A.d=arr(A.d,35);var t=0;try{var v=(localStorage.getItem('sc-tab-'+PERSON.slug)||'').split('|');if(v[0]===meta.weekOf){var n=Number(v[1]);if(n>=0&&n<PAGES.length)t=n}}catch(e){}go(t)}
 (async function(){
   status('Connecting…');
   var to=setTimeout(function(){banner('Could not reach the scorecard store. Refresh the page; if it keeps happening, tell Kev.')},10000);
