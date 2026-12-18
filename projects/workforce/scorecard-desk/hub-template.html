@@ -173,7 +173,7 @@ var $=function(id){return document.getElementById(id)};
 function h(t,a){var e=document.createElement(t);if(a)for(var k in a){if(k==='text')e.textContent=a[k];else if(k==='class')e.className=a[k];else if(k.slice(0,2)==='on')e[k]=a[k];else e.setAttribute(k,a[k])}for(var i=2;i<arguments.length;i++){var c=arguments[i];if(c==null||c===false)continue;e.appendChild(typeof c==='string'?document.createTextNode(c):c)}return e}
 var SLUG='__SLUG__',NAME='__NAME__';
 var CRO=SLUG==='nick'||SLUG==='kev'; /* Kev, 17 Dec: top-down command center on Nick's and Kev's desks. */ /* Kev, 17 Dec: Nick's revenue folder is company-wide revenue, read from the CRO lens. */
-var PODL={evan:'Vancouver'}[SLUG]; /* Kev, 18 Dec: Evan's leadership sync notes get their own folder. */
+var PODL={evan:'Vancouver',noah:'Vancouver'}[SLUG]; /* Kev, 18 Dec: Evan's and Noah's leadership sync notes get their own folder. */
 var FOLDERS=[['home','Home']].concat(CRO?[['cc','Command center']]:[]).concat([['sc','Scorecard'],['goals','Goals & Plans'],['edu','Continued Education'],['rev',CRO?'Company revenue':'Revenue & commission'],['pto','PTO']]).concat(PODL?[['notes','Leadership sync']]:[]).concat(CRO?[['rvw','Leadership review']]:[]);
 var db=null,uid=null,canWrite=false,G={},GP={},GY=String(new Date().getFullYear()+(new Date().getMonth()===11?1:0)),EDU={},LEAD={edu:{},rev:{},pto:{}},CO=null,COP=null,COF=null,COE=null,TEAM={},SUG=[],MODS=[],LVL=null,REV=[],PTO=[],folder='home',gpart=-1,loaded=false,T={};
 var H={owner:false,scState:'Loading…',scHot:false};
@@ -473,7 +473,7 @@ H.askRev=function(){return ask('rev_check','Do you have any new revenue to repor
 
 /* ---------- Home and folders ---------- */
 /* Kev, 18 Dec: a running notes box on Evan's home page for leadership syncs and a pulse on the Vancouver pod. notes/lead; Kev reads it too. */
-var POD={evan:'Vancouver'},NOTES={},ALERTS=[],alertOpen=false,SLOG=[],logOpen=false;
+var POD={evan:'Vancouver',noah:'Vancouver'},NOTES={},ALERTS=[],alertOpen=false,SLOG=[],logOpen=false;
 /* Kev, 18 Dec: a second button that drops an item into a log to close out in leadership meetings. notes/lead/log/<id>: Open until someone closes it out with the outcome. */
 function logBlock(){var w=h('section',null,h('h2',{text:'Leadership sync log'}),h('p',{class:'note',text:'Items to close out at the next leadership meeting. Close each one with what was decided.'}));
   var open=SLOG.filter(function(x){return x.status!=='Closed'}).sort(function(a,b){return String(a.at).localeCompare(String(b.at))}),shut=SLOG.filter(function(x){return x.status==='Closed'}).sort(function(a,b){return String(b.closedAt).localeCompare(String(a.closedAt))});
