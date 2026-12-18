@@ -1,8 +1,8 @@
 {
-  "task": "Check-in for Q's sync patrol (t-202612181420-scas): desk idle, nothing new worked since 11 Dec",
-  "since": "2026-12-18T07:00:00-08:00",
+  "task": "Mine past searches for 38 stale JOs (t-202612181648-mps2): done",
+  "since": "2026-12-18T08:50:00-08:00",
   "state": "idle",
   "blockedOn": "Kev: yes on the JO master wiring (sheet = master, Casey syncs to Hub, builders read committed export; Q rebuilds carousel and partner builders); Keep/Close on Behind the scenes; CONFIRM lines on the 28 JO board notes; review of the 28-JO sheet before the approved list loads into Hub; VMG invite to Vannessa unsent",
-  "status": "Casey: open = 28 JO board notes written 11 Dec (results in employees/casey/memory/live/mine-past-searches-2026-12-11.md), awaiting Kev's review of the sheet https://docs.google.com/spreadsheets/d/1XIkHSB5m0xLpuhIXYyHU-VmqzlH8G6gs6k9r1IQarC8/edit then load approved list into Hub. No new voice notes or tickets seen since 11 Dec; board not re-read this check-in.",
-  "updated": "2026-12-18T07:00:00-08:00"
+  "status": "Casey: 38 JO board notes appended on the Hub 18 Dec (Crelate read-only, pinned batch of 38, existing text kept). 28 JOs from 11 Dec not re-mined, no new line needed. Results: employees/casey/memory/live/mine-past-searches-2026-12-18.md. Flags for Kev: hoffman-csa-pe-texas may be on hold; pb-south-project-coordinator-miami looks dead; hoffman-mep-gc-supers close-or-lead still open; 3 Triton JOs have no owner. Earlier open items stand: 28-JO sheet review, JO master wiring yes, Behind the scenes Keep/Close, CONFIRM lines, VMG invite.",
+  "updated": "2026-12-18T09:20:00-08:00"
 }
