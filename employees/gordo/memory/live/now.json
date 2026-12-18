@@ -1,6 +1,6 @@
 {
-  "task": "Sync patrol check-in Mon 14 Dec (ticket t-202612141820-sgor): re-read now.json; no new input from Kev logged since Thu 10 Dec. No trips, spends, bookings, registrations or messages made. Mon 14 Dec is not a Sabbath window.",
-  "since": "2026-12-14T10:50:00-07:00",
+  "task": "Sync patrol check-in Fri 18 Dec (ticket t-202612182025-sgor): re-read memory; no new input from Kev logged since Thu 10 Dec. No trips, spends, bookings, registrations or messages made. Fri 18 Dec after sundown is Sabbath, so nothing is pushed.",
+  "since": "2026-12-18T15:55:00-07:00",
   "state": "waiting",
   "blockedOn": "Kev's answers to first 3 questions (hunter ed, residency date, first rep)",
   "currentFocus": "Boise trout, upland/waterfowl, Idaho gun-law education, golf, chess plans: all in draft, awaiting Kev's first session",
@@ -19,6 +19,6 @@
     "Re-check USGS gauge, NWS and IDFG season/rule pages this session before any trip plan (last read 19 Nov; not checked today)",
     "Ask Atlas what G is on now so a father-son trip lines up"
   ],
-  "dateSensitive": "SF Boise below Anderson Ranch catch-and-release since 1 Dec; Silver Creek above US 93 closed 30 Nov. Pheasant roosters and forest grouse close 31 Dec (seasons last read 15 Nov, not re-checked today; re-check before any hunt). Hunter ed seat decision gets tighter each week. Nothing planned or pushed in the Sabbath (Fri sundown to Sat sundown).",
-  "updated": "2026-12-14T10:50:00-07:00"
+  "dateSensitive": "Pheasant roosters and forest grouse close 31 Dec (seasons last read 15 Nov, not re-checked today; re-check before any hunt). SF Boise below Anderson Ranch catch-and-release since 1 Dec; Silver Creek above US 93 closed 30 Nov. Hunter ed seat decision gets tighter each week. Nothing planned or pushed in the Sabbath (Fri sundown to Sat sundown).",
+  "updated": "2026-12-18T15:55:00-07:00"
 }
