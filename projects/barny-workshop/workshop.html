@@ -689,12 +689,12 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
     var box = h('section', { class: 'sheet' }, h('div', { class: 'room-h' }, h('span', { class: 'eyebrow', text: 'Podcast' }), live ? h('span', { class: 'onair ' + live[1], role: 'status' }, h('i'), live[0]) : null));
     if (S.pod.busy) return box;   // the light in the header is enough (Kev, 14 Nov)
     if (ep && ep.audio) {
-      if (AUD.getAttribute('data-ep') !== ep.id) { AUD.src = ep.audio; AUD.setAttribute('data-ep', ep.id); }
+      if (AUD.getAttribute('data-ep') !== ep.id && AUD.paused) { AUD.src = ep.audio; AUD.setAttribute('data-ep', ep.id); }   // never cut off a Barny episode that is playing
       box.appendChild(h('p', { class: 'note', text: (ep.ref || '') + (ep.minutes ? ' · ' + ep.minutes + ' min' : '') }));
       var back = icbtn('back', 'Back 15 seconds', '', '15'), pp = icbtn(AUD.paused ? 'play' : 'pause', AUD.paused ? 'Play' : 'Pause', 'play'), fwd = icbtn('fwd', 'Forward 15 seconds', '', '15'); pp.id = 'pod-pp';
       back.addEventListener('click', function () { AUD.currentTime = Math.max(0, AUD.currentTime - 15); });
       fwd.addEventListener('click', function () { AUD.currentTime = Math.min(AUD.duration || 1e9, AUD.currentTime + 15); });
-      pp.addEventListener('click', function () { if (AUD.paused) { AUD.play().catch(function () {}); if (!ep.played) { var d = Object.assign({}, ep); delete d.id; d.played = new Date().toISOString(); saved(mine(ep.id).set(d)).catch(function () {}); } } else AUD.pause(); });
+      pp.addEventListener('click', function () { if (AUD.getAttribute('data-ep') !== ep.id) { AUD.src = ep.audio; AUD.setAttribute('data-ep', ep.id); } if (AUD.paused) { AUD.play().catch(function () {}); if (!ep.played) { var d = Object.assign({}, ep); delete d.id; d.played = new Date().toISOString(); saved(mine(ep.id).set(d)).catch(function () {}); } } else AUD.pause(); });
       box.appendChild(h('div', { class: 'pod-ctl' }, back, pp, fwd)); box.appendChild(h('span', { class: 'pod-time', id: 'pod-time' }));
       var bar = h('div', { class: 'pod-bar', role: 'presentation' }, h('i', { id: 'pod-bar-i' }));
       bar.addEventListener('click', function (e) { var r = bar.getBoundingClientRect(); if (isFinite(AUD.duration)) AUD.currentTime = AUD.duration * (e.clientX - r.left) / r.width; });
@@ -829,7 +829,7 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
     d.appendChild(body); return d;
   }
   function roomPodcasts(m) {
-    m.appendChild(h('div', { class: 'room-h' }, h('h2', { text: 'Podcast library' }), h('span', { class: 'eyebrow', text: S.eps.length + (S.eps.length === 1 ? ' episode' : ' episodes') })));
+    m.appendChild(h('div', { class: 'room-h' }, h('h2', { text: 'Podcast library' }), h('span', { class: 'eyebrow', text: (function (n) { return n + (n === 1 ? ' episode' : ' episodes'); })(S.eps.length + S.podcasts.filter(function (p) { return p.audio; }).length) })));
     if (S.podcasts.length) {   // Barny's own episodes first (Kev, 19 Dec 2026: a button to see all the pods Barny has made)
       var made = S.podcasts.filter(function (p) { return p.audio; }).length;
       var fb = fold('series-barny', [h('span', { class: 'fold-t', text: 'Made by Barny' }), h('span', { class: 'fold-n', text: made + (made === 1 ? ' episode' : ' episodes') + (S.podcasts.length > made ? ' · ' + (S.podcasts.length - made) + ' planned' : '') })], true); fb.classList.add('sheet'); fb.id = 'barny-pods';
@@ -850,25 +850,62 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
       f.appendChild(inner); f.classList.add('sheet'); m.appendChild(f);
     });
   }
-  /* Barny's own episodes (Kev, 19 Dec 2026: "not user friendly"): one card per episode with the player up front, then What's covered and Read along folds; planned ideas sit in one Coming up fold. */
-  var POD_SCR = {};
+  /* Barny's own episodes, laid out like the Atlas Desk's Listen tab (Kev, 19 Dec 2026): a Now playing panel with round
+     back 15 / play / forward 15 / speed buttons, then one row per episode with a round play button. Each episode
+     remembers where Kev stopped (this device). What's covered and Read along fold under each row. */
+  var POD_SCR = {}, POD_SPEEDS = [1, 1.25, 1.5, 0.75];
+  function bpKey(p) { return 'bp-' + p.id; }
+  function bpPos(p) { return +(store('bw-pos-' + p.id) || 0); }
+  function bpMine() { var k = AUD.getAttribute('data-ep') || ''; return k.indexOf('bp-') === 0 ? k.slice(3) : null; }
+  function bpSave(force) { var id = bpMine(); if (!id || !isFinite(AUD.currentTime)) return; var now = Date.now(); if (!force && now - (bpSave.t || 0) < 5000) return; bpSave.t = now; store('bw-pos-' + id, isFinite(AUD.duration) && AUD.currentTime >= AUD.duration - 20 ? 0 : Math.floor(AUD.currentTime)); }
+  AUD.addEventListener('timeupdate', function () { bpSave(false); });
+  ['play', 'pause', 'ended'].forEach(function (e) { AUD.addEventListener(e, function () { if (e !== 'play') bpSave(true); if (bpMine() && room() === 'podcasts') render(); }); });
+  function bpLoad(p, play) {
+    if (bpMine() !== p.id) {
+      if (bpMine()) bpSave(true);
+      AUD.src = p.audio; AUD.setAttribute('data-ep', bpKey(p)); AUD.playbackRate = AUD.defaultPlaybackRate = store('bw-speed') || 1;
+      var pos = bpPos(p); if (pos > 5) AUD.addEventListener('loadedmetadata', function f() { AUD.removeEventListener('loadedmetadata', f); try { AUD.currentTime = pos; } catch (e) {} });
+    }
+    if (play) AUD.play().catch(function () {}); else render();
+  }
   function roomPodcastsShared(m) {
     function byOrder(a, b) { return (a.order || 0) - (b.order || 0); }
     var ready = S.podcasts.filter(function (p) { return p.audio; }).sort(byOrder), planned = S.podcasts.filter(function (p) { return !p.audio; }).sort(byOrder);
+    var curId = bpMine(), cur = ready.filter(function (p) { return p.id === curId; })[0], loaded = !!cur, playing = loaded && !AUD.paused;
+    cur = cur || ready[0];
+    if (cur) {
+      var back = icbtn('back', 'Back 15 seconds', '', '15'), pp = icbtn(playing ? 'pause' : 'play', playing ? 'Pause' : 'Play', 'play'), fwd = icbtn('fwd', 'Forward 15 seconds', '', '15');
+      var sp = h('button', { type: 'button', class: 'cbtn', 'aria-label': 'Playback speed', title: 'Playback speed', text: (store('bw-speed') || 1) + 'x' }); sp.style.font = '600 12px/1 var(--ui)';
+      if (loaded) pp.id = 'pod-pp';
+      back.addEventListener('click', function () { if (loaded) AUD.currentTime = Math.max(0, AUD.currentTime - 15); });
+      fwd.addEventListener('click', function () { if (loaded) AUD.currentTime = Math.min(AUD.duration || 1e9, AUD.currentTime + 15); });
+      pp.addEventListener('click', function () { if (!loaded) bpLoad(cur, true); else if (AUD.paused) AUD.play().catch(function () {}); else AUD.pause(); });
+      sp.addEventListener('click', function () { var i = (POD_SPEEDS.indexOf(store('bw-speed') || 1) + 1) % POD_SPEEDS.length; store('bw-speed', POD_SPEEDS[i]); if (loaded) AUD.playbackRate = AUD.defaultPlaybackRate = POD_SPEEDS[i]; sp.textContent = POD_SPEEDS[i] + 'x'; });
+      var bar = h('div', { class: 'pod-bar', role: 'presentation' }, h('i', { id: loaded ? 'pod-bar-i' : null }));
+      bar.addEventListener('click', function (e) { var r = bar.getBoundingClientRect(); if (loaded && isFinite(AUD.duration)) AUD.currentTime = AUD.duration * (e.clientX - r.left) / r.width; });
+      var tm = h('span', { class: 'pod-time', id: loaded ? 'pod-time' : null, text: loaded ? '' : (bpPos(cur) > 5 ? 'Pick up at ' + mmss(bpPos(cur)) : 'Ready to play') });
+      m.appendChild(h('section', { class: 'card', 'aria-label': 'Now playing' }, h('span', { class: 'eyebrow', text: 'Now playing' }), h('h3', { text: cur.title }), h('p', { class: 'note', text: [cur.length, 'Barny and Atlas'].filter(Boolean).join(' \u00b7 ') }), bar, tm, h('div', { class: 'pod-ctl' }, back, pp, fwd, sp)));
+      if (loaded) setTimeout(podTick, 0);
+    }
     ready.forEach(function (p) {
-      var card = h('article', { class: 'card' }, h('h3', { text: p.title }), h('p', { class: 'note', text: [p.length, 'Barny and Atlas'].filter(Boolean).join(' \u00b7 ') }), p.premise ? h('p', { text: p.premise }) : null);
-      var a = h('audio', { controls: true, preload: 'none', src: p.audio }); a.style.width = '100%'; card.appendChild(a);
+      var on = p.id === curId, onPlay = on && !AUD.paused, pos = bpPos(p);
+      var pb = icbtn(onPlay ? 'pause' : 'play', (onPlay ? 'Pause ' : 'Play ') + p.title, 'play sm');
+      pb.addEventListener('click', function () { if (on && !AUD.paused) AUD.pause(); else bpLoad(p, true); });
+      var info = h('div', { style: 'min-width:0;display:flex;flex-direction:column;gap:6px' },
+        h('span', { class: 'note', text: [p.length, onPlay ? 'Playing' : pos > 5 ? mmss(pos) + ' in' : 'New'].filter(Boolean).join(' \u00b7 ') }),
+        h('h3', { text: p.title }), p.premise ? h('p', { text: p.premise }) : null);
       if ((p.segments || []).length) {
         var f = fold('bp-' + p.id + '-in', [h('span', { class: 'fold-t', text: "What's covered" }), h('span', { class: 'fold-n', text: p.segments.length + ' parts' })], false), ol = h('ol', { class: 'q' });
-        p.segments.forEach(function (x) { ol.appendChild(h('li', { text: x })); }); f.appendChild(h('div', { class: 'fold-in' }, ol)); card.appendChild(f);
+        p.segments.forEach(function (x) { ol.appendChild(h('li', { text: x })); }); f.appendChild(h('div', { class: 'fold-in' }, ol)); info.appendChild(f);
       }
       if (p.script) {
         var sf = fold('bp-' + p.id + '-script', [h('span', { class: 'fold-t', text: 'Read along' }), h('span', { class: 'fold-n', text: 'Script' })], false), si = h('div', { class: 'fold-in' });
         var fill = function () { si.textContent = ''; si.appendChild(POD_SCR[p.id] ? scriptView({ id: 'bp-' + p.id, script: POD_SCR[p.id] }) : h('p', { class: 'note', text: 'Loading the script\u2026' })); };
         var load = function () { if (!sf.open || POD_SCR[p.id]) return; fetch(p.script).then(function (r) { return r.ok ? r.text() : Promise.reject(r.status); }).then(function (t) { POD_SCR[p.id] = t; fill(); }).catch(function () { si.textContent = ''; si.appendChild(link('Open the script', p.script)); }); };
-        fill(); sf.addEventListener('toggle', load); sf.appendChild(si); card.appendChild(sf); setTimeout(load, 0);
+        fill(); sf.addEventListener('toggle', load); sf.appendChild(si); info.appendChild(sf); setTimeout(load, 0);
       }
-      m.appendChild(card);
+      var row = h('article', { class: 'card', style: 'display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start' + (on ? ';border-color:var(--ink)' : '') }, pb, info);
+      m.appendChild(row);
     });
     if (planned.length) {
       var pf = fold('bp-planned', [h('span', { class: 'fold-t', text: 'Coming up' }), h('span', { class: 'fold-n', text: planned.length + ' planned' })], false), pi = h('div', { class: 'fold-in' });
