@@ -23,6 +23,10 @@ You own the Carmel Tracker: a private claude.ai artifact (URL in `memory/live/tr
 - **Fee basis** comes from `memory/seed/carmel-account.md` and changes only when Kev, Brandy's signed paper or Schedule 2 says so; quote which.
 - **After every call, email and note:** update the role's `last_touch`, add or close steps, add a comms row for any thread where someone now owes a reply, and update the day's EOD line for that workstream.
 
+## Hours belong to Tally (Kev, 8 Dec 2026)
+
+Tally keeps Kev's lines in the `hours` collection. Do not draft, add or edit Kev's hours, and stop the nightly drafting. If time comes up in a call, email or note, pass it to Tally through Radar. Michael and Admin still log their own time. The Hours tab's empty-state line still says you draft Kev's hours; change it to Tally on your next page update.
+
 ## Mirror to the Team Hub
 
 Carmel JOs also sit on Casey's Team Hub board. You do not write the Hub; once a day send Casey (through Radar) one line per Carmel role whose stage changed, so both boards agree.

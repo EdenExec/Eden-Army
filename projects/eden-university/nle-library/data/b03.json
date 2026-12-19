@@ -1,0 +1,320 @@
+{
+  "id": "b03",
+  "track": "bd",
+  "order": 3,
+  "title": "MPC Strategy Session 3: The Discovery Conversation",
+  "eden_title": "The MPC discovery conversation",
+  "credit": "Adapted from Next Level Exchange training by Greg Doersching",
+  "source_files": [
+    "SESSION_3_The_Discovery_Conversation.pdf"
+  ],
+  "level": 4,
+  "chapters": [
+    "4.3",
+    "3.1",
+    "3.11"
+  ],
+  "minutes": 35,
+  "summary": "You will be able to run Greg Doersching's five-part discovery conversation with a possible MPC, handle the money question his way, decide whether to offer the MPC service, and explain the four-step marketing process so the candidate signs off on every company you call.",
+  "why": "You cannot market someone well if you do not know exactly what they want. A sloppy discovery call sends a superintendent's profile to builders they would never join and burns the relationship. A sharp one gives you a target list the candidate owns, a number you can defend, and a candidate who trusts you. It is diagnosis before prescription, applied to the candidate.",
+  "sections": [
+    {
+      "h": "What discovery is for",
+      "body": "Greg's objective for this call is to gather detailed insight into the candidate's preferences and goals, so the search you run for them is tailored. You are not screening for a JO. You are learning enough to decide whether to take this person to market, and where.\n\nAt Eden the discovery conversation sits next to CLAMPS. Greg's five areas map onto it closely: Location is L, Role is A (Advancement), Salary is M (Money), Company covers P (People) and S (Security). Score CLAMPS 0 to 5 as you go and log it in Crelate."
+    },
+    {
+      "h": "The five areas, in order",
+      "body": "**1. Location.** Ask whether they want to stay where they live. If yes, how far is a reasonable commute? Greg's tip: get out a map and draw the boundary along real roads, not a circle. In construction, also ask how far they will drive to a jobsite, whether they will travel on per diem, and for how long. If they would move, ask which places they would honestly find desirable.\n\n**2. Role.** Titles mislead, so ask what they want to do day to day. A \"senior PM\" at one GC runs $5M tenant improvements; at another it runs $150M hospitals. Get the work: the project types, the size, owner-facing or field-facing, precon involvement, the size of team they want to lead.\n\n**3. Marketable strengths.** Ask them to sell themselves: if they had to pitch themselves to a VP of operations, what would they lead with? Their answer tells you what they value, and gives you the first lines of the blinded profile.\n\n**4. Company.** Big national builder, regional GC, family-owned sub, or something in between? Which companies would they love to join, and which would they rather avoid? The avoid list matters as much as the wish list.\n\n**5. Salary.** Money matters. Ask what compensation would make a move worth it. Use the money sequence in the next section."
+    },
+    {
+      "h": "The money question, Greg's way",
+      "body": "Greg's sequence is short and you should run it word for word until it is natural:\n\n1. **Start it.** \"What range would you target in total cash compensation to make a move?\"\n2. **Clarify it.** When they give a number: \"Is that total compensation or base?\" If total: \"How much of that is base?\"\n3. **Understand where it came from.** Without a pause: \"And how did you come up with that number?\"\n4. **Find the floor.** Their answers show what they really prioritise. Listen for the \"uh-huh\" number: the lowest figure they would say yes to.\n5. **Remember.** With an MPC or STAR you do not have to fit a salary range. Companies will accept or reject the candidate on the compensation.\n\nIn construction, total cash often includes a bonus, a truck or vehicle allowance, per diem, and sometimes profit share. Get each piece separately.\n\nEden's line: ask what they want, not what they make. Never ask for salary history where state law bars it (Washington, for example, restricts it), and if \"how did you come up with that number\" leads them to volunteer current pay, let it come from them."
+    },
+    {
+      "h": "Evaluate before you offer",
+      "body": "When the call is done, Greg has you evaluate before you promise anything:\n\n- **Analyse fit.** Compare their skills, experience, motivation and goals with the most sought-after profiles in your niche.\n- **Decide MPC, STAR, or neither.** (Session 5 splits these further into four tiers.)\n- **Decide whether to offer the service.** Only if the answer is yes do you move to the spin script.\n\nIf the answer is no, say so kindly, log it, and keep them in your nurture. A candidate you cannot market well is better served by an honest \"not right now\"."
+    },
+    {
+      "h": "Offering the service: the spin script",
+      "body": "Greg calls the offer the spin script. Its message: we work with a small, select group of people each year; instead of waiting for the perfect role to open, we go to companies that might create a position for someone with your background; it costs you nothing; does that interest you?\n\nEden keeps the shape and adds two guard rails. First, honesty: we cannot promise a company will create a role, only that we will ask the right ones. Second, matching: we are going to find where they truly fit, not talk anyone into a move. If CLAMPS shows they would only move for money, tell them a counteroffer will likely keep them, before you spend a week marketing them."
+    },
+    {
+      "h": "Explaining the process: four steps the candidate signs off on",
+      "body": "Greg's process description is what makes the candidate trust you, because they approve every step:\n\n1. **Compile a list.** Your research (at Eden, you, your pod, or your sourcing support) builds a list of companies that fit the profile they just gave you. Session 4's search logic guide is the tool.\n2. **They review the list.** You email it. They add, strike and edit. Nothing goes out to a company they have not approved.\n3. **Confidential calls.** You make confidential MPs to the approved companies to gauge interest.\n4. **A blinded profile.** For companies that want more, you send a blinded profile. You show the candidate exactly what it looks like first, and they tell you if it is blind enough.\n5. **Then you go from there.** \"Does that sound like a good plan?\"\n\nIn a small construction market a profile can be identified by its projects alone. \"Superintendent, 220-bed hospital, Boise, finished last year\" names the person. Blind the details: project type and size range, not project names."
+    }
+  ],
+  "frameworks": [
+    {
+      "name": "Discovery Conversation: five areas (Greg Doersching)",
+      "steps": [
+        "Location: stay or move, commute boundary drawn on a map along real roads, desirable places.",
+        "Role: the work they want day to day, not the title.",
+        "Marketable strengths: how they would sell themselves.",
+        "Company: size and type they prefer, wish list, avoid list.",
+        "Salary: what would make a move worth it."
+      ]
+    },
+    {
+      "name": "The money question",
+      "steps": [
+        "Initiate: total cash range to make a move.",
+        "Clarify: total or base? How much is base?",
+        "Understand the basis: how did you come up with that number?",
+        "Evaluate: what they prioritise, and the \"uh-huh\" number (their floor).",
+        "Remember: an MPC or STAR does not have to fit a range."
+      ]
+    },
+    {
+      "name": "Evaluate the information",
+      "steps": [
+        "Analyse fit against the most sought-after profiles in your niche.",
+        "Decide MPC, STAR or neither.",
+        "Decide whether to offer the service; if yes, use the spin script."
+      ]
+    },
+    {
+      "name": "How the process works (to the candidate)",
+      "steps": [
+        "We compile a list of companies that fit your profile.",
+        "You review and edit the list.",
+        "We make confidential calls to gauge interest.",
+        "We build a blinded profile and you approve how blind it is.",
+        "We go from there."
+      ]
+    }
+  ],
+  "scripts": [
+    {
+      "situation": "Location",
+      "line": "Location matters to most people. Do you want to stay where you live? If so, how far is a reasonable drive to a jobsite? Let's pull up a map and draw it along the roads you'd actually take."
+    },
+    {
+      "situation": "Location: travel and relocation",
+      "line": "Would you travel for the right project, on per diem? For how long? And if you'd move, where would you honestly want to live?"
+    },
+    {
+      "situation": "Role",
+      "line": "Titles mean different things at every builder. Forget the title for a second. What do you want to be doing every day? What kind of project, what size, and how big a team?"
+    },
+    {
+      "situation": "Marketable strengths",
+      "line": "If you had five minutes with a VP of operations to sell yourself, what would you lead with? What have you done that most people at your level haven't?"
+    },
+    {
+      "situation": "Company",
+      "line": "What kind of company do you want to be part of: a national builder, a strong regional GC, a family-owned shop, or something in between? Any you'd love to join? Any you'd rather I never call?"
+    },
+    {
+      "situation": "Money: start",
+      "line": "What range would you target in total cash compensation to make a move?"
+    },
+    {
+      "situation": "Money: clarify",
+      "line": "Is that total, or base? ... And how much of that would you want in base? How do you think about the truck allowance and bonus?"
+    },
+    {
+      "situation": "Money: the basis",
+      "line": "And how did you come up with that number?"
+    },
+    {
+      "situation": "A question about home, Eden's way",
+      "line": "What would need to be true at home for a move to work? Is there anyone else involved in this decision?"
+    },
+    {
+      "situation": "The spin script, Eden's version",
+      "line": "Based on what you've told me, here's what I'd suggest. We take a small number of people to market each year. Instead of waiting for the right job to be posted, we go to the builders on a list you approve and ask whether they'd make room for someone like you. I can't promise anyone creates a seat, but I'll ask the right people. It costs you nothing. Does that sound like something you'd want?"
+    },
+    {
+      "situation": "Explaining the process",
+      "line": "Here's how it works. First, I'll build a list of companies that fit what you just told me and email it to you. You cut, add and edit. Then I'll make confidential calls to the ones you approve. If someone wants more, I'll send a blinded profile, and I'll show it to you first so you can tell me if it's blind enough. Then we go from there. Sound like a plan?"
+    }
+  ],
+  "eden_take": [
+    "Score CLAMPS 0 to 5 during discovery and log it in Crelate. Greg's five areas map onto it.",
+    "Draw commute boundaries on a real map, and in construction add jobsite radius, travel and per diem.",
+    "Get total cash piece by piece: base, bonus, vehicle, per diem, profit share.",
+    "Ask what they want, never what they make where the law bars it. Check the state.",
+    "Never ask about spouse, children, marital status, age, religion or health. Ask what would need to be true at home.",
+    "The candidate approves every company before you call it. This is matching, not selling.",
+    "Blind by project type and size range, not project name; small markets make people easy to identify."
+  ],
+  "pitfalls": [
+    "Accepting the title they want without asking what they want to do.",
+    "Taking \"I want $150K\" without asking total or base, or how they got there.",
+    "Asking about current pay in a state that bars salary-history questions.",
+    "Promising that a company will create a role.",
+    "Calling companies before the candidate approved the list.",
+    "A \"blinded\" profile that names the hospital they just built.",
+    "Offering the service to someone who would only move for money and will take the counteroffer."
+  ],
+  "drill": {
+    "title": "Full discovery, scored",
+    "steps": [
+      "Book a discovery conversation with one possible MPC from your farming list.",
+      "Run all five areas and the money sequence, scoring CLAMPS as you go.",
+      "Draw the commute boundary on a map and save it to the Crelate record.",
+      "Decide MPC, STAR or neither, and write why in two sentences.",
+      "If yes, deliver the spin script and the process explanation, and get agreement."
+    ],
+    "proof": "The Crelate record with the five areas filled in, the CLAMPS scores, the map, the money breakdown (target, base, floor), and your MPC, STAR or neither decision with reasons."
+  },
+  "quiz": [
+    {
+      "q": "A PM says they want to be a \"senior PM\". What's the best next question?",
+      "options": [
+        "What does your current company pay senior PMs?",
+        "What do you want to be doing day to day: what project types, size and team?",
+        "How old were you when you became a PM?",
+        "Would you take any senior title?"
+      ],
+      "answer": 1,
+      "why": "Titles mislead. Greg asks for the work, not the label."
+    },
+    {
+      "q": "A superintendent says \"I'd need $160K.\" What does Greg's sequence say next?",
+      "options": [
+        "That's too high.",
+        "Is that total or base?",
+        "What do you make now?",
+        "Great, I'll find it."
+      ],
+      "answer": 1,
+      "why": "Clarify total versus base first, then how much is base."
+    },
+    {
+      "q": "The candidate lives in Vancouver, WA. Which question should you not ask?",
+      "options": [
+        "What range would you target to make a move?",
+        "What's your current salary?",
+        "How did you come up with that number?",
+        "How much of that would be base?"
+      ],
+      "answer": 1,
+      "why": "Washington restricts salary-history questions. Ask what they want."
+    },
+    {
+      "q": "What is the \"uh-huh\" number?",
+      "options": [
+        "Their current pay",
+        "The client's budget",
+        "The lowest figure they would say yes to",
+        "Eden's service charge"
+      ],
+      "answer": 2,
+      "why": "It is their floor."
+    },
+    {
+      "q": "Why does the candidate review the company list before any calls?",
+      "options": [
+        "To save research time",
+        "So nothing goes to a company they haven't approved, protecting confidentiality and trust",
+        "Because clients require it",
+        "It isn't needed"
+      ],
+      "answer": 1,
+      "why": "They own the list. We match, we don't sell."
+    },
+    {
+      "q": "Which blinded profile line is safest?",
+      "options": [
+        "Superintendent, built the new 220-bed hospital in Boise last year",
+        "Superintendent, ground-up acute care hospital in the $200M to $300M range, Mountain West",
+        "Superintendent at [GC name]",
+        "Superintendent, lives on [street]"
+      ],
+      "answer": 1,
+      "why": "Type and range, not project name or employer."
+    },
+    {
+      "q": "Discovery shows a candidate would only move for 20 percent more money and loves their team. What should you do?",
+      "options": [
+        "Market them hard anyway",
+        "Be honest that a counteroffer will likely keep them and hold off on the MPC service",
+        "Tell them to ask their boss for a raise",
+        "Put them in the Talent Vault"
+      ],
+      "answer": 1,
+      "why": "Money-only moves often end in counteroffers. Match, don't push."
+    },
+    {
+      "q": "How do you ask about family without breaking Eden's lines?",
+      "options": [
+        "Is your spouse working?",
+        "How many kids do you have?",
+        "What would need to be true at home for a move to work?",
+        "Are you married?"
+      ],
+      "answer": 2,
+      "why": "That is Eden's approved question."
+    }
+  ],
+  "cards": [
+    {
+      "q": "Five discovery areas",
+      "a": "Location, role, marketable strengths, company, salary."
+    },
+    {
+      "q": "Greg's location tip",
+      "a": "Get out a map and draw the commute boundary along real roads."
+    },
+    {
+      "q": "Why ask about role, not title?",
+      "a": "Titles mislead. Ask what they want to do every day."
+    },
+    {
+      "q": "Money opener",
+      "a": "What range would you target in total cash compensation to make a move?"
+    },
+    {
+      "q": "Money follow-ups",
+      "a": "Total or base? How much is base? How did you come up with that number?"
+    },
+    {
+      "q": "\"Uh-huh\" number",
+      "a": "The lowest figure they would accept."
+    },
+    {
+      "q": "Do MPCs have to fit a salary range?",
+      "a": "No. Companies accept or reject on the compensation."
+    },
+    {
+      "q": "Spin script, in one line",
+      "a": "We take a select few to market and go to companies that might make room for them, free to the candidate."
+    },
+    {
+      "q": "Four process steps",
+      "a": "Compile a list, candidate reviews it, confidential calls, blinded profile the candidate approves."
+    },
+    {
+      "q": "Greg's five areas mapped to CLAMPS",
+      "a": "Location to L, role to A, salary to M, company to P and S."
+    },
+    {
+      "q": "Eden's home question",
+      "a": "What would need to be true at home for a move to work?"
+    },
+    {
+      "q": "How to blind in a small market",
+      "a": "Project type and size range, not project names or employer."
+    }
+  ],
+  "roleplay": {
+    "role": "candidate",
+    "setup": "Discovery call with a precon manager who answered your \"happier\" email. Run all five areas and the money sequence, decide MPC or STAR, and if it fits, offer the service and explain the process.",
+    "persona": "Priya (made up), precon manager at a large national GC's Seattle office, 9 years in, healthcare and life-science work. Thoughtful and precise. Gives a total-comp number first. Hidden: wants to lead precon at a smaller regional GC where she sits at the table with owners, would move only to Boise or Spokane, and has a firm floor about 8 percent above her first number.",
+    "goal": "Complete discovery, find the floor, classify her correctly (STAR), and get agreement to the four-step process.",
+    "success": [
+      "Covers all five areas in Greg's order",
+      "Runs the money sequence: total vs base, how did you come up with it, finds the floor",
+      "Does not ask current salary (Washington)",
+      "Asks role, not title, and gets project types and size",
+      "Classifies her as a STAR and explains why",
+      "Explains the four-step process and gets a clear yes"
+    ]
+  },
+  "flags": [
+    "Salary-history rules vary by state (Washington restricts them; check every state you recruit in). Docket and counsel to confirm Eden's approved money questions.",
+    "Candidate consent to be marketed and approval of the target list should be recorded in Crelate; Kev to confirm the field or note format.",
+    "Blinded profile format must be approved by the candidate before it goes out; pod leaders to QC the first few."
+  ]
+}

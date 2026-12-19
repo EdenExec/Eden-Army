@@ -1,0 +1,323 @@
+{
+  "id": "f20",
+  "track": "foundation",
+  "order": 20,
+  "title": "Recruiting and the Law",
+  "eden_title": "Recruiting and the law: the principles every desk needs",
+  "credit": "Adapted from Next Level Exchange training by Greg Doersching",
+  "source_files": [
+    "NLA-Foundation_Program_-_Module_List_and_Run_Times.pdf (chapter titles only)",
+    "tru-library/20-recruiting-and-the-law.md (Eden's TRU module notes)"
+  ],
+  "level": 2,
+  "chapters": [
+    "2.8",
+    "2.6"
+  ],
+  "minutes": 35,
+  "summary": "NEEDS DOCKET AND COUNSEL REVIEW BEFORE TEACHING. You'll know the US employment laws that touch every search (Title VII, the ADEA, the Pregnancy Discrimination Act, the ADA, the Equal Pay Act, state pay-transparency and salary-history laws, I-9 work eligibility and the FCRA), what each means on an Eden desk, and when to stop and say 'check with Docket and counsel'. This is principles, not legal advice.",
+  "why": "A recruiter is part of the hiring process, so the law applies to us as much as to the client. A GC who says 'I want someone young and hungry' or 'no women on this crew' is asking us to break the law with them, and an employment agency that follows a discriminatory request can be liable alongside the employer. Knowing the principles protects candidates, protects clients from themselves, and protects Eden's name. It's also the Righteousness and Transparency pillars in practice: we do the right thing when nobody's checking.",
+  "sections": [
+    {
+      "h": "How to use this lesson",
+      "body": "**Status: needs Docket and counsel review before it's taught.** There is no NLE source guide for this module in Eden's upload. It's written from Eden's earlier TRU notes on Greg's module (three chapters: laws on discrimination; reference checking and the Fair Credit Reporting Act; contracts, staffing issues and benefits), from Eden's ethics lines, and with the errors in those notes corrected.\n\nThree rules:\n- This is about principles. It's not legal advice, and it's US only. Eden works in Idaho and Washington and recruits across many states, and state and city law often goes further than federal law.\n- When anything legal comes up on a call, the answer is: 'Let me check with Docket and counsel and come back to you.'\n- If a client asks you to do something you think is unlawful, stop, don't do it, and tell your pod leader the same day."
+    },
+    {
+      "h": "Discrimination law: who and what is protected",
+      "body": "Employment agencies are covered by federal anti-discrimination law in their own right when they refer candidates to covered employers. The main federal laws:\n\n- **Title VII of the Civil Rights Act of 1964:** race, colour, religion, sex and national origin. 'Sex' includes pregnancy, and since 2020 the Supreme Court has held it covers sexual orientation and gender identity.\n- **Age Discrimination in Employment Act (ADEA):** people aged 40 and over.\n- **Pregnancy Discrimination Act (PDA):** pregnancy, childbirth and related conditions are treated as sex discrimination. The Pregnant Workers Fairness Act adds a duty to make reasonable accommodations.\n- **Americans with Disabilities Act (ADA):** people with a physical or mental impairment that substantially limits a major life activity, a record of one, or who are regarded as having one.\n- **Equal Pay Act:** equal pay for substantially equal work, regardless of sex.\n- **Immigration law (IRCA):** no discrimination on citizenship status or national origin in hiring.\n\nEach law has its own employer-size thresholds, and many states add protected classes and cover smaller employers. Docket and counsel own the details.\n\nTwo ways discrimination happens:\n- **Disparate treatment:** treating someone differently because of a protected trait. 'He's 58, they'll want someone younger.'\n- **Disparate impact:** a rule that looks neutral but screens out a protected group without being job-related. 'Must have graduated in the last 10 years' for a senior estimator."
+    },
+    {
+      "h": "Job orders: refuse discrimination, translate to the work",
+      "body": "Refuse any discriminatory requirement. Following it doesn't protect you because the client asked; it puts Eden in the same position as the client.\n\n**What it sounds like in construction:**\n- 'Young and energetic', 'digital native', 'no more than 10 years' experience' for a senior role (age).\n- 'This crew won't take a woman' (sex).\n- 'Has to be a family man, stable' (sex, marital status in many states).\n- 'No accents, the owner's picky' (national origin).\n- 'Nobody with health problems, the job's physical' (disability).\n\n**How to respond:** don't argue law; go back to the work. Ask what the role actually needs, then screen against that for everyone. A field role can genuinely require walking an active jobsite, climbing ladders or working outdoors. Write those as essential functions of the job, and let the employer handle any accommodation question. Never ask a candidate about their health.\n\n**BFOQ (bona fide occupational qualification):** an extremely narrow defence that can apply to sex, religion or national origin in rare cases. It **never** applies to race or colour. In construction search you should assume it doesn't apply at all. That's a decision for the client and its counsel, never for a recruiter."
+    },
+    {
+      "h": "What we never ask, and what we ask instead",
+      "body": "Eden's lines, for candidates and for references:\n\n**Never ask about:**\n- Age, birthdays or graduation year to work out age.\n- Spouse, spouse's income, children, marital status, plans for a family.\n- Religion, health, disability, medications, sick days, pregnancy.\n- Citizenship or national origin ('Where are you from originally?').\n- Salary history where state or local law bars it.\n- Criminal history before the stage the state allows (many states and cities have 'ban the box' or fair-chance laws).\n\n**Ask instead:**\n- 'Is there anyone else involved in this decision?'\n- 'What would need to be true at home for a move to work?'\n- 'Are you legally authorised to work in the US? Will you now or in the future need visa sponsorship?'\n- 'This role is on active jobsites most of the day. Can you perform those duties, with or without accommodation?' (Asked of everyone, about the job, not about health.)\n- 'What are you looking for in compensation?'\n\nIf a candidate volunteers something protected (a pregnancy, a health issue, their age), don't record it, don't pass it on, and don't let it affect anything. You have no duty to tell the client, and you must not."
+    },
+    {
+      "h": "Pay: equal pay, transparency and salary history",
+      "body": "- **Equal Pay Act:** men and women doing substantially equal work get equal pay. Many states go further.\n- **Pay transparency:** a growing number of states and cities require pay ranges in job postings or on request. Washington, where Eden has its Vancouver office, is one; Colorado, California and New York are others. If Eden posts a role, ask the client for the range and check the rules for that location.\n- **Salary-history bans:** many states and cities bar employers, and sometimes their agents, from asking about past pay. Washington, Oregon and California are among them. Where they apply, ask about expectations and what the candidate would be walking away from, not what they earn. Let the candidate volunteer it if they choose.\n\nThe Candidate Compensation Worksheet in Module 18 has to follow these rules. Docket keeps the current list of states."
+    },
+    {
+      "h": "Work eligibility and the I-9",
+      "body": "- Every US employer must complete Form I-9 to verify identity and work authorisation, normally within three business days of the start date. That's the client's job.\n- Before an offer, we can ask the two lawful questions: authorised to work in the US, and need for sponsorship now or later. Ask everyone the same way.\n- Don't ask for documents, don't ask about citizenship, and don't screen out people because they 'sound foreign' or hold a particular status. That's citizenship or national origin discrimination.\n- If a client asks for 'US citizens only', check with Docket and counsel. It's lawful only in narrow cases, such as some government contract work."
+    },
+    {
+      "h": "References, background checks and the FCRA",
+      "body": "Two different things, often confused:\n\n- **Reference checks:** conversations with professional references the candidate gave us. Eden gets the candidate's permission first, logs it in Crelate, never calls the current employer without explicit permission, and never calls people the candidate didn't name (Module 17).\n- **Background checks** (criminal, credit, driving record, education verification) run by a screening company are 'consumer reports' under the Fair Credit Reporting Act. The FCRA requires a **standalone written disclosure** and the candidate's **written authorisation** before the check. If the employer may act on what comes back, there's a pre-adverse action notice with a copy of the report and a summary of rights, a chance to respond, and then an adverse action notice. Oral consent is not enough. Many states add rules, especially on credit and criminal history.\n- If a third party is paid to interview references, that can be an 'investigative consumer report' with extra disclosure duties.\n\nAt Eden, the client runs background checks with its own provider. We track the stage; we don't run or interpret checks."
+    },
+    {
+      "h": "Contracts, staffing issues and the rest",
+      "body": "**Contracts.** A contract needs an offer, acceptance and consideration. Silence is generally **not** acceptance. There are narrow exceptions, so don't rely on them: get Eden's fee agreement signed before you present, and confirm any change in writing. Fees and terms follow Eden's standard terms; Kev and Nick set exceptions. Agreements and disputes go to Docket and counsel.\n\n**Staffing issues.** Eden does direct-hire search. Contract staffing brings separate questions (who is the employer, worker classification, co-employment, wage and hour) that need counsel before Eden does any.\n\n**Benefits.** Don't advise candidates on benefits, retirement plans, equity or tax. Point them to the client's HR and their own adviser.\n\n**Also on every desk:**\n- **Recording calls:** check the state's consent rules first. Washington, for example, generally requires everyone's consent.\n- **Gatekeepers:** be direct and honest. No pretexting (pretending to be someone you're not to get information).\n- **Candidate data:** present a candidate only with their permission, keep their information in Crelate, and share only what the search needs (2.6 Data discipline)."
+    }
+  ],
+  "frameworks": [
+    {
+      "name": "The federal laws on every desk",
+      "steps": [
+        "Title VII: race, colour, religion, sex (including pregnancy, sexual orientation, gender identity), national origin",
+        "ADEA: age 40 and over",
+        "PDA and the Pregnant Workers Fairness Act",
+        "ADA: disability",
+        "Equal Pay Act",
+        "IRCA: citizenship and national origin; I-9 work eligibility",
+        "FCRA: background checks through a screening company",
+        "Plus state and city law: pay transparency, salary-history bans, fair-chance, recording consent"
+      ]
+    },
+    {
+      "name": "Discriminatory job order: the response",
+      "steps": [
+        "Don't argue law on the call",
+        "Ask what the work actually requires",
+        "Rewrite the requirement as the job's essential functions",
+        "Screen everyone against the same requirements",
+        "If the client insists, decline that requirement and tell your pod leader the same day"
+      ]
+    },
+    {
+      "name": "FCRA background check sequence",
+      "steps": [
+        "Standalone written disclosure",
+        "Candidate's written authorisation",
+        "Check runs through the screening company",
+        "If adverse action is possible: pre-adverse notice, copy of the report, summary of rights",
+        "Time for the candidate to respond",
+        "Adverse action notice"
+      ]
+    },
+    {
+      "name": "Disparate treatment vs disparate impact",
+      "steps": [
+        "Treatment: treating someone differently because of a protected trait",
+        "Impact: a neutral-looking rule that screens out a protected group without being job-related"
+      ]
+    }
+  ],
+  "scripts": [
+    {
+      "situation": "Client asks for 'someone young and hungry'",
+      "line": "I hear that you want energy and drive. I can't screen on age, but I can screen hard on what drives results in the role. What does a great first year look like for this super?"
+    },
+    {
+      "situation": "Client says 'this crew won't work for a woman'",
+      "line": "I can't run the search on that basis, and I'd be putting you at risk if I did. Let's talk about what the crew needs from a super: the schedule, the trades, the safety record. I'll bring you the best people against that."
+    },
+    {
+      "situation": "Work authorisation, asked of everyone",
+      "line": "Two quick questions I ask everyone: are you legally authorised to work in the US? And will you now or in the future need visa sponsorship?"
+    },
+    {
+      "situation": "Physical requirements for a field role",
+      "line": "This role is on active jobsites most of the day, walking the site and climbing to check work. Can you do those duties, with or without accommodation?"
+    },
+    {
+      "situation": "Candidate volunteers a pregnancy",
+      "line": "Thanks for trusting me with that. It doesn't change anything in how I represent you, and it's yours to share with the company if and when you choose."
+    },
+    {
+      "situation": "Client asks if you'll run the background check",
+      "line": "That runs through your screening company, with the candidate's written disclosure and authorisation. I'll track it with you and make sure nothing slows the start date."
+    },
+    {
+      "situation": "Any legal question on a call",
+      "line": "Good question, and I don't want to guess. Let me check with Docket and counsel and come back to you today."
+    }
+  ],
+  "eden_take": [
+    "We no longer sell, we only match, and we match against the must-dos for everyone, the same way. That's also the best protection against discrimination.",
+    "Eden never asks about age, family, spouse, children, health, religion, pregnancy, citizenship, or salary history where it's barred.",
+    "The two safe questions about home: 'Is there anyone else involved in this decision?' and 'What would need to be true at home for a move to work?'",
+    "Background checks are the client's, with FCRA written disclosure and authorisation. We track, we don't run.",
+    "Silence is not acceptance. Get the fee agreement signed before you present.",
+    "Record calls only where the state allows it. No pretexting with gatekeepers.",
+    "Anything legal: 'Check with Docket and counsel.' Tell your pod leader the same day about any discriminatory request."
+  ],
+  "pitfalls": [
+    "Going along with a discriminatory request 'because the client asked'. The agency can be liable too.",
+    "Writing a JO with age proxies: 'recent grad', 'young', 'max 10 years' experience' for a senior role.",
+    "Asking a candidate about health, family or plans for kids to 'pre-close'.",
+    "Telling a client a candidate is pregnant, or letting it influence the shortlist.",
+    "Treating verbal OK as enough for a background check.",
+    "Assuming a client's silence means they accepted Eden's terms.",
+    "Asking current salary in a state with a salary-history ban.",
+    "Giving a candidate or client legal, tax or benefits advice."
+  ],
+  "drill": {
+    "title": "Clean up three live JOs",
+    "steps": [
+      "Open three live JOs in Crelate (for example a superintendent, a project engineer and a precon manager).",
+      "Flag any wording that could screen out a protected group: age proxies, 'stable family man', physical demands the job doesn't need, 'citizens only'.",
+      "Rewrite each flagged line as the work itself, as essential functions or measurable must-dos.",
+      "Check the work location's rules on pay transparency and salary history, and note what applies.",
+      "Review the changes with your pod leader before going back to the client."
+    ],
+    "proof": "Before-and-after wording for each JO, the pay-transparency and salary-history note for each location, and your pod leader's sign-off in the JO notes."
+  },
+  "quiz": [
+    {
+      "q": "A VP of operations asks for 'a young super, maybe early 30s, who'll be around a long time'. What do you do?",
+      "options": [
+        "Search for early 30s, it's the client's call",
+        "Decline the age requirement and ask what the role actually needs",
+        "Quietly screen out over-50s",
+        "Ask candidates their age so the client can decide"
+      ],
+      "answer": 1,
+      "why": "Age 40+ is protected by the ADEA. Go back to the work."
+    },
+    {
+      "q": "BFOQ can never apply to:",
+      "options": [
+        "Sex",
+        "Religion",
+        "Race or colour",
+        "National origin"
+      ],
+      "answer": 2,
+      "why": "BFOQ is narrow and never covers race or colour. In construction search, assume it doesn't apply."
+    },
+    {
+      "q": "Before a client runs a background check through a screening company, the FCRA requires:",
+      "options": [
+        "Verbal consent",
+        "A standalone written disclosure and the candidate's written authorisation",
+        "Nothing if the candidate applied",
+        "The recruiter's signature"
+      ],
+      "answer": 1,
+      "why": "Oral consent isn't enough for a consumer report."
+    },
+    {
+      "q": "A client hasn't signed the fee agreement but hasn't objected. Is it accepted?",
+      "options": [
+        "Yes, silence is acceptance",
+        "Only after 30 days",
+        "Generally no. Get it signed before you present",
+        "Yes, if you emailed it"
+      ],
+      "answer": 2,
+      "why": "Silence is generally not acceptance."
+    },
+    {
+      "q": "Which question is lawful to ask every candidate before an offer?",
+      "options": [
+        "Are you a US citizen?",
+        "Where were you born?",
+        "Are you legally authorised to work in the US, and will you need sponsorship?",
+        "Can you show me your passport?"
+      ],
+      "answer": 2,
+      "why": "Ask about authorisation, never citizenship or documents. The I-9 is the employer's job after hire."
+    },
+    {
+      "q": "You're placing a PM in Washington. The client asks you to find out what she earns now. Your move?",
+      "options": [
+        "Ask, it's standard",
+        "Check Washington's salary-history rules; ask about expectations instead",
+        "Ask her references",
+        "Guess from her title"
+      ],
+      "answer": 1,
+      "why": "Washington restricts salary-history questions. Ask about expectations; let her volunteer more if she chooses."
+    },
+    {
+      "q": "A rule that requires a degree from the last 10 years for a senior estimator is an example of:",
+      "options": [
+        "Disparate treatment",
+        "Disparate impact",
+        "BFOQ",
+        "Equal pay"
+      ],
+      "answer": 1,
+      "why": "Neutral on its face, it screens out older candidates without being job-related."
+    },
+    {
+      "q": "A candidate mentions in a screen that she's pregnant. What do you do?",
+      "options": [
+        "Tell the client so they can plan",
+        "Note it in Crelate",
+        "Don't record or share it, and don't let it affect anything",
+        "Pause her search"
+      ],
+      "answer": 2,
+      "why": "Pregnancy is protected. You have no duty to disclose it and must not."
+    }
+  ],
+  "cards": [
+    {
+      "q": "Title VII protects...",
+      "a": "Race, colour, religion, sex (including pregnancy, sexual orientation, gender identity) and national origin."
+    },
+    {
+      "q": "ADEA protects...",
+      "a": "People aged 40 and over."
+    },
+    {
+      "q": "ADA definition of disability",
+      "a": "An impairment that substantially limits a major life activity, a record of one, or being regarded as having one."
+    },
+    {
+      "q": "Disparate treatment vs impact",
+      "a": "Treatment: different because of a protected trait. Impact: a neutral rule that screens out a protected group without being job-related."
+    },
+    {
+      "q": "BFOQ and race or colour",
+      "a": "Never. BFOQ can't apply to race or colour, and it's rare for anything else."
+    },
+    {
+      "q": "FCRA background check needs...",
+      "a": "A standalone written disclosure and written authorisation, plus pre-adverse and adverse action notices if relevant."
+    },
+    {
+      "q": "Is silence acceptance of a contract?",
+      "a": "Generally no. Get it signed."
+    },
+    {
+      "q": "Lawful work-eligibility questions",
+      "a": "Authorised to work in the US? Need sponsorship now or later? Ask everyone, the same way."
+    },
+    {
+      "q": "Who completes the I-9?",
+      "a": "The employer, normally within three business days of the start date."
+    },
+    {
+      "q": "Salary-history bans",
+      "a": "Many states and cities (including Washington and Oregon) bar asking past pay. Ask expectations instead."
+    },
+    {
+      "q": "Recording a call",
+      "a": "Check the state's consent rules first. Some require everyone's consent."
+    },
+    {
+      "q": "Any legal question on a call",
+      "a": "'Let me check with Docket and counsel and come back to you.'"
+    }
+  ],
+  "roleplay": {
+    "role": "client",
+    "setup": "Intake call for a general superintendent role with a growing GC. Partway through, the hiring authority starts adding requirements that cross legal lines. You need to keep the search and the relationship while refusing the unlawful parts.",
+    "persona": "Brent Callahan (made up), VP of operations at a commercial GC in Boise, 180 people, blunt and in a hurry. He says: 'Someone under 45, I need ten years out of him', 'the owner's old-school, so a guy', and 'no health issues, it's a physical job'. Hidden: his last two supers quit over the owner's micromanagement, and he's never had an HR person push back. He respects straight talk and gets defensive if lectured.",
+    "goal": "Refuse each discriminatory requirement without lecturing, translate each into job-related must-dos (multi-site experience, schedule recovery, ability to walk active jobsites with or without accommodation), and leave with a clean, lawful set of 7 to 10 must-dos.",
+    "success": [
+      "Declines the age and sex requirements clearly and calmly",
+      "Doesn't argue law; redirects to what the work needs",
+      "Turns 'physical job' into essential functions, without health questions",
+      "Uncovers the real retention issue (the owner)",
+      "Ends with 7 to 10 lawful must-dos the client agrees to",
+      "Says they'll tell their pod leader and check anything uncertain with Docket and counsel"
+    ]
+  },
+  "flags": [
+    "NEEDS DOCKET AND COUNSEL REVIEW BEFORE TEACHING. No NLE source guide was in the upload for Module 20; this lesson is built from Eden's earlier TRU notes and Eden's ethics lines.",
+    "Corrected from the earlier TRU notes: background checks through a screening company need FCRA standalone written disclosure and written authorisation, not oral consent.",
+    "Corrected: silence is generally not acceptance of a contract.",
+    "Corrected: BFOQ never applies to race or colour. The earlier notes' locker-room example of a sex-based BFOQ is dropped.",
+    "Added (counsel to confirm wording): ADEA, PDA and Pregnant Workers Fairness Act, Equal Pay Act, state pay-transparency and salary-history laws, IRCA and I-9 work eligibility, fair-chance and ban-the-box, Title VII's coverage of sexual orientation and gender identity.",
+    "The earlier notes' line that an agency is covered 'after dealing even once' with a covered employer is softened to 'covered when it refers candidates to covered employers'. Counsel to confirm.",
+    "State examples (Washington and Oregon salary-history and pay-transparency rules, Washington call-recording consent) must be checked by counsel for current law, and whether they apply to Eden as an agency.",
+    "Eden needs a written policy for discriminatory requests: who the recruiter tells, and whether Eden walks away from the search.",
+    "Whether Eden ever runs or relays background checks, and how reference permission is recorded in Crelate, should be documented with Docket.",
+    "Proposed new chapter 2.8 Recruiting and the law, under the 90-day checklist. Needs Kev's sign-off."
+  ]
+}

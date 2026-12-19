@@ -19,12 +19,22 @@ export const VERBS = {
   ptcs: "92c42981-6c7b-4525-a7fd-4d7e86f3dc08",
   subs: "b92f0a4a-42f1-464a-c7ce-55ed88f3dc08",
   ftis: "edd73b17-5cfe-402c-6377-d9afafefdc08",
+  // Looked up read-only 13 Dec 2026 via GET activitytypes (Industry Info, Flip Marketing). Kev, 11 Dec 2026: track both per person.
+  industry: "89ac4b33-e222-4058-19ee-b0afafefdc08",
+  flips: "8be8695b-aa56-4df4-d24e-8a60af68dd08",
+  // Added 18 Dec 2026 (Dean's audit t-202612181906-scnm, Kev's comment "these are not accurate"): on Kev's scorecard list but never counted.
+  lvms: "18490d01-b81c-4f21-4b94-c66385f3dc08",
+  referrals: "feb978cd-4ce9-47f2-fbfb-5dd45e4cdd08",
+  screens: "2135627c-a762-4ed9-7438-fbafafefdc08",
+  interviews: "c8085118-143b-47d9-775f-35b0afefdc08",
 } as const;
 
-export type MetricKey = "rps" | "mps" | "resumes" | "ptcs" | "subs" | "ftis" | "offers";
-export const METRICS: MetricKey[] = ["rps", "mps", "resumes", "ptcs", "subs", "ftis", "offers"];
+export type MetricKey = "rps" | "mps" | "resumes" | "ptcs" | "subs" | "ftis" | "industry" | "flips" | "lvms" | "referrals" | "screens" | "interviews" | "offers";
+export const METRICS: MetricKey[] = ["rps", "mps", "resumes", "ptcs", "subs", "ftis", "industry", "flips", "lvms", "referrals", "screens", "interviews", "offers"];
 const VERB_TO_METRIC: Record<string, Exclude<MetricKey, "offers">> = {
   [VERBS.rp]: "rps", [VERBS.mp]: "mps", [VERBS.resumes]: "resumes", [VERBS.ptcs]: "ptcs", [VERBS.subs]: "subs", [VERBS.ftis]: "ftis",
+  [VERBS.industry]: "industry", [VERBS.flips]: "flips",
+  [VERBS.lvms]: "lvms", [VERBS.referrals]: "referrals", [VERBS.screens]: "screens", [VERBS.interviews]: "interviews",
 };
 
 /** Board columns that hold active job orders (pipeline cleanup, 21 Oct 2026). Filled is read only to catch offers and placements. */
@@ -53,14 +63,15 @@ export const ROSTER: Person[] = [
   { slug: "andrew", name: "Andrew", full: "Andrew Johnson", role: "Headhunter", group: "recruiter", ids: ["9c963c7a-ac1a-4f90-82e4-f6dd0803ea2d"] },
   { slug: "bridger", name: "Bridger", full: "Bridger Stainbrook", role: "Headhunter, remote", group: "recruiter", ids: ["83f31e94-56a1-435a-8974-bbde0802ba1a"] },
   { slug: "kunji", name: "Kunji", full: "Kunji Elder", role: "Trainee", group: "recruiter", ids: ["8efc5cf2-d953-408f-8eb9-a4de08032ef2"], inGoal: false, hidden: true }, // Kev, 29 Oct 2026: "remove Kunj for the time being"; off the board until Kev says
-  { slug: "kyle", name: "Kyle", full: "Kyle Cockell", role: "Incoming, Boise", group: "recruiter", ids: [], start: "tbd" }, // Kev, 29 Oct 2026: pushed out a few weeks from 2 Nov, date TBD
+  { slug: "evanm", name: "Evan M.", full: "Evan Mitsch", role: "Headhunter", group: "recruiter", ids: ["91cd96f0-87b1-414c-a0fc-b51b006df544"], start: "2026-12-08" }, // started 8 Dec 2026 (CloudTalk ext 1007); Crelate user id added 10 Dec 2026 (evanM@edenexec.com)
+  { slug: "kyle", name: "Kyle", full: "Kyle Cockell", role: "Incoming, Boise", group: "recruiter", ids: [], start: "tbd", hidden: true }, // Kev, 9 Dec 2026: archived with Max (former team); off the board
   { slug: "nick", name: "Nick", full: "Nick Leckwold", role: "Operations", group: "leadership", ids: ["6964a256-20dd-4756-abfc-dedd08004293", "f3559cdc-f847-486d-2c61-cba1d7f2dc08"] },
   { slug: "kev", name: "Kev", full: "Kevin Williams", role: "Founder", group: "leadership", ids: ["b3f4a630-5dd1-44a0-cc82-08f8b9f2dc08"] },
 ];
 
 /** Names the Rev Report uses in its Rec. column. */
 const REV_ALIASES: Record<string, string> = {
-  max: "max", evan: "evan", "evan mac": "evan", noah: "noah", andrew: "andrew", juice: "andrew", juicy: "andrew",
+  max: "max", evan: "evan", "evan mac": "evan", "evan mitsch": "evanm", "evan m": "evanm", noah: "noah", andrew: "andrew", juice: "andrew", juicy: "andrew",
   bridger: "bridger", kunji: "kunji", kyle: "kyle", nick: "nick", kev: "kev", kevin: "kev",
 };
 
@@ -189,7 +200,7 @@ export type Client = ReturnType<typeof makeClient>;
 /* ---------------------------------------------------------------- counting */
 
 export type Counts = Record<MetricKey, number>;
-const zero = (): Counts => ({ rps: 0, mps: 0, resumes: 0, ptcs: 0, subs: 0, ftis: 0, offers: 0 });
+const zero = (): Counts => ({ rps: 0, mps: 0, resumes: 0, ptcs: 0, subs: 0, ftis: 0, industry: 0, flips: 0, lvms: 0, referrals: 0, screens: 0, interviews: 0, offers: 0 });
 const ownerSlug = new Map<string, string>();
 for (const p of ROSTER) for (const id of p.ids) ownerSlug.set(id, p.slug);
 
@@ -206,6 +217,9 @@ type Bucket = { counts: Counts; seen: Set<string>; byDay: Record<string, number>
 const bucket = (): Bucket => ({ counts: zero(), seen: new Set(), byDay: {} });
 function addTo(b: Bucket, metric: Exclude<MetricKey, "offers">, a: ActivityRow, who: string, day: string | null) {
   if (metric === "rps") { b.counts.rps++; if (day) b.byDay[day] = (b.byDay[day] ?? 0) + 1; return; }
+  // Industry Info and Flip Marketing count every activity (Dean's ticket t-202612112025-inqt), not unique contacts
+  // LVMs and referrals are activity counts too (each voicemail or referral ask is its own act); screens and interviews stay unique per person, like PTCs
+  if (metric === "industry" || metric === "flips" || metric === "lvms" || metric === "referrals") { b.counts[metric]++; return; }
   // unique contacts per recruiter; with no contact on the activity, fall back to counting the activity
   const key = `${metric}|${who}|${a.ParentId?.Id ?? "act:" + a.Id}`;
   if (b.seen.has(key)) return;
@@ -461,6 +475,7 @@ export function buildBoard(inp: BoardInput) {
       rps: "Recruiting calls logged, counted as activities.",
       mps: "Crelate MP activity, unique contacts per recruiter. Kev's 20-a-day meaningful-connection goal is applied to it; meaningful connections are also tallied on the call sheet, which Crelate does not see.",
       resumes: "Resumes received, unique contacts.", ptcs: "Presented to client, unique contacts.", subs: "Submittal and Files, unique contacts.", ftis: "First-time interviews, unique contacts.",
+      industry: "Industry Info activities logged (Kev, 11 Dec 2026), counted as activities.", flips: "Flip Marketing activities logged, counted as activities.",
       offers: "Contacts moved into an Offer stage on a job, by the person who moved them.",
     },
     team, desk,

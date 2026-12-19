@@ -1,1 +1,8 @@
-{"task":"Disable Max Betcher's Crelate access (ticket t-202611161914-mxqr): runbook written, QC item 2026-11-16-d1c1a4 queued","since":"2026-11-16T20:45:00Z","state":"blocked","blockedOn":"Kev: approve QC 2026-11-16-d1c1a4 (write_external, deactivate Max in Crelate) and name who inherits his open jobs","next":"After approval: Kev/admin deactivates in Crelate UI; Q verifies read-only that Max shows inactive; then scorecard/CloudTalk roster follow-ups. Also pending: Recruiter kit QC tap, Crelate clean-out method, Hawk calendar, Contributor sharing","updated":"2026-11-16T20:45:00Z"}
+{
+  "task": "t-202612090826-qsum: closed. Stand Up Tomorrow (trig_016GSTsKArqZBPRZc2ZzFaTj) model switch to claude-opus-5-5 confirmed by Kev's Done tap 14 Dec 2026 4:54pm PT. Live routine config not readable from here, so not independently verified. employees/radar/routines.yaml already lists claude-opus-5-5; no repo note listed the switch as pending.",
+  "since": "2026-12-15T00:00:00Z",
+  "state": "done",
+  "blockedOn": null,
+  "next": "Uncommitted in repo. Regenerate the board before the scorecard opens Thu 17 Dec 5pm PT (t-202612112025-inqt). 3 unrelated npm test failures (office tools.json eden-daily link, barnabas compiled subagent stale).",
+  "updated": "2026-12-15T00:00:00Z"
+}

@@ -48,3 +48,13 @@ Status uses Crelate stage words: blank (to review), Pending PTC, PTC, Submitted,
 4. **A failed pin** means someone else wrote the row since your read. Re-read that document, redo the change on top of theirs, and send again. Never overwrite.
 5. **Never `delete`.** Not a JO, not a person, not a seat. If Kev asks to remove something, set the status (killed, Out) and say so in the read-back.
 6. **Save the record.** Every intake or board pass writes a dated file in the repo (`projects/team-hub/jo-meetings/<YYYY-MM-DD>-<what>.md`): what changed, row by row, and what is open for Kev. Names, roles and status only. Never commit; Radar commits.
+
+## Mine past searches first (Kev, 11 Dec 2026)
+
+Kev: "When we have a new search come in or get stagnant, we should look for previous searches that have people in them. Ex: VDC: Peter needs VDC and we have Adelkis and other VDC options."
+
+- **When:** every new JO, and every active JO with no depth movement in 7 days.
+- **How:** search Crelate open and closed jobs for the same role family (title words such as VDC, BIM, scheduler, estimator, MEP super; and the same market). From each job's `contacts/history`, take people whose latest stage is Screened (Recruiter Call) or later: Go/No-Go, Pending PTC, PTC, Gatekeeper, Interviewing, References or Offer. Include people who were passed over for fit at another client but are not marked Out for cause.
+- **Where it goes:** a "From past searches" line in the JO's `board_note` and on the JO Master sheet's Next step column, with name, stage, source job number and the recruiter who moved them. Then a team ask to the JO owner: "Call these first."
+- **Never** carry one client's name to another client. Carmel applicants stay in the Carmel Tracker (agreement 10.1) and are counted, not named.
+- Radar, Scout and Q run the same check: Scout before building a new lead list, Radar in the hourly sweep when a JO goes stale, and Q's tooling should surface it automatically.

@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-08-408353",
+  "status": "approved",
+  "createdAt": "2026-12-08T22:01:06.133Z",
+  "employee": "q",
+  "kind": "write_external",
+  "summary": "URGENT: load Baker - Project Manager - Virginia Leads into Crelate (1,085 existing contacts)",
+  "detail": "Kev's ask on 8 Dec, relayed by Scout: a Crelate leads bucket for Noah for Baker's Virginia project manager search. Source: Drive sheet '2026-12-08 · Baker · Project Manager · Virginia · 1085 leads' (1Pz0fF9D2rWOcS2LCTCU2RUwuzpMt--VEhIrvyDhz2i4), all 1,085 rows existing Crelate contacts with their Crelate id (1,085 unique ids, no Baker, Lithko, CECO, Clark, HITT or Eden-client staff; Tier 1: 16 in VA/DC/MD, Tier 2: 773 PMs elsewhere, Tier 3: 296 APM/PE elsewhere). Exact change in Crelate, nothing else: (1) Create one Job named 'Baker - Project Manager - Virginia Leads', owner Noah Fields, in workflow status 'Leads / Buckets' (not an active-JO column, so not on the board). (2) Add each of the 1,085 existing contacts to it at the first stage (Dawg Pound); anyone already on it is skipped. (3) Create no contacts and change no owner, status, tags, notes, phones or any other field on any contact. No notes added. (4) Report counts only: added, already on the bucket, skipped.",
+  "decidedAt": "2026-12-08T22:21:26.442Z",
+  "note": "Kev approved in the Command Center (two taps) at 2026-12-08T22:20:23.364Z, action sync-qc-2026-12-08-408353"
+}

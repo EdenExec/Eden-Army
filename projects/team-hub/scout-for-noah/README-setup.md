@@ -1,4 +1,4 @@
-**RETIRED 4 Nov 2026 (Kev).** Do not use or install this package. Phone pulls are no longer done per record through the API on any seat. Scout runs one lead-gen engine (`employees/scout/skills/lead-gen-engine.md`): free list-building with a has-mobile filter, then one person clicks Export in the ZoomInfo web app. Noah is one of the people who clicks export, not a second operator of lead-gen levers. Kept for history only.
+**RETIRED 4 Nov 2026 (Kev). Noah: install `../lead-gen-for-evan/eden-lead-gen.zip` instead (8 Dec 2026, shared with Evan; setup guide `../lead-gen-for-evan/branded/setup-guide-lead-gen.pdf`).** Do not use or install this package. Phone pulls are no longer done per record through the API on any seat. Scout runs one lead-gen engine (`employees/scout/skills/lead-gen-engine.md`): free list-building with a has-mobile filter, then one person clicks Export in the ZoomInfo web app. Noah is one of the people who clicks export, not a second operator of lead-gen levers. Kept for history only.
 
 # Set up your own Scout (for Noah)
 

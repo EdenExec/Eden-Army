@@ -17,3 +17,4 @@ employees/atlas/episodes/*/site/*/audio/
 projects/eden-university/site/load/
 employees/atlas/episodes/*/gtts_segments/
 employees/atlas/episodes/*/*-episode-gtts.mp3
+__pycache__/

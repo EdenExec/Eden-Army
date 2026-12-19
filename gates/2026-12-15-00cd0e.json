@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-15-00cd0e",
+  "subject": "Carmel retained search VP/SVP Construction: fee, retainer, balance",
+  "preparer": "docket",
+  "checker": "tally",
+  "status": "open",
+  "items": [
+    {
+      "label": "Anticipated fee at 20% of $320,000 base",
+      "claimed": 64000,
+      "unit": "usd",
+      "source": "projects/legal/carmel-rpo/retained-vp-construction-terms-2026-12-15.md (Kev, 15 Dec)"
+    },
+    {
+      "label": "Retainer: one-third of the anticipated fee, to the cent",
+      "claimed": 21333.33,
+      "unit": "usd",
+      "source": "same file"
+    },
+    {
+      "label": "Balance due on start: anticipated fee minus retainer",
+      "claimed": 42666.67,
+      "unit": "usd",
+      "source": "same file"
+    }
+  ],
+  "createdAt": "2026-12-15T00:04:53.518Z"
+}

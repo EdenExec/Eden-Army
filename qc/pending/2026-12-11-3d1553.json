@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-11-3d1553",
+  "status": "pending",
+  "createdAt": "2026-12-11T18:54:59.189Z",
+  "employee": "dean",
+  "kind": "send_message",
+  "summary": "Email Bridger the social media intern JD (Brand and Communications Intern)",
+  "detail": "Subject: Social media intern job description (Brand and Communications Intern)\n\nBridger,\n\nKev asked me to get you the job description for the social media intern. It's the Brand and Communications Intern: you supervise day to day, and Jenny writes the weekly content plan.\n\nRole: part-time, paid hourly (W-2), 10 to 20 hours a week around classes, hybrid in Boise, open to current students. One semester, with a Monday-morning anchor shift.\n\nWhat they do: schedule the week's approved LinkedIn posts every Monday; capture office photos, video and team wins; triage comments and messages (anything sensitive goes to Jenny); help on video shoot days; pull the week's numbers on Friday; do a monthly content audit, asset library and one-page scorecard.\n\nWhat we look for: careful writing, reliability (the Monday task happens on Monday), discretion. Nice to have: Canva, basic video editing, work samples, a feel for LinkedIn.\n\nWhat they never do: post anything without Kev's approval mark, name a client or show a candidate, film anyone without a signed release, use anyone's login, reply to clients, candidates or press, or work off the clock.\n\nHiring steps: resume, three work samples, and two sentences on a brand they admire. Then a 20-minute call, a short writing exercise, and a conversation with you.\n\nNot ready to post yet: the hourly rate is still blank (Kev sets it), and Idaho payroll and Docket's review lines are still open. Please use this internally until Kev clears it.\n\nFull JD and posting text: projects/eden-university/intern-comms/job.md (Eden University track \"intern-comms\", which also has your runbook: bridger-runbook.md).\n\nDean",
+  "recipients": [
+    "bridger@edenexec.com"
+  ]
+}

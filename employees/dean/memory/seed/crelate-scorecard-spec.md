@@ -23,9 +23,11 @@ From the Round Table builder Radar used for the week of 12 October 2026 (pulled 
 | Submittal ("Submittal & Files") | `b92f0a4a-42f1-464a-c7ce-55ed88f3dc08` | unique contacts |
 | FTI (first-time interview) | `edd73b17-5cfe-402c-6377-d9afafefdc08` | unique contacts |
 | Referral ("Referrals") | `feb978cd-4ce9-47f2-fbfb-5dd45e4cdd08` | activities |
+| Industry Info ("industry intel") | `89ac4b33-e222-4058-19ee-b0afafefdc08` | activities |
+| Flip Marketing | `8be8695b-aa56-4df4-d24e-8a60af68dd08` | activities |
 | LVM (left voicemail) | `18490d01-b81c-4f21-4b94-c66385f3dc08` | activities |
 
-Unique contacts use `ParentId.Title`; when no parent is set, fall back to the activity count. Every other verb (Note, Changed Stage, Added To Job, Email Sent, Task, Industry Info, Flip Marketing, Interview/Meeting) is ignored.
+Unique contacts use `ParentId.Title`; when no parent is set, fall back to the activity count. Every other verb (Note, Changed Stage, Added To Job, Email Sent, Task, Interview/Meeting) is ignored.
 
 ## Crelate user IDs (owner_ids)
 

@@ -17,6 +17,10 @@ Name, role, start date, in office or remote, manager, which searches they will s
 
 Radar gets the packet link and one ledger row per action that needs a person (account creation, desk setup), each owned by the person who does it. Any message to the new hire (welcome note, first-day details) is a QC `send_message` item with the exact text, for Kev to send.
 
+## Their scorecard
+
+A recruiter's Round Table folder and scorecard setup is a separate checklist: `employees/dean/skills/add-a-team-member.md`. It is not optional and not a separate artifact — it rides inside the one Round Table page everyone shares.
+
 ## After day 30
 
 Compare the ramp with what Crelate shows, note which certifications were signed off, and propose the next 30 days. The review itself happens in person.

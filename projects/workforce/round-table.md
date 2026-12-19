@@ -109,3 +109,9 @@ Kev: coaching notes landed in individual scorecard artifacts; he wants everythin
 | 5 | Folder tidy: the Round Table folder per person (`people/{slug}`) holds the card, scorecard and coach notes; no separate artifact per person | Kev |
 
 Blocker this session: no Claude artifact or Drive connector available, so steps 1 to 4 are prepared, not run. Recommendation: approve step 1 first (read only).
+
+## Archive and new starters (9 Dec 2026, Kev)
+
+- **Archive.** A `people/{slug}` doc with `group: "archive"` (plus `archived_on`) is a former team member. The landing shows them last, in a collapsed "Archive · former team" section; the folder still opens with every card, scorecard and note. The page also drops archived slugs from the leaderboard, team dials and WIP slots, even when `board/current` predates the change. Max (resigned 4 Dec; his `people/max` doc was recreated for the archive) and Kyle Cockell are archived. Nothing was deleted.
+- **Evan Mitsch** (slug `evanm`, started 8 Dec) is on the scorecard picker (`ROSTER`, `SC_ROSTER`; the picker shows full names because there are two Evans) and the board builder (no Crelate user id yet).
+- **Starters** live in `projects/workforce/hiring/starters.md`; Dean checks them every Thursday (`employees/dean/skills/scorecard-prep.md`).

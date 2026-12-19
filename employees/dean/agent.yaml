@@ -17,6 +17,7 @@ limits:
   maxMinutesPerTask: 90
 skills:
   - weekly-scorecard
+  - scorecard-prep
   - trends-and-values
   - eden-university
   - new-hire-setup
