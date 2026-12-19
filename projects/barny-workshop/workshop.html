@@ -866,7 +866,30 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
       AUD.src = p.audio; AUD.setAttribute('data-ep', bpKey(p)); AUD.playbackRate = AUD.defaultPlaybackRate = store('bw-speed') || 1;
       var pos = bpPos(p); if (pos > 5) AUD.addEventListener('loadedmetadata', function f() { AUD.removeEventListener('loadedmetadata', f); try { AUD.currentTime = pos; } catch (e) {} });
     }
+    bpSession(p);
     if (play) AUD.play().catch(function () {}); else render();
+  }
+  /* Lock-screen and headphone controls (Kev, 19 Dec 2026: "play in the background even if app isn't up"). Browsers that keep
+     audio going with the screen locked (Safari, Chrome) show these; the Claude app may still pause pages it puts away,
+     so each episode can also be saved to the phone and played from there. */
+  function bpSession(p) {
+    try {
+      if (!('mediaSession' in navigator)) return;
+      navigator.mediaSession.metadata = new MediaMetadata({ title: p.title, artist: 'Barny and Atlas', album: "Barny's Workshop" });
+      navigator.mediaSession.setActionHandler('play', function () { AUD.play().catch(function () {}); });
+      navigator.mediaSession.setActionHandler('pause', function () { AUD.pause(); });
+      navigator.mediaSession.setActionHandler('seekbackward', function () { AUD.currentTime = Math.max(0, AUD.currentTime - 15); });
+      navigator.mediaSession.setActionHandler('seekforward', function () { AUD.currentTime = Math.min(AUD.duration || 1e9, AUD.currentTime + 15); });
+    } catch (e) {}
+  }
+  var DL = { api: undefined, busy: null, msg: {} };
+  if (window.claude && window.claude.use) window.claude.use('downloads').then(function (d) { DL.api = d || null; render(); }, function () { DL.api = null; });
+  function bpSaveFile(p) {
+    if (!DL.api || DL.busy) return; DL.busy = p.id; DL.msg[p.id] = 'Getting the file ready…'; render();
+    fetch(p.download).then(function (r) { return r.ok ? r.blob() : Promise.reject({ code: 'fetch' }); })
+      .then(function (b) { return DL.api.save({ filename: p.title + '.mp4', data: b }); })
+      .then(function () { DL.msg[p.id] = 'Saved. Play it from Files or your music app.'; }, function (e) { var c = e && e.code; DL.msg[p.id] = c === 'declined' ? '' : c === 'rate_limited' ? 'One moment, then try again.' : 'Saving is not available here.'; })
+      .then(function () { DL.busy = null; render(); });
   }
   function roomPodcastsShared(m) {
     function byOrder(a, b) { return (a.order || 0) - (b.order || 0); }
@@ -894,6 +917,11 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
       var info = h('div', { style: 'min-width:0;display:flex;flex-direction:column;gap:6px' },
         h('span', { class: 'note', text: [p.length, onPlay ? 'Playing' : pos > 5 ? mmss(pos) + ' in' : 'New'].filter(Boolean).join(' \u00b7 ') }),
         h('h3', { text: p.title }), p.premise ? h('p', { text: p.premise }) : null);
+      if (p.download && DL.api) {
+        var sv = h('button', { class: 'link', type: 'button', text: DL.busy === p.id ? 'Saving…' : 'Save to phone' }); sv.disabled = !!DL.busy;
+        sv.addEventListener('click', function () { bpSaveFile(p); });
+        info.appendChild(h('div', { class: 'row' }, sv, DL.msg[p.id] ? h('span', { class: 'note', text: DL.msg[p.id] }) : null));
+      }
       if ((p.segments || []).length) {
         var f = fold('bp-' + p.id + '-in', [h('span', { class: 'fold-t', text: "What's covered" }), h('span', { class: 'fold-n', text: p.segments.length + ' parts' })], false), ol = h('ol', { class: 'q' });
         p.segments.forEach(function (x) { ol.appendChild(h('li', { text: x })); }); f.appendChild(h('div', { class: 'fold-in' }, ol)); info.appendChild(f);

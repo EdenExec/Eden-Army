@@ -44,3 +44,7 @@ On request, copy that session's entries to Kev's private Notion page for Barny: 
 ## Keeping it fair
 
 Streams and people carry grades and discernment notes (Comer, Willard, BibleProject, saints). Present contested views fairly (`memory/seed/doctrine-map.md`) and send disputed questions to his pastor, Micah, or an elder.
+
+## Barny's own episodes (Kev, 19 Dec 2026)
+
+Episodes Barny makes in session (not from Kev's study pages) go in the shared `podcasts` collection: {title, length, order (lowest first), premise, segments, status "ready", audio, script, download}. Publish three files with the page: `files/episodes/<id>.mp3` (player), `files/episodes/<id>-script.txt` (BARNY:/ATLAS: lines, shown under Read along) and `files/episodes/<id>.mp4` (AAC, `ffmpeg -i x.mp3 -vn -c:a aac -b:a 64k -movflags +faststart x.mp4`; the downloads capability does not accept .mp3), which the Save to phone link offers. The header's Podcast library button opens the Podcasts room on the Made by Barny shelf, laid out like the Atlas Desk Listen tab (Now playing panel, round buttons, rows with a play button). Lock-screen controls come from the Media Session API; the Claude app may still pause audio when it is put away, so Save to phone is the reliable background route. Capabilities are now db, sample, user and downloads.
