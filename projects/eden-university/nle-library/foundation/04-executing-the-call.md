@@ -1,0 +1,315 @@
+# 04 · Getting through: gatekeepers and voicemails, the honest way
+
+> Adapted for Eden Partner Group from Next Level Exchange training by Greg Doersching. Eden's language, examples and standards; his framework.
+
+**NLE module:** Foundation Module 4, Executing the Call  
+**Eden University:** Level 3, chapters 3.1  
+**Time:** about 25 minutes  
+**Source files:** Foundation_Training_Faciltators_Guide_Module_4_Extending_the_Call.pdf, Foundation_Training_Module_4_Executing_the_Call.pdf
+
+## Summary
+
+You will be able to get past a receptionist or project admin with Greg's pattern interrupt and question-with-a-question techniques without misleading anyone, decide when to leave a voicemail and when not to, and script vague and compelling voicemails that get superintendents, PMs and VPs of operations to call you back.
+
+## Why it matters
+
+Your call doesn't start when the VP of operations picks up. It starts when the front desk at the GC's main office answers, or when it goes to voicemail, which is most of the time. If you sound like every other recruiter in those first seconds, you never get to the RP or the MP you scripted. Your A game starts when you dial.
+
+## Gatekeepers: the call before the call
+
+At a GC the gatekeeper is usually the receptionist at the main office, an executive assistant, or a project admin in the jobsite trailer. Their job is to protect the boss's time, and they hear from vendors, salespeople and recruiters all day. They almost always ask the same three questions:
+
+1. Who's calling?
+2. What company are you with?
+3. What is this regarding?
+
+Be ready for all three before you dial. Hesitation sounds like a sales call. A clear, confident, short answer sounds like someone who belongs on the phone.
+
+## Pattern interrupt and answering a question with a question
+
+**Pattern interrupt.** The gatekeeper expects to pull information out of you one question at a time. Interrupt the pattern by answering all three at once, then move the conversation on.
+
+- Gatekeeper: "Who may I say is calling?"
+- You: "It's [full name] with Eden Executive Search. I'm calling Dana about superintendent leadership on healthcare work. Is she in the office today or out on a site?"
+
+**Answer a question with a question.** Give a short, true answer, then ask a question of your own so you keep driving the conversation.
+
+- Gatekeeper: "And what's this regarding?"
+- You: "Field leadership on your healthcare jobs. Is she usually easier to catch first thing, or late afternoon?"
+- Gatekeeper: "Can I take a message?"
+- You: "Please. It's [name], [number]. Do you expect her back this afternoon?"
+- Gatekeeper: "Yes, after two."
+- You: "Great, thank you. I'll try her then."
+
+Greg's original example has the recruiter say "I'm just calling him back" and "he has my number". Those lines work because they suggest you already know the person. At Eden you only say them when they're true. If you've never spoken, you don't imply that you have. There are plenty of honest ways to sound confident.
+
+## Greg's four gatekeeper tips
+
+1. **Act as if.** Act as though you belong on the call. Watch your tone at the end of sentences: a statement that rises like a question sounds unsure. And be careful: many gatekeepers know their boss's real contacts, so fake familiarity gets caught fast. That's another reason to be honest.
+2. **Purpose of the call.** Don't give the standard sales, vendor or recruiter answer. Give a short, industry-specific answer in their language: "superintendent leadership on your healthcare jobs" lands better than "a career opportunity".
+3. **Restate their first name.** Use the gatekeeper's name and be friendly enough to be remembered as the polite caller, not the pushy one. Tomorrow they'll remember you.
+4. **Say thank you.** Every time. Be warm, and still carry yourself with quiet authority.
+
+## When to leave a voicemail
+
+Voicemail is usually your first contact with a prospect, so script it as carefully as the call itself. Whether to leave one depends on the size of the pool.
+
+**Large pool** (for example, 300 project engineers across a metro): leave a message every chance you get. You're playing strength in numbers.
+
+**Small pool** (for example, the 20 general superintendents who fit a search): be strategic. Once you leave a message, you've crossed that person off your plan for a few days while you wait for a call back. So:
+- In the morning, if you reach voicemail, don't leave one.
+- In the afternoon, call everyone you missed. If you reach voicemail again, leave your scripted message then.
+
+How many voicemails? Greg's answer is as many as it takes. Persistence wins in this business, but vary the time of day and the message, give each one a reason to call back, and respect a clear "not interested".
+
+## Voicemail scripts: vague, compelling and the unique connect
+
+**Vague approach.** The call comes back out of curiosity. Short, friendly, no detail, number twice.
+- "Chris, it's [name] with Eden Executive Search. It's about 6:15, probably early to catch you before the morning meeting. When you get a minute, give me a call on [number]. Again, [name], [number]."
+
+**Compelling and differentiating approach.** Dangle several real carrots so the person wants to know more.
+- "Chris, [name] with Eden Executive Search. I lead our commercial construction practice, and our clients are builders and developers working right here in the valley. Call me and I'll tell you exactly who I'm working with, what they need and what they're offering. [Number], again [number]. If you'd rather talk after hours in confidence, my mobile is [number]."
+
+**Unique connect.** Any piece of information that creates instant, positive rapport: a real referral, a shared connection, a competitor, a piece of market insight, a project in their wheelhouse, or a result you've delivered.
+- "Chris, [name] with Eden. A superintendent you worked with on the clinic job suggested I call you and was happy for me to say so. Give me a call on [number]. Again, [number]."
+
+**More examples from the guide, in Eden's words:**
+- **The narrow search:** "I'm working on a project executive search with very narrow requirements, and I've found only five or six people with the right background. You're one of them. Call me and I'll tell you why my client asked me to reach out to you." (Only if it's true.)
+- **The MPC voicemail:** "I'm working with a senior PM who has asked me to help him explore a move. He's run ground-up multifamily for a builder you've hired from before. I'd also like to hear about any urgent seats I could help with."
+- **The specialist voicemail:** "I know you get recruiter calls all the time and they sound alike. I do one thing: field leadership for commercial builders in the Northwest. I understand you may be looking for a general superintendent. That's a tough search, and I'd like to talk about how we could work together now or down the road."
+
+Always say your number twice, slowly.
+
+## Phone-system tips
+
+Greg's extra tips for getting through the phone system:
+
+1. **Press pound (#)** at a voicemail greeting. It often brings up a menu to re-record your message, reach the operator or try another extension.
+2. **Ask for the direct extension before you're transferred,** so next time you can dial it.
+3. **Set up your own greeting** to ask callers for their direct line or mobile.
+4. **Ask to be transferred to a different, less screened department** when the main desk can't help. At a GC, the estimating or field operations line often knows where people are. Be straight about who you are and why you're calling.
+
+After any voicemail on a work line, before you hang up, you have options: re-record if it came out badly, or zero out to the operator and politely ask for a direct line, a mobile or the best time to reach the person.
+
+## Frameworks
+
+### The three screening questions
+
+1. Who's calling?
+2. What company are you with?
+3. What is this regarding?
+
+### Greg's four gatekeeper tips
+
+1. Act as if: confident tone, no fake familiarity.
+2. Purpose of the call: short, industry-specific, not a sales line.
+3. Restate their first name: friendly and memorable.
+4. Say thank you.
+
+### Voicemail timing
+
+1. Large pool: leave a message every chance you get.
+2. Small pool, morning: don't leave one.
+3. Small pool, afternoon: call again; leave the scripted message if you reach voicemail.
+4. Keep going as long as it takes, varying the time and the message.
+
+### Voicemail styles
+
+1. Vague: name, firm, call me, number twice. Curiosity brings the call back.
+2. Compelling and differentiating: who you work with, what they need, what they offer, an after-hours option.
+3. Unique connect: a real referral, connection, insight or result that creates instant rapport.
+
+### Phone-system tips
+
+1. Press pound for options.
+2. Ask for the direct extension before transfer.
+3. Your own greeting asks for a direct line or mobile.
+4. Ask for a less screened department, honestly.
+
+## Scripts
+
+**Pattern interrupt with a receptionist**
+
+> Hi, it's [full name] with Eden Executive Search, calling Dana about field leadership on your healthcare work. Is she in the office today or out on a site?
+
+**'What's this regarding?'**
+
+> Superintendent leadership in the valley. I specialise in it. Is she easier to catch early or late in the day?
+
+**'Is he expecting your call?'**
+
+> No, he isn't. I'm [name] with Eden Executive Search; I work with project managers at builders around here. Would first thing tomorrow be a better time to catch him?
+
+**Using the gatekeeper's name and thanking them**
+
+> Thanks, Melissa, that's really helpful. I'll try him after two. Have a good afternoon.
+
+**Vague voicemail**
+
+> Chris, it's [name] with Eden Executive Search. Probably early to catch you before the morning meeting. Give me a call when you get a minute: [number]. Again, [name], [number].
+
+**Compelling voicemail**
+
+> Chris, [name] with Eden. I lead our commercial construction practice; our clients are builders and developers right here in the valley. Call me and I'll tell you who I'm working with, what they need and what they're offering. [Number], again [number]. If you'd rather talk after hours in confidence, my mobile is [number].
+
+## Eden take
+
+- Gatekeepers: be direct and honest. No pretexting. Never imply a prior call, a relationship or a referral that doesn't exist.
+- Every referral or result you mention in a voicemail must be real, and you name a referrer only with their permission.
+- Curiosity is fine; confusion is not. A vague voicemail leaves out detail; it doesn't mislead.
+- Treat the gatekeeper as a person worth knowing. Log their name in Crelate. They're on the depth chart in all but name.
+- Script your voicemails like your RPs and MPs, and listen back to them in your admin slot.
+- Log every attempt and voicemail in Crelate so podmates respect the hands-off window and your follow-up cadence is visible.
+
+## Pitfalls
+
+- Fumbling 'what is this regarding?' because you didn't prepare an answer.
+- Giving the standard recruiter line: 'I have a great career opportunity'.
+- Saying 'I'm just calling him back' or 'he has my number' when you've never spoken.
+- Ending every sentence with a rising, unsure tone.
+- Leaving a morning voicemail for someone in a small, precious pool.
+- Saying your number once, fast.
+- Giving up after one voicemail, or leaving the same message every time.
+- Being rude or pushy with the gatekeeper, who will remember you.
+
+## Drill: Gatekeeper and voicemail reps
+
+1. Write your honest answers to the three screening questions for your desk, using industry-specific language.
+2. Script one vague and one compelling voicemail for a live search, plus one unique-connect voicemail using a real, permitted referral or insight.
+3. Record all three, listen back, and cut anything that doesn't earn its place. Check that you say the number twice, slowly.
+4. Roleplay the gatekeeper scenario with a podmate until you can handle all three questions and 'is he expecting your call?' smoothly and honestly.
+5. Run an afternoon block on a small-pool search: call the people you missed that morning and leave the scripted voicemail. Track call-backs over 48 hours in Crelate.
+
+**Proof:** Your three written scripts, the recordings, and the call-back count from Crelate shared with your pod leader.
+
+## Check yourself
+
+1. When you leave a voicemail, how many times do you say your number?
+   - A. Once
+   - B. Twice
+   - C. Three times
+   - D. It depends on the time of day
+
+   *Answer: B. Twice, slowly, so they can write it down.*
+
+2. Which is the most compelling line for a voicemail to a senior PM, assuming it's true?
+   - A. I'd like to tell you specifically why my client asked me to reach out to you.
+   - B. I wanted to pick your brain about a project.
+   - C. You were referred to me by a trusted colleague.
+   - D. I'm working on a confidential project and wanted your thoughts.
+
+   *Answer: A. NLE's answer: it's specific to them and promises something worth hearing. At Eden it must be true.*
+
+3. A general superintendent hasn't returned two voicemails in ten days. What does Greg's rule say?
+   - A. Stop after two.
+   - B. Stop after three.
+   - C. Keep going as long as it takes, varying the time and message, and respect a clear no.
+   - D. Email his boss instead.
+
+   *Answer: C. NLE's answer is 'as many as it takes'. Eden adds: vary it and respect a clear 'not interested'.*
+
+4. You're working a search with only 18 qualified general superintendents. At 8am you reach one's voicemail. What do you do?
+   - A. Leave the compelling voicemail now.
+   - B. Don't leave one; call again in the afternoon and leave the scripted message then.
+   - C. Hang up and cross him off.
+   - D. Call his mobile from the office line.
+
+   *Answer: B. In a small pool, a voicemail crosses them off your plan for days, so save it for the afternoon.*
+
+5. The receptionist at a GC asks, 'Who may I say is calling?' What's a pattern interrupt?
+   - A. Ask her name and wait.
+   - B. Answer all three screening questions at once: name, firm and a short purpose, then ask where the person is today.
+   - C. Say 'just a friend'.
+   - D. Ask to be put through without answering.
+
+   *Answer: B. Answering several questions at once breaks the screening pattern.*
+
+6. The gatekeeper asks, 'What is this regarding?' Which answer fits Greg's tip and Eden's rules?
+   - A. I have an exciting career opportunity for him.
+   - B. It's personal.
+   - C. Field leadership on your healthcare jobs. Is he easier to reach early or late?
+   - D. He knows what it's about.
+
+   *Answer: C. Short, industry-specific and honest, then a question back.*
+
+7. You've never spoken to the VP. Can you tell the receptionist, 'I'm just calling him back'?
+   - A. Yes, it's a standard technique.
+   - B. Yes, if you sound confident.
+   - C. No. At Eden you never imply a prior call or relationship that doesn't exist.
+   - D. Only on the second attempt.
+
+   *Answer: C. Eden's ethics line: never invent a prior call. No pretexting.*
+
+8. You leave a voicemail on a work line and want to reach the person faster. Before hanging up, what can you try?
+   - A. Nothing; hang up.
+   - B. Press pound or zero out to the operator and politely ask for a direct line, mobile or best time.
+   - C. Leave a second voicemail straight away.
+   - D. Call every extension in the company.
+
+   *Answer: B. Greg's phone-system tips: press pound or reach the operator.*
+
+## Flashcards
+
+| Front | Back |
+|---|---|
+| The three screening questions? | Who's calling? What company? What is this regarding? |
+| Pattern interrupt? | Answer several screening questions at once so the exchange moves on. |
+| Answer a question with a question? | Give a short, true answer, then ask one back to keep control. |
+| Greg's four gatekeeper tips? | Act as if; purpose of the call; restate their first name; say thank you. |
+| Why avoid fake familiarity with gatekeepers? | It's dishonest, and many gatekeepers know their boss's real contacts. |
+| Large pool voicemail rule? | Leave a message every chance you get. |
+| Small pool voicemail rule? | No voicemail in the morning; call again in the afternoon and leave it then. |
+| Why be careful with voicemails in a small pool? | A voicemail crosses that person off your plan for a few days. |
+| Vague voicemail? | Name, firm, call me, number twice. Curiosity brings the call back. |
+| Compelling voicemail? | Dangle real carrots: who you work with, what they need, what they offer, an after-hours option. |
+| Unique connect? | Any real piece of information that creates instant, positive rapport. |
+| How many times do you say your number? | Twice. |
+| Four phone-system tips? | Press pound; get the direct extension; set your own greeting to ask for a direct line; ask for a less screened department. |
+
+## Roleplay
+
+- **You talk to:** gatekeeper
+- **Setup:** You're calling the main line of a mid-size commercial GC to reach its general superintendent for a confidential search. You've never spoken to him. The receptionist answers.
+- **Persona:** Melissa Grant (made up), receptionist and office coordinator at a 150-person commercial GC. Friendly but protective; she gets several recruiter calls a week and has been told not to put them through. She knows who the general superintendent actually talks to. Hidden detail: he's on site most mornings and in the office after 2pm on Tuesdays and Thursdays, and she'll share that with a caller who's polite and straight with her.
+- **Your goal:** Handle all three screening questions honestly and confidently, learn when and how to reach the general superintendent, and leave Melissa with a good impression.
+- **Scored on:**
+  - Answers name, firm and purpose at once (pattern interrupt) in industry language.
+  - Never implies a prior call or relationship.
+  - Answers at least one question with a question to keep the conversation moving.
+  - Uses Melissa's name and thanks her.
+  - Learns the best time or a direct line.
+  - Stays calm and polite if she pushes back with 'we don't take recruiter calls'.
+
+## Trainer notes
+
+Discussion questions from the NLE facilitator's guide, adapted to Eden, with the answers a trainer should draw out.
+
+**1. What is a pattern interrupt, and how can you use it with a gatekeeper?**
+
+The gatekeeper expects to pull answers one at a time. You answer who, firm and purpose at once, then ask where the person is today. It sounds confident and moves the call on. At Eden, every part of the answer must be true.
+
+**2. What will you say when a gatekeeper asks, 'What is the purpose of your call?'**
+
+A short, industry-specific, honest purpose, then a question back: 'Superintendent leadership on your healthcare jobs. Is he easier to reach early or late?' Avoid 'career opportunity' and 'it's personal'.
+
+**3. What are your options after you leave a voicemail on a work line, before you hang up?**
+
+Press pound to re-record if it came out badly, or to reach the operator or another extension. Or zero out to reception and politely ask for a direct line, a mobile number, or the best time to call.
+
+**4. How do you answer 'Is he expecting your call?' and follow up with a question?**
+
+Honestly: 'No, he isn't. I'm [name] with Eden; I work with superintendents at builders around here. Is early morning a better time to catch him?' Greg's technique of answering and asking back still works; Eden just won't fake a relationship.
+
+**5. Fill-in review (from the workbook): what are the answers?**
+
+What is this regarding; act as if; purpose of the call; restate their first name; leave a message every chance you get; vague voicemails work through curiosity (NLE also says confusion; Eden doesn't); compelling and differentiating; ask for the direct extension; ask for a different, less screened department.
+
+## Flags
+
+- NLE's model lines 'I'm just calling him back' and 'he has my number' imply prior contact. Eden teaches only honest versions. Kev and Nick to confirm Eden's position in writing.
+- NLE describes the vague voicemail as working through 'confusion or curiosity'. Eden uses curiosity only, never deliberate confusion. Kev and Nick to confirm.
+- NLE's unique-connect and narrow-search voicemails name referrers and quote results ('$2 million in new business'). Eden requires real, permitted referrals and true, approved results.
+- Asking to be transferred to a less screened department is fine only if the recruiter is honest about who they are. Confirm Eden is comfortable teaching it.
+- Greg's rule is 'as many voicemails as it takes'. Eden should set a follow-up cadence and a do-not-contact rule, and check texting or emailing personal mobiles and addresses with Docket and counsel.
+- File naming: the facilitator's guide file is named 'Module_4_Extending_the_Call', but its content is Module 4, Executing the Call. Extending the Call is Module 11. Rename in Drive if useful.
+- The guide doesn't cover email or LinkedIn follow-up after a voicemail, or call-back targets. Eden should add its own.

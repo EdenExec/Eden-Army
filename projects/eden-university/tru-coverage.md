@@ -7,6 +7,8 @@ status: Draft for Kev. Built from Bridger's notes on the 20 Next Level Academy (
 
 # TRU module coverage
 
+> **Superseded 19 Dec 2026:** Kev uploaded the full NLE library (Greg Doersching's guides, handouts and workbook). The complete Eden rewrite is `nle-library/` and the team page is the Eden Training Academy (https://claude.ai/artifact/HvndSDZzNnPVMg2TP5Q6WZ). The open decisions moved to `nle-library/DECISIONS.md`.
+
 **Why this exists.** Kev, 18 Dec 2026: "I just heard the Recruiter U is closing down. Next Level Exchange, the training platform, gets access through our TRU subscription. We need to make sure all the modules we have been using for training will still be available. For now, let's use Bridger's notes from the modules to make sure our training program is fully built out and we don't miss a beat."
 
 **What we now own.**
