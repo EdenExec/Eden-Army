@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:50:00Z",
+  "updated": "2026-12-20T21:30:00Z",
   "on": "Sun 20 Dec 2026 sync patrol (t-202612200620-shst): no inbox sweep this run (no Superhuman access); status recorded only. Nothing moved since 14 Dec. Nothing sent, booked, spent or published. Not committed.",
   "doc": "employees/host/drafts/2026-12-14-noah-carmel-lead-sheets.md",
   "ticket": "t-202612200620-shst",
@@ -32,18 +32,19 @@
     "2026-10-27-ea8985"
   ],
   "runway": {
-    "ticket": "t-202612061420-hwrw",
-    "png": "projects/lookahead/runway-block/weekly/2026-12-06.png",
-    "json": "projects/lookahead/runway-block/weekly/2026-12-06.json",
-    "received": "Runway 6 Dec to 30 Jan built from Hawk's list (Hawk's push refused). New: Tue 26 Jan Family. Dropped: Thu 3 Dec. Christmas-break travel (15 to 31 Dec) is undecided: Kev and Ally decide at tonight's stand-up. Research only on Kev's say via Radar; no booking. Open decisions: none. Nothing sent, booked or published. Not committed."
+    "ticket": "t-202612202120-hwrw",
+    "png": "projects/lookahead/runway-block/weekly/2026-12-20.png",
+    "json": "projects/lookahead/runway-block/weekly/2026-12-20.json",
+    "received": "Runway 20 Dec to 13 Feb read. No changes; dropped 15 Dec C12 Forum (past). Comms prep: holiday out-of-office wording only if Kev asks; personal-date notes are Kev's own, nothing drafted. Break travel (15 to 31 Dec) still unset: research only on Kev's say via Radar. Open decisions: none. Nothing sent, booked or published. Not committed."
   },
   "status": "20 Dec: desk check-in only, no new work. Open items unchanged (see waitingOnKev, due). Next live session: inbox sweep, drafts into Superhuman only.",
   "due": [
     "Mon 30 Nov items have passed: week LinkedIn drafts for the Boise State intern (comms-arm; each post a QC publish item) and the Family decision (30 Nov): confirm with Radar whether either moved; Christmas-break travel research (15 to 31 Dec) only on Kev's say via Radar",
     "Next live session: inbox sweep, drafts into Superhuman only"
   ],
-  "updatedAt": "2026-12-20T14:50:00Z",
+  "updatedAt": "2026-12-20T21:30:00Z",
   "recent": [
+    "20 Dec: read Hawk's weekly runway, no action (t-202612202120-hwrw)",
     "20 Dec: sync patrol check-in, status only (t-202612200620-shst)",
     "14 Dec: drafted Kev's email to Noah Fields with the 3 Carmel lead sheets (t-202612140621-noah)",
     "11 Dec: BD Associate offer letter put on Eden letterhead (Google Doc, Offer Letters & Partner Agreements); handed to Radar; Docket review suggested (t-202612111600-ofrl)",
