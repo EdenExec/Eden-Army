@@ -1,0 +1,286 @@
+{
+  "id": "e04",
+  "track": "enhanced",
+  "order": 4,
+  "title": "Presenting a Complete Candidate Profile",
+  "eden_title": "From profile to packet: present a candidate who obviously matches",
+  "credit": "Adapted from Next Level Exchange training by Greg Doersching",
+  "source_files": [
+    "Enhanced_Recruiter_Training_-_Presenting_a_Complete_Candidate_Profile.pdf"
+  ],
+  "level": 2,
+  "chapters": [
+    "2.5",
+    "3.2",
+    "3.13"
+  ],
+  "minutes": 30,
+  "summary": "After this lesson you can take everything Greg puts in a Complete Candidate Profile and place each piece where Eden's submittal standard puts it. The must-dos match goes in the Job Match bullets. The candidate's stated expectation goes on the salary line. Availability gives specific times. Motivation and the candidate's own answers are carried as facts, never as a sales pitch. The packet you build passes Eden's five-point check and Kev's review.",
+  "why": "Greg asks a fair question: you work hard to find a candidate, so why present them as a resume stapled to an email? A plant manager's resume rarely shows the client what they asked for in the order they asked for it. The packet fixes that. At Eden the rule is sharper: we no longer sell, we only match. Greg's profile and Eden's template agree on the core idea, which is to make the match impossible to miss. Where Greg reaches for persuasion (\"make a compelling argument\"), Eden reaches for evidence the client can check against the resume. Learning both shows you why Eden's template looks the way it does.",
+  "sections": [
+    {
+      "h": "1. Make three things obvious",
+      "body": "Greg's standard: present a candidate so clearly that the client can't wait to interview them. His Complete Candidate Profile makes three things \"obnoxiously obvious\":\n\n1. The price tag. The candidate's salary expectation fits the client's budget.\n2. The match. The candidate has what the client asked for.\n3. The motivation. The candidate is moving for reasons other than money.\n\nHe adds two more pieces:\n- a section where the candidate \"speaks\" to the client in their own words, which he calls Interview Highlights\n- at least one reference, gathered by email\n\nEden take: the match is the whole job of Eden's packet. The price tag and availability are lines on the template. Motivation and references are handled, but not as persuasion inside the document (sections 4 and 6)."
+    },
+    {
+      "h": "2. Greg's profile, mapped to Eden's packet",
+      "body": "Eden's submittal packet is the candidate summary plus the cover page against the must-dos, on the template in employees/_shared/candidate-submittal.md. Copy it exactly. Here's where each part of Greg's profile goes:\n\n- Qualification Matching Grid (\"what you asked for\" against \"what the candidate has\") becomes Job Match: one bullet per must-do, in the client's order. Greg uses the top six; Eden takes 7 to 10 at intake.\n- Expected Compensation Outline (base, vacation, relocation, other) becomes Salary Expectations: the candidate's stated expectation for this role, confirmed on the screen. Nothing about current or past pay, and no Eden fee.\n- Motivation for this opportunity is not a section on Eden's template. The facts behind it are confirmed on the screen, scored in CLAMPS, logged in Crelate, and carried on the MP (section 4).\n- Availability to Interview becomes Interview Availability: specific days and times, with the time zone.\n- Interview Highlights (the Hot Button answers) are not on Eden's template either. Use them as the evidence behind each Job Match bullet. Whether Eden adds them as a section is Kev's call (see Flags).\n- References are not in the packet. They are gathered at the references stage of the Crelate funnel, with the candidate's written authorisation (3.13).\n- Formatting and branding: Eden's template already sets the subject line (Name | Title | Location), the order and the layout. Kev reviews every packet before it goes."
+    },
+    {
+      "h": "3. The matching grid done Eden's way",
+      "body": "Greg's grid has two columns: what the client asked for, and what the candidate has. His sample lists degree, industry years, multi-plant scope, direct reports, budget size and people development, each answered with numbers.\n\nIn Eden's packet each line is evidence: the scope (the plant, team, budget, portfolio or territory), its size, the candidate's role and the years. No adjectives. Test each sentence: could the client check it against the resume?\n\nExample, a Plant Manager JO for a regional food manufacturer. The must-dos and the evidence:\n- 8+ years running a food or beverage plant: Plant manager at two food plants, 180 and 320 employees, 2015 to 2025 (10 years).\n- Owned the third-party food-safety audit: Led the 320-person plant through four annual food-safety certification audits (an outside auditor checks the plant against a published standard) with no major findings, 2021 to 2025.\n- Ran the plant budget: Owned a $42M operating budget and the monthly variance report at both plants.\n- Led a team of 3+: Led the production, quality and maintenance managers (5 direct reports) at the larger plant.\n\nGreg's grid is persuasive because of its numbers, not its adjectives. Eden keeps the numbers and cuts the adjectives."
+    },
+    {
+      "h": "4. Price tag and motivation, without selling",
+      "body": "The price tag. Greg treats the compensation section as attaching a price tag, so the client sees the candidate fits the budget before reading further. His outline also lists vacation, relocation needs and a bonus the candidate is due soon.\n\nEden keeps the principle (no surprise on cost) and narrows what goes in writing:\n- Salary Expectations is the candidate's stated expectation for this role, confirmed on the screen.\n- Current or past pay never goes in the packet.\n- A pending bonus or a vesting date shapes the start date. Put it under Start Availability as timing (\"after the Q2 bonus payout in July\"), with no amount.\n- Relocation needs, PTO and other cost items go to the hiring authority on the MP and are settled at offer.\n\nMotivation. Greg asks for two answers: why is the person looking at all, and why does this job appeal to them, professionally and personally? He calls it the candidate's story, and he wants a compelling argument that they're worth the client's time.\n\nEden asks the same two questions on the screen, then reports them as facts, not an argument. For example: \"Current company announced its sale in 2025; wants to stay in food manufacturing in the Treasure Valley.\" Personal reasons are reported only as the candidate wants them told, and household details stay out. On the MP you carry motivation in plain words: \"Here's why this one, and why now.\""
+    },
+    {
+      "h": "5. Let the candidate speak: Hot Buttons in the packet",
+      "body": "Greg's Interview Highlights reprint the candidate's answers to the Hot Button questions, the client's critical areas, sent with the Candidate Information Sheet. Cutting and pasting the written answers is fine, he says. If an answer is thin, you add what you learned on the qualifying call.\n\nIn his sample, a plant leader answers three questions: multi-site management, the budget process, and developing managers. Each answer gives scope, a process and a result.\n\nEden take: the Hot Buttons are the must-dos as open questions, so the answers are your best raw material for the Job Match bullets. Pull the facts out (scope, size, role, years, result) and write them as evidence. If the candidate's answer reveals a must-do they don't meet, don't stretch it. Flag it to the owner recruiter and Kev. This is the most common place a submittal starts selling, so read each bullet twice."
+    },
+    {
+      "h": "6. References: early, authorised, and kept out of the packet",
+      "body": "Greg gathers at least one reference early, by email, using a form. The form asks:\n- the relationship\n- main duties\n- strengths\n- areas to improve\n- people skills\n- technical skills\n- reason for leaving\n- would you rehire\n\nIt ends with a 1-to-5 scale on traits such as honesty, teamwork, leadership and communication. He attaches the completed forms to the profile to give the client confidence early.\n\nEden take:\n- References are a stage in Eden's Crelate funnel, after interviewing.\n- They need the candidate's written authorisation. Whether any of Eden's reference practice falls under FCRA disclosure rules is a question for Docket and counsel.\n- Eden's packet template has no reference section. Don't attach reference forms to a submittal unless Kev changes the template.\n- What you can do early is ask the candidate who their references would be. Their answer (a former CFO, a long-time customer) often tells you a lot about how they see their own work."
+    },
+    {
+      "h": "7. Why the packet must look professional: who reads it",
+      "body": "Greg's closing page shows a typical client interview process touching 4 to 9 people, at least 3 of them decision makers:\n- the HR contact\n- the internal recruiter\n- the hiring manager\n- a first personal interview\n- a final interview\n\nEach of them may read your packet. That's why he says:\n- brand every page with your contact details\n- keep one font and clean alignment\n- convert the whole profile to one PDF\n- proofread everything\n\nMore decision makers seeing who did the work means more relationships.\n\nEden take: every reader of a packet is a name for the depth chart and a possible hiring authority (the Name Game). A clean, factual packet seen by a VP of operations, a department head and a GM is how a competitive client starts to treat you as collaborative. Eden's template handles the format. Your job is accuracy, and Kev's review before anything goes."
+    }
+  ],
+  "frameworks": [
+    {
+      "name": "Greg's three things to make obvious",
+      "steps": [
+        "The price tag fits the budget (Eden: the stated expectation for this role).",
+        "The candidate matches what was asked for (Eden: Job Match, one bullet per must-do).",
+        "The candidate is motivated by more than money (Eden: facts from the screen and CLAMPS, carried on the MP)."
+      ]
+    },
+    {
+      "name": "Complete Candidate Profile (Greg) to Eden packet",
+      "steps": [
+        "Qualification Matching Grid: Job Match bullets, in the client's order.",
+        "Expected Compensation Outline: Salary Expectations; bonus timing goes under Start Availability with no amount.",
+        "Motivation: Crelate and the MP, as facts.",
+        "Availability to Interview: Interview Availability, specific times and time zone.",
+        "Interview Highlights: the evidence behind the Job Match bullets.",
+        "References: the references stage, with written authorisation.",
+        "Branding and format: Eden's template, then Kev's review."
+      ]
+    },
+    {
+      "name": "Eden's five-point check (SUB-01)",
+      "steps": [
+        "Subject line is exactly Name | Title | Location.",
+        "Every must-do is matched by a bullet or flagged to the owner recruiter and Kev.",
+        "Career history is complete; every move under 3 to 4 years is explained.",
+        "No other client named; no current or past pay; no fee.",
+        "Kev reviews before it is submitted."
+      ]
+    }
+  ],
+  "scripts": [
+    {
+      "situation": "Confirming the salary expectation on the screen",
+      "line": "For this role, at this company, what base would you need to see to make the move? That's the number I'll put on your profile, so let's make sure it's the right one."
+    },
+    {
+      "situation": "Candidate offers their current pay",
+      "line": "Thanks. I don't put current pay on anything I send. The client sees your expectation for this role and nothing else. So for this seat, what's the number?"
+    },
+    {
+      "situation": "Pending bonus",
+      "line": "You mentioned a bonus in July. I won't share the amount, but I'll note your start date is after that payout so the client plans around it. Does that work?"
+    },
+    {
+      "situation": "Flagging a gap to the owner recruiter and Kev",
+      "line": "Heads up on the plant manager: he matches six of seven must-dos. The seventh is union-plant experience; every plant he's run was non-union. I've marked it as not met in the draft rather than stretch it. Do we present with the gap stated, or hold?"
+    },
+    {
+      "situation": "Opening the packet email (Eden template)",
+      "line": "Attached for your review is the resume and qualifications of Sam Example, who is interested in the Plant Manager role in Boise, ID. Please see additional qualifications below."
+    },
+    {
+      "situation": "Carrying motivation on the MP",
+      "line": "Before you read it, here's the why. His company announced its sale last spring and his plant is being folded into another division. He wants to keep running a plant, and he wants to stay in the valley. That's why this one, and why now."
+    }
+  ],
+  "eden_take": [
+    "Eden's template is copied exactly. Greg's profile tells you why each line is there, not how to redesign it.",
+    "Job Match bullets are evidence (scope, size, role, years), one per must-do, in the client's order. No adjectives.",
+    "Salary Expectations is the candidate's stated number for this role. Never current or past pay, never the fee.",
+    "Motivation is reported as checkable fact and carried on the MP, not written as a compelling argument.",
+    "Hot Button answers feed the Job Match evidence. A must-do they don't meet is flagged, never stretched.",
+    "References come later, at the references stage, with written authorisation. They are not attached to the packet.",
+    "Kev reviews every packet before it goes. The recruiter sends."
+  ],
+  "pitfalls": [
+    "Sending a resume with a one-line email and calling it a submittal.",
+    "Writing \"rock star\" or \"perfect fit\". Greg's grid persuades with numbers; adjectives undo it.",
+    "Putting current salary or a bonus amount in the packet because Greg's sample does.",
+    "Writing the motivation section as a pitch (\"he'd be thrilled\") instead of facts.",
+    "Pasting Hot Button answers that quietly claim a must-do the candidate doesn't have.",
+    "Attaching reference forms to a packet, or contacting references without written authorisation.",
+    "Giving \"flexible\" interview availability instead of specific times.",
+    "Naming another client the candidate is interviewing with."
+  ],
+  "drill": {
+    "title": "Greg's profile, Eden's packet",
+    "steps": [
+      "Pick one practice candidate from your own practice folder and one live JO's must-dos. Don't copy client names or contact details into any saved file.",
+      "Fill Greg's Qualification Matching Grid first: what was asked for, what the candidate has.",
+      "Rewrite each row as an Eden Job Match bullet: scope, size, role, years. Remove every adjective.",
+      "Write the Salary Expectations line as a placeholder for the stated expectation. Put any bonus or vesting timing under Start Availability with no amount.",
+      "Write two fact sentences for motivation: why looking, and why this role. Save them for the MP, not the packet.",
+      "Mark any must-do not met as \"FLAG: not met, owner recruiter and Kev told\" in your draft.",
+      "Run Eden's five-point check."
+    ],
+    "proof": "Your draft packet and your MP motivation lines in 04 Autopsies and notes, names and contact details removed, reviewed by your pod leader. Zero selling adjectives. Note the date in your Proof Sheet."
+  },
+  "quiz": [
+    {
+      "q": "Greg's profile lists the candidate's current bonus amount. What does Eden's packet do with a pending bonus?",
+      "options": [
+        "Lists the amount so the client can plan",
+        "Leaves it out entirely",
+        "Notes the timing under Start Availability, with no amount",
+        "Adds it to Salary Expectations"
+      ],
+      "answer": 2,
+      "why": "No current or past pay in the packet. Timing affects the start date, so it goes there as timing only."
+    },
+    {
+      "q": "Which line belongs in an Eden Job Match bullet?",
+      "options": [
+        "Highly motivated and loyal",
+        "A proven leader who crushes schedules",
+        "Controller at a $1.2B regional bank, team of 6, two clean external audits, 2023 to 2025",
+        "Perfect fit for your culture"
+      ],
+      "answer": 2,
+      "why": "Evidence the client can check against the resume. No adjectives."
+    },
+    {
+      "q": "Greg says to write the motivation section as a compelling argument. What does Eden do?",
+      "options": [
+        "Confirms the facts on the screen, logs them in Crelate, and carries them on the MP as plain facts",
+        "Asks the candidate to write a cover letter",
+        "The same, with more detail",
+        "Leaves motivation out of the process"
+      ],
+      "answer": 0,
+      "why": "Match, don't sell. Motivation is real and useful, but reported as fact."
+    },
+    {
+      "q": "The candidate's Hot Button answer implies union-plant experience, but every plant they've run was non-union. What do you do?",
+      "options": [
+        "Flag the must-do as not met to the owner recruiter and Kev",
+        "Reword it so it sounds closer",
+        "Drop that must-do from the packet",
+        "Paste the answer as written; it's their words"
+      ],
+      "answer": 0,
+      "why": "A gap is flagged, never stretched or hidden."
+    },
+    {
+      "q": "Where do references sit in Eden's process?",
+      "options": [
+        "Attached to every submittal",
+        "At the references stage after interviewing, with the candidate's written authorisation",
+        "Collected from the candidate's current boss before the screen",
+        "Never; Eden doesn't check references"
+      ],
+      "answer": 1,
+      "why": "Eden's template has no reference section, and references need written authorisation."
+    },
+    {
+      "q": "Why does Greg care that 4 to 9 people see a submittal inside a client?",
+      "options": [
+        "Because HR will rewrite it anyway",
+        "So you can send it to each of them separately",
+        "Because each reader is a possible decision maker and relationship, so the work must be professional and branded",
+        "To justify a higher fee"
+      ],
+      "answer": 2,
+      "why": "Every reader is a name for the depth chart and a chance to move up the pyramid."
+    },
+    {
+      "q": "What goes on the Interview Availability line?",
+      "options": [
+        "Specific days and times with the time zone",
+        "The candidate's cell number",
+        "\"Flexible\"",
+        "\"Any time after two weeks' notice\""
+      ],
+      "answer": 0,
+      "why": "Greg and Eden agree: specific dates and times."
+    }
+  ],
+  "cards": [
+    {
+      "q": "Greg's three things to make obvious",
+      "a": "The price tag fits the budget; the candidate matches; the candidate is motivated by more than money."
+    },
+    {
+      "q": "Qualification Matching Grid at Eden",
+      "a": "Job Match: one evidence bullet per must-do, in the client's order."
+    },
+    {
+      "q": "Expected Compensation Outline at Eden",
+      "a": "Salary Expectations: the candidate's stated number for this role. No current or past pay, no fee."
+    },
+    {
+      "q": "A pending bonus in the packet",
+      "a": "Timing under Start Availability, no amount."
+    },
+    {
+      "q": "Motivation at Eden",
+      "a": "Two facts (why looking, why this role), logged in Crelate and carried on the MP."
+    },
+    {
+      "q": "Interview Highlights at Eden",
+      "a": "The raw evidence behind the Job Match bullets. Adding them as a section is Kev's call."
+    },
+    {
+      "q": "The adjective test",
+      "a": "Could the client check this sentence against the resume? If not, cut it or replace it with the fact."
+    },
+    {
+      "q": "A must-do the candidate doesn't meet",
+      "a": "Flag it to the owner recruiter and Kev. Never stretch it."
+    },
+    {
+      "q": "References and the packet",
+      "a": "Not attached. Gathered at the references stage with written authorisation."
+    },
+    {
+      "q": "Eden's subject line",
+      "a": "Name | Title | Location."
+    },
+    {
+      "q": "Who reviews a packet before it goes?",
+      "a": "Kev. The recruiter sends."
+    }
+  ],
+  "roleplay": {
+    "role": "client",
+    "setup": "You sent a Plant Manager packet this morning after Kev's review. The VP of operations calls with questions before deciding on an FTI.",
+    "persona": "Riley Okafor (made up), VP of Operations at a regional food manufacturer with four plants. Busy and blunt. Wants to know what the candidate makes now (\"so I know the jump\"), why he's leaving, and whether he's \"any good\". Hidden: will book the FTI if the answers are specific and honest about the one flagged gap. Gets wary if the recruiter oversells.",
+    "goal": "Answer from facts, decline to share current pay without sounding evasive, give the motivation in two plain sentences, own the flagged gap, and book the FTI with specific times.",
+    "success": [
+      "Declined current pay politely and restated the expectation for this role",
+      "Gave motivation as checkable facts, with no household detail",
+      "Answered \"is he any good\" with evidence from the Job Match, not adjectives",
+      "Raised the flagged gap before being asked, and offered how it could be checked in the FTI",
+      "Offered specific interview times from the packet",
+      "Did not name another client the candidate is talking to"
+    ]
+  },
+  "flags": [
+    "Compensation: Greg's profile shows base, vacation, relocation and a pending bonus amount. Eden's rule is no current or past pay; the salary line is the stated expectation for this role. This lesson teaches bonus timing (no amount) under Start Availability. Kev to confirm that wording.",
+    "Motivation and Interview Highlights sections: Greg includes both; Eden's template has neither. This lesson keeps them off the packet (facts in Crelate and on the MP; Hot Buttons as evidence). Kev to decide whether either becomes a template line.",
+    "References in the submittal: Greg attaches email reference forms to the profile. Eden doesn't. Reference practice and any FCRA disclosure and authorisation requirement to be confirmed with Docket and counsel (proposed chapter 3.13).",
+    "\"Compelling argument\" language in Greg's guide conflicts with match-not-sell. Taught as facts only.",
+    "Greg's sample uses named real-looking companies and people. None are reproduced; all Eden examples are invented."
+  ]
+}
