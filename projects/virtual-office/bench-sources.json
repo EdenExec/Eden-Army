@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-17",
   "by": "Q (first sync patrol 27 Oct; recruiter leaderboard 28 Oct)",
   "rule": "Counts and dates only; every tile names its source. A bench's asOf is the sync time while its source is inside sourceWindow, and the source's own age when it is not, so the page never says fresh over old data. Never write actions, never approve, never delete. Finance and revenue are Tally's: Q never writes a money figure there.",
   "refresh": "npm run office-prep -- run <dump> <versions> <dest> (the hourly ticket runner). The dump must include `benches` (Command Center) and `jobs` (Team Hub) or the bench writes are dropped. Code: workshop/core/benches.ts (pure), workshop/office/benches.ts (reads the sources), tests beside each.",
@@ -53,7 +53,8 @@
       "window": "24 h",
       "sourceWindow": "24 h (shows the schedule file's own age until Pam records status)",
       "compute": "milestones due this week / slipped / done (done = every deliverable on it is Done); deliverables open / slipped / done",
-      "never": "figures from the plan doc"
+      "never": "figures from the plan doc",
+      "status": "live. 17 Dec: fileAsOf uses the file's mtime when it has uncommitted changes (the hourly runner syncs before it commits), so an owner's fresh edit no longer reads as the last commit's age (workshop/office/benches.ts, test beside it). Source itself stale since 15 Dec 12:49pm PT: Pam's ticket."
     },
     {
       "id": "family",
