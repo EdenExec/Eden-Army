@@ -49,7 +49,7 @@ Source of truth for taste is `eden-brand.md`. This file is the build sheet: toke
 ## Typography
 
 - Montserrat everywhere, including resumes and internal docs. edenexec.com: headings 600 weight, ALL CAPS, large; body 400 with slight tracking; nav and buttons uppercase.
-- **Norwester** is the accent face (Kev, 21 Dec 2026): cover titles, section labels, wordmarks. All caps, never body text, one use per page. Not yet installed here; confirm weight and license with Kev.
+- **Norwester** is the accent face (Kev, 21 Dec 2026): cover titles, section labels, wordmarks. All caps, never body text, one use per page. Single weight (regular), Latin only. Files and license in `employees/_shared/fonts/norwester/` (SIL Open Font License 1.1, copyright Jamie Wilson, free for commercial use; do not rename a modified copy).
 - Italic for the quiet line ("Growing is hard. Hire wisely.").
 - Bold headers, bold italic document title under EDEN PARTNER GROUP.
 - Hierarchy comes from weight and size, never from color.
@@ -104,7 +104,7 @@ Source of truth for taste is `eden-brand.md`. This file is the build sheet: toke
 
 - The Canva palette has seven colors; Kev has not said which are primary versus accent. Assumed: neutrals primary, the rest accent.
 - Resolved 21 Dec 2026: Kev approved oxblood, forest, sage and sand as accents; eden-brand.md updated.
-- Norwester font file is not in the repo. Needs the file or a Google Fonts check.
+- Norwester is not on Google Fonts. The free build in the repo is the 2013 original, regular weight only. A paid redraw, Norwester Pro, exists (about $20, Gumroad); confirm with Kev which one the logo uses.
 - No official KDTW Group letterhead or logo file yet.
 - Motion rules are undefined. Default: none.
 

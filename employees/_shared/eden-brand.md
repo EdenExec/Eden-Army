@@ -9,7 +9,7 @@ Utilitarian. For web: dark, industrial, clean, almost secretive. Luxury without 
 
 ## Visual rules
 
-- **Typeface:** Montserrat is mandatory for all brand materials, including resumes, letterheads and internal documents. Fallback only when it cannot load: Helvetica Neue, Arial. **Accent face (Kev, 21 Dec 2026):** Norwester, a condensed all-caps display face, for short accents only: a cover title, a section label, a wordmark. Never body text. Not installed in the build environment yet, so fall back to Montserrat 700 uppercase when it cannot load.
+- **Typeface:** Montserrat is mandatory for all brand materials, including resumes, letterheads and internal documents. Fallback only when it cannot load: Helvetica Neue, Arial. **Accent face (Kev, 21 Dec 2026):** Norwester, a condensed all-caps display face, for short accents only: a cover title, a section label, a wordmark. Never body text. Font files and OFL license are in `employees/_shared/fonts/norwester/` (regular weight only). If it cannot load, fall back to Montserrat 700 uppercase when it cannot load.
 - **Palette:** white, cream or off-white backgrounds with simple black lettering. White backgrounds for documents and files. Web pages may offer a matte dark mode. Accent colours (Kev, 21 Dec 2026, from the Canva palette): oxblood #823030, forest #27452c, sage #6b8970 and sand #ceb290, one per page at most and never as a large fill. Otherwise only black, white, cream and greys, plus muted state colours (done, problem). Full tokens in `DESIGN.md`.
 - **White space:** prioritise significant white space for a high-impact, uncluttered layout.
 - **Headers:** bold. Data goes in tables or graphs whenever possible.
