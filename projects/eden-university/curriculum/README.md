@@ -1,4 +1,4 @@
-# Eden training library
+# Eden University curriculum
 
 > Built on Next Level Exchange training by Greg Doersching, adapted for Eden Partner Group: Eden's language, examples and standards; his frameworks.
 
@@ -7,7 +7,7 @@ Kev uploaded our NLE learning library to Drive on 18 Dec 2026 and asked that the
 - rewritten in Eden's vision, language and plans
 - turned into something the team can train on together
 
-This folder is that rewrite. The **Eden Training Academy** page (`../academy/`) is how the team uses it.
+This folder is that rewrite. The **Eden University** page (`../app/`) is how the team uses it.
 
 ## What's here
 
@@ -38,8 +38,8 @@ This folder is that rewrite. The **Eden Training Academy** page (`../academy/`) 
 2. Each lesson was rewritten against `EDEN-STYLE.md`: Eden's words, the Seven Pillars, the six Must-Dos, the levels and our ethics lines.
 3. Each lesson is stored two ways:
    - Markdown in the track folder, to read and print
-   - JSON in `data/`, the shape in `SCHEMA.md`, which the Academy page reads
-4. `../academy/build.py` rebuilds the page's data from `data/`.
+   - JSON in `data/`, the shape in `SCHEMA.md`, which the Eden University page reads
+4. `../app/build.py` rebuilds the page's data from `data/`.
 
 ## Before it's taught as Eden standard
 

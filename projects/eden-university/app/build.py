@@ -1,8 +1,8 @@
-"""Build the Eden Training Academy data files from nle-library/data/*.json.
-Usage: python3 -I projects/eden-university/academy/build.py"""
+"""Build the Eden University data files from curriculum/data/*.json.
+Usage: python3 -I projects/eden-university/app/build.py"""
 import json, glob, os, sys
 here = os.path.dirname(os.path.abspath(__file__))
-src = os.path.join(here, '..', 'nle-library', 'data')
+src = os.path.join(here, '..', 'curriculum', 'data')
 out, bad = [], []
 for p in sorted(glob.glob(os.path.join(src, '[febl][0-9][0-9].json'))):
     try:

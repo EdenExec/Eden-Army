@@ -1,8 +1,8 @@
 # Lesson data shape
 
 Each lesson is written twice:
-- **A readable Markdown file:** `nle-library/<track>/<NN-slug>.md`.
-- **A JSON file for the training page:** `nle-library/data/<id>.json`.
+- **A readable Markdown file:** `curriculum/<track>/<NN-slug>.md`.
+- **A JSON file for the training page:** `curriculum/data/<id>.json`.
 
 The JSON is a single object:
 
