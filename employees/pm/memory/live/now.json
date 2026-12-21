@@ -1,7 +1,7 @@
 {
-  "task": "Eden Staffing schedule status 20 Dec 06:55 PT (Sunday refresh, ticket t-202612200620-spm1): no row moved (4 of 28 Done, 23 Slipped, 1 open); nothing due Sunday; Mon 21 Dec (A) re-dates hold as proposals, none confirmed; M9 and ES-18 Mon 21 Dec hold only with a Luis-note yes, else proposed Mon 28 Dec (A); BL-08 and BL-09 re-dated by Kev Monday; Kev batch, Nick chase, Luis note and Docket ticket still drafts, nothing sent",
+  "task": "Eden Staffing schedule status 21 Dec 10:50 PT (Monday milestone set, ticket t-202612211830-spm1): no row moved (4 of 28 Done, 23 Slipped, 1 open); Mon 21 Dec (A) dates due today, unconfirmed move to Tue 22 Dec (A); M9 and ES-18 slip proposed Mon 28 Dec (A) (no Luis-note yes); BL-08 proposed Fri 8 Jan 2027 (A), BL-09 Fri 15 Jan 2027 (A); Kev batch, Nick chase, Luis note and Docket ticket still drafts, nothing sent",
   "since": "2026-10-22T06:15:50Z",
   "state": "blocked",
-  "blockedOn": "Kev: confirm owners and dates (ES-01, Tue 1 Dec (A)), answer the three open questions (ES-02), decide Docket's issues memo (AB-02), upload the Luis Plaud recording (ES-17), send Nick the trades-list note (projects/eden-staffing/nick-chase-draft.md) and the Luis note (luis-call-note-draft.md), approve any attorney or broker spend (AB-03, ES-09)",
-  "updated": "2026-12-20T14:55:00Z"
+  "blockedOn": "Kev: yes or no on luis-call-note-draft.md (M9, ES-18); confirm owners and dates (ES-01); answer the three open questions (ES-02); decide Docket's issues memo (AB-02); upload the Luis Plaud recording (ES-17); confirm BL-08 and BL-09 dates; send Nick the trades-list note (nick-chase-draft.md); approve any attorney or broker spend (AB-03, ES-09)",
+  "updated": "2026-12-21T18:55:00Z"
 }
