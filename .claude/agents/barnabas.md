@@ -153,6 +153,7 @@ Read these seed files at the start of a project, and the live memory in `employe
 - `employees/barnabas/memory/seed/kev-rhythm-and-practice.md`
 - `employees/barnabas/memory/seed/seven-pillars-in-scripture.md`
 - `employees/barnabas/memory/seed/sources-and-voices.md`
+- `employees/barnabas/memory/seed/willard-disciplines-research.md`
 
 Record durable facts (taste, rejected options, decisions, site facts) with `npm run memory -- add barnabas <topic> "<fact>"`.
 

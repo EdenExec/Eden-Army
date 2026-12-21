@@ -1,20 +1,25 @@
 ---
 version: 0.1
 name: Eden Partner Group / KDTW Group
-description: Matte, quiet, utilitarian. Black, white, cream and greys. Montserrat. No gradients.
-status: draft. Token values marked (working) were used on Kev's boards and icons and are not yet signed off by him.
+description: Matte, quiet, utilitarian. Neutrals first, one earthy accent. Montserrat with Norwester accents. No gradients.
+status: draft. Core palette confirmed from Kev's Canva screenshot and edenexec.com. Values marked (working) or derived are mine.
 colors:
-  ink: "#171716"        # (working) text, dark mode surface
-  paper: "#FFFFFF"      # documents and files
-  cream: "#F4EFE6"     # (working) boards, covers, pages
-  grey-900: "#2B2B29"   # (working)
-  grey-500: "#8A8A86"   # (working) captions, hairlines on dark
-  grey-200: "#D9D6CF"   # (working) hairlines on light
-  state-done: "#4F6B52"    # (working) muted, state only
-  state-problem: "#8C4A3F" # (working) muted, state only
+  # Canva brand palette (Kev's screenshot, 21 Dec 2026), confirmed as past use
+  black: "#040606"
+  charcoal: "#2a2a2a"
+  cream: "#f1efe7"      # also edenexec.com page background
+  oxblood: "#823030"    # edenexec.com text and primary button use #8b4141, a close cousin
+  forest: "#27452c"
+  sage: "#6b8970"
+  sand: "#ceb290"
+  white: "#ffffff"      # text on dark photography
+  # derived (working): hairlines and captions
+  grey-500: "#8a8a86"
+  grey-200: "#d9d6cf"
 typography:
   family: "Montserrat"
   fallback: "Helvetica Neue, Arial"   # only when Montserrat cannot load
+  accent: "Norwester"                 # condensed all-caps display, short accents only; fall back to Montserrat 700 uppercase
   title: { weight: 700, style: italic }
   header: { weight: 700 }
   body: { weight: 400, lineHeight: 1.5 }
@@ -22,7 +27,7 @@ typography:
 spacing:
   unit: 8px
   section: 48px
-rounded: { card: 2px, pill: none }
+rounded: { button: 10px, card: 2px }
 ---
 
 # Design guide
@@ -35,14 +40,17 @@ Source of truth for taste is `eden-brand.md`. This file is the build sheet: toke
 
 ## Colors
 
-- Backgrounds are white (documents) or cream (boards, covers). Web may use matte ink as a dark mode.
-- Text is ink on light, cream on dark. Greys carry hairlines and captions.
-- State colors (done, problem) are muted, appear only on status marks, and never as decoration.
-- One accent per page at most, and only if the page has a call to action. Default: none.
+- Neutrals lead: cream `#f1efe7`, charcoal `#2a2a2a`, black `#040606`, white. Cream is the default page background; black or charcoal is the matte dark mode.
+- Accents are earthy and muted: oxblood, forest, sage, sand. Use at most one per page, for a headline, rule, button or tile, never as a large fill with another accent beside it.
+- On dark photography, text is white or cream.
+- State marks (done, problem) use forest and oxblood.
+- No gradients, no brights, no purple.
 
 ## Typography
 
-- Montserrat everywhere, including resumes and internal docs.
+- Montserrat everywhere, including resumes and internal docs. edenexec.com: headings 600 weight, ALL CAPS, large; body 400 with slight tracking; nav and buttons uppercase.
+- **Norwester** is the accent face (Kev, 21 Dec 2026): cover titles, section labels, wordmarks. All caps, never body text, one use per page. Single weight (regular), Latin only. Files and license in `employees/_shared/fonts/norwester/` (SIL Open Font License 1.1, copyright Jamie Wilson, free for commercial use; do not rename a modified copy).
+- Italic for the quiet line ("Growing is hard. Hire wisely.").
 - Bold headers, bold italic document title under EDEN PARTNER GROUP.
 - Hierarchy comes from weight and size, never from color.
 - Avoid weights between regular and bold unless a table needs them.
@@ -63,7 +71,9 @@ Source of truth for taste is `eden-brand.md`. This file is the build sheet: toke
 - **Header:** EDEN PARTNER GROUP (or KDTW GROUP for home and family work), title beneath.
 - **Footer:** edenpartnergroup.com and EDEN PARTNER GROUP (no website for KDTW Group).
 - **Table:** hairline rules, bold header row, no zebra fills.
-- **Button (web):** one per view, ink fill with cream text, or hairline outline.
+- **Button (web):** uppercase, 10px radius. Outline (white hairline on dark photo) is the default; one filled oxblood button per view at most.
+- **Section edge (web):** a shallow chevron cut between a dark hero and the white section below.
+- **Hero (web):** full-bleed misty forest photograph under a dark overlay, big uppercase headline left, short statement right, four outline buttons along the bottom.
 - **Board tile:** image, one-line caption, source credit.
 
 ## Do and don't
@@ -92,7 +102,9 @@ Source of truth for taste is `eden-brand.md`. This file is the build sheet: toke
 
 ## Known gaps
 
-- Hex values above are working values; Kev has not supplied official ones.
+- The Canva palette has seven colors; Kev has not said which are primary versus accent. Assumed: neutrals primary, the rest accent.
+- Resolved 21 Dec 2026: Kev approved oxblood, forest, sage and sand as accents; eden-brand.md updated.
+- Norwester is not on Google Fonts. The free build in the repo is the 2013 original, regular weight only. A paid redraw, Norwester Pro, exists (about $20, Gumroad); Kev (21 Dec 2026): the logo uses Canva's Norwester and he never paid, so the free build here is the match (not byte-checked against Canva's copy).
 - No official KDTW Group letterhead or logo file yet.
 - Motion rules are undefined. Default: none.
 
