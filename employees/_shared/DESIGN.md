@@ -104,7 +104,7 @@ Source of truth for taste is `eden-brand.md`. This file is the build sheet: toke
 
 - The Canva palette has seven colors; Kev has not said which are primary versus accent. Assumed: neutrals primary, the rest accent.
 - Resolved 21 Dec 2026: Kev approved oxblood, forest, sage and sand as accents; eden-brand.md updated.
-- Norwester is not on Google Fonts. The free build in the repo is the 2013 original, regular weight only. A paid redraw, Norwester Pro, exists (about $20, Gumroad); confirm with Kev which one the logo uses.
+- Norwester is not on Google Fonts. The free build in the repo is the 2013 original, regular weight only. A paid redraw, Norwester Pro, exists (about $20, Gumroad); Kev (21 Dec 2026): the logo uses Canva's Norwester and he never paid, so the free build here is the match (not byte-checked against Canva's copy).
 - No official KDTW Group letterhead or logo file yet.
 - Motion rules are undefined. Default: none.
 
