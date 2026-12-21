@@ -1,7 +1,7 @@
 ---
 version: 0.1
 name: Eden Partner Group / KDTW Group
-description: Matte, quiet, utilitarian. Black, white, cream and greys. Montserrat. No gradients.
+description: Matte, quiet, utilitarian. Neutrals first, one earthy accent. Montserrat with Norwester accents. No gradients.
 status: draft. Core palette confirmed from Kev's Canva screenshot and edenexec.com. Values marked (working) or derived are mine.
 colors:
   # Canva brand palette (Kev's screenshot, 21 Dec 2026), confirmed as past use
@@ -19,6 +19,7 @@ colors:
 typography:
   family: "Montserrat"
   fallback: "Helvetica Neue, Arial"   # only when Montserrat cannot load
+  accent: "Norwester"                 # condensed all-caps display, short accents only; fall back to Montserrat 700 uppercase
   title: { weight: 700, style: italic }
   header: { weight: 700 }
   body: { weight: 400, lineHeight: 1.5 }
@@ -48,6 +49,7 @@ Source of truth for taste is `eden-brand.md`. This file is the build sheet: toke
 ## Typography
 
 - Montserrat everywhere, including resumes and internal docs. edenexec.com: headings 600 weight, ALL CAPS, large; body 400 with slight tracking; nav and buttons uppercase.
+- **Norwester** is the accent face (Kev, 21 Dec 2026): cover titles, section labels, wordmarks. All caps, never body text, one use per page. Not yet installed here; confirm weight and license with Kev.
 - Italic for the quiet line ("Growing is hard. Hire wisely.").
 - Bold headers, bold italic document title under EDEN PARTNER GROUP.
 - Hierarchy comes from weight and size, never from color.
@@ -101,7 +103,8 @@ Source of truth for taste is `eden-brand.md`. This file is the build sheet: toke
 ## Known gaps
 
 - The Canva palette has seven colors; Kev has not said which are primary versus accent. Assumed: neutrals primary, the rest accent.
-- The brand PDF says "no color other than black, white, cream and greys". The palette and website use oxblood, forest, sage and sand. Reconcile with Kev.
+- Resolved 21 Dec 2026: Kev approved oxblood, forest, sage and sand as accents; eden-brand.md updated.
+- Norwester font file is not in the repo. Needs the file or a Google Fonts check.
 - No official KDTW Group letterhead or logo file yet.
 - Motion rules are undefined. Default: none.
 
