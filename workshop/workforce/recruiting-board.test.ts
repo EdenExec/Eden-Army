@@ -81,6 +81,19 @@ describe("counting (Dean's rules)", () => {
     assert.equal(x.persons.noah!.lastFull.industry, 1);
     assert.equal(x.persons.noah!.this.rps, 0);
   });
+  test("LVMs and referrals count every activity; screens and interviews count unique people (18 Dec audit)", () => {
+    const x = countActivities([
+      act("lvms", "andrew", "2026-10-20T17:00:00Z", { contact: "same" }), act("lvms", "andrew", "2026-10-21T17:00:00Z", { contact: "same" }),
+      act("referrals", "bridger", "2026-10-20T17:00:00Z", { contact: "r" }), act("referrals", "bridger", "2026-10-20T18:00:00Z", { contact: "r" }),
+      act("screens", "evan", "2026-10-20T17:00:00Z", { contact: "s" }), act("screens", "evan", "2026-10-21T17:00:00Z", { contact: "s" }), act("screens", "evan", "2026-10-21T18:00:00Z", { contact: "t" }),
+      act("interviews", "bridger", "2026-10-20T19:00:00Z", { contact: "i" }),
+    ], jobs, [], W);
+    assert.equal(x.persons.andrew!.this.lvms, 2);
+    assert.equal(x.persons.bridger!.this.referrals, 2);
+    assert.equal(x.persons.evan!.this.screens, 2);
+    assert.equal(x.persons.bridger!.this.interviews, 1);
+    assert.equal(x.persons.andrew!.this.rps, 0);
+  });
   test("every owner on the roster is credited, as owner_ids does", () => {
     assert.equal(r.persons.kev!.this.ptcs, 1);
     assert.equal(r.persons.evan!.this.ptcs, 1);

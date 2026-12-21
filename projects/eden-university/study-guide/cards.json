@@ -1,0 +1,372 @@
+[
+{
+"deck": "Pitch",
+"q": "What are the three levels of Kev's client pyramid?",
+"a": "Competitive (we compete with internal teams and other agencies), collaborative (we help with heavy lifts), and consultative (retained, strategic). The goal is to move each client up the pyramid."
+},
+{
+"deck": "Pitch",
+"q": "Finish Kev's line: 'Prescription without diagnosis is...'",
+"a": "...malpractice. Before proposing a fee structure, diagnose what winning looks like in six months and reverse-engineer the process."
+},
+{
+"deck": "Pitch",
+"q": "What does 'we no longer sell, we only match' mean in practice?",
+"a": "Get the hiring authority's seven must-dos at intake, screen against them, and attach a cover page to each candidate. We don't coax candidates into jobs."
+},
+{
+"deck": "Pitch",
+"q": "What is Eden's standard contingency rate, and what terms did a concrete self-perform client accept?",
+"a": "25%. Net 45 payment, a 120-day guarantee, and disputes settled in the client's state."
+},
+{
+"deck": "Pitch",
+"q": "How does the revised rolling retainer work?",
+"a": "$7,500 a month flat, not credited against fees, with the placement rate dropped to 18%. It resets every 30 days and can be paused."
+},
+{
+"deck": "Pitch",
+"q": "Do the break-even math for the rolling retainer at a $150K hire.",
+"a": "Contingency at 25% is $37,500. Retainer plus 18% is $27,000 + $7,500 = $34,500, saving $3,000, but only if the client makes about one hire a month."
+},
+{
+"deck": "Pitch",
+"q": "What is a 'hired gun' retained search at Eden?",
+"a": "A single dedicated search at 22%, with a third of the fee paid upfront."
+},
+{
+"deck": "Pitch",
+"q": "What is rent-a-recruiter / staff augmentation?",
+"a": "A dedicated recruiter works the client's account while Eden handles lead generation and manages and vets their output. They can sit on-site a few days a month."
+},
+{
+"deck": "Pitch",
+"q": "In a 50/50 split, what does Eden own versus the partner firm?",
+"a": "Eden owns the client relationship, job orders, interview support, invoicing and collections. The partner sources, screens and negotiates, under a non-circumvent that covers its downstream recruiters."
+},
+{
+"deck": "Pitch",
+"q": "Why does Kev only offer retained search in Eden's core space?",
+"a": "Retained work requires knowing the space, salaries, client base and competition. That knowledge is what lets Eden be aggressive on rate and still deliver."
+},
+{
+"deck": "Pitch",
+"q": "What does 'first right of refusal' promise a client?",
+"a": "The client sees our candidate first, and we won't shop that person to other firms or use the client's offer as leverage."
+},
+{
+"deck": "Pitch",
+"q": "What reporting does Eden offer retained clients?",
+"a": "Market maps with salary data, depth charts per project, a hiring heat map, and a weekly funnel that includes lost candidates and why. Often it's just a bullet list of the ten candidates in play."
+},
+{
+"deck": "Objections",
+"q": "A client says, 'I can't pay you $40K a head every time.' You say?",
+"a": "Agree it's expensive, then show the rolling retainer math. At about one $150K hire a month, the retainer plus 18% costs less than contingency."
+},
+{
+"deck": "Objections",
+"q": "A client asks, 'Is this the best deal I'm going to get?' What is Kev's approach?",
+"a": "Hold the floor: 'Yes, I can't go lower.' Then contrast it with 25% contingency and explain that a lower rate is how Eden becomes their favorite partner, not a vendor."
+},
+{
+"deck": "Objections",
+"q": "The client's internal team re-screens every agency candidate. How do you respond?",
+"a": "Accept it for now and aim to earn direct-submit trust. With another large GC that took about three months and a couple of calibration interviews."
+},
+{
+"deck": "Objections",
+"q": "A candidate backs out because the posted pay range looks low. What do you do?",
+"a": "Call them, sell the full package and the opportunity ('just take the interview'), and tell the client the posted range is costing them talent."
+},
+{
+"deck": "Objections",
+"q": "A client says a partner firm complained about poaching. What now?",
+"a": "Check the CRM and show proof of no contact if that's true. Don't drop the source entirely, but approach it more deliberately and keep the client confidential."
+},
+{
+"deck": "Objections",
+"q": "Counteroffers keep killing deals. What are Eden's tools?",
+"a": "Pre-close before anything is in writing, run a three-way lockdown call after the offer, and share counteroffer data with client executives so they can compete."
+},
+{
+"deck": "Objections",
+"q": "A strong candidate seems too available and says money doesn't matter. How do you handle the client's yellow flags?",
+"a": "Explain the candidate's real motivation and context, and suggest an interview sequence (e.g., the decision-maker first) that raises the close rate."
+},
+{
+"deck": "Process",
+"q": "What are the stages of Eden's candidate funnel?",
+"a": "Dog pound, go/no-go, gatekeeper, pending PTC, interviewing, references, offer, plus a DQ/decline column."
+},
+{
+"deck": "Process",
+"q": "What does PTC mean?",
+"a": "Presented to client. A senior teammate deep-dives the candidate, e.g. why they hopped firms, before presenting."
+},
+{
+"deck": "Process",
+"q": "What is a lockdown call?",
+"a": "After the client's offer call, the recruiter aligns with the client recruiter, then the three of them confirm the candidate will resign and surface any counteroffer. No surprises."
+},
+{
+"deck": "Process",
+"q": "Why shouldn't you name a confidential client on the first call?",
+"a": "If the candidate knows the client they may apply directly and Eden loses the fee. Build trust first, sometimes with an NDA."
+},
+{
+"deck": "Process",
+"q": "Who should run reference checks, and when?",
+"a": "Collect reference contacts early, but let the hiring authority call them at offer stage so you don't alert the candidate's network too soon."
+},
+{
+"deck": "Process",
+"q": "Why audit a lead list before dialing?",
+"a": "So every connection is a likely PTC. High volume on a bad list wastes dials, and 3\u20135 hours a week of cleanup pays back fast."
+},
+{
+"deck": "Process",
+"q": "What is the ideal split between new leads and old declines?",
+"a": "About 50/50. Re-call declines with new information, because past no's who answer the phone convert."
+},
+{
+"deck": "Process",
+"q": "How do you turn a callback into a warm call?",
+"a": "Reference the last conversation and lead with something new, e.g. 'I just walked the site with the client, here's what I saw,' to differentiate in the first 30 seconds."
+},
+{
+"deck": "Process",
+"q": "What is a 'digital rental'?",
+"a": "An open-to-work LinkedIn candidate every agency already has. Eden targets passive, offline people instead."
+},
+{
+"deck": "Process",
+"q": "What does CLAMPS stand for, and how is it used?",
+"a": "Location, Advancement, Money, People, Security, each scored 0\u20135 on the candidate scorecard. It finds the pain point that makes someone movable."
+},
+{
+"deck": "Process",
+"q": "What should you do the night before a client site visit or travel day?",
+"a": "Send 50\u2013200 outreach emails so your pipeline keeps getting input while you're away from the phones."
+},
+{
+"deck": "Process",
+"q": "How many touches does a construction candidate typically take?",
+"a": "Often 7\u201311. Many firms are hammering the same talent pool."
+},
+{
+"deck": "Process",
+"q": "What should be on the 'must-dos' list at intake?",
+"a": "The 7\u201310 hard requirements, e.g. sector experience, commute radius, clearance, software, buyout/contract experience, and team size. Separate them from pluses and teachable skills."
+},
+{
+"deck": "Sectors",
+"q": "Why is aviation construction harder than a normal office job?",
+"a": "You work around live operations: cut FAA fiber or copper and flights stop. It also means public-works oversight, badging and background checks."
+},
+{
+"deck": "Sectors",
+"q": "If a candidate lacks airport experience, what backgrounds substitute?",
+"a": "Occupied healthcare, high-end occupied offices or headquarters, tenant projects, and public works, all of which mean working around live facilities with heavy oversight."
+},
+{
+"deck": "Sectors",
+"q": "Why do aviation GCs want 'RFP resumes'?",
+"a": "Airport owners score proposals on named staff with specific experience, so the right r\u00e9sum\u00e9 helps win the work."
+},
+{
+"deck": "Sectors",
+"q": "What's special about high-tech/data center super comp right now?",
+"a": "It's inflated. Some supers get offers around $225K base, and clients will look at about $200K for 10+ years of true high-tech GC work."
+},
+{
+"deck": "Sectors",
+"q": "What is a swing super, and how do you recruit one?",
+"a": "A super who runs the night shift with little help. Offer borderline candidates a way in: start on swing, then move up."
+},
+{
+"deck": "Sectors",
+"q": "What is a five-over-three?",
+"a": "A multifamily building with five wood-frame stories on a three-level concrete podium, common in bedroom communities."
+},
+{
+"deck": "Sectors",
+"q": "What is CapEx work for a multifamily owner?",
+"a": "Quick capital-improvement renovations of existing buildings, often $2\u20135M over 1\u20132 years, scoped from a deferred-maintenance review."
+},
+{
+"deck": "Sectors",
+"q": "Why might a GC want a healthcare super for a non-healthcare job?",
+"a": "For marketing. A healthcare r\u00e9sum\u00e9 on the bench helps the GC win future healthcare work."
+},
+{
+"deck": "Sectors",
+"q": "A concrete self-perform client says 'no GC candidates.' Why?",
+"a": "They want people who poured and managed the concrete with their own crews. GC-side PMs manage subs and think differently."
+},
+{
+"deck": "Sectors",
+"q": "What is an opportunity zone?",
+"a": "A tax-advantaged district where development is encouraged. The city steers what gets built there."
+},
+{
+"deck": "Sectors",
+"q": "What is Eden's angle on advanced manufacturing and defense?",
+"a": "Construction intel predicts plant staffing (chip fabs, batteries, pharma). Target plant-ops roles like operations, production and plant manager."
+},
+{
+"deck": "Roles",
+"q": "Put the field ladder in order.",
+"a": "Field engineer, assistant super, superintendent, senior super, general superintendent, VP of field/operations."
+},
+{
+"deck": "Roles",
+"q": "Put the office ladder in order.",
+"a": "(Office engineer,) PE, senior PE, APM, PM, senior PM, project executive, director/VP."
+},
+{
+"deck": "Roles",
+"q": "What does a PE actually do?",
+"a": "Doc control: RFIs, submittals, daily logs, schedule updates and drawing markups in Bluebeam, supporting the PM and super."
+},
+{
+"deck": "Roles",
+"q": "What are the two skills one big client says make a great PM?",
+"a": "They run the project's financials end to end, and they develop the people under them. Ask how many people they've promoted."
+},
+{
+"deck": "Roles",
+"q": "What's the difference between a superintendent and a general superintendent?",
+"a": "A super runs a site or scope. A GS runs multiple supers or a mega-project and has been 'the first guy' on large work."
+},
+{
+"deck": "Roles",
+"q": "What is a contractor-side design manager or design integrator?",
+"a": "On design-build work they manage the architect, enforce design deadlines and coordinate adjacent projects, acting like an owner's rep for design. They are often former architects."
+},
+{
+"deck": "Roles",
+"q": "What is precon, and what personality fits it?",
+"a": "Estimating, budgeting and constructability before the job starts. Fits analytical, often introverted people who can still defend their numbers to owners."
+},
+{
+"deck": "Roles",
+"q": "Can a PM running $5\u20137M packages join a firm whose jobs average $20\u201330M?",
+"a": "Often as an APM or senior PE. One client intentionally overlaps that pay band with PM1."
+},
+{
+"deck": "Roles",
+"q": "What does a scheduler/project controls hire do for a subcontractor?",
+"a": "Builds and maintains schedules (P6), trains supers, and supports delay claims. It's risk mitigation when disputes with GCs arise over who's behind."
+},
+{
+"deck": "Roles",
+"q": "What does an owner-side VP of construction own?",
+"a": "Construction operations for a region: due diligence on acquisitions, budgets with the estimator, staffing, and delivering projects."
+},
+{
+"deck": "Roles",
+"q": "What should make you dig in on a PE with three years in that title at a large GC?",
+"a": "That tenure usually has a story, e.g. being stuck at entry level. Ask questions, and check whether the title includes office-engineer time."
+},
+{
+"deck": "Roles",
+"q": "A candidate left a GC for several years at a county government. Red flag or upside?",
+"a": "Both. Some clients see it as low drive, but it can also bring valuable permitting and entitlement knowledge. Probe the reason."
+},
+{
+"deck": "Glossary",
+"q": "What is the difference between an RFI and a submittal?",
+"a": "An RFI is a question to the designer about the drawings. A submittal is the contractor's product data or shop drawings sent for approval before installing."
+},
+{
+"deck": "Glossary",
+"q": "What is buyout?",
+"a": "Awarding and negotiating the subcontracts and purchase orders after the project is won, ideally under budget."
+},
+{
+"deck": "Glossary",
+"q": "What is an IOR, and why does a super need to manage the relationship?",
+"a": "The inspector of record checks code and spec compliance on public jobs. Close a wall before the inspection and you tear out drywall at your own cost."
+},
+{
+"deck": "Glossary",
+"q": "What is a MOP?",
+"a": "A method of procedure: the step-by-step plan to take building systems offline and bring them back online safely, with backup power."
+},
+{
+"deck": "Glossary",
+"q": "What is the difference between design-build and CM at risk?",
+"a": "In design-build one entity holds design and construction under one contract. In CM at risk the owner hires the designer separately and the CM guarantees a price, often a GMP."
+},
+{
+"deck": "Glossary",
+"q": "What are TI and ground-up?",
+"a": "TI is a tenant improvement, an interior build-out of existing space. Ground-up is new construction from dirt."
+},
+{
+"deck": "Glossary",
+"q": "What is retainage, and what are LDs?",
+"a": "Retainage is a percentage of payment held back until completion. LDs (liquidated damages) are pre-set daily penalties for finishing late."
+},
+{
+"deck": "Glossary",
+"q": "What does CSA stand for in a PM job order?",
+"a": "Civil, structural and architectural scopes. Ask which piece the PM will actually own."
+},
+{
+"deck": "Glossary",
+"q": "What is a guarantee period?",
+"a": "The window, e.g. 120 days, during which Eden replaces the hire or credits the fee if the person leaves."
+},
+{
+"deck": "Glossary",
+"q": "What is profits interest, as opposed to equity?",
+"a": "A share of the value if the company sells, without true ownership rights or ongoing distributions."
+},
+{
+"deck": "Process",
+"q": "What is an RP at Eden?",
+"a": "A recruiting presentation: a call to a candidate about an opportunity, logged in Crelate. The standard is 15 a day."
+},
+{
+"deck": "Process",
+"q": "What is an MP, and how is it different from an RP?",
+"a": "A marketing presentation: a call to a hiring authority about a candidate. An RP sells a job to a candidate; an MP sells a candidate to a client."
+},
+{
+"deck": "Process",
+"q": "What is an FTI?",
+"a": "A first-time interview: the client's first interview with a candidate you presented. It is the scorecard number that shows your PTCs are landing."
+},
+{
+"deck": "Process",
+"q": "What is flip marketing?",
+"a": "When you take a job order, market your best candidate to that client's competitors the same week; when you place someone, call the company they left, which now has an opening."
+},
+{
+"deck": "Roles",
+"q": "Safety ladder: coordinator, manager, director. How do you tell them apart on a screen?",
+"a": "Sites and workers covered, who they report to, and whether they own the company's EMR. Directors know the EMR cold; coordinators usually report to the super."
+},
+{
+"deck": "Glossary",
+"q": "What are EMR and TRIR?",
+"a": "EMR (experience modification rate) drives a contractor's insurance cost and prequalification; under 1.0 is better than average. TRIR is the total recordable incident rate per 200,000 hours worked."
+},
+{
+"deck": "Glossary",
+"q": "OSHA 30, CHST, ASP, CSP: which signals a senior safety hire?",
+"a": "OSHA 30 is the baseline. CHST is construction-specific. ASP and CSP (Certified Safety Professional) signal senior, director-level safety people."
+},
+{
+"deck": "Objections",
+"q": "A Talent Acquisition manager is the gatekeeper. What do you say first?",
+"a": "'I'll only send people you don't already have, and I'll tell you within a day if the search is harder than it looks.' Work with TA, not around them."
+},
+{
+"deck": "Roles",
+"q": "PM, Senior PM or PX? What one question sorts them fastest?",
+"a": "'How many jobs were you responsible for at once, and who reported to you?' A PX names PMs, owns the owner relationship and usually works pursuits."
+}
+]

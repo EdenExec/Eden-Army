@@ -23,11 +23,12 @@ On 8 Dec, 95 of 314 already had a mobile in Crelate. That is about 30% of the ex
 2. Pull the sheet CSV to the scratchpad. Confirm the columns in `sheet-format.md` are there; find columns by header name.
 3. Run `check` (above). Post the counts on the ticket.
 4. `npm run qc -- submit q write_external "<bucket name>: load <N> leads into Crelate" "<detail>"`. The detail says: the job name, owner, Leads / Buckets, dedupe rule, mobile-fill-only-if-blank for existing people, one note on new people, DNC note, no tags, counts only. Gate the ticket with `npm run qc -- exact <id>`.
-5. When Kev taps: `ArtifactData get` the `actions/sync-qc-<id>` doc with `out_dir`, then `npm run qc -- office-approve <id> --action <file>`.
-6. Find the owner's Crelate user id from a job they own (`jobs?name=<their name>`, read `Owners`).
-7. `node workshop/workforce/crelate-bucket.ts load <sheet.csv> --check <check.json> --qc <id> --job "<bucket name>" --owner-id <id> --state <scratch>/state.json`
-8. Verify: `contacts?job_ids=<job>&total_count=true` equals the row count; the job reads Leads / Buckets.
-9. Close the ticket with counts, tell the recruiter (through Radar or Scout) the job number, and every time add: "Please tag the whole list in Crelate today, per the tagging protocol." Kev, 10 Dec 2026: the bucket owner tags the whole list after the load, so the loader never tags.
+5. **Never wait on a tap (Kev, 15 Dec 2026: "you should be alerted when I two tap approval. You should never wait. Once I click go, rip.")** A tap writes `actions/sync-qc-<id>` in the Command Center database, and that write does not wake this session. So right after raising a QC item, arm a check with `send_later` in 5 minutes. Re-arm it while any Q item is pending, and stop when none are. Check for the tap at the start of every turn too.
+6. When Kev taps: `ArtifactData get` the `actions/sync-qc-<id>` doc with `out_dir`, then `npm run qc -- office-approve <id> --action <file>`.
+7. Find the owner's Crelate user id from a job they own (`jobs?name=<their name>`, read `Owners`).
+8. `node workshop/workforce/crelate-bucket.ts load <sheet.csv> --check <check.json> --qc <id> --job "<bucket name>" --owner-id <id> --state <scratch>/state.json`
+9. Verify: `contacts?job_ids=<job>&total_count=true` equals the row count; the job reads Leads / Buckets.
+10. Close the ticket with counts, tell the recruiter (through Radar or Scout) the job number, and every time add: "Please tag the whole list in Crelate today, per the tagging protocol." Kev, 10 Dec 2026: the bucket owner tags the whole list after the load, so the loader never tags.
 
 ## What the loader does, and the lessons in it
 

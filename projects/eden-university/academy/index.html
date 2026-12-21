@@ -1,0 +1,270 @@
+<title>Eden Training Academy</title>
+<meta name="claude:search" content="Eden's interactive recruiter training academy. Work through construction executive search lessons adapted from Next Level Exchange training by Greg Doersching: read the lesson, take the quiz, flip flashcards, role-play a client or candidate call with Claude as the other side, answer workbook exercises, and log a desk drill. A team board shows everyone's progress. Black and cream layout with track rows and lesson chips, like a course catalog or learning management system.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#121211);--card:light-dark(#fff,#1b1b19);--ink:light-dark(#121212,#ecebe6);--mut:light-dark(#5e5a53,#a6a39b);--line:light-dark(#dedad1,#302f2c);--acc:light-dark(#355443,#9fbfaa);--accs:light-dark(#e7ede8,#1c2520);--warn:light-dark(#8a3a20,#e0a088);--warns:light-dark(#f5e7e1,#2c1d17);--sel:light-dark(#121212,#ecebe6);--selt:light-dark(#fff,#121211);--chip:light-dark(#efece5,#232220)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.band{padding-block:clamp(22px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+a{color:inherit}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:3px solid var(--ink);padding-block:10px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.top .wrap{display:flex;gap:10px 16px;align-items:center;flex-wrap:wrap}
+.brand{font-weight:800;font-size:15px;text-decoration:none;margin-right:auto;line-height:1.2}
+.brand small{display:block;font-weight:600;font-size:11px;color:var(--mut)}
+.nav{display:flex;gap:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:9px 16px;border-radius:4px;border:1px solid var(--sel);background:var(--sel);color:var(--selt);font-weight:700;font-size:14px;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--ink)}
+.btn.sm{min-height:36px;padding:6px 12px;font-size:13px}
+.btn[aria-current=true]{background:var(--sel);color:var(--selt);border-color:var(--sel)}
+.btn:disabled{opacity:.5;cursor:default}
+#q{width:min(260px,100%);min-height:40px;border:1px solid var(--line);background:var(--card);border-radius:4px;padding:7px 10px;font-size:16px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:800;margin:0 0 12px;letter-spacing:-.01em}
+h2{font-size:22px;line-height:1.2;margin:0 0 10px;font-weight:800}
+h3{font-size:17px;margin:18px 0 6px;font-weight:800}
+p{margin:0 0 12px}
+.mut{color:var(--mut)}
+.small{font-size:13px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+.credit{font-size:13px;color:var(--mut);border-left:3px solid var(--acc);padding-left:10px;margin:14px 0 18px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:16px 0}
+.stat{background:var(--card);padding:12px 14px}
+.stat b{display:block;font-size:28px;line-height:1.1}
+.stat span{font-size:13px;color:var(--mut)}
+.ladder{background:var(--ink);color:var(--bg);border-radius:6px;padding:18px;display:grid;gap:8px}
+.rung{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:10px;align-items:center;border-top:1px solid color-mix(in srgb,var(--bg) 22%,transparent);padding-top:8px}
+.rung:first-child{border-top:0;padding-top:0}
+.rung .lv{font-weight:800;font-size:13px;opacity:.75}
+.rung .nm{font-weight:700;font-size:15px}
+.rung .ct{font-size:12px;opacity:.75;white-space:nowrap}
+.bar{height:6px;border-radius:3px;background:color-mix(in srgb,currentColor 18%,transparent);overflow:hidden;margin-top:5px}
+.bar i{display:block;height:100%;background:var(--acc)}
+.ladder .bar i{background:#9fbfaa}
+.track{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px;margin-bottom:16px}
+.track header{display:flex;gap:8px 16px;align-items:baseline;flex-wrap:wrap;margin-bottom:10px}
+.track header h2{margin:0}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px}
+.lc{display:block;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:4px;padding:10px 12px;cursor:pointer;min-height:64px}
+.lc:hover{border-color:var(--ink)}
+.lc b{display:block;font-size:14px;line-height:1.3}
+.lc span{display:block;font-size:12px;color:var(--mut);margin-top:3px}
+.lc.done{background:var(--accs);border-color:var(--acc)}
+.lc.started{border-left:4px solid var(--acc)}
+.pill{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:10px;background:var(--chip);color:var(--ink);margin:0 4px 4px 0}
+.pill.ok{background:var(--accs);color:var(--acc)}
+.pill.warn{background:var(--warns);color:var(--warn)}
+.lhead{display:grid;gap:6px;margin-bottom:6px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0;border-bottom:1px solid var(--line);padding-bottom:10px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:clamp(16px,3vw,28px)}
+.prose{max-width:72ch}
+.prose ul{padding-left:20px;margin:0 0 12px}
+.prose li{margin-bottom:4px}
+.fw{border:1px solid var(--line);border-left:4px solid var(--ink);border-radius:4px;padding:12px 14px;margin:12px 0;background:var(--bg)}
+.fw ol{margin:6px 0 0;padding-left:20px}
+.script{border-left:4px solid var(--acc);background:var(--accs);padding:10px 14px;margin:10px 0;border-radius:0 4px 4px 0}
+.script small{display:block;font-weight:700;color:var(--acc);font-size:12px;margin-bottom:2px}
+.flag{border:1px solid var(--warn);background:var(--warns);color:var(--warn);border-radius:4px;padding:10px 14px;margin:12px 0;font-size:14px}
+.qz{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.qz:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.opt{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:4px;padding:10px 12px;margin:6px 0;cursor:pointer;min-height:44px}
+.opt:hover:not(:disabled){border-color:var(--ink)}
+.opt.right{border-color:var(--acc);background:var(--accs)}
+.opt.wrong{border-color:var(--warn);background:var(--warns)}
+.why{font-size:14px;color:var(--mut);margin-top:4px}
+.card{perspective:1200px;max-width:560px;margin:0 auto}
+.card .face{border:1px solid var(--line);border-radius:8px;min-height:220px;padding:24px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:19px;font-weight:600;background:var(--bg);cursor:pointer}
+.card .face.back{background:var(--ink);color:var(--bg);font-weight:500;font-size:17px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chat{display:grid;gap:10px;margin:14px 0;max-height:min(60vh,560px);overflow-y:auto;padding:4px}
+.msg{max-width:85%;padding:10px 14px;border-radius:10px;white-space:pre-wrap}
+.msg.me{justify-self:end;background:var(--sel);color:var(--selt);border-bottom-right-radius:2px}
+.msg.them{justify-self:start;background:var(--chip);border-bottom-left-radius:2px}
+.msg.sys{justify-self:center;max-width:100%;background:transparent;color:var(--mut);font-size:13px;text-align:center}
+textarea{width:100%;min-height:96px;border:1px solid var(--line);background:var(--bg);border-radius:4px;padding:10px 12px;font-size:16px;resize:vertical}
+.score{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;border:1px solid var(--line);border-radius:6px;padding:16px;margin-top:14px;background:var(--bg)}
+.score .big{font-size:44px;font-weight:800;line-height:1}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12px;color:var(--mut);font-weight:700}
+.note{font-size:13px;color:var(--mut)}
+.empty{padding:28px;text-align:center;color:var(--mut)}
+.foot{border-top:1px solid var(--line);font-size:12px;color:var(--mut)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.msg{max-width:95%}}
+@media(max-width:700px){.top{position:static}body::before{display:none}#q{order:3;width:100%}.brand{margin-right:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+
+<div class="top band" style="padding-block:10px">
+ <div class="wrap">
+  <a class="brand" href="#">Eden Training Academy<small>Eden Partner Group</small></a>
+  <input id="q" type="search" placeholder="Search lessons" aria-label="Search lessons">
+  <nav class="nav" aria-label="Views"><a class="btn ghost sm" id="nav-home" href="#">Path</a><a class="btn ghost sm" id="nav-team" href="#team">Team</a></nav>
+ </div>
+</div>
+<main id="app"><div class="band"><div class="wrap"><h1>Eden Training Academy</h1><p class="mut">Loading the lessons…</p></div></div></main>
+<footer class="band foot"><div class="wrap">Built on Next Level Exchange training by Greg Doersching, adapted for Eden Partner Group: Eden's language, examples and standards, his frameworks. For Eden's team only.</div></footer>
+
+<script>
+{
+const TRACKS=[
+ {k:'foundation',n:'Foundation',d:'The full search cycle, from market to marketing call to placement. Twenty modules.'},
+ {k:'enhanced',n:'Enhanced recruiter',d:'Deeper passes on the calls, the candidate profile, interviews, sourcing and closing.'},
+ {k:'bd',n:'Marketing and business development',d:'MPC marketing, farming Crelate, discovery calls, fees, sequences and the Talent Vault.'},
+ {k:'leadership',n:'Leadership: building your empire',d:'For pod leaders and those becoming one.'}
+];
+const LEVELS=[[0,'Recruiter GPS'],[1,'Vision and 10-5-3-1'],[2,'Operationally excellent'],[3,'101 · Headhunter and niche expert'],[4,'201 · CEO of your desk'],[5,'301 · Pod leader']];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const para=s=>{const out=[];let ul=null;String(s||'').split('\n').forEach(l=>{const t=l.trim();if(/^[-*] /.test(t)){if(!ul){ul=[];out.push(ul)}ul.push(t.slice(2))}else{ul=null;if(t)out.push(t)}});return out.map(x=>Array.isArray(x)?'<ul>'+x.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul>':'<p>'+esc(x)+'</p>').join('')};
+let L=[],WB={},db=null,user=null,uid=null,sample=null,ME={L:{}},TEAM={},NAMES={},loaded=false,saveT=null;
+const byId=id=>L.find(x=>x.id===id);
+function st(id){return (ME.L&&ME.L[id])||{}}
+function status(id){const s=st(id);const parts=[s.r,s.q>=80,s.d,(s.rp||0)>=7].filter(Boolean).length;return s.q>=80&&s.d?'done':parts?'started':''}
+function setSt(id,patch){ME.L=ME.L||{};ME.L[id]=Object.assign({},ME.L[id],patch);ME.updated=new Date().toISOString();save()}
+function save(){try{localStorage.setItem('eta-me',JSON.stringify(ME))}catch(e){}
+ if(!db||!uid||!loaded)return;clearTimeout(saveT);saveT=setTimeout(()=>{db.doc('done/'+uid).set(JSON.parse(JSON.stringify(ME))).catch(()=>{})},800)}
+function countDone(list){return list.filter(x=>status(x.id)==='done').length}
+
+/* ---------- home ---------- */
+function home(){
+ const q=($('#q').value||'').trim().toLowerCase();
+ const shown=q?L.filter(x=>[x.title,x.eden_title,x.summary,(x.chapters||[]).join(' ')].join(' ').toLowerCase().includes(q)):L;
+ const done=countDone(L),quizzes=L.map(x=>st(x.id).q).filter(v=>v!=null),avg=quizzes.length?Math.round(quizzes.reduce((a,b)=>a+b,0)/quizzes.length):null;
+ const rps=L.filter(x=>st(x.id).rp!=null).length;
+ const next=L.find(x=>status(x.id)==='started')||L.find(x=>!status(x.id));
+ const ladder=LEVELS.map(([lv,nm])=>{const ls=L.filter(x=>x.level===lv);if(!ls.length)return '';const d=countDone(ls);return `<div class="rung"><span class="lv">Level ${lv}</span><div><div class="nm">${esc(nm)}</div><div class="bar"><i style="width:${Math.round(d/ls.length*100)}%"></i></div></div><span class="ct">${d} of ${ls.length}</span></div>`}).join('');
+ const tracks=TRACKS.map(t=>{const ls=shown.filter(x=>x.track===t.k).sort((a,b)=>a.order-b.order);if(!ls.length)return '';
+  return `<section class="track"><header><h2>${esc(t.n)}</h2><span class="mut small">${esc(t.d)}</span><span class="pill">${countDone(ls)} of ${ls.length} done</span></header><div class="chips">${ls.map(x=>{const s=status(x.id);return `<button type="button" class="lc ${s}" data-go="${esc(x.id)}"><b>${esc(x.eden_title||x.title)}</b><span>${esc(x.title)} · Level ${esc(x.level)} · ${esc(x.minutes||20)} min${s==='done'?' · done':''}</span></button>`}).join('')}</div></section>`}).join('');
+ $('#app').innerHTML=`<div class="band"><div class="wrap hero"><div>
+  <h1>Become the best desk in construction search</h1>
+  <p>${L.length} lessons, from your first recruiting presentation to leading a pod. Learn it, prove it on a quiz, practise the call with Claude playing the other side, then do it on your desk.</p>
+  <p class="credit">Built on Next Level Exchange training by Greg Doersching, adapted for Eden: our language, our standards, his frameworks.</p>
+  <div class="row">${next?`<button class="btn" type="button" data-go="${esc(next.id)}">${status(next.id)?'Continue':'Start'}: ${esc(next.eden_title||next.title)}</button>`:''}<a class="btn ghost" href="#team">Team board</a></div>
+  <div class="stats"><div class="stat"><b>${done}</b><span>lessons done</span></div><div class="stat"><b>${avg==null?'–':avg+'%'}</b><span>quiz average</span></div><div class="stat"><b>${rps}</b><span>role-plays run</span></div></div>
+  <p class="note">A lesson is done when you score 80% or more on its quiz and log its desk drill. Your progress is visible to the team and Kev.</p>
+ </div><div class="ladder" aria-label="Progress by Eden University level">${ladder||'<span>Levels fill in as lessons load.</span>'}</div></div></div>
+ <div class="band" style="padding-top:0"><div class="wrap">${tracks||'<p class="empty">No lessons match that search.</p>'}</div></div>`;
+}
+
+/* ---------- lesson ---------- */
+let tab='learn',cur=null;
+function lesson(id,t){cur=byId(id);if(!cur){location.hash='';return}tab=t||tab||'learn';if(!st(id).r)setSt(id,{r:1,ra:new Date().toISOString()});
+ const x=cur,s=st(id),wb=WB[id]||[];
+ const tabs=[['learn','Learn'],['quiz','Quiz'+(s.q!=null?' · '+s.q+'%':'')],['cards','Flashcards'],['role','Role-play'+(s.rp!=null?' · '+s.rp+'/10':'')],['wb','Workbook'],['drill','Desk drill'+(s.d?' · logged':'')]].filter(([k])=>k!=='wb'||wb.length).filter(([k])=>k!=='role'||x.roleplay);
+ if(!tabs.some(([k])=>k===tab))tab='learn';
+ const tr=TRACKS.find(t=>t.k===x.track);
+ $('#app').innerHTML=`<div class="band"><div class="wrap">
+  <a href="#" class="small mut">← All lessons</a>
+  <div class="lhead"><span class="mut small">${esc(tr?tr.n:'')} · Level ${esc(x.level)} ${(x.chapters||[]).length?'· Chapters '+esc(x.chapters.join(', ')):''} · ${esc(x.minutes||20)} min</span>
+  <h1 style="margin:0">${esc(x.eden_title||x.title)}</h1>
+  <span class="mut small">${esc(x.title)}. ${esc(x.credit||'Adapted from Next Level Exchange training by Greg Doersching')}.</span></div>
+  <nav class="tabs" aria-label="Lesson parts">${tabs.map(([k,n])=>`<a class="btn ghost sm" href="#l-${esc(id)}-${k}" aria-current="${k===tab}">${esc(n)}</a>`).join('')}</nav>
+  <div class="panel" id="pane"></div>
+  <div class="row" style="margin-top:14px">${nav(id)}</div>
+ </div></div>`;
+ ({learn,quiz,cards,role,wb:wbook,drill}[tab])(x);window.scrollTo(0,0)}
+function nav(id){const same=L.filter(x=>x.track===byId(id).track).sort((a,b)=>a.order-b.order),i=same.findIndex(x=>x.id===id);
+ return (i>0?`<a class="btn ghost" href="#l-${esc(same[i-1].id)}">← ${esc(same[i-1].eden_title||same[i-1].title)}</a>`:'')+(i<same.length-1?`<a class="btn ghost" href="#l-${esc(same[i+1].id)}">${esc(same[i+1].eden_title||same[i+1].title)} →</a>`:'')}
+function learn(x){
+ $('#pane').innerHTML=`<div class="prose">
+  <p style="font-size:17px;font-weight:500">${esc(x.summary)}</p>${x.why?`<h3>Why it matters at Eden</h3>${para(x.why)}`:''}
+  ${(x.sections||[]).map(s=>`<h3>${esc(s.h)}</h3>${para(s.body)}`).join('')}
+  ${(x.frameworks||[]).length?`<h3>Frameworks</h3>${x.frameworks.map(f=>`<div class="fw"><b>${esc(f.name)}</b><ol>${(f.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>`).join('')}`:''}
+  ${(x.scripts||[]).length?`<h3>Say it like this</h3>${x.scripts.map(s=>`<div class="script"><small>${esc(s.situation)}</small>${esc(s.line)}</div>`).join('')}`:''}
+  ${(x.eden_take||[]).length?`<h3>The Eden take</h3><ul>${x.eden_take.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}
+  ${(x.pitfalls||[]).length?`<h3>Pitfalls</h3><ul>${x.pitfalls.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}
+  ${(x.flags||[]).length?`<div class="flag"><b>Trainer check before teaching</b><ul style="margin:6px 0 0;padding-left:18px">${x.flags.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}
+  <div class="row" style="margin-top:18px"><a class="btn" href="#l-${esc(x.id)}-quiz">Take the quiz</a>${x.roleplay?`<a class="btn ghost" href="#l-${esc(x.id)}-role">Practise the call</a>`:''}</div></div>`}
+function quiz(x){const qs=x.quiz||[];let ans={};
+ const draw=()=>{const n=Object.keys(ans).length,right=qs.filter((q,i)=>ans[i]===q.answer).length;
+  $('#pane').innerHTML=`<p class="mut">${qs.length} questions. Pick the best answer; you'll see why straight away. 80% passes.</p>`+qs.map((q,i)=>`<div class="qz"><b>${i+1}. ${esc(q.q)}</b>${(q.options||[]).map((o,j)=>{const a=ans[i];const cls=a==null?'':j===q.answer?'right':j===a?'wrong':'';return `<button type="button" class="opt ${cls}" data-q="${i}" data-o="${j}" ${a!=null?'disabled':''}>${esc(o)}</button>`}).join('')}${ans[i]!=null?`<div class="why">${ans[i]===q.answer?'Right. ':'Not quite. '}${esc(q.why||'')}</div>`:''}</div>`).join('')+
+  (n===qs.length?`<div class="score"><div class="big">${Math.round(right/qs.length*100)}%</div><div><b>${right} of ${qs.length} right.</b><p class="mut small">${right/qs.length>=.8?'Passed. Log the desk drill to finish the lesson.':'Read the Learn tab again, then retake it.'}</p><div class="row"><button class="btn ghost sm" type="button" id="retake">Retake</button><a class="btn sm" href="#l-${esc(x.id)}-drill">Desk drill</a></div></div></div>`:'');
+  $('#pane').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{ans[+b.dataset.q]=+b.dataset.o;if(Object.keys(ans).length===qs.length){const sc=Math.round(qs.filter((q,i)=>ans[i]===q.answer).length/qs.length*100);const prev=st(x.id).q;setSt(x.id,{q:Math.max(sc,prev||0),qa:new Date().toISOString(),ql:sc})}draw()});
+  const r=$('#retake');if(r)r.onclick=()=>{ans={};draw()}};
+ if(!qs.length){$('#pane').innerHTML='<p class="empty">No quiz for this lesson yet.</p>';return}draw()}
+function cards(x){const cs=(x.cards||[]).slice();let i=0,back=false,known=0;
+ const draw=()=>{if(i>=cs.length){$('#pane').innerHTML=`<div class="empty"><b>Deck done.</b> You knew ${known} of ${cs.length}.<div class="row" style="justify-content:center;margin-top:12px"><button class="btn" type="button" id="again">Shuffle and go again</button></div></div>`;$('#again').onclick=()=>{cs.sort(()=>Math.random()-.5);i=0;known=0;back=false;draw()};setSt(x.id,{c:Math.max(known,st(x.id).c||0)});return}
+  const c=cs[i];$('#pane').innerHTML=`<p class="mut small" style="text-align:center">Card ${i+1} of ${cs.length}. Tap the card to flip.</p><div class="card"><button type="button" class="face ${back?'back':''}" id="fc" style="width:100%">${esc(back?c.a:c.q)}</button></div>
+  <div class="row" style="justify-content:center;margin-top:14px">${back?`<button class="btn ghost" type="button" id="miss">Again later</button><button class="btn" type="button" id="got">Got it</button>`:`<button class="btn" type="button" id="flip">Show answer</button>`}</div>`;
+  $('#fc').onclick=()=>{back=!back;draw()};const f=$('#flip');if(f)f.onclick=()=>{back=true;draw()};
+  const g=$('#got');if(g)g.onclick=()=>{known++;i++;back=false;draw()};const m=$('#miss');if(m)m.onclick=()=>{cs.push(c);cs.splice(i,1);back=false;if(cs.length>40)i++;draw()}};
+ if(!cs.length){$('#pane').innerHTML='<p class="empty">No flashcards for this lesson yet.</p>';return}draw()}
+let RP={id:null,log:[]};
+function role(x){const r=x.roleplay;if(RP.id!==x.id)RP={id:x.id,log:[]};
+ const brief=`<h2>${esc(r.setup||'Role-play')}</h2><p><b>Claude plays:</b> ${esc(r.persona)}</p><p><b>Your goal:</b> ${esc(r.goal)}</p>${(r.success||[]).length?`<p class="mut small">You'll be scored on: ${esc(r.success.join('; '))}.</p>`:''}`;
+ if(!sample){$('#pane').innerHTML=brief+`<div class="flag">The role-play coach needs Claude, which isn't available in this view. Pair up with a teammate instead: one plays ${esc(r.role)}, the other runs the call, then swap.</div>`;return}
+ const draw=()=>{$('#pane').innerHTML=brief+`<div class="chat" id="chat" aria-live="polite">${RP.log.length?RP.log.map(m=>`<div class="msg ${m.who}">${esc(m.t)}</div>`).join(''):'<div class="msg sys">You open the call. Type what you would say first.</div>'}</div>
+  <label for="say" class="small mut">What you say</label><textarea id="say" style="min-height:70px" placeholder="Type your line, then press Send"></textarea>
+  <div class="row" style="margin-top:8px"><button class="btn" type="button" id="send">Send</button><button class="btn ghost" type="button" id="grade" ${RP.log.length<4?'disabled':''}>End the call and score me</button><button class="btn ghost" type="button" id="reset">Start over</button></div><div id="sc"></div>`;
+  const ch=$('#chat');ch.scrollTop=ch.scrollHeight;
+  $('#say').onkeydown=e=>{if(e.key==='Enter'&&(e.metaKey||e.ctrlKey)){e.preventDefault();$('#send').click()}};
+  $('#send').onclick=async()=>{const t=$('#say').value.trim();if(!t)return;RP.log.push({who:'me',t});draw();$('#send').disabled=true;
+   const conv=RP.log.map(m=>(m.who==='me'?'RECRUITER: ':'YOU: ')+m.t).join('\n');
+   const prompt=`You are role-playing for a recruiter training exercise at Eden Partner Group, a construction executive search firm.\nYou play: ${r.persona}\nScenario: ${r.setup}\nStay fully in character as that person. Be realistic: busy, sometimes resistant, and only warm up when the recruiter earns it. Raise the hidden concerns naturally if the recruiter asks good questions. Never coach or break character. Reply with ONE short spoken turn (1 to 4 sentences), no stage directions, no name label.\n\nThe call so far:\n${conv}\n\nYour next line:`;
+   const holder={who:'them',t:'…'};RP.log.push(holder);draw();
+   try{const res=await sample(prompt,{cache:false,modelTier:'quick',onText:u=>{holder.t=u.text;const last=$('#chat .msg:last-child');if(last)last.textContent=u.text}});holder.t=res.text.trim()}catch(e){holder.t='(The coach could not answer just now: '+((e&&e.code)||'error')+'. Try again in a moment.)';holder.who='sys'}
+   draw();$('#say').focus()};
+  $('#reset').onclick=()=>{RP.log=[];draw()};
+  $('#grade').onclick=async()=>{const b=$('#grade');b.disabled=true;$('#sc').innerHTML='<p class="mut">Scoring the call…</p>';
+   const conv=RP.log.filter(m=>m.who!=='sys').map(m=>(m.who==='me'?'RECRUITER: ':'OTHER SIDE: ')+m.t).join('\n');
+   try{const g=await sample.json(`You are a demanding but fair recruiting coach at Eden Partner Group, a construction executive search firm. Eden matches rather than sells, never invents stories or prior contact, and never asks about family, age, health or salary history.\nLesson: ${x.eden_title||x.title}\nScenario: ${r.setup}\nRecruiter's goal: ${r.goal}\nScore against: ${(r.success||[]).join('; ')}\n\nTranscript:\n${conv}\n\nReturn JSON only: {"score": integer 0-10, "went_well": [up to 3 short strings], "improve": [up to 3 short strings], "better_line": "one line the recruiter could have said at the weakest moment"}`,{cache:false});
+    const sc=Math.max(0,Math.min(10,Math.round(Number(g.score)||0)));const prev=st(x.id).rp;setSt(x.id,{rp:Math.max(sc,prev||0),rpa:new Date().toISOString()});
+    $('#sc').innerHTML=`<div class="score"><div class="big">${sc}/10</div><div>${(g.went_well||[]).length?`<b>Went well</b><ul>${g.went_well.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}${(g.improve||[]).length?`<b>Do better</b><ul>${g.improve.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}${g.better_line?`<div class="script"><small>Try this line</small>${esc(g.better_line)}</div>`:''}</div></div>`}
+   catch(e){$('#sc').innerHTML=`<p class="flag">Couldn't score the call (${esc((e&&e.code)||'error')}). Try again in a moment.</p>`;b.disabled=false}};
+ };draw()}
+function wbook(x){const items=WB[x.id]||[];const key='eta-wb-'+x.id;let A={};try{A=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+ $('#pane').innerHTML=`<p class="mut">Exercises from the Foundation workbook, rewritten for our desks. Your answers stay in this browser. Write yours first, then compare with the model answer${sample?' or ask Claude to grade it':''}.</p>`+items.map((it,i)=>`<div class="qz"><b>${i+1}. ${esc(it.prompt)}</b><textarea id="wb-${i}" data-i="${i}" placeholder="Your answer">${esc(A[i]||'')}</textarea>
+  <div class="row" style="margin-top:6px"><button class="btn ghost sm" type="button" data-show="${i}">Show model answer</button>${sample?`<button class="btn ghost sm" type="button" data-grade="${i}">Grade my answer</button>`:''}</div><div id="wbo-${i}"></div></div>`).join('');
+ $('#pane').querySelectorAll('textarea').forEach(t=>t.oninput=()=>{A[t.dataset.i]=t.value;try{localStorage.setItem(key,JSON.stringify(A))}catch(e){}});
+ $('#pane').querySelectorAll('[data-show]').forEach(b=>b.onclick=()=>{const it=items[+b.dataset.show];$('#wbo-'+b.dataset.show).innerHTML=`<div class="script"><small>Model answer</small>${para(it.model)}</div>${(it.rubric||[]).length?`<p class="note">A strong answer includes: ${esc(it.rubric.join('; '))}.</p>`:''}`});
+ $('#pane').querySelectorAll('[data-grade]').forEach(b=>b.onclick=async()=>{const i=+b.dataset.grade,it=items[i],mine=(A[i]||'').trim(),o=$('#wbo-'+i);if(!mine){o.innerHTML='<p class="note">Write your answer first.</p>';return}b.disabled=true;o.innerHTML='<p class="note">Grading…</p>';
+  try{const g=await sample.json(`Grade a recruiter's workbook answer at Eden Partner Group (construction executive search). Be specific and brief.\nExercise: ${it.prompt}\nModel answer: ${it.model}\nRubric: ${(it.rubric||[]).join('; ')}\nRecruiter's answer: ${mine}\nReturn JSON only: {"score": integer 0-10, "hit": [what they got, up to 3], "missed": [what to add, up to 3]}`,{cache:false});
+   o.innerHTML=`<div class="score"><div class="big">${esc(Math.round(Number(g.score)||0))}/10</div><div>${(g.hit||[]).length?`<b>Got</b><ul>${g.hit.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}${(g.missed||[]).length?`<b>Add</b><ul>${g.missed.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}</div></div>`}catch(e){o.innerHTML=`<p class="note">Couldn't grade just now (${esc((e&&e.code)||'error')}).</p>`}b.disabled=false})}
+function drill(x){const d=x.drill||{},s=st(x.id);
+ $('#pane').innerHTML=`<h2>${esc(d.title||'Desk drill')}</h2><ol>${(d.steps||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ol>${d.proof?`<p><b>Proof:</b> ${esc(d.proof)}</p>`:''}
+ <label for="proof" class="small mut">Log what you did (work facts only: no candidate contact details, pay or personal information)</label><textarea id="proof" placeholder="What you did, on which JO or call list, and what happened">${esc(s.d||'')}</textarea>
+ <div class="row" style="margin-top:8px"><button class="btn" type="button" id="logd">${s.d?'Update the log':'Log the drill'}</button><span class="note" id="dmsg">${s.da?'Logged '+esc(new Date(s.da).toLocaleDateString(undefined,{month:'short',day:'numeric'})):''}</span></div>`;
+ $('#logd').onclick=()=>{const v=$('#proof').value.trim();if(!v){$('#dmsg').textContent='Write what you did first.';return}setSt(x.id,{d:v.slice(0,1500),da:new Date().toISOString()});$('#dmsg').textContent=(status(x.id)==='done'?'Logged. Lesson done.':'Logged. Pass the quiz to finish the lesson.')}}
+
+/* ---------- team ---------- */
+async function team(){$('#app').innerHTML=`<div class="band"><div class="wrap"><h1>Team board</h1><p class="mut">Who has done what. A lesson counts as done at 80% on the quiz plus a logged desk drill.</p><div id="tb" class="panel"><p class="mut">Loading…</p></div></div></div>`;
+ if(!db){$('#tb').innerHTML='<p class="empty">Sign in to see the team board.</p>';return}
+ try{const sn=await db.collection('done').get();TEAM={};sn.docs.forEach(d=>{TEAM[d.id]=d.data()})}catch(e){$('#tb').innerHTML='<p class="empty">Couldn\'t load the team board.</p>';return}
+ const ids=Object.keys(TEAM);if(!ids.length){$('#tb').innerHTML='<p class="empty">No one has started yet. Be first.</p>';return}
+ try{if(user&&user.profiles){const ps=await user.profiles(ids);ids.forEach(i=>{NAMES[i]=(ps[i]&&ps[i].name)||''})}}catch(e){}
+ const rows=ids.map(i=>{const P=(TEAM[i]&&TEAM[i].L)||{};const per=TRACKS.map(t=>{const ls=L.filter(x=>x.track===t.k);const d=ls.filter(x=>{const s=P[x.id]||{};return s.q>=80&&s.d}).length;return [d,ls.length]});
+  const qs=Object.values(P).map(s=>s.q).filter(v=>v!=null);const last=TEAM[i].updated;return {i,per,tot:per.reduce((a,b)=>a+b[0],0),avg:qs.length?Math.round(qs.reduce((a,b)=>a+b,0)/qs.length):null,rp:Object.values(P).filter(s=>s.rp!=null).length,last}}).sort((a,b)=>b.tot-a.tot);
+ $('#tb').innerHTML=`<div class="scroll"><table class="stack"><thead><tr><th>Person</th>${TRACKS.map(t=>`<th>${esc(t.n.split(':')[0])}</th>`).join('')}<th>Quiz avg</th><th>Role-plays</th><th>Last active</th></tr></thead><tbody>${rows.map(r=>`<tr><td><b>${esc(NAMES[r.i]||'Someone')}${r.i===uid?' (you)':''}</b></td>${r.per.map(([d,n])=>`<td>${d} of ${n}<div class="bar"><i style="width:${n?Math.round(d/n*100):0}%"></i></div></td>`).join('')}<td>${r.avg==null?'–':r.avg+'%'}</td><td>${r.rp}</td><td>${r.last?esc(new Date(r.last).toLocaleDateString(undefined,{month:'short',day:'numeric'})):'–'}</td></tr>`).join('')}</tbody></table></div>`}
+
+/* ---------- routing ---------- */
+function route(){const h=location.hash.slice(1);$('#nav-home').setAttribute('aria-current',String(!h));$('#nav-team').setAttribute('aria-current',String(h==='team'));
+ if(h==='team')return team();const m=/^l-([a-z]\d\d)(?:-(learn|quiz|cards|role|wb|drill))?$/.exec(h);if(m)return lesson(m[1],m[2]||'learn');home()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){location.hash='l-'+b.dataset.go}});
+$('#q').addEventListener('input',()=>{if(location.hash){location.hash=''}else home()});
+window.addEventListener('hashchange',route);
+
+async function boot(){
+ try{const r=await fetch('lessons.json');L=await r.json()}catch(e){$('#app').innerHTML='<div class="band"><div class="wrap"><p class="flag">The lessons didn\'t load. Reload the page.</p></div></div>';return}
+ try{const r=await fetch('workbook.json');if(r.ok){const w=await r.json();WB=w.modules||{}}}catch(e){}
+ L.sort((a,b)=>TRACKS.findIndex(t=>t.k===a.track)-TRACKS.findIndex(t=>t.k===b.track)||a.order-b.order);
+ try{ME=JSON.parse(localStorage.getItem('eta-me')||'null')||{L:{}}}catch(e){ME={L:{}}}
+ route();
+ try{const c=window.claude;if(!c||!c.use)return;
+  const [d,u,s]=await Promise.all([c.use('db'),c.use('user'),c.use('sample')]);db=d;user=u;sample=s;
+  if(user&&user.id)uid=await user.id();
+  if(db&&uid){try{const snap=await db.doc('done/'+uid).get();if(snap.exists){const v=snap.data();ME=JSON.parse(JSON.stringify(v));if(!ME.L)ME.L={}}}catch(e){}loaded=true}
+  route()}catch(e){}
+}
+boot();
+}
+</script>

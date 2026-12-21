@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-14-950012",
+  "status": "approved",
+  "createdAt": "2026-12-14T06:58:00.204Z",
+  "employee": "q",
+  "kind": "write_external",
+  "summary": "Add candidate Mike S. McNeil (VP / Director HSE & Risk Management, Denver) to Crelate as a new contact",
+  "detail": "Kev's ask, relayed by Scout on 14 Dec: add one candidate to Crelate from his resume (Kev's Drive, Google Doc 1-IndQ5efpmXnYTGdaQ6RpyFfFerPQtv1DKD2aMiRBco, 'McNeil Resume VP-RM-EHS 12-2-2026'). Read-only check: no Crelate record by name, by the resume's email or by its phone. Exact change in Crelate, nothing else: create ONE contact. First name Mike, last name McNeil. Title 'VP | Director, HSE & Risk Management', current position Director of Risk Control at Innovise Business Consultants (company linked if it exists in Crelate, otherwise text). City Denver, state CO. LinkedIn linkedin.com/in/mikesmcneil. The mobile and the personal email from the resume go only into the Crelate record, never into chat or the repo (the email is a personal address, so it goes in Personal Email). Owner Kevin Williams. One note: 'Added from resume dated 2 Dec 2026 (Kev). ARM, CRIS. 20+ yrs HSE and operational risk: Craig Energy (exec team), Sanjel USA (2 to 15 locations). B.S. Civil Engineering. Time zone MST. Resume: <Drive link>.' The resume goes in as a link in the note: the API path for file attachments isn't built yet. No job link (which search is still open for Kev) and no tags (Kev, as owner, tags per the tagging rule; Scout's suggested tags are Book Safety/HSE executive, Sector Industrial/Energy/Construction, Company type Consultant, Title VP/Director HSE & Risk Management). Report: created yes/no and the record link.",
+  "decidedAt": "2026-12-15T00:05:34.587Z",
+  "note": "Kev approved in the Command Center (two taps) at 2026-12-14T23:54:34.424Z, action sync-qc-2026-12-14-950012"
+}

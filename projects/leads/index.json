@@ -441,6 +441,12 @@
       "stage": "landed"
     },
     {
+      "title": null,
+      "landedAt": "2026-12-16",
+      "phonesAt": null,
+      "crelateAt": null,
+      "movedAt": null,
+      "note": "",
       "file": "2026-10-26-pb-south-demo-to-vertical-superintendent-miami.csv",
       "rows": 97,
       "tiers": {
@@ -450,16 +456,10 @@
       },
       "built": "2026-10-26",
       "discreet": false,
-      "driveUrl": null,
+      "driveUrl": "https://docs.google.com/spreadsheets/d/1nF1YMM9PcO5EbLJUATv3qg2JD7aC9A2ckP3G5hf64Gc/edit",
       "status": "ok",
       "errors": 0,
-      "title": null,
-      "landedAt": null,
-      "phonesAt": null,
-      "crelateAt": null,
-      "movedAt": null,
-      "note": "",
-      "stage": "staged"
+      "stage": "landed"
     },
     {
       "title": "EL-023 · 2026-10-27 · PB South · Bench Project Manager, West Palm Beach · 53 leads",
@@ -482,6 +482,12 @@
       "stage": "landed"
     },
     {
+      "title": null,
+      "landedAt": "2026-12-16",
+      "phonesAt": null,
+      "crelateAt": null,
+      "movedAt": null,
+      "note": "",
       "file": "2026-10-27-pb-south-field-operations-leader-backups-miami-moss-referral.csv",
       "rows": 2,
       "tiers": {
@@ -489,16 +495,10 @@
       },
       "built": "2026-10-27",
       "discreet": false,
-      "driveUrl": null,
+      "driveUrl": "https://docs.google.com/spreadsheets/d/1tstGlW1r-JMIXYXlizY4iwgfD61QkLyYnY2HjWHe4n8/edit",
       "status": "ok",
       "errors": 0,
-      "title": null,
-      "landedAt": null,
-      "phonesAt": null,
-      "crelateAt": null,
-      "movedAt": null,
-      "note": "",
-      "stage": "staged"
+      "stage": "landed"
     },
     {
       "title": "EL-027 · 2026-10-27 · PB South · Field Operations Leader backups, Miami · 7 leads",
@@ -541,6 +541,12 @@
       "stage": "landed"
     },
     {
+      "title": null,
+      "landedAt": "2026-12-16",
+      "phonesAt": null,
+      "crelateAt": null,
+      "movedAt": null,
+      "note": "",
       "file": "2026-10-27-pb-south-mep-project-executive-miami-moss-referral.csv",
       "rows": 5,
       "tiers": {
@@ -548,16 +554,10 @@
       },
       "built": "2026-10-27",
       "discreet": false,
-      "driveUrl": null,
+      "driveUrl": "https://docs.google.com/spreadsheets/d/1m9E4s7Sr9pEhZDo7GjUeUGp55JaBdHQyIu3B8kOQQtc/edit",
       "status": "ok",
       "errors": 0,
-      "title": null,
-      "landedAt": null,
-      "phonesAt": null,
-      "crelateAt": null,
-      "movedAt": null,
-      "note": "",
-      "stage": "staged"
+      "stage": "landed"
     },
     {
       "title": "EL-025 · 2026-10-27 · PB South · MEP Project Executive, Miami · 16 leads",
@@ -853,7 +853,7 @@
     },
     {
       "title": null,
-      "landedAt": null,
+      "landedAt": "2026-12-16",
       "phonesAt": null,
       "crelateAt": null,
       "movedAt": null,
@@ -867,12 +867,39 @@
       },
       "built": "2026-12-08",
       "discreet": false,
-      "driveUrl": null,
+      "driveUrl": "https://docs.google.com/spreadsheets/d/1bKDh6Cnjh3a9y-1u3GuT3NxLXO9f_xHt_B0fcfijsAI/edit",
       "status": "ok",
       "errors": 0,
-      "stage": "staged"
+      "stage": "landed"
     },
     {
+      "title": "EL-038 · 2026-12-17 · SAK · Concrete PM, Portland OR · 192 leads",
+      "landedAt": "2026-12-17",
+      "phonesAt": null,
+      "crelateAt": null,
+      "movedAt": null,
+      "note": "",
+      "file": "2026-12-17-sak-portland-concrete-pm.csv",
+      "rows": 192,
+      "tiers": {
+        "1": 30,
+        "2": 121,
+        "3": 41
+      },
+      "built": "2026-12-17",
+      "discreet": false,
+      "driveUrl": "https://docs.google.com/spreadsheets/d/1eYRdw0F4dozykDT4THNn5fH2UAwkGrkj4iUaYToetM8/edit",
+      "status": "ok",
+      "errors": 0,
+      "stage": "landed"
+    },
+    {
+      "title": null,
+      "landedAt": "2026-12-16",
+      "phonesAt": null,
+      "crelateAt": null,
+      "movedAt": null,
+      "note": "",
       "file": "citadel-supertall-leads-2026-10-27.csv",
       "rows": 116,
       "tiers": {
@@ -881,18 +908,18 @@
       },
       "built": "2026-10-27",
       "discreet": false,
-      "driveUrl": null,
+      "driveUrl": "https://docs.google.com/spreadsheets/d/1f0tiZyy9VVkOwbDavpEQfseqZZa2kKiF_06ToKIT-Bo/edit",
       "status": "ok",
       "errors": 0,
+      "stage": "landed"
+    },
+    {
       "title": null,
-      "landedAt": null,
+      "landedAt": "2026-12-16",
       "phonesAt": null,
       "crelateAt": null,
       "movedAt": null,
       "note": "",
-      "stage": "staged"
-    },
-    {
       "file": "citadel-supertall-moss-referral-2026-10-27.csv",
       "rows": 15,
       "tiers": {
@@ -900,16 +927,10 @@
       },
       "built": "2026-10-27",
       "discreet": false,
-      "driveUrl": null,
+      "driveUrl": "https://docs.google.com/spreadsheets/d/16Kk9uYfgir8sW0QXtbpDXGhnQ6dUPYGhQDzEgeooCR4/edit",
       "status": "ok",
       "errors": 0,
-      "title": null,
-      "landedAt": null,
-      "phonesAt": null,
-      "crelateAt": null,
-      "movedAt": null,
-      "note": "",
-      "stage": "staged"
+      "stage": "landed"
     },
     {
       "title": "20 · Pool · Estimating + Procurement, South FL · 63 leads",
@@ -934,6 +955,12 @@
       "stage": "landed"
     },
     {
+      "title": null,
+      "landedAt": "2026-12-16",
+      "phonesAt": null,
+      "crelateAt": null,
+      "movedAt": null,
+      "note": "",
       "file": "xl-additions-web.csv",
       "rows": 13,
       "tiers": {
@@ -942,18 +969,18 @@
       },
       "built": "",
       "discreet": false,
-      "driveUrl": null,
+      "driveUrl": "https://docs.google.com/spreadsheets/d/10hZ96OWtl1JV5H3x5QMUdZbdtE_mkamG8olVPV0Qo3M/edit",
       "status": "ok",
       "errors": 0,
+      "stage": "landed"
+    },
+    {
       "title": null,
-      "landedAt": null,
+      "landedAt": "2026-12-16",
       "phonesAt": null,
       "crelateAt": null,
       "movedAt": null,
       "note": "",
-      "stage": "staged"
-    },
-    {
       "file": "xl-additions-zi.csv",
       "rows": 356,
       "tiers": {
@@ -963,16 +990,10 @@
       },
       "built": "",
       "discreet": false,
-      "driveUrl": null,
+      "driveUrl": "https://docs.google.com/spreadsheets/d/1Pep0LNsrKer0AMtaMYP2rMAit2CsqiPCMTAQd829KII/edit",
       "status": "ok",
       "errors": 0,
-      "title": null,
-      "landedAt": null,
-      "phonesAt": null,
-      "crelateAt": null,
-      "movedAt": null,
-      "note": "",
-      "stage": "staged"
+      "stage": "landed"
     }
   ]
 }
