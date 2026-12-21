@@ -18,7 +18,7 @@ Kev's standing rule is that we no longer sell, we only match. Greg's module is t
 
 ## 1. Two sides, equally important
 
-Greg's first principle: **the client's needs and the candidate's goals are equally important.** "He can do the job" is not a match. A superintendent who can run a $60M ground-up medical office building but wants to stop traveling is not a match for a role that's 50% travel, however good the resume looks. Match the role to the person and the person to the role.
+Greg's first principle: **the client's needs and the candidate's goals are equally important.** "He can do the job" is not a match. A controller who can run a $60M company's books but wants to stop traveling is not a match for a role that's 50% travel across six sites, however good the resume looks. Match the role to the person and the person to the role.
 
 ## 2. Greg's Candidate Matching Matrix
 
@@ -43,7 +43,7 @@ Answer these in writing for every candidate before the MP:
 3. How will a move to this client **solve** that?
 4. What is **at least one reason** you're unsure this is a perfect match?
 5. How does their **expectation** fit the client's range?
-6. Is anything stopping them moving within the timeframe (a bonus vesting, a project they won't leave before turnover, relocation)?
+6. Is anything stopping them moving within the timeframe (a bonus vesting, a project or launch they won't leave before it finishes, relocation)?
 7. What **one achievement** stands out that most candidates don't have?
 
 Question 4 is the most important one on the form. If you can't name a single risk, you haven't looked hard enough. At Eden that risk goes on the table: an unmet must-do is flagged to the owner recruiter and Kev, never stretched.
@@ -51,8 +51,8 @@ Question 4 is the most important one on the form. If you can't name a single ris
 ## 4. Staying objective: Greg's three traps
 
 An objective recommendation is unbiased and verifiable: it rests on facts and evidence, not opinions or feelings.
-- **Search desperation.** You've worked a data-center superintendent search for five weeks with nobody, and someone finally says yes. Now every small indicator looks like proof they're perfect. Slow down and run the matrix.
-- **Candidate enthusiasm.** An out-of-work PM is warm, eager and says all the right things. Present on qualifications and experience against the must-dos, not on personality or desire.
+- **Search desperation.** You've worked a niche cybersecurity director search for five weeks with nobody, and someone finally says yes. Now every small indicator looks like proof they're perfect. Slow down and run the matrix.
+- **Candidate enthusiasm.** An out-of-work sales manager is warm, eager and says all the right things. Present on qualifications and experience against the must-dos, not on personality or desire.
 - **Relative comparisons.** "She's the best of the four I've talked to" is not the standard. Benchmark against the client's criteria, not against the other people interested.
 
 ## 5. Presenting: Greg's four steps
@@ -61,8 +61,8 @@ Greg's warning for new recruiters: don't just email a resume. Three steps come b
 
 **Step 1. Review and revise the resume.**
 - Clean format, no misspellings, no clutter.
-- Does it match what you covered on the screen (dates, titles, project values, level)?
-- Remove or replace empty buzzwords with quantified examples. Greg's list includes "excellent communication skills", "team player", "detail-oriented", "results-oriented", "proven track record", "works well under pressure", "self-starter", "out-of-the-box thinker". In construction terms, "strong leadership skills" becomes "led a field team of 3 assistant supers and 22 trade partners on a 5-story wrap".
+- Does it match what you covered on the screen (dates, titles, scope and numbers, level)?
+- Remove or replace empty buzzwords with quantified examples. Greg's list includes "excellent communication skills", "team player", "detail-oriented", "results-oriented", "proven track record", "works well under pressure", "self-starter", "out-of-the-box thinker". For example, "strong leadership skills" becomes "led 3 shift supervisors and 85 operators across two packaging lines".
 - Remove glaring statements of the obvious. The quiz example: "References furnished upon request" wastes space that could show proven accomplishments.
 - The resume is the candidate's document. Suggest edits; have them make or approve every change. Never add anything they didn't do.
 
@@ -70,7 +70,7 @@ Greg's warning for new recruiters: don't just email a resume. Three steps come b
 NLE's tool is the **Candidate Opportunity Profile**: a first page with your recommendation (what the hiring authority sees first), then current role and responsibilities, years of experience, degree and certifications, relocation details, management experience, recent projects, lead projects, motivation for a change, interview availability, answers to the client's screening questions, a compensation outline, and the resume with key achievements highlighted. Greg's reasons: the client doesn't decide on the resume alone, it sets a professional tone, and it separates you from less thorough recruiters.
 At Eden this is the **submittal packet: the candidate summary plus the cover page against the must-dos**, on the SUB-01 template:
 - Subject line exactly Name | Title | Location
-- One bullet per must-do, in the client's order, each a checkable fact (project, size, role, years), no adjectives
+- One bullet per must-do, in the client's order, each a checkable fact (result, size, role, years), no adjectives
 - Full chronological history; every move under 3 to 4 years explained in one plain sentence
 - Salary expectation only; no current or past pay; no other client named; no fee
 - Start availability, whether they're actively interviewing, and interview availability
@@ -85,7 +85,7 @@ Greg's reasons: it shows the candidate the value of working with you, not just "
 Greg is blunt: rely on your ability to communicate on the phone, not on technology to negotiate for you. The quiz answer is **false** that email is the best way to present. Email delivers the packet; the call does the presenting.
 
 **Opening (Greg's shape, Eden words):**
-> "When we last spoke you needed a senior superintendent with ground-up healthcare experience. Has anything changed? Here's where the search stands. I built a list of the 31 superintendents in the valley who fit your parameters, reached all of them and spoke with most. Several were interested, and I screened those against your must-dos. One matches closely enough that I want you to see him now. If you're at your desk, the packet is in your inbox: the cover page lines him up against each of your must-dos and says why he's open to a move."
+> "When we last spoke you needed a plant manager with food manufacturing experience. Has anything changed? Here's where the search stands. I built a list of the 31 plant leaders in the region who fit your parameters, reached all of them and spoke with most. Several were interested, and I screened those against your must-dos. One matches closely enough that I want you to see him now. If you're at your desk, the packet is in your inbox: the cover page lines him up against each of your must-dos and says why he's open to a move."
 
 (Only quote real numbers from your own search. Never inflate the list.)
 
@@ -94,8 +94,8 @@ Then walk the cover page: what he can do for this client, what he brings to the 
 ## 6. Responding to questions and closing for next steps
 
 **When the client raises something new**, Greg's two moves:
-1. **Clarify whether it matters going forward.** "My understanding was that ground-up healthcare was the most important piece. Is that still true? Tell me more about why OSHPD experience matters to you."
-2. **Decide whether it's a must-see or a want-to-see.** "Good question, and I'll get it answered. We hadn't talked about OSHPD before. How important is it to the decision? Are you meeting anyone without it right now?" Then: "Assuming he has it, is there anything else you'd need answered before you book a time to meet him?"
+1. **Clarify whether it matters going forward.** "My understanding was that food-plant leadership was the most important piece. Is that still true? Tell me more about why FDA audit experience matters to you."
+2. **Decide whether it's a must-see or a want-to-see.** "Good question, and I'll get it answered. We hadn't talked about FDA audits before. How important is it to the decision? Are you meeting anyone without it right now?" Then: "Assuming he has it, is there anything else you'd need answered before you book a time to meet him?"
 
 That last question is the trainer's key point: **before you hang up, find out everything that needs answering**, so when you call back you get an interview time, not "thanks, still not sure."
 
@@ -104,7 +104,7 @@ At Eden, a new must-see becomes a new must-do on the JO in Crelate the same day,
 **Close for the FTI.** Offer times, or match the candidate's pre-set availability to the client's. Make it clear you're presenting someone who meets or exceeds the specifications the client gave at the start.
 
 **When they're on the fence (Greg's continued close, Eden words):**
-> "I understand you're not sure yet. I'd suggest a 15-minute first conversation. I've spent a lot of hours with superintendents in your market and I didn't bring him to you lightly: he matches six of your seven must-dos, and I've flagged the seventh. Worst case, you talk and don't move forward. Best case, this role is filled. When is a good time for a short exploratory call?"
+> "I understand you're not sure yet. I'd suggest a 15-minute first conversation. I've spent a lot of hours with plant leaders in your market and I didn't bring him to you lightly: he matches six of your seven must-dos, and I've flagged the seventh. Worst case, you talk and don't move forward. Best case, this role is filled. When is a good time for a short exploratory call?"
 
 (NLE's line says "your next superstar". Eden drops the hype and points to the must-dos.)
 
@@ -112,7 +112,7 @@ At Eden, a new must-see becomes a new must-do on the JO in Crelate the same day,
 
 **Test match.** Greg suggests presenting one candidate early to test the client's urgency and cooperation and to recalibrate the search. How fast they respond, and what they say no to, tells you more than the intake did.
 
-**Revisiting a prior candidate.** You need a clear picture of what a future opportunity would look like for them, then line up their wants with the new client's needs. Open with: "When we last spoke you were open to a role that would let you run larger healthcare work closer to home, with a builder that self-performs concrete. Has anything changed?"
+**Revisiting a prior candidate.** You need a clear picture of what a future opportunity would look like for them, then line up their wants with the new client's needs. Open with: "When we last spoke you were open to a role that would let you run a larger plant closer to home, with a company that invests in automation. Has anything changed?"
 
 **Greg's Rule of 3**
 - At least **three candidates interview** on every search. The client gets a real benchmark and confidence in the hire.
@@ -162,7 +162,7 @@ At Eden, a new must-see becomes a new must-do on the JO in Crelate the same day,
 **NLE quiz key:** both sides of the match are equally important; true, thorough screening is about a high ratio of submittals to FTIs; false, being able to do the job does not make it a good fit for both sides; leave "references on request" off because the space should show accomplishments; a candidate who talks about others negatively raises a red flag about themselves; false, email is not the best way to present.
 
 **Discussion questions with Eden answers**
-1. *What's missing from the client to make a full match?* Usually: the must-dos ranked, the range with base and bonus structure, project types and values, delivery methods, travel, who the person reports to, and the "turn down fast" profile. Go back and ask.
+1. *What's missing from the client to make a full match?* Usually: the must-dos ranked, the range with base and bonus structure, the scope and scale of the work, travel, who the person reports to, and the "turn down fast" profile. Go back and ask.
 2. *Why tell the hiring authority the pros and cons?* Trust. They'll find the con at the FTI anyway; hearing it from you first makes your next submittal credible and moves the client up the pyramid.
 3. *Realistic pay increase for a move?* It varies by role and market; ask your pod lead for the current Eden read on the niche. Don't promise a number before the client has set the range.
 4. *Present or hold a locked-in candidate?* Hold if the lock is longer than the client's timeline. Present if the lock ends inside the client's start window, and say so up front. Mention a future option to a client only with the candidate's permission.

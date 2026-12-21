@@ -1,5 +1,5 @@
 <title>Eden University</title>
-<meta name="claude:search" content="Eden University, Eden's interactive recruiter training. Work through construction executive search lessons adapted from Next Level Exchange training by Greg Doersching: read the lesson, take the quiz, flip flashcards, role-play a client or candidate call with Claude as the other side, answer workbook exercises, and log a desk drill. A team board shows everyone's progress. Black and cream layout with track rows and lesson chips, like a course catalog or learning management system.">
+<meta name="claude:search" content="Eden University, Eden's interactive recruiter training. Work through executive search lessons for any industry adapted from Next Level Exchange training by Greg Doersching: read the lesson, take the quiz, flip flashcards, role-play a client or candidate call with Claude as the other side, answer workbook exercises, and log a desk drill. A team board shows everyone's progress. Black and cream layout with track rows and lesson chips, like a course catalog or learning management system.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -56,6 +56,7 @@ p{margin:0 0 12px}
 .lc:hover{border-color:var(--ink)}
 .lc b{display:block;font-size:14px;line-height:1.3}
 .lc span{display:block;font-size:12px;color:var(--mut);margin-top:3px}
+.lc[aria-disabled]{cursor:default;border-style:dashed}.lc[aria-disabled]:hover{border-color:var(--line)}
 .lc.done{background:var(--accs);border-color:var(--acc)}
 .lc.started{border-left:4px solid var(--acc)}
 .pill{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:10px;background:var(--chip);color:var(--ink);margin:0 4px 4px 0}
@@ -122,6 +123,7 @@ const TRACKS=[
  {k:'bd',n:'Marketing and business development',d:'MPC marketing, farming Crelate, discovery calls, fees, sequences and the Talent Vault.'},
  {k:'leadership',n:'Leadership: building your empire',d:'For pod leaders and those becoming one.'}
 ];
+const SECTORS=[['Construction','Being built next: GCs and subs, field and preconstruction roles, owners and developers']];
 const LEVELS=[[0,'Recruiter GPS'],[1,'Vision and 10-5-3-1'],[2,'Operationally excellent'],[3,'101 · Headhunter and niche expert'],[4,'201 · CEO of your desk'],[5,'301 · Pod leader']];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -146,14 +148,14 @@ function home(){
  const tracks=TRACKS.map(t=>{const ls=shown.filter(x=>x.track===t.k).sort((a,b)=>a.order-b.order);if(!ls.length)return '';
   return `<section class="track"><header><h2>${esc(t.n)}</h2><span class="mut small">${esc(t.d)}</span><span class="pill">${countDone(ls)} of ${ls.length} done</span></header><div class="chips">${ls.map(x=>{const s=status(x.id);return `<button type="button" class="lc ${s}" data-go="${esc(x.id)}"><b>${esc(x.eden_title||x.title)}</b><span>${esc(x.title)} · Level ${esc(x.level)} · ${esc(x.minutes||20)} min${s==='done'?' · done':''}</span></button>`}).join('')}</div></section>`}).join('');
  $('#app').innerHTML=`<div class="band"><div class="wrap hero"><div>
-  <h1>Become the best desk in construction search</h1>
-  <p>${L.length} lessons, from your first recruiting presentation to leading a pod. Learn it, prove it on a quiz, practise the call with Claude playing the other side, then do it on your desk.</p>
+  <h1>Become the best desk in search</h1>
+  <p>${L.length} lessons for search in any industry, from your first recruiting presentation to leading a pod. Sector deep dives come on top. Learn it, prove it on a quiz, practise the call with Claude playing the other side, then do it on your desk.</p>
   <p class="credit">Built on Next Level Exchange training by Greg Doersching, adapted for Eden: our language, our standards, his frameworks.</p>
   <div class="row">${next?`<button class="btn" type="button" data-go="${esc(next.id)}">${status(next.id)?'Continue':'Start'}: ${esc(next.eden_title||next.title)}</button>`:''}<a class="btn ghost" href="#team">Team board</a></div>
   <div class="stats"><div class="stat"><b>${done}</b><span>lessons done</span></div><div class="stat"><b>${avg==null?'–':avg+'%'}</b><span>quiz average</span></div><div class="stat"><b>${rps}</b><span>role-plays run</span></div></div>
   <p class="note">A lesson is done when you score 80% or more on its quiz and log its desk drill. Your progress is visible to the team and Kev.</p>
  </div><div class="ladder" aria-label="Progress by Eden University level">${ladder||'<span>Levels fill in as lessons load.</span>'}</div></div></div>
- <div class="band" style="padding-top:0"><div class="wrap">${tracks||'<p class="empty">No lessons match that search.</p>'}</div></div>`;
+ <div class="band" style="padding-top:0"><div class="wrap">${tracks||'<p class="empty">No lessons match that search.</p>'}${q?'':`<section class="track"><header><h2>Sector deep dives</h2><span class="mut small">The core tracks work in any industry. Deep dives teach one sector's roles, language, hiring authorities and market.</span></header><div class="chips">${SECTORS.map(x=>`<div class="lc" aria-disabled="true"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div></section>`}</div></div>`;
 }
 
 /* ---------- lesson ---------- */
@@ -210,14 +212,14 @@ function role(x){const r=x.roleplay;if(RP.id!==x.id)RP={id:x.id,log:[]};
   $('#say').onkeydown=e=>{if(e.key==='Enter'&&(e.metaKey||e.ctrlKey)){e.preventDefault();$('#send').click()}};
   $('#send').onclick=async()=>{const t=$('#say').value.trim();if(!t)return;RP.log.push({who:'me',t});draw();$('#send').disabled=true;
    const conv=RP.log.map(m=>(m.who==='me'?'RECRUITER: ':'YOU: ')+m.t).join('\n');
-   const prompt=`You are role-playing for a recruiter training exercise at Eden Partner Group, a construction executive search firm.\nYou play: ${r.persona}\nScenario: ${r.setup}\nStay fully in character as that person. Be realistic: busy, sometimes resistant, and only warm up when the recruiter earns it. Raise the hidden concerns naturally if the recruiter asks good questions. Never coach or break character. Reply with ONE short spoken turn (1 to 4 sentences), no stage directions, no name label.\n\nThe call so far:\n${conv}\n\nYour next line:`;
+   const prompt=`You are role-playing for a recruiter training exercise at Eden Partner Group, an executive search firm.\nYou play: ${r.persona}\nScenario: ${r.setup}\nStay fully in character as that person. Be realistic: busy, sometimes resistant, and only warm up when the recruiter earns it. Raise the hidden concerns naturally if the recruiter asks good questions. Never coach or break character. Reply with ONE short spoken turn (1 to 4 sentences), no stage directions, no name label.\n\nThe call so far:\n${conv}\n\nYour next line:`;
    const holder={who:'them',t:'…'};RP.log.push(holder);draw();
    try{const res=await sample(prompt,{cache:false,modelTier:'quick',onText:u=>{holder.t=u.text;const last=$('#chat .msg:last-child');if(last)last.textContent=u.text}});holder.t=res.text.trim()}catch(e){holder.t='(The coach could not answer just now: '+((e&&e.code)||'error')+'. Try again in a moment.)';holder.who='sys'}
    draw();$('#say').focus()};
   $('#reset').onclick=()=>{RP.log=[];draw()};
   $('#grade').onclick=async()=>{const b=$('#grade');b.disabled=true;$('#sc').innerHTML='<p class="mut">Scoring the call…</p>';
    const conv=RP.log.filter(m=>m.who!=='sys').map(m=>(m.who==='me'?'RECRUITER: ':'OTHER SIDE: ')+m.t).join('\n');
-   try{const g=await sample.json(`You are a demanding but fair recruiting coach at Eden Partner Group, a construction executive search firm. Eden matches rather than sells, never invents stories or prior contact, and never asks about family, age, health or salary history.\nLesson: ${x.eden_title||x.title}\nScenario: ${r.setup}\nRecruiter's goal: ${r.goal}\nScore against: ${(r.success||[]).join('; ')}\n\nTranscript:\n${conv}\n\nReturn JSON only: {"score": integer 0-10, "went_well": [up to 3 short strings], "improve": [up to 3 short strings], "better_line": "one line the recruiter could have said at the weakest moment"}`,{cache:false});
+   try{const g=await sample.json(`You are a demanding but fair recruiting coach at Eden Partner Group, an executive search firm. Eden matches rather than sells, never invents stories or prior contact, and never asks about family, age, health or salary history.\nLesson: ${x.eden_title||x.title}\nScenario: ${r.setup}\nRecruiter's goal: ${r.goal}\nScore against: ${(r.success||[]).join('; ')}\n\nTranscript:\n${conv}\n\nReturn JSON only: {"score": integer 0-10, "went_well": [up to 3 short strings], "improve": [up to 3 short strings], "better_line": "one line the recruiter could have said at the weakest moment"}`,{cache:false});
     const sc=Math.max(0,Math.min(10,Math.round(Number(g.score)||0)));const prev=st(x.id).rp;setSt(x.id,{rp:Math.max(sc,prev||0),rpa:new Date().toISOString()});
     $('#sc').innerHTML=`<div class="score"><div class="big">${sc}/10</div><div>${(g.went_well||[]).length?`<b>Went well</b><ul>${g.went_well.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}${(g.improve||[]).length?`<b>Do better</b><ul>${g.improve.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}${g.better_line?`<div class="script"><small>Try this line</small>${esc(g.better_line)}</div>`:''}</div></div>`}
    catch(e){$('#sc').innerHTML=`<p class="flag">Couldn't score the call (${esc((e&&e.code)||'error')}). Try again in a moment.</p>`;b.disabled=false}};
@@ -228,7 +230,7 @@ function wbook(x){const items=WB[x.id]||[];const key='eta-wb-'+x.id;let A={};try
  $('#pane').querySelectorAll('textarea').forEach(t=>t.oninput=()=>{A[t.dataset.i]=t.value;try{localStorage.setItem(key,JSON.stringify(A))}catch(e){}});
  $('#pane').querySelectorAll('[data-show]').forEach(b=>b.onclick=()=>{const it=items[+b.dataset.show];$('#wbo-'+b.dataset.show).innerHTML=`<div class="script"><small>Model answer</small>${para(it.model)}</div>${(it.rubric||[]).length?`<p class="note">A strong answer includes: ${esc(it.rubric.join('; '))}.</p>`:''}`});
  $('#pane').querySelectorAll('[data-grade]').forEach(b=>b.onclick=async()=>{const i=+b.dataset.grade,it=items[i],mine=(A[i]||'').trim(),o=$('#wbo-'+i);if(!mine){o.innerHTML='<p class="note">Write your answer first.</p>';return}b.disabled=true;o.innerHTML='<p class="note">Grading…</p>';
-  try{const g=await sample.json(`Grade a recruiter's workbook answer at Eden Partner Group (construction executive search). Be specific and brief.\nExercise: ${it.prompt}\nModel answer: ${it.model}\nRubric: ${(it.rubric||[]).join('; ')}\nRecruiter's answer: ${mine}\nReturn JSON only: {"score": integer 0-10, "hit": [what they got, up to 3], "missed": [what to add, up to 3]}`,{cache:false});
+  try{const g=await sample.json(`Grade a recruiter's workbook answer at Eden Partner Group (executive search). Be specific and brief.\nExercise: ${it.prompt}\nModel answer: ${it.model}\nRubric: ${(it.rubric||[]).join('; ')}\nRecruiter's answer: ${mine}\nReturn JSON only: {"score": integer 0-10, "hit": [what they got, up to 3], "missed": [what to add, up to 3]}`,{cache:false});
    o.innerHTML=`<div class="score"><div class="big">${esc(Math.round(Number(g.score)||0))}/10</div><div>${(g.hit||[]).length?`<b>Got</b><ul>${g.hit.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}${(g.missed||[]).length?`<b>Add</b><ul>${g.missed.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}</div></div>`}catch(e){o.innerHTML=`<p class="note">Couldn't grade just now (${esc((e&&e.code)||'error')}).</p>`}b.disabled=false})}
 function drill(x){const d=x.drill||{},s=st(x.id);
  $('#pane').innerHTML=`<h2>${esc(d.title||'Desk drill')}</h2><ol>${(d.steps||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ol>${d.proof?`<p><b>Proof:</b> ${esc(d.proof)}</p>`:''}

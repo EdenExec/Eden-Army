@@ -25,12 +25,12 @@ Greg calls the goal Market Mastery. You aim to know three things better than any
 
 You can't master a market you haven't defined. F.I.L.L. defines it:
 
-- **Function:** the kind of work your people do. For an Eden desk that might be field operations, preconstruction, VDC or MEP.
-- **Industry:** the kind of company. Commercial GCs, healthcare builders, data-center builders, self-perform concrete, mechanical subs, owners and owners' reps.
+- **Function:** the kind of work your people do. It might be plant operations, accounting and finance, nursing leadership, software engineering or sales.
+- **Industry:** the kind of company. Food and beverage manufacturers, regional banks, hospital systems, software companies, industrial distributors, logistics firms.
 - **Location:** a defined geography. A metro, a state, or a radius from Boise or Vancouver.
-- **Level:** the titles you place. Project engineer to senior PM, or superintendent to general superintendent, or director to VP of operations.
+- **Level:** the titles you place. Staff accountant to controller, or production supervisor to plant manager, or director to VP of operations.
 
-Write it as one sentence. For example: "I place superintendents and general superintendents (function) with commercial and healthcare general contractors (industry) across the Treasure Valley and the Portland and Vancouver metro (location), from superintendent up to general superintendent (level)."
+Write it as one sentence. For example: "I place plant and operations leaders (function) with food and beverage manufacturers (industry) across the Treasure Valley and the Portland and Vancouver metro (location), from production manager up to plant manager (level)."
 
 Greg makes the point that a plan becomes real the moment you write it down. Put your F.I.L.L. sentence at the top of your 10-5-3-1 and your Sunday plan.
 
@@ -38,7 +38,7 @@ Greg makes the point that a plan becomes real the moment you write it down. Put 
 
 A niche can be too narrow (not enough openings to live on) or too broad (too many names to ever know). Greg gives a set of numbers to test it. Here they are with an Eden example. Use your own numbers.
 
-- **Market:** companies in your F.I.L.L. times the people in your roles at each one. Example: 120 GCs and MEP subs times 8 people in the roles you place = 960 people.
+- **Market:** companies in your F.I.L.L. times the people in your roles at each one. Example: 120 manufacturers times 8 people in the roles you place = 960 people.
 - **Movement:** turnover plus growth. If 15% of those people change jobs each year and the firms grow 5%, about 20% of the seats open: roughly 190 openings a year.
 - **Clients and sources:** a client company is one you work for. A source company is one you recruit from. Expect most of your market to be sources. Example: 6 clients (5%) and 114 sources (95%).
 - **Market potential:** of those openings, how many will reach you as a JO? If 10% do, that's about 19 searches a year.
@@ -46,9 +46,9 @@ A niche can be too narrow (not enough openings to live on) or too broad (too man
 
 Then test it by energy, which is how much one person can actually cover:
 
-- **Daily presentations:** at Eden that's 15 RPs a day. NLE's benchmark adds about 6 to 10 MPs a day on top.
+- **Daily presentations:** at Eden that's 20 RPs a day. NLE's benchmark adds about 6 to 10 MPs a day on top.
 - **Touch plan:** how often you want to talk to each person. NLE's example is every candidate every six months and every hiring authority once a quarter.
-- **Contacts you need:** presentations a day times working days between touches. 15 RPs a day times about 120 working days (six months) = 1,800 candidates. 6 MPs a day times about 60 working days (a quarter) = 360 hiring authorities.
+- **Contacts you need:** presentations a day times working days between touches. 20 RPs a day times about 120 working days (six months) = 2,400 candidates. 6 MPs a day times about 60 working days (a quarter) = 360 hiring authorities.
 
 If your F.I.L.L. holds 400 candidates, you'll run out of people. If it holds 9,000, you'll never know anyone well. Adjust function, location or level until the two numbers roughly meet.
 
@@ -58,7 +58,7 @@ Greg breaks the search into ten steps. Each one gets its own lesson later. Here'
 
 1. **Define your niche.** F.I.L.L. and Market Mastery, above.
 2. **Build your database.** Crelate is never the full truth, and old data is still a place to start. Add new names, new companies and new facts every day. This is the Name Game and your depth charts.
-3. **Create a daily plan.** Know who you'll call before Power Hours start. NLE suggests about 100 names on the plan each day. Eden's version is a plan big enough to land 15 RPs, on track by noon, built the night before and the Sunday before.
+3. **Create a daily plan.** Know who you'll call before Power Hours start. NLE suggests about 100 names on the plan each day. Eden's version is a plan big enough to land 20 RPs, on track by noon, built the night before and the Sunday before.
 4. **Script your presentations.** A script makes you sound confident, cuts filler words and keeps the focus on what's in it for the person you're calling. You have about 15 seconds to earn the next minute.
 5. **Secure signed fee agreements.** No work starts without agreed terms. Diagnose first: what does winning look like for this client? Then the right structure follows.
 6. **Screen and present candidates.** Know the candidate's real duties, what they would bring this client, and why they would move (score CLAMPS). Screen against the hiring authority's 7 to 10 must-dos. Present with a cover page in the submittal packet. That's the PTC.
@@ -71,7 +71,7 @@ Greg breaks the search into ten steps. Each one gets its own lesson later. Here'
 
 Greg sums up the recruiter's job in four verbs. Clients pay you to identify, attract, evaluate and land the best talent in their industry.
 
-- **Identify:** find the people the client can't find, mostly passive and employed. The superintendent running a hospital tower isn't reading job ads.
+- **Identify:** find the people the client can't find, mostly passive and employed. The controller closing the books at a regional bank isn't reading job ads.
 - **Attract:** give them a reason to listen. That's the RP, built on what they care about, not on the job description.
 - **Evaluate:** screen hard against the must-dos so the client only sees matches.
 - **Land:** get to an accepted offer and a real start date, with the counteroffer already talked through.
@@ -106,18 +106,18 @@ Greg's short history helps you explain your value when a client lumps you in wit
 - **Contingency recruiting** at its best is fast, specialised, paid on results and works at every level. At its worst it's transactional, has more ethical problems, has less expertise, and gives recruiters a bad name.
 - **Today:** clients want a firm that shapes each search to their needs and to that specific role.
 
-So the honest answer to "what's the best way to work?" is "it depends on the client's needs and circumstances". When the market is candidate-driven, as construction leadership usually is, clients are more willing to partner with a recruiter.
+So the honest answer to "what's the best way to work?" is "it depends on the client's needs and circumstances". When the market is candidate-driven, as most skilled leadership hiring is, clients are more willing to partner with a recruiter.
 
-The facilitator's guide also asks each firm to teach its own history. Eden's story (built on construction, offices in Boise and Vancouver, pods, "we no longer sell, we only match") belongs here.
+The facilitator's guide also asks each firm to teach its own history. Eden's story (built on construction and now searching across industries, offices in Boise and Vancouver, pods, "we no longer sell, we only match") belongs here.
 
 ## Frameworks
 
 ### F.I.L.L. (Greg Doersching's niche definition)
 
-1. Function: the work your people do (field operations, preconstruction, VDC, MEP, safety).
-2. Industry: the kind of company (commercial GC, healthcare, data centers, heavy civil, MEP subs, owners and owners' reps).
+1. Function: the work your people do (operations, finance and accounting, nursing, engineering, sales).
+2. Industry: the kind of company (manufacturing, banking, hospitals, software, distribution, logistics).
 3. Location: a defined geography (a metro, a state, a radius).
-4. Level: the titles you place (project engineer to VP of operations).
+4. Level: the titles you place (staff accountant to CFO, supervisor to VP of operations).
 
 ### Market Mastery: three objectives
 
@@ -158,33 +158,33 @@ The facilitator's guide also asks each firm to teach its own history. Eden's sto
 
 **Saying your niche in one breath (opening an MP)**
 
-> I place superintendents and general superintendents with commercial and healthcare builders across the Treasure Valley. That's all I do, so I know most of the people running work here.
+> I place controllers and accounting managers with community and regional banks across the Treasure Valley. That's all I do, so I know most of the people closing the books here.
 
 **A client asks why the role is open**
 
-> Before I talk about how we'd work together, help me understand why this seat exists right now. Is it growth, a replacement, or a new project you've just won?
+> Before I talk about how we'd work together, help me understand why this seat exists right now. Is it growth, a replacement, or new business you've just won?
 
 **A client asks which kind of search is best**
 
-> Honestly, it depends on what winning looks like for you. If this is a critical seat on a job that starts in March, that's a different search from a nice-to-have. Can I ask a few questions first, and then suggest the structure that fits?
+> Honestly, it depends on what winning looks like for you. If this is a critical seat tied to a launch in March, that's a different search from a nice-to-have. Can I ask a few questions first, and then suggest the structure that fits?
 
 **Explaining what you do to a hiring authority who has never used search**
 
-> Most of the people you'd want aren't looking. They're running jobs and getting paid well. My job is to find them, get them to listen, check them against what you actually need, and get to a yes that sticks on both sides.
+> Most of the people you'd want aren't looking. They're doing well where they are and getting paid well. My job is to find them, get them to listen, check them against what you actually need, and get to a yes that sticks on both sides.
 
 **Telling a client a search isn't a fit**
 
-> I'd rather tell you now than waste your time. A VDC lead at that level in this market usually earns more than the range we discussed, and you have three firms on it already. If the range moves, or you want one partner on it, call me.
+> I'd rather tell you now than waste your time. A data engineering lead at that level in this market usually earns more than the range we discussed, and you have three firms on it already. If the range moves, or you want one partner on it, call me.
 
 ## Eden take
 
 - Your F.I.L.L. sentence goes at the top of your 10-5-3-1 and your Sunday plan, and your pod leader should be able to repeat it.
-- NLE plans about 100 names a day. Eden measures the outcome: 15 RPs a day, 75 a week, on track by noon. Plan as many names as it takes to hit that.
+- NLE plans about 100 names a day. Eden measures the outcome: 20 RPs a day, 100 a week, on track by noon. Plan as many names as it takes to hit that.
 - Step 6 at Eden always means screening against the hiring authority's 7 to 10 must-dos and attaching a cover page. We match, we don't sell.
 - Step 9 at Eden is about removing surprises, not pressure. If you test every term with both sides first, the offer is a formality and the lockdown call confirms it.
 - Prescription without diagnosis is malpractice. Don't pick contingent or retained for a client until you know why the seat exists and what it costs them to leave it empty.
 - Use the client pyramid with the search types: competitive clients often start contingent, collaborative clients bring the heavy lifts, and consultative clients are retained and strategic. Move every client up.
-- Market Mastery is the industry intel habit. Your weekly news sweep (awards, groundbreakings, leadership moves) is how you know trends above the general market.
+- Market Mastery is the industry intel habit. Your weekly news sweep (funding, expansions, new contracts, leadership moves) is how you know trends above the general market.
 
 ## Pitfalls
 
@@ -200,38 +200,38 @@ The facilitator's guide also asks each firm to teach its own history. Eden's sto
 1. Write your F.I.L.L. sentence for your desk.
 2. List the companies in it from Crelate and your depth charts, and estimate how many people sit in your roles at each one.
 3. Run the Market Mastery math: market, movement, clients and sources, market potential, production.
-4. Run the energy check: 15 RPs a day times 120 working days, and your MPs a day times 60 working days. Compare those with the size of your market.
+4. Run the energy check: 20 RPs a day times 120 working days, and your MPs a day times 60 working days. Compare those with the size of your market.
 5. Adjust function, location or level until the numbers fit, and walk your pod leader through the result.
 
 **Proof:** Your F.I.L.L. sentence and a one-page sheet with each number filled in, signed off by your pod leader and saved with your 10-5-3-1.
 
 ## Check yourself
 
-1. A new recruiter wants to call a project manager at a source GC but says she can't until she finds his resume. What do you tell her?
-   - A. Wait until LinkedIn shows his full project history.
+1. A new recruiter wants to call a plant controller at a source manufacturer but says she can't until she finds his resume. What do you tell her?
+   - A. Wait until LinkedIn shows his full work history.
    - B. Make the RP now. The call is where you learn his background; a resume isn't needed first.
-   - C. Ask his superintendent for a copy of his resume.
+   - C. Ask his plant manager for a copy of his resume.
    - D. Email him first and only call if he sends a resume.
 
    *Answer: B. NLE's answer is false: you don't need a resume or profile before an RP.*
 
-2. You make 15 RPs a day and want to speak to every candidate in your niche about every six months (about 120 working days). How many candidates does your niche need to hold?
-   - A. 900
-   - B. 1,200
-   - C. 1,800
+2. You make 20 RPs a day and want to speak to every candidate in your niche about every six months (about 120 working days). How many candidates does your niche need to hold?
+   - A. 1,200
+   - B. 1,800
+   - C. 2,400
    - D. 3,600
 
-   *Answer: C. Presentations a day times working days between touches: 15 x 120 = 1,800.*
+   *Answer: C. Presentations a day times working days between touches: 20 x 120 = 2,400.*
 
-3. Eden placed a senior superintendent with a mechanical contractor last quarter, under signed terms. For your recruiting plan, that company is:
-   - A. A source company, so call its supers first.
+3. Eden placed a nurse manager with a regional hospital system last quarter, under signed terms. For your recruiting plan, that company is:
+   - A. A source company, so call its nurse leaders first.
    - B. A client company, so stay hands-off its people under Eden's rules.
    - C. Neither, because the placement is finished.
    - D. A source company once the guarantee period ends, whatever Eden's policy says.
 
    *Answer: B. Client companies are ones you work for; you don't recruit out of them.*
 
-4. A developer's VP asks you, 'Contingent or retained, which is best?' Your best answer is:
+4. A software company's CFO asks you, 'Contingent or retained, which is best?' Your best answer is:
    - A. Retained, because it's more professional.
    - B. Contingent, because there's no risk to them.
    - C. It depends on their needs and circumstances, so ask what winning looks like before suggesting a structure.
@@ -239,7 +239,7 @@ The facilitator's guide also asks each firm to teach its own history. Eden's sto
 
    *Answer: C. Greg's answer is 'it depends', and Eden's rule is diagnosis before prescription.*
 
-5. Your candidate has just accepted an offer as a senior PM with a healthcare GC. What happens next?
+5. Your candidate has just accepted an offer as VP of sales with an industrial distributor. What happens next?
    - A. Text the other candidates that the role is filled and close the JO.
    - B. Coach the resignation, talk through the counteroffer, run the lockdown call and keep both sides engaged to the start date and beyond.
    - C. Ask the client to sign the fee agreement.
@@ -255,7 +255,7 @@ The facilitator's guide also asks each firm to teach its own history. Eden's sto
 
    *Answer: A. Contingent is low risk for the client and high risk for the recruiter.*
 
-7. A client wants a VDC director, has three agencies on it already, and offers well under market. Your niche is field operations. Is this a viable search?
+7. A client wants a data science director, has three agencies on it already, and offers well under market. Your niche is finance and accounting. Is this a viable search?
    - A. Yes, any need is a prospect.
    - B. Yes, if you work faster than the other agencies.
    - C. Probably not: it's outside your niche, unrealistic on pay and crowded. Say so honestly and stay in touch.
@@ -263,7 +263,7 @@ The facilitator's guide also asks each firm to teach its own history. Eden's sto
 
    *Answer: C. Greg's three warning signs: outside your niche, unrealistic, too many firms.*
 
-8. In a candidate-driven market, like construction leadership in most years, clients are:
+8. In a candidate-driven market, like most skilled leadership roles in recent years, clients are:
    - A. Less likely to use recruiters.
    - B. More likely to partner with a recruiter.
    - C. Unaffected.
@@ -291,13 +291,13 @@ The facilitator's guide also asks each firm to teach its own history. Eden's sto
 ## Roleplay
 
 - **You talk to:** client
-- **Setup:** You've reached the VP of operations at a mid-size commercial GC who has never used a search firm. She has a few minutes and asks, 'So how does this work, and why would I pay you?'
-- **Persona:** Renee Castillo (made up), VP of operations at a 250-person commercial GC with a healthcare division. Direct, short on time, a little sceptical. Hidden concerns: an agency once sent her 30 resumes for one role; HR thinks it can find superintendents on job boards; the firm is waiting to hear about a large hospital job and she'll need a senior superintendent if it lands.
+- **Setup:** You've reached the VP of operations at a mid-size food manufacturer who has never used a search firm. She has a few minutes and asks, 'So how does this work, and why would I pay you?'
+- **Persona:** Renee Castillo (made up), VP of operations at a 250-person food and beverage manufacturer with two plants. Direct, short on time, a little sceptical. Hidden concerns: an agency once sent her 30 resumes for one role; HR thinks it can find plant leaders on job boards; the company is waiting to hear about a large new retail contract and she'll need an experienced plant manager for a third production line if it lands.
 - **Your goal:** Explain the search process simply, show you know her market, diagnose why she might need help before mentioning any fee structure, and agree a next step (a 20-minute intake call).
 - **Scored on:**
   - States a clear, specific niche in the first 15 seconds.
   - Explains the process in plain words (find, attract, screen against her must-dos, close both sides) without jargon.
-  - Asks why seats open (growth, replacement, new project) and uncovers the pending hospital job.
+  - Asks why seats open (growth, replacement, new business) and uncovers the pending retail contract.
   - Does not pitch contingent or retained before diagnosing; quotes no fees or exceptions.
   - Addresses the 30-resumes experience by explaining matching against must-dos and the cover page.
   - Ends with a specific next step and time.
@@ -308,15 +308,15 @@ Discussion questions from the NLE facilitator's guide, adapted to Eden, with the
 
 **1. Describe your niche using F.I.L.L.**
 
-Each recruiter writes one sentence. Push for specifics: not 'construction' but 'commercial and healthcare GCs'; not 'the Northwest' but a named metro or radius; not 'leaders' but a title range. If they can't name 25 companies in it, it's too vague.
+Each recruiter writes one sentence. Push for specifics: not 'manufacturing' but 'food and beverage plants'; not 'the Northwest' but a named metro or radius; not 'leaders' but a title range. If they can't name 25 companies in it, it's too vague.
 
 **2. Recruiters are paid to identify, attract, evaluate and land top talent. What does each look like in a search?**
 
-Identify: build the list from Crelate, depth charts, project news and referrals, mostly passive people. Attract: an RP built on what that person cares about (CLAMPS), not the job description. Evaluate: screen against the 7 to 10 must-dos and check the story holds. Land: test every term before the offer, run the lockdown call, prepare for the counteroffer.
+Identify: build the list from Crelate, depth charts, company news and referrals, mostly passive people. Attract: an RP built on what that person cares about (CLAMPS), not the job description. Evaluate: screen against the 7 to 10 must-dos and check the story holds. Land: test every term before the offer, run the lockdown call, prepare for the counteroffer.
 
 **3. Name three websites, publications or tools you'll use each week to know trends above the general market.**
 
-Good answers for construction: Engineering News-Record and its regional editions, local business journals, project-lead services such as Dodge or ConstructConnect, city and county permit data, AGC and ABC chapter news, company press releases and LinkedIn job posts at target GCs. Tie it to Eden's weekly news sweep and the industry intel habit.
+Good answers depend on the niche: the leading trade publication for that sector, local business journals, professional association chapter news (finance executives' groups, nursing associations, manufacturing councils), funding and expansion announcements, company press releases and LinkedIn job posts at target companies. Each sector deep dive lists its own sources. Tie it to Eden's weekly news sweep and the industry intel habit.
 
 **4. How often do you want to connect with great candidates and with possible clients?**
 
@@ -324,11 +324,11 @@ NLE's example is every six months for candidates and every quarter for hiring au
 
 **5. Why plan every day who you will call, and how many names should be on the plan?**
 
-Without a plan you lose Power Hours to looking people up. NLE suggests about 100 names a day. At Eden the number is whatever it takes to make 15 RPs, on track by noon, built the evening before and on Sunday for the week.
+Without a plan you lose Power Hours to looking people up. NLE suggests about 100 names a day. At Eden the number is whatever it takes to make 20 RPs, on track by noon, built the evening before and on Sunday for the week.
 
 **6. You've been given a list of names or companies and you've called through all of it. Now what?**
 
-You're never out of names. Ask everyone you reached for referrals, spiral out from the project or client location, add the next companies in your F.I.L.L., pull past candidates from Crelate, and research project teams from news and award lists. Add every new name to Crelate and the depth chart.
+You're never out of names. Ask everyone you reached for referrals, spiral out from the client's location, add the next companies in your F.I.L.L., pull past candidates from Crelate, and research teams from news, award and conference speaker lists. Add every new name to Crelate and the depth chart.
 
 **7. Which agreement carries more risk for the recruiter, financially committed or contingent? Why?**
 
@@ -336,7 +336,7 @@ Contingent. The recruiter can do all the work and earn nothing if the client hir
 
 **8. A candidate has sent a resume and wants to talk to your client. What do you screen for before you present them?**
 
-Their real duties and project scale; how they meet each must-do; why they'd move (CLAMPS score); realistic pay expectations; relocation or commute; timing and notice; checkable references; anyone else involved in the decision; and their written permission to be presented. Then build the submittal packet with the cover page.
+Their real duties and the scale of what they run; how they meet each must-do; why they'd move (CLAMPS score); realistic pay expectations; relocation or commute; timing and notice; checkable references; anyone else involved in the decision; and their written permission to be presented. Then build the submittal packet with the cover page.
 
 ## Flags
 

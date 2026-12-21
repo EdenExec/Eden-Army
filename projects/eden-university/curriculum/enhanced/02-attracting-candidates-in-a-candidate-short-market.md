@@ -9,18 +9,18 @@
 
 ## Summary
 
-After this lesson you can explain why most of recruiting is attraction, map what moves a candidate onto CLAMPS, and turn a JO into an attraction-based job description with construction facts and third-party proof. You'll also be able to pitch the role back to the hiring authority before you dial, and lock the must-dos and the range in writing.
+After this lesson you can explain why most of recruiting is attraction, map what moves a candidate onto CLAMPS, and turn a JO into an attraction-based job description with real facts and third-party proof. You'll also be able to pitch the role back to the hiring authority before you dial, and lock the must-dos and the range in writing.
 
 ## Why this matters on an Eden desk
 
-Every good superintendent, precon manager and MEP project manager in your market already has a job, and usually a decent one. You can't chase them into moving. You can only give them a better story than the one they're living, backed by facts they can check and share at home. Greg's handout is about building that story before the first RP, and getting the client to approve it before you take it to the street. That is Eden's match-not-sell rule in practice. The pitch-back also moves the client up the pyramid: you stop being one more agency sending resumes and start acting like the consultant who diagnosed the search.
+Every good plant manager, controller and nurse manager in your market already has a job, and usually a decent one. You can't chase them into moving. You can only give them a better story than the one they're living, backed by facts they can check and share at home. Greg's handout is about building that story before the first RP, and getting the client to approve it before you take it to the street. That is Eden's match-not-sell rule in practice. The pitch-back also moves the client up the pyramid: you stop being one more agency sending resumes and start acting like the consultant who diagnosed the search.
 
 ## 1. The real recruiting cycle: three steps, and you don't control the middle one
 
 Greg breaks recruiting into three separate steps.
 
 1. **Attraction.** You make a person aware of an opportunity that may be better than what they have now. This is the RP.
-2. **Establish interest.** The person decides, on their own, that this is something they want to pursue. Greg says this usually takes 12 to 72 hours, and you have zero control over it. It happens in the truck on the way home and in conversations at the kitchen table.
+2. **Establish interest.** The person decides, on their own, that this is something they want to pursue. Greg says this usually takes 12 to 72 hours, and you have zero control over it. It happens in the car on the way home and in conversations at the kitchen table.
 3. **Qualify.** You check that the applicant meets three critical control points before you call them a candidate.
 
 **Greg's three critical control points:**
@@ -44,9 +44,9 @@ His key insight is the order. When someone first hears about a job, money sits l
 
 **Eden take: CLAMPS.** Eden scores what moves a candidate as Location, Advancement, Money, People and Security, each 0 to 5. Greg's five fit inside it:
 - Location is Location.
-- Ego and Advancement are Advancement. For example, from assistant superintendent to superintendent, or from $20M jobs to $90M jobs.
+- Ego and Advancement are Advancement. For example, from assistant controller to controller, or from running one plant to running three.
 - Money is Money.
-- Quality of life shows up as People (the PX they'd work for, the crew culture) and Security (backlog, a healthy balance sheet, no layoff after topping out).
+- Quality of life shows up as People (the boss they'd work for, the team culture) and Security (a full order book, a healthy balance sheet, no layoff when a big contract ends).
 
 Score CLAMPS on the screen and reflect the top two back on every call after.
 
@@ -54,15 +54,15 @@ Score CLAMPS on the screen and reflect the top two back on every call after.
 
 Greg's car analogy: if someone tried to sell you a car and all they said was "four doors, four tires, four windows", you wouldn't be interested. Vague job pitches also sound fake. Too many recruiters have posted made-up jobs to collect resumes, so candidates now back away from anything without specifics.
 
-In construction search, details sound like this:
-- the project type and contract value
-- the delivery method (CM at risk, design-build, hard bid)
-- how much work the company self-performs
-- the size of the backlog
+Whatever the industry, details sound like this:
+- what the company makes, sells or serves, and how big it is
+- how the work gets done (shifts, on site or hybrid, the systems in use)
+- what's growing: new products, sites, customers or markets
+- the size of the order book, pipeline or budget
 - who the person reports to
 - the size of the team they'd lead
-- the travel and per diem policy
-- the truck or allowance
+- the travel policy
+- the vehicle, allowance or other perks
 - how the last two people in the seat moved up
 
 If you can't answer those, you aren't ready to recruit. Go back to the hiring authority.
@@ -88,7 +88,7 @@ He sources these from sites like bestplaces.net and the local Chamber of Commerc
 Before you make a single RP, Greg rewrites the client's job description into an attraction-based one. Keep the headers and answer each prompt.
 
 - **Company.** Sell it as a place someone would want to be. Is it well established or an up-and-comer? How does it own its corner of the market? What third-party proof exists (awards, feature articles, cover stories)?
-- **Benefits and features.** List every one, including the unofficial ones: truck and fuel, per diem, a training budget, company events, how PTO works in the field.
+- **Benefits and features.** List every one, including the unofficial ones: a vehicle or allowance, a training budget, flexible hours, company events, how PTO really works.
 - **The role.** A big-picture summary, how they'll get to use their judgement, and how this role sets them apart from what they've done before.
 - **Community.** Education, safety, recreation, cost of living.
 - **Background profile.** Greg insists you don't call it "requirements". It reads: expertise in (the core skill); years of experience in (the client's sector); exposure to (the third most important item); working knowledge of (the fourth); degree or equivalent experience.
@@ -102,14 +102,14 @@ Before you make a single RP, Greg rewrites the client's job description into an 
 
 Greg's habit: search the client's name with the word "awards". Look for any unbiased recognition that tells a candidate they'd be proud to work there. Then look for cover stories and feature articles about the company's direction.
 
-In construction, the sources are rich:
-- ENR regional and national rankings
-- AGC and ABC safety and build awards
-- the local business journal's largest-contractors list and top workplaces
-- project-award press releases
-- trade press on a new market the client is entering (data centers, healthcare, mass timber)
+Every industry has rich sources:
+- industry rankings (trade-magazine top-100 lists, fastest-growing lists)
+- trade association awards for safety, quality or innovation
+- the local business journal's largest-employers list and top workplaces
+- press releases on new contracts, customers or sites
+- trade press on a new market the client is entering (a new product line, a new region, an acquisition)
 
-A single line such as "they just won their third straight AGC safety award" does more than any adjective. This is the same news sweep you run for market intel (3.6). Keep a running file per client so the story is current every time you dial.
+A single line such as "the business journal just named them a top workplace for the third straight year" does more than any adjective. This is the same news sweep you run for market intel (3.6). Keep a running file per client so the story is current every time you dial.
 
 ## 7. Pitch it back before you dial: the role play and the Power Close
 
@@ -171,15 +171,15 @@ Greg's line for what good recruiters are: the client's "professional friends-of-
 
 **Booking the pitch-back at the end of intake**
 
-> That's what I need to get started, and the work starts tonight. Do you have ten minutes free tomorrow? I promise it won't take more. Tonight I'll do my homework, and tomorrow I'll pitch this role to you as if you were the superintendent we're calling. You'll hear exactly how we'll represent your company, and you can fix anything before we make a single call. Does 10:15 work?
+> That's what I need to get started, and the work starts tonight. Do you have ten minutes free tomorrow? I promise it won't take more. Tonight I'll do my homework, and tomorrow I'll pitch this role to you as if you were the controller we're calling. You'll hear exactly how we'll represent your company, and you can fix anything before we make a single call. Does 10:15 work?
 
 **The Power Close after the pitch-back**
 
-> Glad that story sounds like you. One last thing. Going back through my notes, here are the must-dos I heard, in your order: ground-up healthcare as lead superintendent, OSHPD or equivalent licensed-facility work, a $60M-plus project, running the P6 schedule, owner-facing OAC meetings, and an OSHA 30. Do I have those right? And to confirm, we're targeting a base between the two numbers we discussed? Then my mission is simple: bring you people who match every one of those, or I tell you exactly where they don't, and who'll come to work inside that range.
+> Glad that story sounds like you. One last thing. Going back through my notes, here are the must-dos I heard, in your order: controller at a bank over $1B in assets, owning the monthly close, leading the external audit, regulatory reporting, leading a team of five or more, and a CPA. Do I have those right? And to confirm, we're targeting a base between the two numbers we discussed? Then my mission is simple: bring you people who match every one of those, or I tell you exactly where they don't, and who'll come to work inside that range.
 
 **Confirmation email when there's no time for a pitch-back**
 
-> Thanks for the time this morning on your Senior Superintendent search. Before we start calling, I want to confirm I heard you right. The must-dos, in your order: [1 to 7]. The base range: [low] to [high]. Reply with any corrections and we'll start the search the same day.
+> Thanks for the time this morning on your Controller search. Before we start calling, I want to confirm I heard you right. The must-dos, in your order: [1 to 7]. The base range: [low] to [high]. Reply with any corrections and we'll start the search the same day.
 
 **Opening the community facts on an RP**
 
@@ -205,14 +205,14 @@ Greg's line for what good recruiters are: the client's "professional friends-of-
 
 ## Pitfalls
 
-- Pitching a job you can't describe in detail. If you can't name the backlog, the team and the reporting line, go back to the client.
+- Pitching a job you can't describe in detail. If you can't name the growth story, the team and the reporting line, go back to the client.
 - Leading with money. It's the one motivator they can measure, so it takes over the offer if you let it.
 - Forgetting the other motivators after the screen, then losing the candidate to a $5,000 counteroffer.
 - Calling the background profile "requirements" and reading it like a checklist.
 - Assuming a candidate's family situation, or asking about it.
 - Skipping the pitch-back because you're nervous, then learning on the third submittal that you had the wrong must-dos.
 - Treating Greg's five-of-six as permission to stretch. At Eden a missing must-do is flagged, not hidden.
-- Adjectives instead of third-party facts: "great culture" versus "three straight AGC safety awards".
+- Adjectives instead of third-party facts: "great culture" versus "named a top workplace three years running".
 
 ## Drill: Attraction file and pitch-back
 
@@ -239,7 +239,7 @@ Greg's line for what good recruiters are: the client's "professional friends-of-
    - C. Because recruiters forget to ask about it early
    - D. Because it was always secretly their top motivator
    - *Answer: A. The other motivators can only be hoped for. Keep reinforcing them so money doesn't decide alone.*
-3. A candidate wants to move from $20M jobs to running a $90M hospital. Which CLAMPS letter is that?
+3. A candidate wants to move from running one plant to running three. Which CLAMPS letter is that?
    - A. Location
    - B. Advancement
    - C. Security
@@ -270,10 +270,10 @@ Greg's line for what good recruiters are: the client's "professional friends-of-
    - D. Whatever the client accepts
    - *Answer: B. Eden never stretches a must-do. A gap is flagged, not hidden.*
 8. Which line is the strongest third-party proof in an RP?
-   - A. "They're one of the best GCs around"
+   - A. "They're one of the best companies around"
    - B. "They have a great culture"
    - C. "Everyone loves working there"
-   - D. "They've won the AGC chapter safety award three years running"
+   - D. "The business journal has named them a top workplace three years running"
    - *Answer: D. Unbiased, checkable recognition beats any adjective.*
 
 ## Flashcards
@@ -293,15 +293,15 @@ Greg's line for what good recruiters are: the client's "professional friends-of-
 
 ## Role-play: client
 
-**Setup:** Yesterday you took a Senior Project Manager JO from a regional GC that builds healthcare and higher-ed work. You asked for ten minutes today and got them. Now you pitch the role back as if the client were the candidate, then run the Power Close.
+**Setup:** Yesterday you took a Regional Operations Director JO from a logistics firm that runs warehouses across the Northwest. You asked for ten minutes today and got them. Now you pitch the role back as if the client were the candidate, then run the Power Close.
 
-**Who the coach plays:** Pat Lindqvist (made up), VP of Operations at a 40-year-old regional GC. Direct, short on time, mildly sceptical of recruiters after two agencies sent unqualified resumes last year. Hidden: the must-do they care most about (owner-facing work with hospital facilities teams) wasn't said clearly at intake. They'll correct one benefit you got wrong. The range they gave was a little light for the market, and they'll stretch it only if the recruiter brings market facts.
+**Who the coach plays:** Pat Lindqvist (made up), VP of Operations at a 40-year-old regional logistics firm. Direct, short on time, mildly sceptical of recruiters after two agencies sent unqualified resumes last year. Hidden: the must-do they care most about (running warehouses for a large retail customer with strict on-time targets) wasn't said clearly at intake. They'll correct one benefit you got wrong. The range they gave was a little light for the market, and they'll stretch it only if the recruiter brings market facts.
 
 **Your goal:** Deliver the Recruiting Story in under 90 seconds with facts, take every correction without arguing, read back the must-dos in the client's order and confirm the range, and leave with a clear mission and a confirmation email promised.
 
 **Scored on:**
 
-- Pitched in Greg's story order with construction facts, not adjectives
+- Pitched in Greg's story order with facts, not adjectives
 - Asked for and wrote down corrections without defending the first version
 - Surfaced the hidden must-do by asking what winning looks like in the first year
 - Read back the must-dos in the client's order and confirmed the range
@@ -311,7 +311,7 @@ Greg's line for what good recruiters are: the client's "professional friends-of-
 
 ## Trainer notes
 
-**How NLE frames it.** Greg wrote this for a market short of candidates, which describes most of construction field and precon hiring today. The handout runs in order: the cycle, the motivators, the description, proof, the pitch-back. Teach it in that order. The pitch-back only works if the description is done.
+**How NLE frames it.** Greg wrote this for a market short of candidates, which describes most skilled and leadership hiring today. The handout runs in order: the cycle, the motivators, the description, proof, the pitch-back. Teach it in that order. The pitch-back only works if the description is done.
 
 **Greg's sample description** is for a food-industry marketing director. Replace it on the whiteboard with a live Eden JO, client name removed, and fill each header as a group.
 

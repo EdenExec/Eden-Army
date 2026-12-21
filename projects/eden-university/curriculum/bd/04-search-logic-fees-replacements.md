@@ -10,7 +10,7 @@ You will be able to build a 25-company target list with Greg Doersching's search
 
 ## Why it matters on an Eden desk
 
-MPC marketing only builds your book if it is targeted and priced with sense. A list of 200 random builders wastes the candidate's goodwill; a fee quoted on the fly undercuts Eden's terms for years. This lesson gives you the reasoning so you can have the conversation, and makes clear where the numbers come from: Eden's standard terms, with Kev and Nick setting exceptions.
+MPC marketing only builds your book if it is targeted and priced with sense. A list of 200 random companies wastes the candidate's goodwill; a fee quoted on the fly undercuts Eden's terms for years. This lesson gives you the reasoning so you can have the conversation, and makes clear where the numbers come from: Eden's standard terms, with Kev and Nick setting exceptions.
 
 ## Search logic: 25 companies, no more
 
@@ -26,19 +26,19 @@ His Candidate Marketing Search Logic Guide is the worksheet. It captures, in ord
 - **Companies they do not want.**
 - **Anything else** that helps you find, target and compile. The more specific, the better.
 
-Every field comes straight from the discovery conversation (session 3). The Eden version of the guide is in the tools file, built for construction: project types and sizes, delivery methods, GC vs sub vs owner, and the jobsite radius.
+Every field comes straight from the discovery conversation (session 3). The Eden version of the guide is in the tools file, built to work in any industry: the type and size of company, the kind of work, the business model, and the commute or travel boundary. Sector deep dives add their own fields.
 
-## Building the list in construction
+## Building the list
 
 Start with the candidate's wish list, then fill to 25 with look-alikes:
 
-- Same project types and size range (a healthcare superintendent goes to builders who do healthcare at that size).
-- Same delivery method if it matters to them (CM at risk, design-build, hard bid).
+- Same type of work and size range (a controller from a $200M manufacturer goes to manufacturers and distributors of a similar size).
+- Same business model if it matters to them (public or private, PE-backed or family-owned, B2B or consumer).
 - Inside the geographic boundary you drew together.
 - Strike the avoid list, and strike any company where Eden has an off-limits arrangement.
 - Flip-marketing targets first: competitors of a client who just gave you a JO, and companies that just lost someone you placed.
 
-For each company, name the hiring authority: the VP of operations, GM, owner or project executive, not HR. That is selling above the line (chapter 4.8). Then send the list to the candidate to approve.
+For each company, name the hiring authority: the VP of operations, GM, CFO, owner or department head, not HR. That is selling above the line (chapter 4.8). Then send the list to the candidate to approve.
 
 ## How to think about the service charge
 
@@ -46,7 +46,7 @@ Pricing an MPC is different from pricing a search. Greg's points, with Eden's fr
 
 1. **Know the house stance first.** Greg says be clear on your firm's guidelines and your practice leader's view before you discuss price with anyone. At Eden that means Eden's standard terms; Kev and Nick set exceptions. Never invent a number on a call.
 2. **Words matter.** Greg uses "service charge" instead of "fee". "Fee" can sound like a penalty; "service charge" points at the value delivered.
-3. **Targeted MPC or STAR campaign: value the talent.** In-demand skills have real value. Do not discount a rare general superintendent because it feels awkward to ask.
+3. **Targeted MPC or STAR campaign: value the talent.** In-demand skills have real value. Do not discount a rare plant manager or a proven VP of sales because it feels awkward to ask.
 4. **Talent Vault candidates: a modest price break.** For candidates featured in the newsletter (session 6), Greg presents the service charge as a discount against a full search fee, but not far below the market range. His illustration: if search work runs 20 to 25 percent, a Talent Vault charge around 21 percent of expected compensation. That is NLE's example, not Eden's rate.
 5. **No precedent.** The special rate is for this candidate in these circumstances. It does not reset what Eden charges for search.
 6. **Keep it simple.** Pick a flat number that divides evenly by three, because it is paid in three installments, and be ready to explain the terms plainly.
@@ -132,7 +132,7 @@ The lesson for an Eden desk: the candidate is already found and qualified, so th
 
 **Sending the target list to the candidate**
 
-> Here are the 25 builders I'd start with, based on what you told me: healthcare and life-science work, $50M and up, inside the boundary we drew. Strike anyone you don't want me to call, and add anyone I missed. I won't call anyone until you've signed off.
+> Here are the 25 companies I'd start with, based on what you told me: food and consumer-goods manufacturers, $100M and up in revenue, inside the boundary we drew. Strike anyone you don't want me to call, and add anyone I missed. I won't call anyone until you've signed off.
 
 **Client asks "what's your fee?" and you don't yet know the approved number**
 
@@ -140,7 +140,7 @@ The lesson for an Eden desk: the candidate is already found and qualified, so th
 
 **Explaining the service charge once it is approved**
 
-> The service charge for this superintendent is a flat [approved amount], whatever the final offer. It's split into three equal payments: within five days of the start date, at day 45, and at day 90. If they leave on their own or are let go for cause before a milestone, the later payments aren't due.
+> The service charge for this plant manager is a flat [approved amount], whatever the final offer. It's split into three equal payments: within five days of the start date, at day 45, and at day 90. If they leave on their own or are let go for cause before a milestone, the later payments aren't due.
 
 **Why installments instead of a replacement**
 
@@ -159,14 +159,14 @@ The lesson for an Eden desk: the candidate is already found and qualified, so th
 - Fees: Eden's standard terms; Kev and Nick set exceptions. You teach and explain the reasoning; you never invent the number.
 - Every client gets Eden's own agreement, reviewed by Docket, never Greg's sample.
 - Diagnose before you prescribe. Ask what winning looks like before any talk of structure.
-- Name a hiring authority above the line (VP of operations, GM, owner, PX) for every company on the 25.
+- Name a hiring authority above the line (VP of operations, GM, CFO, owner, department head) for every company on the 25.
 - Strike Eden's off-limits companies from every target list.
 - Track your own hours per placement in Crelate and run the maths in your Friday autopsy.
 - Any incentive that credits money toward future work is an exception and needs approval.
 
 ## Pitfalls
 
-- A target list of 150 "anyone who builds" companies.
+- A target list of 150 "anyone in the industry" companies.
 - Calling companies before the candidate approved the list.
 - Quoting a number on the call to keep the conversation going.
 - Treating NLE's 21 percent or $21,000 illustration as Eden's rate.
@@ -187,15 +187,15 @@ The lesson for an Eden desk: the candidate is already found and qualified, so th
 ## Role-play
 
 - **You talk to:** client
-- **Setup:** Your MP about a blinded STAR superintendent landed. The GM wants to talk and immediately asks about the fee and what happens if it doesn't work out. You have Eden's approved number for this candidate (the coach will give you a placeholder amount).
-- **Who the coach plays:** Rick (made up), GM of a regional commercial GC doing $300M a year, new to Eden. Direct, a bit skeptical of recruiters, burned once by a contingency firm whose hire quit in month two. Hidden: he has a $90M project starting in 10 weeks with no superintendent named, and would consider an exclusive on a project executive search if this goes well.
+- **Setup:** Your MP about a blinded STAR plant manager landed. The GM wants to talk and immediately asks about the fee and what happens if it doesn't work out. You have Eden's approved number for this candidate (the coach will give you a placeholder amount).
+- **Who the coach plays:** Rick (made up), GM of a regional food manufacturer doing $300M a year, new to Eden. Direct, a bit skeptical of recruiters, burned once by a contingency firm whose hire quit in month two. Hidden: he has a new production line starting in 10 weeks with no plant manager named, and would consider an exclusive on a director of quality search if this goes well.
 - **Your goal:** Diagnose what the hire must achieve, explain the flat service charge and the installment protection clearly, avoid discounting on the spot, and open the door to the future search.
 - **Scored on:**
   - Asks diagnostic questions before talking structure
   - Uses "service charge" and explains the three installments correctly
   - Explains why installments protect him better than a replacement
   - Does not cut the number; routes any exception to Kev and Nick
-  - Surfaces the project executive need and the 10-week deadline
+  - Surfaces the director of quality need and the 10-week deadline
   - Agrees a next step and sends Eden's terms, not Greg's sample
 
 ## Check yourself
@@ -269,7 +269,7 @@ The lesson for an Eden desk: the candidate is already found and qualified, so th
 
 ## Trainer notes
 
-- Fill the search logic guide live for a made-up STAR (a data-center general superintendent in the Boise area) and build the first 10 companies as a room.
+- Fill the search logic guide live for a made-up STAR (a VP of sales for an industrial distributor in the Boise area) and build the first 10 companies as a room.
 - Teach the reasoning, not numbers. If someone asks "so what do we charge?", the answer is Eden's standard terms, with Kev and Nick setting exceptions.
 - Walk the five parts of the terms using Eden's actual agreement once Docket has reviewed it; until then, teach Greg's structure as concepts only.
 - Have each recruiter pull their own hours on a recent placement from Crelate and redo Greg's maths privately.

@@ -20,25 +20,25 @@ Greg builds the rhythm around a role he calls the Candidate Experience Coordinat
 
 ## Steps 1 to 3: areas, lists and order
 
-**Step 1, define three target areas.** Greg's example is a manufacturing firm with production, accounting and engineering. For Eden, use three construction areas such as:
-- Field operations (superintendents, PMs, project executives)
-- Preconstruction and estimating
-- MEP and specialty
+**Step 1, define three target areas.** Greg's example is a manufacturing firm with production, accounting and engineering. For Eden, use three areas that fit your desk. General examples (each desk picks its own):
+- Operations (plant, distribution and site leaders)
+- Finance and accounting
+- Sales and technology
 
 **Step 2, build a recipient list for each.** These are hiring authorities, above the line:
-- Field operations: owners, VPs of operations, directors of operations, GMs
-- Preconstruction: VPs or directors of preconstruction, chief estimators
-- MEP and specialty: owners, GMs and VPs of operations at MEP and self-perform subs, and MEP directors at GCs
+- Operations: owners, VPs of operations, directors of operations, GMs
+- Finance and accounting: CFOs, VPs of finance, controllers
+- Sales and technology: CROs and VPs of sales, CTOs and VPs of engineering
 
-**Step 3, set the delivery order.** One area per week, in rotation: week 1 field operations, week 2 preconstruction, week 3 MEP, then repeat. Each targeted Vault edition therefore goes out every three weeks, which keeps Greg's session 6 rhythm.
+**Step 3, set the delivery order.** One area per week, in rotation: week 1 operations, week 2 finance and accounting, week 3 sales and technology, then repeat. Each targeted Vault edition therefore goes out every three weeks, which keeps Greg's session 6 rhythm.
 
 ## Step 4: the warm-up (Thursday and Friday)
 
 The week before the calls, the CEC sets everything up:
 
-- **Thursday:** email the targeted Talent Vault edition for this cycle's area (say, field operations) to that area's full list, so they have seen it before the phone rings.
+- **Thursday:** email the targeted Talent Vault edition for this cycle's area (say, operations) to that area's full list, so they have seen it before the phone rings.
 - **Friday, clients:** send emails to 50 targeted hiring authorities in that area, from the practice leader's name, saying a call is coming about someone in the Vault.
-- **Friday, candidates:** send farming messages to 50 possible MPCs in each of the other two areas (for example, 50 precon and 50 MEP people from Crelate), asking about their situation and what would make them happier at work.
+- **Friday, candidates:** send farming messages to 50 possible MPCs in each of the other two areas (for example, 50 finance and 50 sales and technology people from Crelate), asking about their situation and what would make them happier at work.
 
 At Eden, the "practice leader" is the pod leader or the recruiter who owns the relationship. The email goes out in their name only with their consent, and it must be true: they will be involved if the client wants to talk.
 
@@ -56,10 +56,10 @@ Every call is logged in Crelate. Every live client conversation is handed to the
 
 Greg lays the whole thing out as a four-week grid. The shape, translated to Eden's areas:
 
-- **Week 1:** Thursday, field operations Vault to the full list. Friday, pre-call email to 50 field operations hiring authorities; farming emails to 50 precon and 50 MEP candidates.
-- **Week 2:** Monday and Tuesday, 25 and 25 calls to the field operations hiring authorities, plus 25 and 25 calls to precon candidates. Wednesday and Thursday, callbacks. Thursday, precon Vault goes out. Friday, pre-call email to 50 precon hiring authorities; farming emails to the next candidate groups.
-- **Week 3:** the same pattern with precon clients and MEP candidates; the MEP Vault goes out Thursday.
-- **Week 4:** the same pattern with MEP clients; field operations comes round again.
+- **Week 1:** Thursday, operations Vault to the full list. Friday, pre-call email to 50 operations hiring authorities; farming emails to 50 finance and 50 sales and technology candidates.
+- **Week 2:** Monday and Tuesday, 25 and 25 calls to the operations hiring authorities, plus 25 and 25 calls to finance candidates. Wednesday and Thursday, callbacks. Thursday, finance Vault goes out. Friday, pre-call email to 50 finance hiring authorities; farming emails to the next candidate groups.
+- **Week 3:** the same pattern with finance clients and sales and technology candidates; the sales and technology Vault goes out Thursday.
+- **Week 4:** the same pattern with sales and technology clients; operations comes round again.
 
 Each week, one area's clients are called while the other areas' candidates are farmed. Nobody is called cold, and the pipeline of MPCs never runs dry.
 
@@ -74,7 +74,7 @@ Greg closes with a big-picture time allocation for a recruiter's week. In outlin
 - **Thursday:** reconnect calls, build next week's call list, potential MPC interviews morning and afternoon, project work, reconnect calls.
 - **Friday morning:** second calls to the hiring managers for MPCs #1, #2 and #3, then build next week's MPC call list. **Friday afternoon:** open time for admin and other work.
 
-Eden's version keeps the bones but protects mornings for Power Hours: 15 RPs on track by noon comes first, and the MPC calls and discovery interviews sit inside those blocks. Reconnect calls every afternoon are the farm in action. "Project work" is your open JOs.
+Eden's version keeps the bones but protects mornings for Power Hours: 20 RPs on track by noon comes first, and the MPC calls and discovery interviews sit inside those blocks. Reconnect calls every afternoon are the farm in action. "Project work" is your open JOs.
 
 ## Frameworks
 
@@ -106,7 +106,7 @@ Eden's version keeps the bones but protects mornings for Power Hours: 15 RPs on 
 
 **Friday pre-call email from the pod leader's name (with their consent)**
 
-> Subject: A field leader you may want to meet
+> Subject: A leader you may want to meet
 >
 > Hi [First name],
 >
@@ -133,20 +133,20 @@ Eden's version keeps the bones but protects mornings for Power Hours: 15 RPs on 
 >
 > Hi [First name],
 >
-> It's been a while. I'd guess your projects and responsibilities have grown since we last talked. I'd like to hear where you are now and what would make work better. 15 minutes this week? [Scheduling link]
+> It's been a while. I'd guess your role and responsibilities have grown since we last talked. I'd like to hear where you are now and what would make work better. 15 minutes this week? [Scheduling link]
 >
 > [Your name], Eden Partner Group
 
 **Tuesday call to a farmed candidate**
 
-> Hi [First name], [Your name] with Eden. I sent you a note Friday. I'm not calling about a specific job. I'm catching up with good precon people in the region to hear what's changed for you and what the next step might look like. Have you got a few minutes?
+> Hi [First name], [Your name] with Eden. I sent you a note Friday. I'm not calling about a specific job. I'm catching up with good finance people in the region to hear what's changed for you and what the next step might look like. Have you got a few minutes?
 
 ## Eden take
 
-- Use three construction areas: field operations, preconstruction and estimating, MEP and specialty.
-- Emails sent in a pod leader's name need their consent and must be true. No pretexting.
+- Use three areas that fit your desk, for example operations, finance and accounting, and sales and technology. Each desk picks its own.
+- Emails sent in a pod leader's name need their say-so, and they take the call if the client bites. Never put a real person's name on something they did not agree to.
 - The CEC role is an Eden decision: a dedicated coordinator, a sourcer, or a rotation inside each pod.
-- Protect morning Power Hours for 15 RPs on track by noon; fit MPC calls and discovery inside them.
+- Protect morning Power Hours for 20 RPs on track by noon; fit MPC calls and discovery inside them.
 - Every client conversation becomes an MP owned by a recruiter; every interested candidate goes to discovery.
 - Kev's yes before every Vault send still applies inside this rhythm.
 - Pod leaders review the rotation in the Friday scorecard and autopsy: emails sent, calls, connects, MPs, new MPCs.
@@ -158,7 +158,7 @@ Eden's version keeps the bones but protects mornings for Power Hours: 15 RPs on 
 - Sending emails in someone's name without asking them.
 - A CEC trying to run the MP instead of handing it off.
 - Letting the rotation slip a week and breaking the three-week Vault rhythm.
-- MPC work crowding out open JOs and the 15 RPs.
+- MPC work crowding out open JOs and the 20 RPs.
 
 ## Drill: Plan one full cycle
 
@@ -173,14 +173,14 @@ Eden's version keeps the bones but protects mornings for Power Hours: 15 RPs on 
 ## Role-play
 
 - **You talk to:** client
-- **Setup:** You are the CEC making a Monday SDR call. The pod leader emailed this VP of operations on Friday (with consent), and the field operations Talent Vault went out Thursday. Get a reaction, and either book a conversation with the pod leader or learn what roles are coming.
-- **Who the coach plays:** Sam (made up), VP of operations at a commercial GC with about 400 people across Idaho and eastern Washington. Brisk, between site visits. Skimmed the Vault. Hidden: interested in the senior superintendent profile for a $60M job starting in spring, but wary of agency fees and will test whether the caller is just a telemarketer.
+- **Setup:** You are the CEC making a Monday SDR call. The pod leader emailed this VP of operations on Friday (with consent), and the operations Talent Vault went out Thursday. Get a reaction, and either book a conversation with the pod leader or learn what roles are coming.
+- **Who the coach plays:** Sam (made up), VP of operations at a regional logistics company with about 400 people across Idaho and eastern Washington. Brisk, between site visits. Skimmed the Vault. Hidden: interested in the warehouse operations manager profile for a new distribution center opening in spring, but wary of agency fees and will test whether the caller is just a telemarketer.
 - **Your goal:** Use the SDR opening honestly, find out if the Vault landed, book a time with the pod leader or capture a real upcoming need.
 - **Scored on:**
   - Opens with the SDR line and the pod leader's name, truthfully
   - Asks whether they saw the Vault and which profile caught their eye
   - Does not run the MP or quote a fee; hands off to the pod leader
-  - Books a specific time or captures the spring superintendent need
+  - Books a specific time or captures the spring distribution center need
   - States what will be logged in Crelate
 
 ## Check yourself
@@ -191,8 +191,8 @@ Eden's version keeps the bones but protects mornings for Power Hours: 15 RPs on 
    - C. It's cheaper
    - D. No reason
    - *Answer: B. The warm-up makes the Monday call expected.*
-2. In a week when field operations clients are being called, who is being farmed?
-   - A. Field operations candidates
+2. In a week when operations clients are being called, who is being farmed?
+   - A. Operations candidates
    - B. Candidates in the other two areas
    - C. Nobody
    - D. HR contacts
@@ -214,7 +214,7 @@ Eden's version keeps the bones but protects mornings for Power Hours: 15 RPs on 
    - B. The pod leader agreed and will be involved if the client wants to talk
    - C. The client knows the pod leader
    - D. It goes to HR
-   - *Answer: B. Honesty. No pretexting.*
+   - *Answer: B. Their name, their say-so, and they take the call if the client wants to talk.*
 6. With three areas rotating weekly, how often does each targeted Vault go out?
    - A. Weekly
    - B. Every three weeks
@@ -223,7 +223,7 @@ Eden's version keeps the bones but protects mornings for Power Hours: 15 RPs on 
    - *Answer: B. Three areas, one per week, matches session 6's rhythm.*
 7. In Eden's version of the hour-by-hour week, what comes first in the morning?
    - A. Newsletter design
-   - B. Power Hours, with 15 RPs on track by noon
+   - B. Power Hours, with 20 RPs on track by noon
    - C. Admin until lunch
    - D. Reconnect calls only
    - *Answer: B. Eden protects mornings; MPC work fits inside Power Hours.*
@@ -239,15 +239,15 @@ Eden's version keeps the bones but protects mornings for Power Hours: 15 RPs on 
 | Step 4 (warm-up) | Thursday Vault to the area list; Friday pre-call email to 50 hiring authorities and farming emails to 50 candidates per other area. |
 | Step 5 (calls) | Mon and Tue calls, Wed and Thu callbacks, Fri reset. |
 | SDR opening line | I'm calling on behalf of [pod leader], who sent you a note last week. |
-| Eden's three areas | Field operations, preconstruction and estimating, MEP and specialty. |
+| Three areas (examples) | Operations, finance and accounting, sales and technology. Each desk picks its own. |
 | Rotation rule | Call one area's clients while farming the other areas' candidates. |
 | Greg's daily bookends | 8:00 admin and email; 5:00 wrap up. |
 | Friday morning in Greg's week | Second calls to the hiring managers for MPCs #1, #2 and #3, then build next week's list. |
-| Where MPC work sits at Eden | Inside Power Hours, after 15 RPs are on track by noon. |
+| Where MPC work sits at Eden | Inside Power Hours, after 20 RPs are on track by noon. |
 
 ## Trainer notes
 
-- Draw the four-week rotation on a whiteboard with Eden's three areas, and have the pod fill in who does what each day.
+- Draw the four-week rotation on a whiteboard with your desk's three areas, and have the pod fill in who does what each day.
 - Show Greg's hour-by-hour week and Eden's Power Hours side by side, and let the pod agree on their own version.
 - Role-play the SDR call with a skeptical VP; the key skill is handing off rather than running the MP.
 - Pillar tie-in: Pillar 7, Execution (prepared, organised, action, follow through) and Pillar 3, Accountability (callbacks done when promised).
@@ -256,7 +256,7 @@ Eden's version keeps the bones but protects mornings for Power Hours: 15 RPs on 
 ## Flags
 
 - Kev and Nick to decide whether Eden creates a CEC role, and who does it (coordinator, sourcer or pod rotation).
-- Emails sent in a pod leader's name require their consent and must be truthful; no pretexting.
+- Emails sent in a pod leader's name require their consent, and they must be ready to take the call.
 - Bulk emails and farming sends must meet commercial email rules (real sender, Eden's address, opt-out). Docket and counsel to confirm.
 - Every Talent Vault send within the rotation still needs Kev's yes.
-- Greg's time-allocation chart assumes a recruiter's whole week is MPC work; pod leaders to fit it around Power Hours and the 15-RP standard rather than replace them.
+- Greg's time-allocation chart assumes a recruiter's whole week is MPC work; pod leaders to fit it around Power Hours and the 20-RP standard rather than replace them.

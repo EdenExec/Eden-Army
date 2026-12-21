@@ -12,7 +12,7 @@ NEEDS DOCKET AND COUNSEL REVIEW BEFORE TEACHING. You'll know the US employment l
 
 ## Why it matters on an Eden desk
 
-A recruiter is part of the hiring process, so the law applies to us as much as to the client. A GC who says 'I want someone young and hungry' or 'no women on this crew' is asking us to break the law with them, and an employment agency that follows a discriminatory request can be liable alongside the employer. Knowing the principles protects candidates, protects clients from themselves, and protects Eden's name. It's also the Righteousness and Transparency pillars in practice: we do the right thing when nobody's checking.
+A recruiter is part of the hiring process, so the law applies to us as much as to the client. A hiring manager who says 'I want someone young and hungry' or 'no women on this team' is asking us to break the law with them, and an employment agency that follows a discriminatory request can be liable alongside the employer. Knowing the principles protects candidates, protects clients from themselves, and protects Eden's name. It's also the Righteousness and Transparency pillars in practice: we do the right thing when nobody's checking.
 
 ## How to use this lesson
 
@@ -38,22 +38,22 @@ Each law has its own employer-size thresholds, and many states add protected cla
 
 Two ways discrimination happens:
 - **Disparate treatment:** treating someone differently because of a protected trait. 'He's 58, they'll want someone younger.'
-- **Disparate impact:** a rule that looks neutral but screens out a protected group without being job-related. 'Must have graduated in the last 10 years' for a senior estimator.
+- **Disparate impact:** a rule that looks neutral but screens out a protected group without being job-related. 'Must have graduated in the last 10 years' for a senior accountant.
 
 ## Job orders: refuse discrimination, translate to the work
 
 Refuse any discriminatory requirement. Following it doesn't protect you because the client asked; it puts Eden in the same position as the client.
 
-**What it sounds like in construction:**
+**What it sounds like, in any industry:**
 - 'Young and energetic', 'digital native', 'no more than 10 years' experience' for a senior role (age).
-- 'This crew won't take a woman' (sex).
+- 'This team won't take a woman' (sex).
 - 'Has to be a family man, stable' (sex, marital status in many states).
-- 'No accents, the owner's picky' (national origin).
+- 'No accents, our customers are picky' (national origin).
 - 'Nobody with health problems, the job's physical' (disability).
 
-**How to respond:** don't argue law; go back to the work. Ask what the role actually needs, then screen against that for everyone. A field role can genuinely require walking an active jobsite, climbing ladders or working outdoors. Write those as essential functions of the job, and let the employer handle any accommodation question. Never ask a candidate about their health.
+**How to respond:** don't argue law; go back to the work. Ask what the role actually needs, then screen against that for everyone. Some roles genuinely require physical work: standing on a plant floor for a full shift, lifting stock in a warehouse, long shifts on a hospital unit, or walking an active jobsite. Write those as essential functions of the job, and let the employer handle any accommodation question. Never ask a candidate about their health.
 
-**BFOQ (bona fide occupational qualification):** an extremely narrow defence that can apply to sex, religion or national origin in rare cases. It **never** applies to race or colour. In construction search you should assume it doesn't apply at all. That's a decision for the client and its counsel, never for a recruiter.
+**BFOQ (bona fide occupational qualification):** an extremely narrow defence that can apply to sex, religion or national origin in rare cases. It **never** applies to race or colour. In executive search you should assume it doesn't apply at all. That's a decision for the client and its counsel, never for a recruiter.
 
 ## What we never ask, and what we ask instead
 
@@ -71,7 +71,7 @@ Eden's lines, for candidates and for references:
 - 'Is there anyone else involved in this decision?'
 - 'What would need to be true at home for a move to work?'
 - 'Are you legally authorised to work in the US? Will you now or in the future need visa sponsorship?'
-- 'This role is on active jobsites most of the day. Can you perform those duties, with or without accommodation?' (Asked of everyone, about the job, not about health.)
+- 'This role is on the production floor most of the shift. Can you perform those duties, with or without accommodation?' (Asked of everyone, about the job, not about health.)
 - 'What are you looking for in compensation?'
 
 If a candidate volunteers something protected (a pregnancy, a health issue, their age), don't record it, don't pass it on, and don't let it affect anything. You have no duty to tell the client, and you must not.
@@ -111,7 +111,7 @@ At Eden, the client runs background checks with its own provider. We track the s
 
 **Also on every desk:**
 - **Recording calls:** check the state's consent rules first. Washington, for example, generally requires everyone's consent.
-- **Gatekeepers:** be direct and honest. No pretexting (pretending to be someone you're not to get information).
+- **Gatekeepers:** be creative. The legal lines are not impersonating a specific real person, a client or a government agency, and never using a ruse to get personal or protected data such as pay records, health or ID numbers.
 - **Candidate data:** present a candidate only with their permission, keep their information in Crelate, and share only what the search needs (2.6 Data discipline).
 
 ## Frameworks
@@ -153,19 +153,19 @@ At Eden, the client runs background checks with its own provider. We track the s
 
 **Client asks for 'someone young and hungry'**
 
-> I hear that you want energy and drive. I can't screen on age, but I can screen hard on what drives results in the role. What does a great first year look like for this super?
+> I hear that you want energy and drive. I can't screen on age, but I can screen hard on what drives results in the role. What does a great first year look like for this sales manager?
 
-**Client says 'this crew won't work for a woman'**
+**Client says 'this team won't work for a woman'**
 
-> I can't run the search on that basis, and I'd be putting you at risk if I did. Let's talk about what the crew needs from a super: the schedule, the trades, the safety record. I'll bring you the best people against that.
+> I can't run the search on that basis, and I'd be putting you at risk if I did. Let's talk about what the team needs from its leader: the targets, the people, the safety record. I'll bring you the best people against that.
 
 **Work authorisation, asked of everyone**
 
 > Two quick questions I ask everyone: are you legally authorised to work in the US? And will you now or in the future need visa sponsorship?
 
-**Physical requirements for a field role**
+**Physical requirements for a hands-on role**
 
-> This role is on active jobsites most of the day, walking the site and climbing to check work. Can you do those duties, with or without accommodation?
+> This role is on the warehouse floor most of the shift, walking the aisles and lifting stock up to 50 pounds. Can you do those duties, with or without accommodation?
 
 **Candidate volunteers a pregnancy**
 
@@ -186,7 +186,7 @@ At Eden, the client runs background checks with its own provider. We track the s
 - The two safe questions about home: 'Is there anyone else involved in this decision?' and 'What would need to be true at home for a move to work?'
 - Background checks are the client's, with FCRA written disclosure and authorisation. We track, we don't run.
 - Silence is not acceptance. Get the fee agreement signed before you present.
-- Record calls only where the state allows it. No pretexting with gatekeepers.
+- Record calls only where the state allows it. Be creative with gatekeepers, but never impersonate a real person, client or agency, and never ruse for personal or protected data.
 - Anything legal: 'Check with Docket and counsel.' Tell your pod leader the same day about any discriminatory request.
 
 ## Pitfalls
@@ -202,7 +202,7 @@ At Eden, the client runs background checks with its own provider. We track the s
 
 ## Drill: Clean up three live JOs
 
-1. Open three live JOs in Crelate (for example a superintendent, a project engineer and a precon manager).
+1. Open three live JOs in Crelate (for example a plant manager, a staff accountant and a nurse manager).
 2. Flag any wording that could screen out a protected group: age proxies, 'stable family man', physical demands the job doesn't need, 'citizens only'.
 3. Rewrite each flagged line as the work itself, as essential functions or measurable must-dos.
 4. Check the work location's rules on pay transparency and salary history, and note what applies.
@@ -212,11 +212,11 @@ At Eden, the client runs background checks with its own provider. We track the s
 
 ## Role-play
 
-**You face:** the client. Intake call for a general superintendent role with a growing GC. Partway through, the hiring authority starts adding requirements that cross legal lines. You need to keep the search and the relationship while refusing the unlawful parts.
+**You face:** the client. Intake call for a warehouse operations manager role with a growing distributor. Partway through, the hiring authority starts adding requirements that cross legal lines. You need to keep the search and the relationship while refusing the unlawful parts.
 
-**Persona:** Brent Callahan (made up), VP of operations at a commercial GC in Boise, 180 people, blunt and in a hurry. He says: 'Someone under 45, I need ten years out of him', 'the owner's old-school, so a guy', and 'no health issues, it's a physical job'. Hidden: his last two supers quit over the owner's micromanagement, and he's never had an HR person push back. He respects straight talk and gets defensive if lectured.
+**Persona:** Brent Callahan (made up), VP of operations at a regional foodservice distributor in Boise, 180 people, blunt and in a hurry. He says: 'Someone under 45, I need ten years out of him', 'the owner's old-school, so a guy', and 'no health issues, it's a physical job'. Hidden: his last two warehouse managers quit over the owner's micromanagement, and he's never had an HR person push back. He respects straight talk and gets defensive if lectured.
 
-**Goal:** Refuse each discriminatory requirement without lecturing, translate each into job-related must-dos (multi-site experience, schedule recovery, ability to walk active jobsites with or without accommodation), and leave with a clean, lawful set of 7 to 10 must-dos.
+**Goal:** Refuse each discriminatory requirement without lecturing, translate each into job-related must-dos (multi-site experience, turning around a slow warehouse, ability to work on the warehouse floor most of the shift with or without accommodation), and leave with a clean, lawful set of 7 to 10 must-dos.
 
 **Scored on:**
 
@@ -229,7 +229,7 @@ At Eden, the client runs background checks with its own provider. We track the s
 
 ## Check yourself
 
-1. A VP of operations asks for 'a young super, maybe early 30s, who'll be around a long time'. What do you do?
+1. A VP of operations asks for 'a young sales manager, maybe early 30s, who'll be around a long time'. What do you do?
    - Search for early 30s, it's the client's call
    - **Decline the age requirement and ask what the role actually needs** (answer)
    - Quietly screen out over-50s
@@ -241,7 +241,7 @@ At Eden, the client runs background checks with its own provider. We track the s
    - Religion
    - **Race or colour** (answer)
    - National origin
-   - Why: BFOQ is narrow and never covers race or colour. In construction search, assume it doesn't apply.
+   - Why: BFOQ is narrow and never covers race or colour. In executive search, assume it doesn't apply.
 
 3. Before a client runs a background check through a screening company, the FCRA requires:
    - Verbal consent
@@ -264,14 +264,14 @@ At Eden, the client runs background checks with its own provider. We track the s
    - Can you show me your passport?
    - Why: Ask about authorisation, never citizenship or documents. The I-9 is the employer's job after hire.
 
-6. You're placing a PM in Washington. The client asks you to find out what she earns now. Your move?
+6. You're placing a marketing director in Washington. The client asks you to find out what she earns now. Your move?
    - Ask, it's standard
    - **Check Washington's salary-history rules; ask about expectations instead** (answer)
    - Ask her references
    - Guess from her title
    - Why: Washington restricts salary-history questions. Ask about expectations; let her volunteer more if she chooses.
 
-7. A rule that requires a degree from the last 10 years for a senior estimator is an example of:
+7. A rule that requires a degree from the last 10 years for a senior accountant is an example of:
    - Disparate treatment
    - **Disparate impact** (answer)
    - BFOQ
@@ -293,7 +293,7 @@ Greg's module runs 58 minutes in three chapters: laws pertaining to discriminati
 
 **1. A client says, 'I just want someone who'll fit in with the guys.' What's the risk, and what do you ask?**
 
-'Fit in' can hide sex, age or national-origin bias. Ask what fit means in behaviour: how the super runs foremen, handles subs, communicates with the owner's rep. Screen everyone on those.
+'Fit in' can hide sex, age or national-origin bias. Ask what fit means in behaviour: how the person leads their team, handles pushback from other departments, communicates with customers or senior leaders. Screen everyone on those.
 
 **2. Which questions from Greg's other modules does Eden no longer ask, and why?**
 
@@ -307,7 +307,7 @@ A reference check is our conversation with people the candidate named, with thei
 
 Any time a question touches what's lawful to ask, contracts and guarantees, background checks, recording, non-competes, immigration, or a client's request you're unsure about. Better a day's delay than a guess.
 
-**5. A client wants 'US citizens only' for a project manager. What do you do?**
+**5. A client wants 'US citizens only' for an IT project manager. What do you do?**
 
 Don't apply it. Ask whether there's a specific legal requirement (some government contract work), and check with Docket and counsel before the search goes further. Meanwhile ask every candidate the two lawful authorisation questions.
 

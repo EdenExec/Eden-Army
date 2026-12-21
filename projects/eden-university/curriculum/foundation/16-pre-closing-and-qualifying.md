@@ -10,7 +10,7 @@ You'll use Greg's closing techniques as small, honest confirmations at every ste
 
 ## Why it matters on an Eden desk
 
-Most offers at Eden don't die at the offer. They die weeks earlier, at a question nobody asked: the superintendent whose family won't leave Boise, the PM waiting on a December bonus, the GC that needs a drug screen and a 30-day start the candidate can't make. Pre-closing is how we match instead of sell. Every small close confirms fit or exposes a gap while it can still be fixed, and every gap you find early is a turndown or a counteroffer you don't have to fight later.
+Most offers at Eden don't die at the offer. They die weeks earlier, at a question nobody asked: the plant manager whose family won't leave Boise, the controller waiting on a December bonus, the hospital that needs a credential check and a 30-day start the candidate can't make. Pre-closing is how we match instead of sell. Every small close confirms fit or exposes a gap while it can still be fixed, and every gap you find early is a turndown or a counteroffer you don't have to fight later.
 
 ## Closing is a series of small yeses
 
@@ -26,7 +26,7 @@ At Eden this is the same idea as 'we no longer sell, we only match'. A close is 
 
 These are for the small decisions you ask for twenty times a day.
 
-- **If, then.** Never give something up without asking for something in return. A concession won too easily is rarely valued, and it usually invites the next request. 'If I present you to the GC, can you interview next week?' 'If I amend the agreement the way we discussed, will you sign it back by end of day?'
+- **If, then.** Never give something up without asking for something in return. A concession won too easily is rarely valued, and it usually invites the next request. 'If I present you to the VP, can you interview next week?' 'If I amend the agreement the way we discussed, will you sign it back by end of day?'
 - **Assumptive.** Proceed as if the small decision is already made. Know the line between assumptive and arrogant. 'Can you send it tonight, or do you need the weekend to update it?' instead of 'Can you send me your resume?'
 - **Alternate choice.** It's easier to pick one of two options than to argue, and a closed set is less overwhelming. 'Better to catch you on the drive home, or are you a morning person?'
 - **Answer a question with a question.** Use it when the answer doesn't matter yet, when you don't know the answer, or to get to the real issue. 'Would they pay relocation?' 'Possibly. What would you expect for relocation help?'
@@ -36,7 +36,7 @@ These are for the small decisions you ask for twenty times a day.
 
 These help with fees, gaps and fear. Use them to help someone see clearly, never to corner them.
 
-- **Value of time.** Clients don't pay for hours, they pay for quality: the reputation and relationships that make a superintendent trust your recommendation enough to take the call.
+- **Value of time.** Clients don't pay for hours, they pay for quality: the reputation and relationships that make a passive candidate trust your recommendation enough to take the call.
 - **Reduce to the ridiculous.** Break a gap into its smallest unit. A $2,000 gap is under $40 a week, about $1 an hour.
 - **Similar situation and Feel, Felt, Found.** People are more comfortable when there is strength in numbers. Feel: show you understand. Felt: others felt the same. Found: here is what they found on the other side. At Eden the story must be real and anonymised.
 - **Balance sheet.** Reasons to move on the left, hesitations on the right. If the list is honest and every hesitation gets resolved, you have your answer. It works best later in the process, and it's great for visual thinkers.
@@ -145,7 +145,7 @@ Log every pre-close answer in Crelate on the candidate record and the JO, so who
 
 **Getting an updated resume (Assumptive and Alternate choice)**
 
-> Can you send it over tonight, or would you rather take the weekend to add the hospital job?
+> Can you send it over tonight, or would you rather take the weekend to add the system migration you just led?
 
 **Candidate asks if relocation is covered (Question with a question)**
 
@@ -155,13 +155,13 @@ Log every pre-close answer in Crelate on the candidate record and the JO, so who
 
 > I can look at that. Tell me what's happened in the past with people leaving early?
 
-**PM has gone quiet after a good FTI ('Is it' close)**
+**Engineering manager has gone quiet after a good FTI ('Is it' close)**
 
-> Something's holding you back, and that's fine. Is it the drive to the jobsite? Is it the bonus timing? Is it not knowing who you'd report to? ... So if the pay meets or beats where you are, is there any reason you wouldn't take the second meeting?
+> Something's holding you back, and that's fine. Is it the drive to the office? Is it the bonus timing? Is it not knowing who you'd report to? ... So if the pay meets or beats where you are, is there any reason you wouldn't take the second meeting?
 
-**Superintendent afraid to leave after 14 years (Walking down the street)**
+**Nurse manager afraid to leave after 14 years (Walking down the street)**
 
-> Picture this. You don't work anywhere today. Left side of the street, your current company offers the job you have now, same title, same pay. Right side, this GC offers the general super role. Which way do you walk?
+> Picture this. You don't work anywhere today. Left side of the street, your current company offers the job you have now, same title, same pay. Right side, this hospital system offers the director role. Which way do you walk?
 
 **Client wants $2,000 under the candidate's number (Reduce to the ridiculous)**
 
@@ -199,7 +199,7 @@ Log every pre-close answer in Crelate on the candidate record and the JO, so who
 
 ## Drill: Six-area pre-close on a live deal
 
-1. Pick a candidate at FTI or later stage (for example a PM relocating from Boise to a GC in Tacoma for a hospital job).
+1. Pick a candidate at FTI or later stage (for example an operations director relocating from Boise to a logistics firm in Tacoma).
 2. Run a 30-minute pre-close call covering all six areas. Use at least one 'Is it' question and one Conditional close. Use only Eden-safe family questions.
 3. Re-score their CLAMPS and compare with the screen.
 4. Call the hiring authority and cover client-side relocation, motivations, timeline, approvals and screens.
@@ -210,9 +210,9 @@ Log every pre-close answer in Crelate on the candidate record and the JO, so who
 
 ## Role-play
 
-**You face:** the candidate. You're pre-closing a finalist two days after a strong second interview with a commercial GC in Tacoma. The client wants to make an offer next week. You need all six pre-closing areas covered before you go back to the client.
+**You face:** the candidate. You're pre-closing a finalist two days after a strong second interview with a medical device manufacturer in Tacoma. The client wants to make an offer next week. You need all six pre-closing areas covered before you go back to the client.
 
-**Persona:** Dana Pruitt (made up), project manager at a regional GC in Boise, 11 years in, running a medical office building. Warm and keen, but vague. Hidden concerns she won't volunteer: her annual bonus pays out in 7 weeks, she has a second interview with a competitor on Friday, and she's never resigned from anywhere. She'll answer honestly if asked well, and will get guarded if asked about family directly.
+**Persona:** Dana Pruitt (made up), quality engineering manager at a food manufacturer in Boise, 11 years in, running quality for two production lines. Warm and keen, but vague. Hidden concerns she won't volunteer: her annual bonus pays out in 7 weeks, she has a second interview with a competitor on Friday, and she's never resigned from anywhere. She'll answer honestly if asked well, and will get guarded if asked about family directly.
 
 **Goal:** Cover relocation, the people involved in the decision, CLAMPS motivations, timeline (other interviews, notice, bonus), and plant the counteroffer conversation, without pressure and without asking prohibited personal questions. End with agreed next steps.
 
@@ -228,8 +228,8 @@ Log every pre-close answer in Crelate on the candidate record and the JO, so who
 
 ## Check yourself
 
-1. A precon manager asks, 'Would they pay my relocation?' You don't know yet. What's the best move?
-   - Say yes, most GCs do
+1. A finance manager asks, 'Would they pay my relocation?' You don't know yet. What's the best move?
+   - Say yes, most companies do
    - **Ask what relocation help she'd expect, in dollars, before you go to the client** (answer)
    - Tell her it's too early to discuss
    - Promise to get her full relocation
@@ -270,7 +270,7 @@ Log every pre-close answer in Crelate on the candidate record and the JO, so who
    - A counteroffer
    - Why: Walking down the street exists to remove the comfort factor that fear creates.
 
-7. A superintendent stops returning calls after a strong FTI. What's the Eden version of the Take Away?
+7. A sales director stops returning calls after a strong FTI. What's the Eden version of the Take Away?
    - Tell him the client is furious
    - **Tell him you'll let the client keep moving with others unless he calls by end of day, and mean it either way** (answer)
    - Keep calling daily until he answers
@@ -294,7 +294,7 @@ Greg's run time is 108 minutes across three chapters (25, 38, 45). On the page t
 
 If I send it, will you (1) set a 20-minute call tomorrow when you can talk freely, (2) send me your current resume so I can match it to the client's must-dos, and (3) tell me after reading it whether it's a yes or no for a first conversation?
 
-**2. A GC wants to run a search contingent. What can you ask for in return?**
+**2. A client wants to run a search contingent. What can you ask for in return?**
 
 Exclusivity for a set window (Greg's example is 10 business days), direct access to the hiring authority for intake and feedback, a committed interview turnaround (for example 48 hours), and agreement to Eden's standard terms. Any variation from standard terms goes to Kev and Nick.
 
@@ -308,7 +308,7 @@ Is it the fee? Is it the guarantee wording? Is it that someone above you needs t
 
 **5. Use Reduce to the ridiculous on a client asking for a fee cut.**
 
-Teach the method, not a rate: break the difference into a per-week or per-day number against the cost of the seat sitting empty (a $200,000-a-year project executive's job unfilled costs the client far more each week than the fee difference). Rates are Eden's standard terms; Kev and Nick set exceptions.
+Teach the method, not a rate: break the difference into a per-week or per-day number against the cost of the seat sitting empty (a $200,000-a-year VP of sales seat unfilled costs the client far more each week than the fee difference). Rates are Eden's standard terms; Kev and Nick set exceptions.
 
 **6. Why is Feel, Felt, Found so persuasive?**
 

@@ -12,7 +12,7 @@ You will open every RP with Greg's Four C's, pick the right approach (direct, in
 
 ## Why it matters at Eden
 
-Fifteen RPs a day is Eden's standard, and a candidate decides in about 15 seconds whether to keep listening. The superintendents and PMs our clients want are working, paid fairly and mostly content. They don't read job boards. They answer the recruiter whose first sentence is worth hearing and whose story is specific. This module is the craft behind the number.
+Twenty RPs a day (100 a week, on track by noon) is Eden's standard, and a candidate decides in about 15 seconds whether to keep listening. The plant managers, controllers, nurse leaders and engineers our clients want are working, paid fairly and mostly content. They don't read job boards. They answer the recruiter whose first sentence is worth hearing and whose story is specific. This module is the craft behind the number.
 
 ## Active and passive candidates
 
@@ -26,20 +26,20 @@ Clients pay us to find, evaluate, attract and land people they wouldn't meet on 
 - Benefits: performing well, paid fairly and fairly satisfied. That's exactly who clients want. They don't talk to every recruiter, but they do partner with a select few.
 - Challenges: you need a great hook. You must understand what they want to accomplish with a move. They're more likely to back out during the process.
 
-In construction the best superintendents are almost always passive. They're on a job, with a schedule and a crew who depend on them. That's why CLAMPS matters. You won't move a passive super with money alone. You need to know which of Location, Advancement, Money, People and Security actually drives them.
+In every industry the best people are almost always passive. A plant manager is halfway through a line expansion, a controller is in the middle of year-end close, a nurse manager has a unit that depends on her. That's why CLAMPS matters. You won't move a passive candidate with money alone. You need to know which of Location, Advancement, Money, People and Security actually drives them.
 
 ## Six objectives for every RP
 
 Greg's objectives must be V.M.A.: Valuable, Measurable and Achievable. Every recruiting call has six. If you only chase the first, most of your calls are failures. If you chase all six, almost none are.
 
 1. **Recruit the candidate,** for your priority search, another of your JOs, or a podmate's. Recruiting doesn't mean they resign tomorrow. It means they're open to considering a move.
-2. **Learn enough to know what to call them about, and when.** If not this, what? If not now, when? What insight can you bring next time: market pay, competitor news, backlog?
+2. **Learn enough to know what to call them about, and when.** If not this, what? If not now, when? What insight can you bring next time: market pay, competitor news, growth plans?
 3. **Get referrals directly, or gather names indirectly:** the structure of their team, recent hires, new promotions. That feeds the Name Game and your depth charts.
-4. **Uncover client development opportunities.** Even a field engineer can tell you that their company just won a $200M hospital and has no super for it. That's an MP.
+4. **Uncover client development opportunities.** Even a staff accountant can tell you that their company just acquired a competitor and has no one to run the integration. That's an MP.
 5. **Gather information that makes you smarter:** new projects, mergers, trends, terminology. That's industry intel.
 6. **Follow up with an email or card,** so they can find you when they're ready.
 
-Log all six in Crelate. The RP counts toward your 15 either way, but the notes are what make the next call good.
+Log all six in Crelate. The RP counts toward your 20 either way, but the notes are what make the next call good.
 
 ## Script it, and open with the Four C's
 
@@ -51,10 +51,10 @@ Log all six in Crelate. The RP counts toward your 15 either way, but the notes a
 A script is preparation, not a recital. Learn it until it sounds like you.
 
 **Greg's Four C's** build trust and legitimacy early:
-1. **Concise introduction:** your name, Eden, your niche, and one credibility point. Use the Backpack Theory: pack only essentials. For example: "Mike, this is Sam with Eden. I'm an executive recruiter who places superintendents and project managers with commercial GCs across the Northwest."
-2. **Clear purpose:** why you're calling, early. Greg's favourite is two-fold: a senior opportunity for a top client, and learning enough about their situation to know when and about what to call in future. Or confirm something specific: "I understand you ran the medical office building on the east side. Is that right?"
+1. **Concise introduction:** your name, Eden, your niche, and one credibility point. Use the Backpack Theory: pack only essentials. For example: "Mike, this is Sam with Eden. I'm an executive recruiter who places plant and operations leaders with food and consumer-goods manufacturers across the Northwest."
+2. **Clear purpose:** why you're calling, early. Greg's favourite is two-fold: a senior opportunity for a top client, and learning enough about their situation to know when and about what to call in future. Or confirm something specific: "I understand you led the ERP conversion at the credit union last spring. Is that right?"
 3. **Compelling connect:** the answer to "Why should I listen to you?" Say why they should want to talk to you, not why you want to talk to them. Candidates value career development, competitive insight, pay information, and tips on increasing their value.
-4. **Call to action:** a specific next step with two options, never open-ended. For example: "Does now work, or shall I call you after you're off site tonight?" Or Greg's version: "I have five questions that will tell us both if now is even the right time."
+4. **Call to action:** a specific next step with two options, never open-ended. For example: "Does now work, or shall I call you after your shift ends tonight?" Or Greg's version: "I have five questions that will tell us both if now is even the right time."
 
 Learn each contact's best time to talk (morning, midday or evening) and set exact times: "Tuesday at 6:15 your time?"
 
@@ -69,7 +69,7 @@ The body of the direct and indirect presentations is similar. What differs is th
 **Indirect.** Present the role, then either ask for referrals ("Who do you know who'd be a fit?") or set it aside and turn to them: "Let's put that on hold. How does your background compare to what I just described?"
 - Benefits: it sets up a collaborative conversation instead of plugging them into a role. It's good when you're unsure they fit. It adds control, because the candidate has to ask to be considered.
 - Challenges: it's hard to get referrals before you've shown reciprocity, and calls run longer.
-- Transition questions get them talking about their favourite subject, themselves: an open, high-gain question that's easy to answer. Then stop talking. For example: "What's the most complex job you've run start to finish?"
+- Transition questions get them talking about their favourite subject, themselves: an open, high-gain question that's easy to answer. Then stop talking. For example: "What's the most complex project you've led start to finish?"
 
 **Market Mastery.** No job is the hook. You and Eden are. You act as a consultant: your market knowledge, your reach and the value of having a recruiter like you aligned with them.
 - Benefits: you're truly acting as a consultant, and it works when you have no live JO to cite.
@@ -82,13 +82,13 @@ Greg says there's no one right approach. Choose by search, market and candidate.
 **Greg's three guiding principles:**
 1. Don't share the client's name before you share the client's story.
 2. Look at the client through the candidate's eyes.
-3. Turn soft statements into hard facts. "They're a great place to work" is soft. "They've had zero superintendent turnover in four years, and every super gets a company truck and a profit share paid each quarter" is hard.
+3. Turn soft statements into hard facts. "They're a great place to work" is soft. "They've had zero plant manager turnover in four years, and every manager gets a profit share paid each quarter" is hard.
 
 **The four pillars, in order of strength:**
 
 **1. The company:** size, years in business, growth, location, culture. A good recruiter can argue the benefits of any company type:
-- **Smaller GC:** more than a number, a family feel, straight to the owner with an idea, recognised for individual wins, and fast to move up.
-- **Larger GC:** more seats to advance into, more than one path through divisions and regions, and a name that helps establish you.
+- **Smaller company:** more than a number, a family feel, straight to the owner with an idea, recognised for individual wins, and fast to move up.
+- **Larger company:** more seats to advance into, more than one path through divisions and regions, and a name that helps establish you.
 - **New firm or new division:** ground floor, visible to leadership, potential equity, building the systems, rising as layers are added, and close to the decision makers.
 - **Established firm:** has survived cycles, so it's stable and secure. Strong finances, clients and brand. Tenured people to learn from. A quality reputation.
 - **Fast-growing firm:** a career path into roles that don't exist yet, expanded responsibility, and a market that is responding.
@@ -115,7 +115,7 @@ Location (big metro or small town) and culture (focused, professional, no drama,
 - The search itself is confidential: a replacement, or a confidential project.
 - The client's name and reputation precede them, for better or worse.
 
-**If you keep it confidential,** say why without implying you don't trust them. The story of where they've been, where they're going and what that means for the candidate is as compelling as the name on the door. Watch the details, too. "A 70-year-old employee-owned GC in Boise with a new healthcare division" may name the client by accident.
+**If you keep it confidential,** say why without implying you don't trust them. The story of where they've been, where they're going and what that means for the candidate is as compelling as the name on the door. Watch the details, too. "A 70-year-old employee-owned distributor in Boise with a new medical-supply division" may name the client by accident.
 
 **Bridge into the presentation:** "Let me start by sharing who I'm working with and why they've engaged me, and we'll go from there."
 
@@ -155,17 +155,17 @@ Location (big metro or small town) and culture (focused, professional, no drama,
 
 ## Scripts
 
-**Four C's opening to a passive superintendent**
+**Four C's opening to a passive plant manager**
 
-> Mike, this is Sam with Eden. I'm an executive recruiter who places superintendents and project managers with commercial and healthcare GCs across the Northwest. My purpose is two-fold. I'm working on a senior superintendent role for one of my top clients, and I want to learn enough about your situation to know when, and about what, I should call you in the future. I'm not assuming you're looking to move, but their story is unique and worth a couple of minutes. Does now work, or is after you're off site tonight better?
+> Mike, this is Sam with Eden. I'm an executive recruiter who places plant and operations leaders with food and consumer-goods manufacturers across the Northwest. My purpose is two-fold. I'm working on a senior plant manager role for one of my top clients, and I want to learn enough about your situation to know when, and about what, I should call you in the future. I'm not assuming you're looking to move, but their story is unique and worth a couple of minutes. Does now work, or is after your shift ends tonight better?
 
 **Clear purpose by confirming a fact**
 
-> I understand you were the super on the four-story medical office building that topped out this fall. Is that right?
+> I understand you led the ERP conversion at the credit union that went live this fall. Is that right?
 
 **Market Mastery opening (no live JO)**
 
-> I won't pretend I have a job for you today. What I do is talk to superintendents and the GCs who hire them all day, every day across the Northwest, so I know what the market pays, who's winning work and who's about to need a super like you. I'd like to be the one recruiter you trust when the time's right. Can I ask you three quick questions about where you want to be in five years?
+> I won't pretend I have a job for you today. What I do is talk to nurse leaders and the hospital systems who hire them all day, every day across the Northwest, so I know what the market pays, who's growing and who's about to need a leader like you. I'd like to be the one recruiter you trust when the time's right. Can I ask you three quick questions about where you want to be in five years?
 
 **Direct close**
 
@@ -173,15 +173,15 @@ Location (big metro or small town) and culture (focused, professional, no drama,
 
 **Indirect transition**
 
-> Let's put that on the back burner for a second. Tell me about the most complex job you've run start to finish. What made it hard?
+> Let's put that on the back burner for a second. Tell me about the most complex project you've led start to finish. What made it hard?
 
 **Selling the boss (hard facts)**
 
-> You'd report straight to the GM. He came up as a superintendent himself, still walks every job on Fridays, and the last two supers who worked for him both made general super within three years. He told me his goal is to replace himself in the field.
+> You'd report straight to the CFO. She came up as a controller herself, still sits in on every month-end review, and the last two controllers who worked for her both made VP of finance within three years. She told me her goal is to replace herself.
 
 **Selling the position (not reading the JD)**
 
-> Most PMs at GCs this size hand off at substantial completion and never see the owner again. Here you own the job from precon through warranty, you sit in on the pursuit, and the PMs who do that well have moved to project executive in about three years.
+> Most account executives at distributors this size hand off after the sale and never see the customer again. Here you own the account from first meeting through renewal, you sit in on pricing strategy, and the reps who do that well have moved to regional sales manager in about three years.
 
 **Keeping the client's name confidential**
 
@@ -189,14 +189,14 @@ Location (big metro or small town) and culture (focused, professional, no drama,
 
 ## Eden take
 
-- Every RP counts toward 15 a day and 75 a week, on track by noon. Greg's six objectives are what make a no still count.
+- Every RP counts toward 20 a day and 100 a week, on track by noon. Greg's six objectives are what make a no still count.
 - Score CLAMPS (Location, Advancement, Money, People, Security, 0 to 5) on every real conversation and log it in Crelate. The pillar you lead with comes from the CLAMPS score, not from habit.
-- Objective 4 is flip-marketing fuel. A candidate who mentions a new job won, or a super leaving, is an MP to make the same day.
+- Objective 4 is flip-marketing fuel. A candidate who mentions a new contract won, or a leader leaving, is an MP to make the same day.
 - Referrals and names feed the depth chart for every JO. Own the names (the Name Game).
 - We match, we don't sell. Recruit broadly with the story, then screen hard against the must-dos. Don't coax someone toward a role that doesn't fit them.
-- Every hard fact must be true and current. Check backlog, turnover and promotion claims with the client at intake (Module 6, the sizzle and people areas).
+- Every hard fact must be true and current. Check growth, turnover and promotion claims with the client at intake (Module 6, the sizzle and people areas).
 - Market Mastery accolades must be real: Eden's actual track record, never an invented placement story.
-- Seven Pillars: Growth (a student of the craft, scripting and refining) and Discipline (the same quality on the 75th RP as the first).
+- Seven Pillars: Growth (a student of the craft, scripting and refining) and Discipline (the same quality on the 100th RP as the first).
 
 ## Pitfalls
 
@@ -211,15 +211,15 @@ Location (big metro or small town) and culture (focused, professional, no drama,
 - Measuring an RP only on "Are they interested?" and skipping referrals, intel and timing.
 - Selling a small town's schools or a spouse's job prospects unprompted. Let the candidate raise home life.
 
-## Drill: Script one search, call fifteen
+## Drill: Script one search, call twenty
 
 1. Pick your priority JO. Write a Four C's opening and test it with the Backpack Theory. Cut anything that isn't essential.
 2. Write the body: one hard-fact statement each for the company (using the matching company type), the boss and the position, plus a one-line comp holding statement. No client name.
 3. Write one direct close, one indirect transition question, and a Market Mastery opener.
-4. Run 15 RPs in one Power Hours block: direct on the first half, indirect on the second.
+4. Run 20 RPs across your Power Hours blocks: direct on the first half, indirect on the second.
 5. Log all six objectives and a CLAMPS score in Crelate for every conversation. Then tally the conversations, referrals, names, BD leads and booked follow-ups by approach.
 
-**Proof:** Your one-page script in the JO notes, and the Crelate log of 15 RPs with a tally comparing the direct and indirect results, reviewed at Friday's scorecard.
+**Proof:** Your one-page script in the JO notes, and the Crelate log of 20 RPs with a tally comparing the direct and indirect results, reviewed at Friday's scorecard.
 
 ## Check yourself
 
@@ -232,19 +232,19 @@ Location (big metro or small town) and culture (focused, professional, no drama,
 
 Answer: B. Greg's answer. Say why they'd want to talk to you, not why you want to talk to them.
 
-**2. A project manager says, "Can't talk now." Which call to action is best?**
+**2. A regional operations director at a logistics firm says, "Can't talk now." Which call to action is best?**
 
 - A. "No problem, I'll try you sometime."
 - B. "When's good for you?"
-- C. "Understood. Is tomorrow at 7:00 before you head to site better, or Thursday at 6:00 on your way home?"
+- C. "Understood. Is tomorrow at 7:00 before your first meeting better, or Thursday at 6:00 on your way home?"
 - D. "I'll email you the job description."
 
 Answer: C. Specific, with two choices. Greg warns against leaving the time open-ended.
 
-**3. A superintendent says no to your role in 30 seconds. Which result still makes the RP a success under Greg's objectives?**
+**3. A senior software engineer says no to your role in 30 seconds. Which result still makes the RP a success under Greg's objectives?**
 
 - A. None. It was a no.
-- B. He tells you his GC just lost its precon director, names two strong supers on his last job, and says to call him after his job closes in May.
+- B. He tells you his company just lost its VP of engineering, names two strong engineers from his last team, and says to call him after his product launch in May.
 - C. He asks you to stop calling
 - D. You sent the job description anyway
 
@@ -271,7 +271,7 @@ Answer: D. Greg's quiz answer is both B and C.
 **6. Which is the strongest hard fact for "they reward hard work"?**
 
 - A. "There's no punch clock, and people have balance."
-- B. "Every super who brings a job in under budget splits a bonus with his crew, paid at closeout."
+- B. "Every plant manager who beats the annual cost target splits a bonus with the team, paid in January."
 - C. "They do annual reviews."
 - D. "They're known as a great place to work."
 
@@ -315,8 +315,8 @@ Answer: B. No signed agreement is one of Greg's reasons to keep the name confide
 ## Roleplay
 
 - **Role:** candidate
-- **Setup:** Cold RP to a passive senior superintendent for a project superintendent role at a growing healthcare GC (a confidential client, with a contingent agreement just signed). You have about eight minutes.
-- **Persona:** Tom Reyes (made up), senior superintendent at a large national GC, 14 years in the industry, currently running a $90M hospital tower. Polite but busy and a bit guarded. Hidden: he's been passed over for general super twice, hates the 70-minute commute, and is loyal to his assistant super. CLAMPS drivers are Advancement 5, Location 4, People 4, Money 2, Security 2. He'll ask "Who's the client?" and "What does it pay?" early.
+- **Setup:** Cold RP to a passive senior nurse manager for a director of nursing role at a growing regional hospital system (a confidential client, with a contingent agreement just signed). You have about eight minutes.
+- **Persona:** Tom Reyes (made up), senior nurse manager at a large hospital system, 14 years in nursing, currently running a 40-bed ICU. Polite but busy and a bit guarded. Hidden: he's been passed over for director twice, hates the 70-minute commute, and is loyal to his charge nurses. CLAMPS drivers are Advancement 5, Location 4, People 4, Money 2, Security 2. He'll ask "Who's the client?" and "What does it pay?" early.
 - **Goal:** Open with the Four C's, choose and use an approach, present the company, boss and position with hard facts (and the comp last), keep the client's name confidential, and leave with a booked follow-up or an interest in hearing more, plus at least one referral or piece of intel.
 - **Scored on:**
   - Four C's opening delivered in under 30 seconds, with a two-option call to action
@@ -335,7 +335,7 @@ NLE runs three chapters (29, 20 and 39 minutes). Greg's facilitator guide asks t
 
 **1. Are most of the candidates you recruit active or passive? How do you find the target pool?**
 
-Passive, almost always, for superintendents, PMs and precon leaders. Find them by mapping competitors' active jobs (permits, project news, owner announcements), from depth charts, from LinkedIn and ZoomInfo through Scout, and above all from referrals gathered on every RP.
+Passive, almost always, for the leaders and specialists our clients pay us to find. Find them by mapping competitors' teams and news (expansions, acquisitions, new sites, leadership changes), from depth charts, from LinkedIn and ZoomInfo through Scout, and above all from referrals gathered on every RP.
 
 **2. What's the clear purpose of your RPs, and how do you say it?**
 
@@ -343,7 +343,7 @@ Look for Greg's two-fold purpose in their own words: the opportunity for a top c
 
 **3. How do you deliver the Compelling Connect?**
 
-From the candidate's side: market pay insight, which GCs are winning work, where careers like theirs go, and a recruiter who will only call with things that fit. Not "I need a super for my client."
+From the candidate's side: market pay insight, which companies are growing, where careers like theirs go, and a recruiter who will only call with things that fit. Not "I need a controller for my client."
 
 **4. What benefits does a passive candidate get from knowing you, even if they never move?**
 
@@ -355,13 +355,13 @@ No wrong answer. Push for a reason tied to the search: direct for a one-off urge
 
 **6. Give two indirect transition questions.**
 
-They should be open, about the candidate, high-gain and easy to answer. For example: "What's the most complex job you've run start to finish?" and "What would you change about how your company runs its field teams?"
+They should be open, about the candidate, high-gain and easy to answer. For example: "What's the most complex project you've led start to finish?" and "What would you change about how your company runs your team?"
 
 **7. What accolades could you use in a Market Mastery opener?**
 
-Only true ones: Eden's focus on construction, the roles and markets we place, the offices in Boise and Vancouver, the depth of our network, and real, anonymised outcomes. The trainer confirms the approved list with Kev or Nick.
+Only true ones: Eden's search track record, the industries, roles and markets we place, the offices in Boise and Vancouver, the depth of our network, and real, anonymised outcomes. The trainer confirms the approved list with Kev or Nick.
 
-**8. Benefits for a candidate of a small, young GC, and of a large, established one?**
+**8. Benefits for a candidate of a small, young company, and of a large, established one?**
 
 Small or new: access to the owner, visibility, ground-floor growth, broader responsibility, possible equity. Large or established: stability through cycles, more seats and paths, resources, mentors, and a name that carries weight on a resume.
 
@@ -387,5 +387,5 @@ Decide by Greg's four reasons and the client's permission. Use the story-first s
 - Ethics: Market Mastery accolades and every hard fact must be real and current. No invented placements or stats. Check claims with the client.
 - Confidentiality: decide with the client, and note it on the JO in Crelate, whether we may name them on RPs. Tie this to the open-recruiting permission in Module 7.
 - Pay: where state pay-transparency laws (for example Washington) or the client's own posting make a range public, recruiters may need to share it when asked. See Module 10 and check with Docket.
-- NLE's examples (biotech, wealth management, PR and advertising firms, sales roles) are all replaced with construction examples. Greg's frameworks are unchanged.
+- NLE's examples (biotech, wealth management, PR and advertising firms, sales roles) are replaced with examples from a rotating mix of industries, so the lesson works on any desk. Sector detail belongs in the sector deep dives. Greg's frameworks are unchanged.
 - Bridger's notes were full here. The new items come from the guides: the third call-to-action option, the established-company benefits, the basic and enhanced scripts, the benefits of naming the client, the confidentiality script, and the passive back-out risk.

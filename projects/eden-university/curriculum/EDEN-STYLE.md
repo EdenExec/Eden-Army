@@ -10,7 +10,7 @@ Rules for using the source:
 
 ## Who Eden is
 
-Eden Partner Group (Eden Executive Search) is an executive search firm built on construction. It places people with:
+Eden Partner Group (Eden Executive Search) is an executive search firm. It was built on construction and now trains its recruiters to search in any industry. Its construction desk places people with:
 - **General contractors (GCs):** commercial, multifamily, healthcare, data centers, heavy civil.
 - **Self-perform and MEP subcontractors.**
 - **Owners and developers, and owners' reps.**
@@ -33,7 +33,7 @@ Use these, and translate NLE's words into them.
 
 ### The numbers and the desk
 
-- **RP, the recruiting presentation:** a call to a candidate about an opportunity, logged in Crelate. The standard is 15 a day and 75 a week, on track by noon.
+- **RP, the recruiting presentation:** a call to a candidate about an opportunity, logged in Crelate. The standard is 20 a day and 100 a week, on track by noon (Kev, 21 Dec 2026: the floor moved from 15 to 20).
 - **MP, the marketing presentation:** a call to a hiring authority about a candidate. NLE's "marketing call" and "MPC presentation" are MPs.
 - **MPC:** most placeable candidate, the same as NLE.
 - **Flip marketing:**
@@ -97,7 +97,7 @@ Each pillar builds on the one before.
 ## The six Recruiter Must-Dos
 
 1. **Plan the week ahead.** On Sunday: leads built, calendar set, thinking done.
-2. **Don't chase the day.** 15 RPs, on track by noon.
+2. **Don't chase the day.** 20 RPs, on track by noon.
 3. **Audit your inventory.** Chop tomorrow's wood today.
 4. **Seek to build your own book.** Be the CEO of your own desk.
 5. **Autopsy your work.** Take the scorecard seriously and write the weekly autopsy.
@@ -136,10 +136,19 @@ Proposed new chapters:
 
 ## How to adapt a lesson
 
-- **Rewrite every example for construction search.**
-  - "A software engineer at a tech firm" becomes a senior superintendent at a regional GC, or a precon manager on a data-center job.
-  - Make the client's hiring authority a VP of operations, a GM or a project executive, not HR.
-- **Swap generic numbers for Eden's.** Make 15 RPs a day the activity standard. Where NLE gives a different metric, keep it as "NLE's benchmark" next to Eden's.
+- **Core lessons are for any industry (Kev, 21 Dec 2026).** Eden University teaches search that works in every sector. Sector knowledge lives in separate **sector deep dives** (construction first), not in the core tracks.
+  - Rotate examples across industries so no one sector dominates. Use a mix like:
+    - a plant manager at a food manufacturer
+    - a controller at a regional bank
+    - a nurse manager at a hospital system
+    - a senior software engineer at a SaaS company
+    - a VP of sales at a distributor
+    - a project manager at a general contractor
+    - a regional operations director at a logistics firm
+  - Construction can appear as one example among many, never as the default.
+  - Make the client's hiring authority the person who owns the outcome (a VP of operations, a GM, a CFO, a department head), not HR.
+  - Avoid sector jargon in the core lessons. Where a sector term helps, explain it in plain words.
+- **Swap generic numbers for Eden's.** Make 20 RPs a day the activity standard. Where NLE gives a different metric, keep it as "NLE's benchmark" next to Eden's.
 - **Speak Eden's process.** Use the RP and MP, the PTC, the FTI, the submittal packet, the lockdown call, Crelate stages, CLAMPS, the must-dos and flip marketing.
 - **Use matching language for closing.** We match, we don't push. Closing means removing surprises and confirming fit, not pressure.
 - **Fees and terms.**
@@ -149,7 +158,7 @@ Proposed new chapters:
 
 ### Ethics and law: Eden's lines
 
-- **Never invent a placement story, a candidate or a "prior call".** Stories are real and anonymised.
+- **Never invent a placement story or a candidate, and never tell a candidate or client about a conversation that did not happen.** Stories are real and anonymised. (Front-desk plays are a separate thing: see Gatekeepers.)
 - **Never ask about:**
   - spouse income, children, marital status or birthdays
   - age, religion, health or pregnancy
@@ -157,7 +166,10 @@ Proposed new chapters:
 - **Ask instead:** "Is there anyone else involved in this decision?" and "What would need to be true at home for a move to work?"
 - **Background checks need written disclosure and authorisation (FCRA).** Anything legal is "check with Docket and counsel".
 - **Recording a call:** check the state's consent rules first.
-- **Gatekeepers:** be direct and honest. No pretexting.
+- **Gatekeepers and getting names: be creative (Kev, 21 Dec 2026).** Don't be stuffy. Greg's front-desk plays (playing it curious or a little confused, "I need to get something to him", "his office asked me to call back", calling another department, the pattern interrupt) are fair game. Teach them with confidence and a light touch. Three hard lines still hold:
+  - Never pretend to be a specific real person, a client or a government agency.
+  - Never use a ruse to get personal or protected data: home addresses, pay records, health, IDs.
+  - Never mislead a candidate or a client about the job, the client or a placement. Creativity is for getting through the front desk, not for the match.
 
 ### Format and voice
 

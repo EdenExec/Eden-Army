@@ -12,7 +12,7 @@ You will be able to explain every critical element of a search agreement in plai
 
 ## Why it matters at Eden
 
-Murphy's Law runs through Greg's workbook: if anything can go wrong, it will. In search it usually goes wrong in the paperwork. Think of a candidate hired by the client's sister company, a superintendent who quits in week three, or an unpaid invoice. A recruiter who can explain Eden's agreement clearly sounds like a consultant. One who guesses commits the firm to terms it never agreed. This is Level 4: the CEO of your desk knows the contract, and knows where their authority stops.
+Murphy's Law runs through Greg's workbook: if anything can go wrong, it will. In search it usually goes wrong in the paperwork. Think of a candidate hired by the client's sister company, a plant manager who quits in week three, or an unpaid invoice. A recruiter who can explain Eden's agreement clearly sounds like a consultant. One who guesses commits the firm to terms it never agreed. This is Level 4: the CEO of your desk knows the contract, and knows where their authority stops.
 
 ## Know the agreement before you sell it
 
@@ -35,7 +35,7 @@ There are three common bases:
 
 NLE's sample clause sets the fee as a percentage of first-year total identifiable compensation, including a reasonable estimate of bonuses and incentives.
 
-**Why it matters in construction:** a superintendent or PM package often carries real value outside base. Examples are a truck or car allowance, a fuel card, per diem, a project completion or profit bonus, and a sign-on bonus. Whether each one counts depends on how Eden's agreement defines compensation. Know the definition before you estimate a fee. Also capture every component at intake (Module 6), because you'll need them for both the offer and the invoice.
+**Why it matters in every industry:** many packages carry real value outside base. Think of a regional sales director's commission plan, a controller's annual bonus, a software engineer's equity, a field leader's car allowance, and a sign-on bonus. Whether each one counts depends on how Eden's agreement defines compensation. Know the definition before you estimate a fee. Also capture every component at intake (Module 6), because you'll need them for both the offer and the invoice.
 
 ## Payment schedule and payment terms
 
@@ -59,7 +59,7 @@ Why this matters at Eden: the lockdown call and Resignation to Day 90 work exist
 
 NLE's sample clause makes the fee payable if a candidate you introduced goes to work for the client or an affiliate within a set period (one year in the example) after your most recent communication about that candidate. Two phrases do the work:
 
-- **"You or your affiliate"** covers a sister company, the parent, or a satellite office hiring your candidate. In construction that's real. A GC's self-perform concrete company, its Denver branch, or the developer arm can all hire the superintendent you presented to the Boise office.
+- **"You or your affiliate"** covers a sister company, the parent, or a satellite office hiring your candidate. That's real in every sector. A manufacturer's sister plant, a bank's holding company or a hospital system's clinic group can all hire the candidate you presented to one location.
 - **"Within one year after our most recent communication"** covers a client who passes on your candidate, then hires them directly six months later.
 
 This is why every submittal must be logged in Crelate with the date, the JO and the hiring authority. If it isn't logged, it's hard to prove. The submittal packet and cover page are your record.
@@ -97,19 +97,19 @@ Greg's facilitator guide lists more points every firm must decide. At Eden, recr
 - **Hands-off (non-solicitation).** Do we agree not to recruit out of a client? For how long, starting when? Is it different for contingent and retained? This shapes your depth charts and the Name Game.
 - **Right of first refusal.** Do we give clients first look at candidates, and how long do they have for a go/no-go?
 - **Expenses.** Travel, background checks, behavioural assessments: who pays?
-- **Trailing hires.** The superintendent you placed brings over his favourite assistant super and project engineer. Is there a fee, and within what window?
-- **Change of spec.** The client turns the senior PM search into a project executive search. Is that a new agreement, or a switch allowed within a timeframe?
+- **Trailing hires.** The controller you placed brings over her favourite senior accountant and FP&A analyst. Is there a fee, and within what window?
+- **Change of spec.** The client turns the senior software engineer search into an engineering manager search. Is that a new agreement, or a switch allowed within a timeframe?
 - **Interview travel.** Who pays for an out-of-town candidate's visit, and does the client want us at in-person interviews?
 - **Cancellation.** Is anything owed if the client cancels or fills the role themselves?
 - **Replacement at a higher salary.** Is there an extra fee on the difference?
-- **Client paper.** Will we sign the client's own vendor or recruiting agreement? Large GCs and owners often insist on it. Never sign or agree to one yourself. It goes to Docket, then Kev and Nick.
+- **Client paper.** Will we sign the client's own vendor or recruiting agreement? Large companies, hospital systems and banks often insist on it. Never sign or agree to one yourself. It goes to Docket, then Kev and Nick.
 
 ## Frameworks
 
 ### Greg's critical contractual elements
 
 1. Fee percentage: contingent, committed, multi-position, and flat fee, if ever.
-2. Fee basis: base, or first-year total identifiable compensation (bonus, sign-on, vehicle and other allowances).
+2. Fee basis: base, or first-year total identifiable compensation (bonus, commission, sign-on, car and other allowances).
 3. Payment schedule: timeframe milestones or performance milestones.
 4. Candidate ownership: "you or your affiliate", within a protection window after the last communication.
 5. Payment terms: on acceptance, on acceptance and resignation, after N days, or on the start date.
@@ -144,7 +144,7 @@ Greg's facilitator guide lists more points every firm must decide. At Eden, recr
 
 **Explaining why the affiliate clause exists**
 
-> That clause just covers one situation: if your Phoenix office or your concrete company hires someone we introduced to you here, it's treated the same as if you'd hired them. It protects the work we did and keeps things clean between us.
+> That clause just covers one situation: if your Phoenix office or one of your sister companies hires someone we introduced to you here, it's treated the same as if you'd hired them. It protects the work we did and keeps things clean between us.
 
 **Explaining the guarantee**
 
@@ -152,7 +152,7 @@ Greg's facilitator guide lists more points every firm must decide. At Eden, recr
 
 **Selling exclusivity**
 
-> On an exclusive search, every candidate, whether from another firm, a direct application or one of your PMs referring a buddy, comes through the same screen against your must-dos. Your team stops reading resumes that were never a fit, and you get one cover page per candidate showing how they measure up.
+> On an exclusive search, every candidate, whether from another firm, a direct application or one of your managers referring a former colleague, comes through the same screen against your must-dos. Your team stops reading resumes that were never a fit, and you get one cover page per candidate showing how they measure up.
 
 **Client asks to change a term**
 
@@ -167,7 +167,7 @@ Greg's facilitator guide lists more points every firm must decide. At Eden, recr
 - The numbers in this lesson are NLE's examples. At Eden, the only numbers you quote are Eden's standard terms, read from the current agreement. Kev and Nick set exceptions.
 - Docket is your first stop for any contract wording question. Recruiters explain the agreement; they don't draft or amend it.
 - Log every submittal in Crelate with the date and the hiring authority. Candidate ownership and the protection window only work if the record exists.
-- Capture every comp component at intake (truck allowance, per diem, bonus, sign-on). It drives the offer, the fee estimate and the invoice.
+- Capture every comp component at intake (base, bonus, commission, sign-on, car allowance, equity). It drives the offer, the fee estimate and the invoice.
 - The lockdown call and the Resignation to Day 90 work protect the guarantee period. A placement that sticks is the cheapest guarantee there is.
 - Know the hands-off terms for every client on your desk before you work their people into a depth chart. Ethics and contract both live here.
 - Seven Pillars: Transparency (state terms plainly) and Execution (follow through on the paperwork).
@@ -188,7 +188,7 @@ Greg's facilitator guide lists more points every firm must decide. At Eden, recr
 1. Get Eden's current contingent and rolling-retainer agreements from your pod leader.
 2. For each clause, write one plain-English sentence a VP of operations would understand: fee basis, schedule, payment terms, ownership, guarantee, remedy, exclusivity.
 3. Mark each of Greg's additional discussion points (hands-off, first refusal, expenses, trailing hires, change of spec, interview travel, cancellation, salary overage, client paper) as "in our agreement", "Kev and Nick decide" or "ask Docket".
-4. Take a made-up senior PM package (base, a bonus estimate, a truck allowance) and estimate the fee on the agreement's definition of compensation.
+4. Take a made-up regional sales director package (base, a commission estimate, a car allowance) and estimate the fee on the agreement's definition of compensation.
 5. Explain the agreement out loud to your pod leader in under four minutes, and take three curveball questions.
 
 **Proof:** Your one-page plain-English summary of both agreements, with the routing marks, reviewed and initialled by your pod leader and checked against the agreement by Docket.
@@ -204,7 +204,7 @@ Greg's facilitator guide lists more points every firm must decide. At Eden, recr
 
 Answer: C. It's a commitment to finish the job, usually tied to prompt payment. It's not a refund or a retention promise.
 
-**2. You presented a superintendent to a GC's Boise office. Eight months later their Salt Lake office hires him directly. Which clause addresses this?**
+**2. You presented a regional operations director to a logistics firm's Boise office. Eight months later their Salt Lake office hires her directly. Which clause addresses this?**
 
 - A. The exclusivity clause
 - B. The candidate ownership clause ("you or your affiliate" within the protection window)
@@ -249,7 +249,7 @@ Answer: C. Client paper is a firm decision. Recruiters never sign or amend agree
 
 Answer: A. Greg's trade-off: billing on acceptance is fast, but a fall-off before start leaves the client paying for nobody. Hence the lockdown call.
 
-**7. The superintendent you placed six months ago brings his assistant super over to the client. Which clause decides whether a fee applies?**
+**7. The controller you placed six months ago brings her senior accountant over to the client. Which clause decides whether a fee applies?**
 
 - A. Exclusivity
 - B. Trailing hire, if Eden's agreement has one
@@ -270,7 +270,7 @@ Answer: C. Clarify the reason (L.A.C.E.S.), state the standard terms, and escala
 ## Flashcards
 
 - **Greg's four fee questions to settle first?** Contingent percentage, committed percentage, multi-position percentage, and whether we'd ever charge a flat fee.
-- **First-year total identifiable compensation?** Base plus a reasonable estimate of first-year bonuses, sign-on, vehicle allowances and other components, as the agreement defines it.
+- **First-year total identifiable compensation?** Base plus a reasonable estimate of first-year bonuses, sign-on, commission, car allowances and other components, as the agreement defines it.
 - **Timeframe versus performance milestones?** Timeframe: due on a date or event, such as signing. Performance: due on results, such as two candidates interviewed.
 - **"You or your affiliate" covers what?** A sister company, the parent or another office hiring your candidate.
 - **Why a window after the most recent communication?** It covers a client who passes on your candidate, then hires them directly later.
@@ -285,8 +285,8 @@ Answer: C. Clarify the reason (L.A.C.E.S.), state the standard terms, and escala
 ## Roleplay
 
 - **Role:** client
-- **Setup:** A multifamily developer's construction group wants Eden on a senior project manager search. On the call where you walk through the agreement, they push on several clauses.
-- **Persona:** Marisol Ortega (made up), Director of Construction at a regional multifamily developer with two affiliated GC entities. Friendly but detail-minded, with a procurement background. Hidden agenda: she wants the guarantee extended, asks whether the fee applies if her sister GC hires the candidate, asks for a refund instead of a replacement, and finally asks you to sign their vendor agreement instead of Eden's.
+- **Setup:** A regional bank wants Eden on a controller search. On the call where you walk through the agreement, the CFO pushes on several clauses.
+- **Persona:** Marisol Ortega (made up), CFO at a regional bank holding company with two affiliated banks and a wealth management arm. Friendly but detail-minded, with a procurement background. Hidden agenda: she wants the guarantee extended, asks whether the fee applies if her sister bank hires the candidate, asks for a refund instead of a replacement, and finally asks you to sign their vendor agreement instead of Eden's.
 - **Goal:** Explain each element in plain English exactly as Eden's agreement states it, clarify why she's asking, trade rather than concede, and route every change request and the client paper correctly. Don't agree to anything outside the standard terms on the call.
 - **Scored on:**
   - Explained the fee basis and payment terms without inventing numbers
@@ -309,7 +309,7 @@ Trainer to fill from Eden's data: contingent and the rolling retainer (and retai
 
 **2. What fee range does Eden work at, and what is it calculated on?**
 
-Answer from Eden's standard terms only. Stress the definition of compensation and which construction components it includes. Kev and Nick set exceptions.
+Answer from Eden's standard terms only. Stress the definition of compensation and which compensation components it includes (bonus, commission, sign-on, allowances). Kev and Nick set exceptions.
 
 **3. Does Eden offer a replacement guarantee? How long, and is it different for contingent and committed?**
 
@@ -321,13 +321,13 @@ Kev and Nick's decision, worded by Docket. The default teaching point from Greg 
 
 **5. Does Eden sign agreements the client originates? If so, when?**
 
-The recruiter's answer is always "it goes to review". The firm's answer is Kev and Nick's, on Docket's advice. Large GCs and owners often require their own paper, so set expectations early.
+The recruiter's answer is always "it goes to review". The firm's answer is Kev and Nick's, on Docket's advice. Large companies, hospital systems and banks often require their own paper, so set expectations early.
 
 **6. How long is our hands-off period, and when does it start? Is it different for contingent and retained?**
 
 From Eden's agreement and policy. Tie it to the Name Game and depth charts: know which clients' people are off limits before you build a list.
 
-**7. A placed superintendent brings two of his people to the client within months. What happens?**
+**7. A placed controller brings two of her people to the client within months. What happens?**
 
 Check whether Eden's agreement has a trailing-hire clause, and its window. If it doesn't, treat it as a relationship and BD conversation, not a billing one, and tell Kev and Nick.
 
@@ -342,7 +342,7 @@ Check whether Eden's agreement has a trailing-hire clause, and its window. If it
 ## Flags
 
 - Docket: Bridger's notes record Eden's limit as a 120-day guarantee, with contract payments "in escrow" for 120 days. Neither appears in the NLE written guides, which show a 10-day prompt-payment condition, a 30-day free replacement with 5-business-day written notice, and a 90-day pro-rated credit. Confirm Eden's actual guarantee length, conditions and any escrow practice against Eden's agreement before anyone teaches a number.
-- Docket: confirm Eden's fee basis (base or total compensation, and which construction components count: vehicle, per diem, project bonus, sign-on).
+- Docket: confirm Eden's fee basis (base or total compensation, and which compensation components count: bonus, commission, sign-on, car allowance, equity).
 - Docket: confirm Eden's payment trigger (acceptance, resignation, start, or after N days) and the rolling retainer schedule.
 - Docket: confirm Eden's candidate ownership window and affiliate wording.
 - Docket and Kev and Nick: decide and document Eden's position on refunds, flat fees, multi-position fees, trailing hires, change of spec, cancellation balances, replacement salary overage, interview travel and expenses.

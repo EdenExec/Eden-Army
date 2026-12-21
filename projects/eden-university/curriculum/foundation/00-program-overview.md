@@ -4,7 +4,7 @@
 
 Next Level Exchange's Foundation Training Program is Greg Doersching's 20-module course on the full desk: from choosing a niche to the first 90 days of a placement. It runs about 1,313 minutes of video, a little under 22 hours. Each module comes with a participant workbook and a facilitator's guide (chapter summaries, exercises, quizzes and collaborative questions).
 
-This library rewrites every module as an Eden lesson: construction search examples, Eden's words (RP, MP, PTC, FTI, CLAMPS, the lockdown call), and Eden's standards. Greg's frameworks keep his names and structure, and he is credited on every page.
+This library rewrites every module as an Eden lesson: examples drawn from many industries (manufacturing, finance and accounting, healthcare, technology, sales and distribution, logistics, construction), Eden's words (RP, MP, PTC, FTI, CLAMPS, the lockdown call), and Eden's standards, including 20 RPs a day. The core lessons teach search that works in any sector. Sector knowledge lives in separate sector deep dives, built on top of this program. Greg's frameworks keep his names and structure, and he is credited on every page.
 
 Source: *NLA Foundation Program, Module List and Run Times* (Next Level Exchange).
 
@@ -61,7 +61,7 @@ Greg teaches in the order a search happens. Eden University teaches in the order
 
 The first 90 days follow the desk, not the video order:
 
-1. **Weeks 1 and 2:** Modules 1, 2, 20 (once cleared by counsel), 9, 4, 12. Start making RPs.
+1. **Weeks 1 and 2:** Modules 1, 2, 20 (once cleared by counsel), 9, 4, 12. Start making RPs, building to Eden's 20 a day.
 2. **Weeks 3 to 6:** Modules 10, 11, 13, 14, 15. Get to PTCs and FTIs.
 3. **Weeks 7 to 10:** Modules 16, 17, 18. Close and follow through.
 4. **Weeks 11 and 12:** Module 19, then the client side (3, 5) before moving into 201.

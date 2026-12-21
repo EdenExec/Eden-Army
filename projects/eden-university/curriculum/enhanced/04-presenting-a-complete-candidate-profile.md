@@ -13,7 +13,7 @@ After this lesson you can take everything Greg puts in a Complete Candidate Prof
 
 ## Why this matters on an Eden desk
 
-Greg asks a fair question: you work hard to find a candidate, so why present them as a resume stapled to an email? A superintendent's resume rarely shows the client what they asked for in the order they asked for it. The packet fixes that. At Eden the rule is sharper: we no longer sell, we only match. Greg's profile and Eden's template agree on the core idea, which is to make the match impossible to miss. Where Greg reaches for persuasion ("make a compelling argument"), Eden reaches for evidence the client can check against the resume. Learning both shows you why Eden's template looks the way it does.
+Greg asks a fair question: you work hard to find a candidate, so why present them as a resume stapled to an email? A plant manager's resume rarely shows the client what they asked for in the order they asked for it. The packet fixes that. At Eden the rule is sharper: we no longer sell, we only match. Greg's profile and Eden's template agree on the core idea, which is to make the match impossible to miss. Where Greg reaches for persuasion ("make a compelling argument"), Eden reaches for evidence the client can check against the resume. Learning both shows you why Eden's template looks the way it does.
 
 ## 1. Make three things obvious
 
@@ -45,13 +45,13 @@ Eden's submittal packet is the candidate summary plus the cover page against the
 
 Greg's grid has two columns: what the client asked for, and what the candidate has. His sample lists degree, industry years, multi-plant scope, direct reports, budget size and people development, each answered with numbers.
 
-In Eden's packet each line is evidence: the project, its size, the candidate's role and the years. No adjectives. Test each sentence: could the client check it against the resume?
+In Eden's packet each line is evidence: the scope (the plant, team, budget, portfolio or territory), its size, the candidate's role and the years. No adjectives. Test each sentence: could the client check it against the resume?
 
-Example, a Senior Project Manager JO for a GC building healthcare work. The must-dos and the evidence:
-- **8+ years as PM on ground-up healthcare:** PM on five ground-up healthcare projects, $28M to $140M, 2015 to 2025 (10 years).
-- **Licensed-facility work with an owner's facilities team:** PM on a $140M hospital bed tower with the owner's facilities group in weekly meetings, 2021 to 2025.
-- **Ran the budget and monthly owner billing:** Owned the cost report and pay applications on the last four projects.
-- **Led a team of 3+:** Led two APMs and a project engineer on the bed tower.
+Example, a Plant Manager JO for a regional food manufacturer. The must-dos and the evidence:
+- **8+ years running a food or beverage plant:** Plant manager at two food plants, 180 and 320 employees, 2015 to 2025 (10 years).
+- **Owned the third-party food-safety audit:** Led the 320-person plant through four annual food-safety certification audits (an outside auditor checks the plant against a published standard) with no major findings, 2021 to 2025.
+- **Ran the plant budget:** Owned a $42M operating budget and the monthly variance report at both plants.
+- **Led a team of 3+:** Led the production, quality and maintenance managers (5 direct reports) at the larger plant.
 
 Greg's grid is persuasive because of its numbers, not its adjectives. Eden keeps the numbers and cuts the adjectives.
 
@@ -67,7 +67,7 @@ Eden keeps the principle (no surprise on cost) and narrows what goes in writing:
 
 **Motivation.** Greg asks for two answers: why is the person looking at all, and why does this job appeal to them, professionally and personally? He calls it the candidate's story, and he wants a compelling argument that they're worth the client's time.
 
-Eden asks the same two questions on the screen, then reports them as facts, not an argument. For example: "Current company announced its sale in 2025; wants to stay with a GC in the Treasure Valley." Personal reasons are reported only as the candidate wants them told, and household details stay out. On the MP you carry motivation in plain words: "Here's why this one, and why now."
+Eden asks the same two questions on the screen, then reports them as facts, not an argument. For example: "Current company announced its sale in 2025; wants to stay in food manufacturing in the Treasure Valley." Personal reasons are reported only as the candidate wants them told, and household details stay out. On the MP you carry motivation in plain words: "Here's why this one, and why now."
 
 ## 5. Let the candidate speak: Hot Buttons in the packet
 
@@ -75,7 +75,7 @@ Greg's Interview Highlights reprint the candidate's answers to the Hot Button qu
 
 In his sample, a plant leader answers three questions: multi-site management, the budget process, and developing managers. Each answer gives scope, a process and a result.
 
-**Eden take:** the Hot Buttons are the must-dos as open questions, so the answers are your best raw material for the Job Match bullets. Pull the facts out (project, size, role, years, result) and write them as evidence. If the candidate's answer reveals a must-do they don't meet, don't stretch it. Flag it to the owner recruiter and Kev. This is the most common place a submittal starts selling, so read each bullet twice.
+**Eden take:** the Hot Buttons are the must-dos as open questions, so the answers are your best raw material for the Job Match bullets. Pull the facts out (scope, size, role, years, result) and write them as evidence. If the candidate's answer reveals a must-do they don't meet, don't stretch it. Flag it to the owner recruiter and Kev. This is the most common place a submittal starts selling, so read each bullet twice.
 
 ## 6. References: early, authorised, and kept out of the packet
 
@@ -95,7 +95,7 @@ It ends with a 1-to-5 scale on traits such as honesty, teamwork, leadership and 
 - References are a stage in Eden's Crelate funnel, after interviewing.
 - They need the candidate's written authorisation. Whether any of Eden's reference practice falls under FCRA disclosure rules is a question for Docket and counsel.
 - Eden's packet template has no reference section. Don't attach reference forms to a submittal unless Kev changes the template.
-- What you can do early is ask the candidate who their references would be. Their answer (a former PX, an owner's rep) often tells you a lot about how they see their own work.
+- What you can do early is ask the candidate who their references would be. Their answer (a former CFO, a long-time customer) often tells you a lot about how they see their own work.
 
 ## 7. Why the packet must look professional: who reads it
 
@@ -114,7 +114,7 @@ Each of them may read your packet. That's why he says:
 
 More decision makers seeing who did the work means more relationships.
 
-**Eden take:** every reader of a packet is a name for the depth chart and a possible hiring authority (the Name Game). A clean, factual packet seen by a VP of operations, a project executive and a GM is how a competitive client starts to treat you as collaborative. Eden's template handles the format. Your job is accuracy, and Kev's review before anything goes.
+**Eden take:** every reader of a packet is a name for the depth chart and a possible hiring authority (the Name Game). A clean, factual packet seen by a VP of operations, a department head and a GM is how a competitive client starts to treat you as collaborative. Eden's template handles the format. Your job is accuracy, and Kev's review before anything goes.
 
 ## Frameworks at a glance
 
@@ -158,20 +158,20 @@ More decision makers seeing who did the work means more relationships.
 
 **Flagging a gap to the owner recruiter and Kev**
 
-> Heads up on the bed-tower PM: he matches six of seven must-dos. The seventh is the licensed-facility requirement; his healthcare work is all outpatient. I've marked it as not met in the draft rather than stretch it. Do we present with the gap stated, or hold?
+> Heads up on the plant manager: he matches six of seven must-dos. The seventh is union-plant experience; every plant he's run was non-union. I've marked it as not met in the draft rather than stretch it. Do we present with the gap stated, or hold?
 
 **Opening the packet email (Eden template)**
 
-> Attached for your review is the resume and qualifications of Sam Example, who is interested in the Senior Project Manager role in Boise, ID. Please see additional qualifications below.
+> Attached for your review is the resume and qualifications of Sam Example, who is interested in the Plant Manager role in Boise, ID. Please see additional qualifications below.
 
 **Carrying motivation on the MP**
 
-> Before you read it, here's the why. His company announced its sale last spring and the healthcare group is being folded into another division. He wants to keep building hospitals, and he wants to stay in the valley. That's why this one, and why now.
+> Before you read it, here's the why. His company announced its sale last spring and his plant is being folded into another division. He wants to keep running a plant, and he wants to stay in the valley. That's why this one, and why now.
 
 ## Eden take
 
 - Eden's template is copied exactly. Greg's profile tells you why each line is there, not how to redesign it.
-- Job Match bullets are evidence (project, size, role, years), one per must-do, in the client's order. No adjectives.
+- Job Match bullets are evidence (scope, size, role, years), one per must-do, in the client's order. No adjectives.
 - Salary Expectations is the candidate's stated number for this role. Never current or past pay, never the fee.
 - Motivation is reported as checkable fact and carried on the MP, not written as a compelling argument.
 - Hot Button answers feed the Job Match evidence. A must-do they don't meet is flagged, never stretched.
@@ -193,7 +193,7 @@ More decision makers seeing who did the work means more relationships.
 
 1. Pick one practice candidate from your own practice folder and one live JO's must-dos. Don't copy client names or contact details into any saved file.
 2. Fill Greg's Qualification Matching Grid first: what was asked for, what the candidate has.
-3. Rewrite each row as an Eden Job Match bullet: project, size, role, years. Remove every adjective.
+3. Rewrite each row as an Eden Job Match bullet: scope, size, role, years. Remove every adjective.
 4. Write the Salary Expectations line as a placeholder for the stated expectation. Put any bonus or vesting timing under Start Availability with no amount.
 5. Write two fact sentences for motivation: why looking, and why this role. Save them for the MP, not the packet.
 6. Mark any must-do not met as "FLAG: not met, owner recruiter and Kev told" in your draft.
@@ -212,7 +212,7 @@ More decision makers seeing who did the work means more relationships.
 2. Which line belongs in an Eden Job Match bullet?
    - A. Highly motivated and loyal
    - B. A proven leader who crushes schedules
-   - C. Superintendent on a $71M, 5-story wrap, 244 units, 2023 to 2025
+   - C. Controller at a $1.2B regional bank, team of 6, two clean external audits, 2023 to 2025
    - D. Perfect fit for your culture
    - *Answer: C. Evidence the client can check against the resume. No adjectives.*
 3. Greg says to write the motivation section as a compelling argument. What does Eden do?
@@ -221,7 +221,7 @@ More decision makers seeing who did the work means more relationships.
    - C. The same, with more detail
    - D. Leaves motivation out of the process
    - *Answer: A. Match, don't sell. Motivation is real and useful, but reported as fact.*
-4. The candidate's Hot Button answer implies licensed-hospital experience, but all their work is outpatient. What do you do?
+4. The candidate's Hot Button answer implies union-plant experience, but every plant they've run was non-union. What do you do?
    - A. Flag the must-do as not met to the owner recruiter and Kev
    - B. Reword it so it sounds closer
    - C. Drop that must-do from the packet
@@ -262,9 +262,9 @@ More decision makers seeing who did the work means more relationships.
 
 ## Role-play: client
 
-**Setup:** You sent a Senior Project Manager packet this morning after Kev's review. The project executive calls with questions before deciding on an FTI.
+**Setup:** You sent a Plant Manager packet this morning after Kev's review. The VP of operations calls with questions before deciding on an FTI.
 
-**Who the coach plays:** Riley Okafor (made up), Project Executive at a GC that builds healthcare and lab work. Busy and blunt. Wants to know what the candidate makes now ("so I know the jump"), why he's leaving, and whether he's "any good". Hidden: will book the FTI if the answers are specific and honest about the one flagged gap. Gets wary if the recruiter oversells.
+**Who the coach plays:** Riley Okafor (made up), VP of Operations at a regional food manufacturer with four plants. Busy and blunt. Wants to know what the candidate makes now ("so I know the jump"), why he's leaving, and whether he's "any good". Hidden: will book the FTI if the answers are specific and honest about the one flagged gap. Gets wary if the recruiter oversells.
 
 **Your goal:** Answer from facts, decline to share current pay without sounding evasive, give the motivation in two plain sentences, own the flagged gap, and book the FTI with specific times.
 

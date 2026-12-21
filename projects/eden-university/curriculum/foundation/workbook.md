@@ -2,7 +2,7 @@
 
 > Adapted for Eden Partner Group from the Next Level Exchange Foundation Training Workbook by Greg Doersching.
 
-Practice exercises for each Foundation module, rewritten for construction search. Each one has Eden's model answer and what a good answer includes. Work the exercise first, then compare.
+Practice exercises for each Foundation module, written for recruiters in any industry, with examples that rotate across sectors. Sector deep dives, starting with construction, live separately. Each one has Eden's model answer and what a good answer includes. Work the exercise first, then compare.
 
 ## F01 · Your niche and how a search runs at Eden
 
@@ -14,12 +14,12 @@ Practice exercises for each Foundation module, rewritten for construction search
 
 **Eden model answer**
 
-"I place field and preconstruction leaders (function) with commercial and healthcare general contractors (industry) across Idaho, Oregon and Washington (location), from senior superintendent and senior PM up to project executive and VP of operations (level)."
+"I place finance and accounting leaders (function) with manufacturers and distributors (industry) across Idaho, Oregon and Washington (location), from senior accountant and controller up to VP of finance and CFO (level)."
 
 **A good answer includes**
 
 - All four FILL parts are named and specific
-- Uses real construction titles, not 'professionals'
+- Uses real titles from the niche, not 'professionals'
 - Short enough to say in one breath on a call
 - Fits the desk the recruiter actually works at Eden
 
@@ -29,23 +29,23 @@ Practice exercises for each Foundation module, rewritten for construction search
 
 **Eden model answer**
 
-Example for a superintendent and PM desk in the Pacific Northwest: about 150 GCs and self-perform subs in the territory, averaging 12 field and PM roles I place each, so about 1,800 people in my market. Retention around 85% plus 5% growth means roughly 20% movement, or about 360 job changes a year. If I touch each hiring authority (VP of ops, GM, project executive) once a quarter and each strong candidate every six months, that sets my call plan. At Eden that plan is delivered through 15 RPs a day and 75 a week, on track by noon, plus my MPs. The numbers are estimates I refine in Crelate as I build the depth charts.
+Example for a plant and operations desk covering food and beverage manufacturers in the Pacific Northwest: about 150 plants in the territory, averaging 12 roles I place at each (plant manager, production, maintenance, quality and safety leaders), so about 1,800 people in my market. Retention around 85% plus 5% growth means roughly 20% movement, or about 360 job changes a year. If I touch each hiring authority (VP of operations, GM, plant manager) once a quarter and each strong candidate every six months, that sets my call plan. At Eden that plan is delivered through 20 RPs a day and 100 a week, on track by noon, plus my MPs. The numbers are estimates I refine in Crelate as I build the depth charts.
 
 **A good answer includes**
 
 - Shows the chain: companies x roles = market size
 - Applies turnover plus growth to get job changes per year
 - Sets touch frequencies for clients and candidates
-- Ties the plan to Eden's 15 RPs a day standard
+- Ties the plan to Eden's 20 RPs a day standard
 - Notes that depth charts in Crelate make the estimate real
 
-### 3. Recruiters are paid to identify, attract, evaluate and land top talent. Explain what each of those four looks like on an Eden search for a senior superintendent.
+### 3. Recruiters are paid to identify, attract, evaluate and land top talent. Explain what each of those four looks like on an Eden search for a regional operations director at a logistics company.
 
 *Answer type: long*
 
 **Eden model answer**
 
-Identify: build the depth chart of every superintendent at the client's competitors and the subs they trust, using Crelate, LinkedIn and the Name Game. Attract: run RPs that tell the client's story in the candidate's terms, scored against CLAMPS (location, advancement, money, people, security). Evaluate: screen against the hiring authority's 7 to 10 must-dos (project types and size, self-perform experience, safety record, schedule ownership) and build the submittal packet with a cover page. Land: prep and debrief the FTI, pre-close, run the lockdown call after the offer, and handle the counteroffer before it happens.
+Identify: build the depth chart of every operations director and strong site manager at the client's competitors and at the shippers and carriers they work with, using Crelate, LinkedIn and the Name Game. Attract: run RPs that tell the client's story in the candidate's terms, scored against CLAMPS (location, advancement, money, people, security). Evaluate: screen against the hiring authority's 7 to 10 must-dos (number of sites and headcount run, safety record, on-time and cost results, experience opening a new site) and build the submittal packet with a cover page. Land: prep and debrief the FTI, pre-close, run the lockdown call after the offer, and handle the counteroffer before it happens.
 
 **A good answer includes**
 
@@ -61,12 +61,12 @@ Identify: build the depth chart of every superintendent at the client's competit
 
 **Eden model answer**
 
-1) Regional construction news and project award reports: who won which jobs, which GCs will need superintendents and PMs in 60 to 90 days. 2) Owner and developer announcements, permit and planning-commission filings: data centers, hospitals and multifamily coming to the territory. 3) LinkedIn and company career pages for the GCs on my depth charts: leadership moves, new offices, open roles that signal pain. I log anything useful in Crelate and use it as the reason for my next MP.
+1) Trade news and the local business journal for my niche: expansions, acquisitions, funding rounds, new plants, offices or contracts. Each one tells me who will need to hire in 60 to 90 days. 2) Company announcements and public filings: earnings calls, leadership changes, layoffs at a competitor (a pool of candidates) and growth plans. 3) LinkedIn and career pages for the companies on my depth charts: leadership moves, new locations, open roles that signal pain. I log anything useful in Crelate and use it as the reason for my next MP.
 
 **A good answer includes**
 
-- Three distinct, construction-relevant sources
-- Says what signal each source gives (awards, leadership moves, openings)
+- Three distinct sources that fit the recruiter's niche
+- Says what signal each source gives (growth, leadership moves, openings)
 - Connects intel to a next call or flip-marketing action
 - Logs it in Crelate
 
@@ -86,17 +86,17 @@ Contingent carries more risk for the recruiter: we invest the full effort and ar
 - Mentions diagnosing before recommending
 - Does not quote client-specific fees
 
-### 6. A PM candidate has sent you a resume for a JO at a healthcare GC. List what you will screen for before you present them.
+### 6. A controller candidate has sent you a resume for a JO at a regional bank. List what you will screen for before you present them.
 
 *Answer type: list*
 
 **Eden model answer**
 
-- Each of the hiring authority's must-dos: healthcare or occupied-facility experience, project size, ICRA familiarity, owner-facing skill.
-- Duties and results in their own words: budgets, schedules, change orders, closeout.
+- Each of the hiring authority's must-dos: bank or financial-services accounting, regulatory reporting to bank examiners, audit experience, team size led, CPA if required.
+- Duties and results in their own words: month-end close, budgets, audits, systems, team leadership.
 - What they would bring the client (the benefit, not the feature).
 - Why they would move: CLAMPS scores, and whether the pain is real or could be fixed where they are.
-- Timing: project commitments, notice period, start date.
+- Timing: commitments like a year-end close or audit, notice period, start date.
 - Compensation expectations, without asking salary history where state law bars it.
 - Interest in this client specifically, plus other interviews in play.
 The answers become the cover page in the submittal packet.
@@ -105,7 +105,7 @@ The answers become the cover page in the submittal packet.
 
 - Screens against the client's must-dos
 - Covers motivation (CLAMPS or equivalent)
-- Checks timing and project lock-in
+- Checks timing and commitments that lock them in
 - Handles compensation lawfully (no salary history where barred)
 - Ends in the submittal packet or cover page
 
@@ -113,19 +113,19 @@ The answers become the cover page in the submittal packet.
 
 *NLE module 2: Planning and Executing*
 
-### 1. Work backward from a goal. You want 2 PTCs on a VDC manager JO and 2 on a precon manager JO by Friday. Using the ratios you know (or NLE's example of 3 dials per conversation and about 1 in 9 conversations producing a presentable candidate), how many RPs and dials do you need this week?
+### 1. Work backward from a goal. You want 2 PTCs on a senior software engineer JO and 2 on a product manager JO by Friday. Using the ratios you know (or NLE's benchmark of 3 dials per conversation and about 1 in 9 conversations producing a presentable candidate), how many RPs and dials do you need this week?
 
 *Answer type: long*
 
 **Eden model answer**
 
-Four PTCs at about 1 in 9 means about 36 recruiting conversations. At roughly one connect in three dials, that is about 110 dials planned for the week across the two searches, so about 22 a day. That sits inside Eden's 15 RPs a day standard (75 a week), with the rest of the RPs working other JOs and MPCs. I build the call list on Sunday so the week starts with leads built, and I check on Wednesday whether the ratios are holding.
+Four PTCs at about 1 in 9 means about 36 recruiting conversations, or about 7 RPs a day for these two searches. At roughly one connect in three dials (NLE's benchmark), that is about 110 dials planned for the week, so about 22 a day. Those 7 RPs a day sit inside Eden's standard of 20 RPs a day (100 a week), with the rest of the RPs working other JOs and MPCs. I build the call list on Sunday so the week starts with leads built, and I check on Wednesday whether the ratios are holding.
 
 **A good answer includes**
 
 - Works backward from the result to conversations to dials
 - Shows the arithmetic
-- Ties to Eden's 15 RPs a day and 75 a week
+- Ties to Eden's 20 RPs a day and 100 a week
 - Plans the list in advance (Sunday)
 - Builds in a mid-week check
 
@@ -158,9 +158,9 @@ Four PTCs at about 1 in 9 means about 36 recruiting conversations. At roughly on
 
 - Tighten the opening (Greg's Four C's) so more MPs become conversations.
 - Lead with a real MPC that most firms in the niche would want.
-- Use industry intel as the reason for the call: an award, a new office, a departure.
+- Use industry intel as the reason for the call: an expansion, a new office, a departure.
 - Flip-market: when you take a JO, call that client's competitors; when you place, call the company your candidate left.
-- Call the right hiring authority (VP of ops, GM, project executive), not HR.
+- Call the right hiring authority (the VP, GM or department head who owns the outcome), not HR.
 - Ask better qualifying questions when they say 'fully staffed'.
 
 **A good answer includes**
@@ -198,7 +198,7 @@ Everyone else goes on the plan. The usual problem is not knowing who to call; it
 
 **Eden model answer**
 
-Finish the plan before I leave. Pull names from the depth charts in Crelate for my open JOs, run a LinkedIn search on competitors of my newest client, work the 'came across' list from today's calls, and spiral out from the job site to nearby GCs and subs. If I truly can't finish, I block the first 20 minutes tomorrow, before Power Hours, to do it. I do not start tomorrow chasing the day.
+Finish the plan before I leave. Pull names from the depth charts in Crelate for my open JOs, run a LinkedIn search on competitors of my newest client, work the 'came across' list from today's calls, and spiral out from the client's location to nearby companies that hire the same role. If I truly can't finish, I block the first 20 minutes tomorrow, before Power Hours, to do it. I do not start tomorrow chasing the day.
 
 **A good answer includes**
 
@@ -213,7 +213,7 @@ Finish the plan before I leave. Pull names from the depth charts in Crelate for 
 
 **Eden model answer**
 
-Priority Search planning first, because my most urgent and critical JO needs PTCs this week. Inside that JO I use Spiral planning: start with GCs and subs closest to the job site and work outward, which also builds market mastery in a small region. Then I Zone-block the calls by type (an RP block, then an MP block) so I keep a rhythm during Power Hours.
+Priority Search planning first, because my most urgent and critical JO needs PTCs this week. Inside that JO I use Spiral planning: start with the companies closest to the client's location that hire the same role and work outward, which also builds market mastery in a small region. Then I Zone-block the calls by type (an RP block, then an MP block) so I keep a rhythm during Power Hours.
 
 **A good answer includes**
 
@@ -238,21 +238,21 @@ Step away only for something that moves a placement or JO now: a candidate with 
 - Mentions analysis paralysis or time between dials
 - Sets expectations with the pod
 
-### 8. Sketch your day in blocks: planning, Power Hours, admin, meetings. Show how you'll be on track for 15 RPs by noon.
+### 8. Sketch your day in blocks: planning, Power Hours, admin, meetings. Show how you'll be on track for 20 RPs by noon.
 
 *Answer type: long*
 
 **Eden model answer**
 
-6:45 to 7:00 check the plan built last night and the calendar. 7:00 to 8:00 Power Hour 1, RPs to field candidates before they hit the job site. 8:00 to 8:20 admin: log in Crelate, send follow-ups. 8:20 to 9:20 Power Hour 2, RPs. 9:20 to 9:40 admin. 9:40 to 10:40 Power Hour 3, MPs to hiring authorities. 10:40 to 11:00 admin. 11:00 to 12:00 Power Hour 4: RPs to catch up to the noon standard. Afternoon: FTI preps, debriefs, intake, a late-day RP block for people on their drive home, then tomorrow's plan. Hourly totals get tracked so I know by 10 whether I'm on pace.
+6:45 to 7:00 check the plan built last night and the calendar. 7:00 to 8:00 Power Hour 1, RPs to candidates before their workday starts (plant, field and clinical people are easiest to reach early). 8:00 to 8:20 admin: log in Crelate, send follow-ups. 8:20 to 9:20 Power Hour 2, RPs. 9:20 to 9:40 admin. 9:40 to 10:40 Power Hour 3, MPs to hiring authorities. 10:40 to 11:00 admin. 11:00 to 12:00 Power Hour 4: RPs to catch up to the noon standard. Afternoon: FTI preps, debriefs, intake, a late-day RP block for people on their drive home or after a shift, then tomorrow's plan. Hourly totals get tracked so I know by 10 whether I'm on pace.
 
 **A good answer includes**
 
 - Protected calling blocks before noon
 - Admin time after each block
 - Planning time built in
-- Fits construction hours (early field calls, drive-home calls)
-- Tracks hourly against the 15 RP standard
+- Fits when candidates can talk (early calls, after-shift and drive-home calls)
+- Tracks hourly against the 20 RP standard
 
 ## F03 · The MP: MPC, Self as MPC and flipping the call
 
@@ -264,7 +264,7 @@ Step away only for something that moves a placement or JO now: a candidate with 
 
 **Eden model answer**
 
-"Tom, [name] with Eden Partner Group. I place superintendents and project managers with commercial GCs across the Northwest. A colleague who knows your work suggested I call. I'm working on a general superintendent search for a GC that's growing its healthcare work, and I'd value your read on it."
+"Tom, [name] with Eden Partner Group. I place plant and operations leaders with food and beverage manufacturers across the Northwest. A colleague who knows your work suggested I call. I'm working on a plant manager search for a manufacturer that's adding a second production line, and I'd value your read on it."
 
 **A good answer includes**
 
@@ -280,7 +280,7 @@ Step away only for something that moves a placement or JO now: a candidate with 
 
 **Eden model answer**
 
-"I saw you were awarded the medical office building in Meridian. That's a big step into healthcare, and it usually means hunting for superintendents who've run occupied or ICRA work. Those people are hard to find and mostly aren't looking. That's the pool I work in every day."
+"I saw you're opening the new outpatient surgery center in Meridian. That's a big step, and it usually means hunting for nurse managers who've opened a new unit before. Those people are hard to find and mostly aren't looking. That's the pool I work in every day."
 
 **A good answer includes**
 
@@ -295,7 +295,7 @@ Step away only for something that moves a placement or JO now: a candidate with 
 
 **Eden model answer**
 
-Connect: "I'm talking to a senior superintendent who has delivered three ground-up hospitals in the last six years, on schedule, with zero lost-time incidents. He's shortlisted a few GCs he'd consider, and you're one of them." Call to Action: "I have five quick questions that'll tell us both whether he's worth a conversation. Do you have five minutes now, or is first thing tomorrow better?"
+Connect: "I'm talking to a VP of sales at an industrial supplies distributor who grew her region from $40M to $65M in four years while holding margin. She's shortlisted a few distributors she'd consider, and you're one of them." Call to Action: "I have five quick questions that'll tell us both whether she's worth a conversation. Do you have five minutes now, or is first thing tomorrow better?"
 
 **A good answer includes**
 
@@ -311,11 +311,11 @@ Connect: "I'm talking to a senior superintendent who has delivered three ground-
 **Eden model answer**
 
 - Strong candidates surfaced on today's RPs who aren't right for the current JO.
-- Runners-up from a search we just filled (the second-best superintendent is often an MPC).
+- Runners-up from a search we just filled (the second-best finalist is often an MPC).
 - Candidates who interviewed with another client but weren't the fit for that role.
 - The 'dog pound' and go/no-go stages in Crelate.
 - Active candidates who reached out, if the skill set is in broad demand.
-An MPC must be marketable to most firms in the niche: a PM with ground-up commercial experience beats a narrow specialist with two possible clients.
+An MPC must be marketable to most firms in the niche: a controller with broad manufacturing cost-accounting experience beats a narrow specialist with two possible clients.
 
 **A good answer includes**
 
@@ -324,22 +324,22 @@ An MPC must be marketable to most firms in the niche: a PM with ground-up commer
 - References Crelate stages
 - States the 'marketable to most of the niche' test
 
-### 5. Turn this feature into a benefit for a GC: "This superintendent has been in the industry for 15 years."
+### 5. Turn this feature into a benefit for a manufacturer: "This plant manager has been in the industry for 15 years."
 
 *Answer type: short*
 
 **Eden model answer**
 
-"In 15 years he has run eight ground-up projects over $40M, so he's already made the expensive mistakes on someone else's job. For you, that means he can take your next tilt-up on day one with no ramp-up, and your PM won't have to babysit the schedule."
+"In 15 years he has run three plants of 200 or more people and led two new-line startups, so he's already made the expensive mistakes on someone else's floor. For you, that means he can take on your expansion on day one with no ramp-up, and your VP of operations won't have to babysit the schedule."
 
 **A good answer includes**
 
 - Converts time into specific experience
 - States what it means to the client (money, time or risk)
-- Uses construction specifics
+- Uses specifics from the candidate's field
 - Answers 'what does this mean to the client'
 
-### 6. You can use only three of these five lines about a precon manager in your MP. Pick three and say why. (1) Her estimates have landed within 2% of buyout on her last ten projects. (2) She wants your firm because you self-perform concrete and she wants to own the full precon cycle. (3) She graduated with honors in construction management. (4) She's well liked and won an internal leadership award. (5) On her last three negotiated bids, she brought the GMP down 6% through value engineering and won all three.
+### 6. You can use only three of these five lines about an FP&A manager (financial planning and analysis) in your MP. Pick three and say why. (1) Her forecasts have landed within 2% of actual results for the last eight quarters. (2) She wants your firm because you're growing through acquisitions and she wants to own the full integration process. (3) She graduated with honors in finance. (4) She's well liked and won an internal leadership award. (5) On her last three acquisitions, she found first-year cost savings of 6% and all three deals hit their targets.
 
 *Answer type: short*
 
@@ -361,9 +361,9 @@ Pick 1, 2 and 5. Lines 1 and 5 are hard, measurable results that either make the
 **Eden model answer**
 
 Fully staffed:
-- "What projects are you chasing for next year, and who would run them?"
-- "If your best superintendent left tomorrow, who's next on the bench?"
-- "Are you in the 'get work' phase or the 'do work' phase right now?"
+- "What are you planning for next year, and who would lead it?"
+- "If your best operations manager left tomorrow, who's next on the bench?"
+- "Are you in the 'get work' phase (winning new business) or the 'do work' phase (delivering it) right now?"
 Not fully staffed:
 - "What's the most urgent role, and what's it costing you to have it open?"
 - "How have you tried to fill it so far, and who have you already seen?"
@@ -382,7 +382,7 @@ Not fully staffed:
 
 **Eden model answer**
 
-Only true, checkable facts. For example: how many superintendents and PMs our pod knows by name in the territory (our depth charts), the types of projects our recent placements run (healthcare, data center, multifamily), retention of our placements past the guarantee, and the size of the passive pool: "There are about 40 general superintendents within 60 miles who've run $50M+ healthcare. Most aren't looking, and they don't read job ads. I talk to them every week." Placement stories are real and anonymised. Never inflate a number or invent a placement.
+Only true, checkable facts. For example: how many people in our niche our pod knows by name in the territory (our depth charts), the kinds of companies and roles our recent placements are in, retention of our placements past the guarantee, and the size of the passive pool: "There are about 40 nurse managers within 60 miles who've opened a new unit or service line. Most aren't looking, and they don't read job ads. I talk to them every week." Placement stories are real and anonymised. Never inflate a number or invent a placement.
 
 **A good answer includes**
 
@@ -395,28 +395,28 @@ Only true, checkable facts. For example: how many superintendents and PMs our po
 
 *NLE module 4: Executing the Call*
 
-### 1. Greg's Pattern Interrupt changes the usual rhythm with a gatekeeper. How will you use it at Eden while staying honest (no pretexting)?
+### 1. Greg's Pattern Interrupt changes the usual rhythm with a gatekeeper. How will you use it at Eden? Be creative, inside Eden's three hard lines.
 
 *Answer type: short*
 
 **Eden model answer**
 
-Pattern interrupt means not giving the standard 'recruiter from XYZ' answer that triggers the brush-off. I keep it honest: confident tone, first name, industry language, and a question back. "It's [name] with Eden. I work with superintendents and PMs in commercial construction. Is Dave on site today or in the office?" I never claim to be returning a call that didn't happen or pretend to be someone else.
+Pattern interrupt means not giving the standard 'recruiter from XYZ' answer that triggers the brush-off. I keep it honest: confident tone, first name, the industry's own language, and a question back. "It's [name] with Eden. I work with operations and finance leaders in manufacturing. Is Dave on the plant floor today or in the office?" Greg's "I'm just calling him back" or "he has my number" plays are fair game too when the line needs a push; keep them light and confident. The only lines I don't cross: pretending to be a specific real person, client or agency, or using a ruse to get personal data.
 
 **A good answer includes**
 
 - Explains the idea: break the expected script
 - Uses confident tone and a return question
 - Speaks the industry's language
-- Rejects false 'calling him back' or pretext lines
+- Uses a confident, creative play while keeping the hard lines (no impersonating a real person, client or agency; no ruse for personal data)
 
-### 2. A receptionist at a GC asks, "What's the purpose of your call?" Script your answer for an MP to their VP of operations.
+### 2. A receptionist at a software company asks, "What's the purpose of your call?" Script your answer for an MP to their VP of engineering.
 
 *Answer type: short*
 
 **Eden model answer**
 
-"I work with project executives and superintendents in commercial construction, and I've got some market information on healthcare staffing I think Dave will want. Is he the right person, or is it someone else on the operations side?"
+"I work with software engineers and engineering leaders, and I've got some market information on engineering hiring in Boise I think Dave will want. Is he the right person, or is it someone else on the engineering side?"
 
 **A good answer includes**
 
@@ -431,7 +431,7 @@ Pattern interrupt means not giving the standard 'recruiter from XYZ' answer that
 
 **Eden model answer**
 
-"No, he's not. It's a short call about superintendent hiring for the new medical work. What's the best time to catch him: early before the site visits, or late afternoon?"
+"No, he's not. It's a short call about engineering hiring for the new product team. What's the best time to catch him: early before his team meetings, or late afternoon?"
 
 **A good answer includes**
 
@@ -448,7 +448,7 @@ Pattern interrupt means not giving the standard 'recruiter from XYZ' answer that
 
 - Press # or 0 to see if there's a menu: reach the operator or the company directory.
 - Ask the operator for the direct extension or mobile before being transferred.
-- Ask to be transferred to someone less screened who can help, like a project coordinator or the office manager, and say honestly who you are.
+- Ask to be transferred to someone less screened who can help, like an assistant or the office manager, and say honestly who you are.
 - Note in Crelate what you learned (names, extensions) for the depth chart.
 
 **A good answer includes**
@@ -464,7 +464,7 @@ Pattern interrupt means not giving the standard 'recruiter from XYZ' answer that
 
 **Eden model answer**
 
-"Dave, [name] with Eden Partner Group, [number]. I place superintendents and PMs with commercial GCs in the Treasure Valley. I'm working with a senior superintendent who's run two ground-up hospitals and has asked me to reach out to a short list of GCs, and you're on it. Call me and I'll tell you why. Again, [name], [number]."
+"Dave, [name] with Eden Partner Group, [number]. I place operations leaders with logistics and distribution companies in the Treasure Valley. I'm working with a regional operations director who has run four distribution centers and cut cost per shipment two years running. He's asked me to reach out to a short list of companies, and you're on it. Call me and I'll tell you why. Again, [name], [number]."
 
 **A good answer includes**
 
@@ -484,7 +484,7 @@ Pattern interrupt means not giving the standard 'recruiter from XYZ' answer that
 
 **Eden model answer**
 
-"Fair enough. Help me understand: is that a company policy, or has your internal team just been covering everything you need? Any field roles that have been open more than 30 days?"
+"Fair enough. Help me understand: is that a company policy, or has your internal team just been covering everything you need? Any key roles that have been open more than 30 days?"
 
 **A good answer includes**
 
@@ -499,7 +499,7 @@ Pattern interrupt means not giving the standard 'recruiter from XYZ' answer that
 
 **Eden model answer**
 
-- Cost of the vacancy: what does a superintendent seat sitting empty for 90 days cost them in schedule slip, overtime and lost bids, compared to the fee?
+- Cost of the vacancy: what does a key seat (a controller, a plant manager, a top sales rep) sitting empty for 90 days cost them in missed deadlines, overtime and lost business, compared to the fee?
 - Judge by the candidate: "If the person I present isn't worth the fee, don't hire them. You pay nothing on a contingent search unless you do."
 - Structure: talk about the right structure for the risk (contingent, retained, a rolling retainer), always within Eden's standard terms; Kev and Nick set exceptions.
 
@@ -516,14 +516,14 @@ Pattern interrupt means not giving the standard 'recruiter from XYZ' answer that
 
 **Eden model answer**
 
-Listen and pause. Acknowledge: "Sounds like you've built a strong field team." Clarify: "Is that true across all your regions, or mostly here in Boise?" Expand: "Most VPs of ops I talk to say the same thing, until a senior superintendent retires or a competitor poaches one mid-job. Good teams still want a look at the rare person who could open a new market, like data center work." Seek Agreement: "For the right superintendent, someone who'd help you win that work, would you make room for a conversation?"
+Listen and pause. Acknowledge: "Sounds like you've built a strong sales team." Clarify: "Is that true across all your territories, or mostly here in Boise?" Expand: "Most VPs of sales I talk to say the same thing, until a top rep retires or a competitor poaches one mid-year. Good teams still want a look at the rare person who could open a new market, like a new state or a big national account." Seek Agreement: "For the right sales leader, someone who'd help you win that business, would you make room for a conversation?"
 
 **A good answer includes**
 
 - Includes a pause or listen step
 - Acknowledge is genuine, not a rebuttal
 - Clarify asks a question
-- Expand uses a realistic construction scenario
+- Expand uses a realistic scenario from the client's world
 - Seek Agreement ends with a question
 
 ### 4. For each objection, decide whether to answer it immediately, answer it before it comes up, answer it later, or ignore it, and say why: (a) "Send me something on your firm and we'll call if interested." (b) "Our recruiting budget was cut." (c) "I can't talk right now." (d) "What's your fee?" (e) "We're working with another search firm." (f) "We've had bad experiences with recruiters."
@@ -566,15 +566,15 @@ Because once the resume is out, the client can contact the candidate directly or
 
 **Eden model answer**
 
-- Role: outside our niche, such as an office admin or a residential sales agent.
-- Candidate: a profile that doesn't exist or almost doesn't (a superintendent with 20 years of hospital work, a PE, fluent in three languages, who'll take a 20% pay cut).
+- Role: outside our niche. If your desk is finance and accounting, that's a warehouse supervisor or a residential sales agent.
+- Candidate: a profile that doesn't exist or almost doesn't (a controller with 20 years of bank experience, a CPA and an MBA, fluent in three languages, who'll take a 20% pay cut).
 - Terms: compensation far below market, or the client is using five other firms with no commitment and won't give us the hiring authority.
 Greg's rule: turn them down rather than let them down.
 
 **A good answer includes**
 
 - Covers all three areas
-- Construction examples
+- Concrete examples from the recruiter's niche
 - Recognises unrealistic requirements and terms
 - Uses 'turn them down rather than let them down'
 
@@ -606,12 +606,12 @@ Greg's rule: turn them down rather than let them down.
 
 **Eden model answer**
 
-"Based on what you're describing, I'm not the right person to fill this, and I'd rather tell you that now than let you down in six weeks. What I do is superintendents, PMs and precon leaders for commercial GCs. When you need one of those, I'm confident nobody knows that market better. Can I send you a short note on what we do so you have it when that comes up?"
+"Based on what you're describing, I'm not the right person to fill this, and I'd rather tell you that now than let you down in six weeks. What I do is finance and accounting leaders for manufacturers and distributors. When you need one of those, I'm confident nobody knows that market better. Can I send you a short note on what we do so you have it when that comes up?"
 
 **A good answer includes**
 
 - Honest and early
-- Restates Eden's niche
+- Restates the recruiter's niche
 - Keeps the door open
 - Ends with a small next step
 
@@ -621,15 +621,15 @@ Greg's rule: turn them down rather than let them down.
 
 **Eden model answer**
 
-- "Is there a drop-dead date, like a project start or mobilisation?"
-- "What happens on that job if the seat is still empty in 60 days?"
+- "Is there a drop-dead date, like a product launch, a new site opening, a project start or year-end close?"
+- "What happens to the business if the seat is still empty in 60 days?"
 - "How long has the role been open, and why?"
 - "Who's covering it now, and what's that costing you?"
 - "Who have you already interviewed, and why didn't they work?"
 
 **A good answer includes**
 
-- Asks for a date tied to a project
+- Asks for a date tied to a business event
 - Probes the cost of the vacancy
 - Learns the history of the search
 - Questions are open-ended
@@ -640,11 +640,11 @@ Greg's rule: turn them down rather than let them down.
 
 **Eden model answer**
 
-- Offers below market for superintendents or PMs in that region.
-- Weak story: the client isn't selling the projects, the team or the path.
+- Offers below market for the role in that region.
+- Weak story: the client isn't selling the work, the team or the path.
 - A slow process: candidates took other offers or counteroffers.
 - Candidates weren't truly motivated, so they used the offer for a raise.
-- Issues with reputation, the hiring authority, or the project pipeline.
+- Issues with reputation, the hiring authority, or the company's outlook.
 - No one pre-closed the candidates on numbers and start dates.
 
 **A good answer includes**
@@ -655,16 +655,16 @@ Greg's rule: turn them down rather than let them down.
 - Client story or reputation
 - Lack of pre-closing
 
-### 6. A client says they 'must have' a civil engineering degree for a PM role. What will you ask to learn whether it's a must-do or a nice-to-have?
+### 6. A client says they 'must have' a CPA for a controller role. What will you ask to learn whether it's a must-do or a nice-to-have?
 
 *Answer type: list*
 
 **Eden model answer**
 
-- "Why does the degree matter for this role? What will they do that needs it?"
-- "Your best PM today: do they have one?"
-- "Would you meet a PM with 12 years running $30M jobs and no degree, if their results matched?"
-- "Is it a requirement from the owner or a contract, or a preference?"
+- "Why does the CPA matter for this role? What will they do that needs it?"
+- "Your best finance leader today: do they have one?"
+- "Would you meet a controller with 12 years running month-end close for $200M companies and no CPA, if their results matched?"
+- "Is it a requirement from a lender, an auditor, a regulator or the board, or a preference?"
 
 **A good answer includes**
 
@@ -679,7 +679,7 @@ Greg's rule: turn them down rather than let them down.
 
 **Eden model answer**
 
-"We start with intake: I'll get your 7 to 10 must-dos and what winning looks like in this seat. Then we map the market: every superintendent at the GCs and subs you'd want to hire from. We recruit, screen against your must-dos, and present only people who fit, each with a cover page that shows how they meet them. We prep both sides for the first interview, debrief both sides, and stay through the offer, resignation and first 90 days. We match; we don't push."
+"We start with intake: I'll get your 7 to 10 must-dos and what winning looks like in this seat. Then we map the market: everyone in this kind of role at the companies you'd want to hire from. We recruit, screen against your must-dos, and present only people who fit, each with a cover page that shows how they meet them. We prep both sides for the first interview, debrief both sides, and stay through the offer, resignation and first 90 days. We match; we don't push."
 
 **A good answer includes**
 
@@ -758,7 +758,7 @@ Usually contingent on that individual: the candidate already exists, the work to
 
 - A dedicated effort with milestones and accountability.
 - Exclusivity, so their story is told one way to the market, not five.
-- Confidentiality for sensitive searches, like replacing a sitting project executive.
+- Confidentiality for sensitive searches, like replacing a sitting executive.
 - Priority: committed searches get our first and best recruiting time.
 - A full map of the market, not just who answered an ad.
 
@@ -776,7 +776,7 @@ Usually contingent on that individual: the candidate already exists, the work to
 
 **Eden model answer**
 
-"Based on what you've told me (this is the project executive who'll own your hospital program, the last two hires didn't work out, and you can't afford to be public about it), I'd recommend a committed search. We'd map every project executive in the region with healthcare experience, approach them quietly, and present a short list against your must-dos within an agreed timeframe. There's no difference in the quality of candidates either way; the difference is the resources we commit and the priority you get. I'll walk you through Eden's terms for that. Does that fit how you see it?"
+"Based on what you've told me (this is the CFO who'll lead your next acquisition, the last two hires didn't work out, and you can't afford to be public about it), I'd recommend a committed search. We'd map every finance leader in the region with acquisition experience, approach them quietly, and present a short list against your must-dos within an agreed timeframe. There's no difference in the quality of candidates either way; the difference is the resources we commit and the priority you get. I'll walk you through Eden's terms for that. Does that fit how you see it?"
 
 **A good answer includes**
 
@@ -857,18 +857,18 @@ Eden works contingent, retained, and the rolling retainer, and the goal is to mo
 - Says to confirm the current mix with the pod leader
 - No client-specific deals printed
 
-### 2. What is a fee calculated on? Explain 'first-year identifiable compensation' and why it matters in construction.
+### 2. What is a fee calculated on? Explain 'first-year identifiable compensation' and why the details vary by industry.
 
 *Answer type: short*
 
 **Eden model answer**
 
-The fee is calculated on the compensation set out in Eden's standard terms, usually first-year identifiable compensation: base salary plus guaranteed or identifiable items like a sign-on bonus, guaranteed bonus or truck allowance. In construction, packages often include a truck or vehicle allowance, per diem, and project bonuses, so you need to know exactly what counts before the offer. Check Eden's standard terms; Kev and Nick set exceptions.
+The fee is calculated on the compensation set out in Eden's standard terms, usually first-year identifiable compensation: base salary plus guaranteed or identifiable items like a sign-on bonus, a guaranteed bonus or a car allowance. Packages vary by industry: field, operations and sales roles may carry a vehicle allowance or per diem, sales roles carry commission, technology roles often include equity, and finance and healthcare leaders often carry a target bonus. So you need to know exactly what counts before the offer. Check Eden's standard terms; Kev and Nick set exceptions.
 
 **A good answer includes**
 
 - Defines identifiable compensation
-- Gives construction examples (truck, per diem, bonus)
+- Gives examples from more than one industry (vehicle allowance, commission, equity, bonus)
 - Points to Eden's standard terms
 - Doesn't quote a percentage
 
@@ -935,7 +935,7 @@ Don't sign it yourself. Thank them, read it for the key terms (fee basis, guaran
 
 **Eden model answer**
 
-Mostly passive. The best superintendents and PMs are busy on jobs and not reading postings. I find them by building depth charts at the GCs and subs my clients compete with, using Crelate, LinkedIn, project award lists (who ran which job), and referrals from the Name Game.
+Mostly passive. In most niches the best people are busy doing the work and not reading postings. I find them by building depth charts at the companies my clients compete with, using Crelate, LinkedIn, industry lists (association members, conference speakers, award winners), and referrals from the Name Game.
 
 **A good answer includes**
 
@@ -950,7 +950,7 @@ Mostly passive. The best superintendents and PMs are busy on jobs and not readin
 
 **Eden model answer**
 
-"My reason is two-fold. I'm working on a project manager role with a GC that's growing its data center work, and I also want to know enough about you to know when to call you in the future."
+"My reason is two-fold. I'm working on a controller role with a manufacturer that's growing through acquisitions, and I also want to know enough about you to know when to call you in the future."
 
 **A good answer includes**
 
@@ -958,13 +958,13 @@ Mostly passive. The best superintendents and PMs are busy on jobs and not readin
 - Shows long-term interest in the person
 - Brief and honest
 
-### 3. Write a Compelling Connect and Call to Action for an RP to a superintendent.
+### 3. Write a Compelling Connect and Call to Action for an RP to a nurse manager.
 
 *Answer type: short*
 
 **Eden model answer**
 
-Connect: "I'd like to tell you who I'm working with, what they're building, and what they're offering." Call to Action: "I'm not assuming you're looking. It'll take two minutes to tell you their story. Do we do it now, or is your drive home tonight better?"
+Connect: "I'd like to tell you who I'm working with, what they're building, and what they're offering." Call to Action: "I'm not assuming you're looking. It'll take two minutes to tell you their story. Do we do it now, or is after your shift tonight better?"
 
 **A good answer includes**
 
@@ -972,16 +972,16 @@ Connect: "I'd like to tell you who I'm working with, what they're building, and 
 - Doesn't assume they're looking
 - Offers two specific times
 
-### 4. Even if a superintendent isn't looking, what's in it for them to stay in touch with you?
+### 4. Even if a candidate isn't looking, what's in it for them to stay in touch with you?
 
 *Answer type: list*
 
 **Eden model answer**
 
 - Market pay data for their role and region.
-- What competitors are building and who's winning work.
-- A heads-up when a rare role appears (general superintendent, ops leadership).
-- Career advice: how to get to project executive or the next step.
+- What competitors are doing and who's growing.
+- A heads-up when a rare role appears (a director or VP seat).
+- Career advice: how to get to the next step.
 - Someone who knows the market if their company slows down.
 
 **A good answer includes**
@@ -998,7 +998,7 @@ Connect: "I'd like to tell you who I'm working with, what they're building, and 
 **Eden model answer**
 
 Indirect first on most calls: it sets up a two-way conversation, works when I'm not sure the person is a fit, and gives me referrals. Direct suits big, non-recyclable searches where I need yes or no fast. Market mastery works once our accolades are strong enough to be the hook.
-Indirect transitions: "Let's park that for a second. How does your background compare to what I just described?" and "Tell me about the project you're running now. What's going well, and what would you change?"
+Indirect transitions: "Let's park that for a second. How does your background compare to what I just described?" and "Tell me about what you're working on now. What's going well, and what would you change?"
 
 **A good answer includes**
 
@@ -1007,26 +1007,26 @@ Indirect transitions: "Let's park that for a second. How does your background co
 - Two open-ended transition questions
 - Questions let the candidate talk about themselves
 
-### 6. Instead of reading the JO to a candidate, what questions will you ask to make sure you've got the right person? Use a senior PM JO at a healthcare GC.
+### 6. Instead of reading the JO to a candidate, what questions will you ask to make sure you've got the right person? Use a senior software engineer JO at a SaaS company.
 
 *Answer type: list*
 
 **Eden model answer**
 
-- "What's the largest project you've run, and what was your role on it?"
-- "Tell me about your healthcare or occupied-facility work."
-- "How do you manage the owner and the design team on change orders?"
-- "How many PEs or APMs report to you?"
+- "What's the largest system you've built or owned, and what was your part in it?"
+- "Tell me about your work with [the client's must-do, such as building for scale or payments]."
+- "How do you handle disagreements with product managers on scope and deadlines?"
+- "How many engineers do you mentor or lead?"
 - "What would make your next move a step up, not sideways?"
 
 **A good answer includes**
 
 - Questions map to the must-dos
 - Open-ended
-- Construction-specific
+- Specific to the role
 - Includes motivation
 
-### 7. Small, growing contractor versus a large established GC: list the selling points of each to a candidate.
+### 7. Small, growing company versus a large, established one: list the selling points of each to a candidate.
 
 *Answer type: list*
 
@@ -1038,15 +1038,15 @@ Smaller or growing:
 - Room to grow as the company adds layers; possible equity or profit share.
 - Helping build systems and process.
 Larger:
-- More project types, sizes and markets.
+- More products, customers and markets.
 - More paths to advance across divisions.
-- Stability, backlog and resources.
+- Stability and resources.
 - A name on the resume that opens doors.
 
 **A good answer includes**
 
 - Lists benefits of both
-- Construction-relevant
+- Relevant to the candidate's world
 - Ties to CLAMPS (advancement, security, people)
 
 ### 8. Will you name your client on the first RP or keep it confidential? If confidential, how do you explain why without sounding like you don't trust the candidate?
@@ -1067,7 +1067,7 @@ Depends on the client's wishes. For confidential searches: "My client asked me t
 
 *NLE module 10: Responding to Recruiting Resistance*
 
-### 1. A superintendent says, "I'm happy where I am." Write a clarifying response.
+### 1. A plant manager says, "I'm happy where I am." Write a clarifying response.
 
 *Answer type: short*
 
@@ -1118,7 +1118,7 @@ Listen and pause. Acknowledge: "Fair question; it matters." Clarify: "What would
 
 **Eden model answer**
 
-Usually not on the first call: lead with the story. If pushed, give a broad, honest picture: "It's competitive for a senior PM in this market, and my client has room for the right person. Let's see if the role fits first." Check state pay-transparency rules: some states require a range in postings, and that may change how you answer.
+Usually not on the first call: lead with the story. If pushed, give a broad, honest picture: "It's competitive for a senior accountant in this market, and my client has room for the right person. Let's see if the role fits first." Check state pay-transparency rules: some states require a range in postings, and that may change how you answer.
 
 **A good answer includes**
 
@@ -1132,7 +1132,7 @@ Usually not on the first call: lead with the story. If pushed, give a broad, hon
 
 **Eden model answer**
 
-Raise them before the candidate does. Example: a GC with a reputation for long hours. "You may have heard they work hard. They do, and they pay for it: project bonuses and a clear path to project executive." Location: talk honestly about commute or relocation. Turnover: ask the client why and what's changed; share the true answer. Never hide a problem the candidate will discover in the FTI.
+Raise them before the candidate does. Example: a software company with a reputation for long hours. "You may have heard they work hard. They do, and they pay for it: real equity and a clear path to engineering lead." Location: talk honestly about commute or relocation. Turnover: ask the client why and what's changed; share the true answer. Never hide a problem the candidate will discover in the FTI.
 
 **A good answer includes**
 
@@ -1141,13 +1141,13 @@ Raise them before the candidate does. Example: a GC with a reputation for long h
 - Honest framing
 - Gets the client's explanation
 
-### 6. Use L.A.C.E.S. on "I can't move until my project is done."
+### 6. Use L.A.C.E.S. on a project manager at a general contractor who says, "I can't move until my project is done."
 
 *Answer type: long*
 
 **Eden model answer**
 
-Acknowledge: "I respect that. Finishing what you started says a lot." Clarify: "When does it top out or hit substantial completion? What's left for you to own?" Expand: "Most clients will plan around a finish date if they know it early. The best moves happen when you're talking before the job ends, not after." Seek Agreement: "If my client could wait for your completion date, would you be open to a first conversation now?"
+Acknowledge: "I respect that. Finishing what you started says a lot." Clarify: "When does the building hand over to the owner? What's left for you to own?" Expand: "Most clients will plan around a finish date if they know it early. The best moves happen when you're talking before the project ends, not after." Seek Agreement: "If my client could wait for your finish date, would you be open to a first conversation now?"
 
 **A good answer includes**
 
@@ -1167,9 +1167,9 @@ Acknowledge: "I respect that. Finishing what you started says a lot." Clarify: "
 **Eden model answer**
 
 - "Who do you report to, and who do they report to?"
-- "How many superintendents and PMs are in your region, and who leads each group?"
-- "Who's the project executive on your job?"
-- "Who makes the call on hiring field leaders?"
+- "How many managers and team members are in your group, and who leads each team?"
+- "Who owns the budget for your department?"
+- "Who makes the call on hiring leaders in your area?"
 
 **A good answer includes**
 
@@ -1184,7 +1184,7 @@ Acknowledge: "I respect that. Finishing what you started says a lot." Clarify: "
 
 **Eden model answer**
 
-Greg's Law of Reciprocity: people give when they've received. Before you've helped, the question feels like taking, so you get a vague answer or none. Give first (market intel, pay data, a straight answer) then ask a specific question: "Who's the best superintendent you've worked with at another GC?"
+Greg's Law of Reciprocity: people give when they've received. Before you've helped, the question feels like taking, so you get a vague answer or none. Give first (market intel, pay data, a straight answer) then ask a specific question: "Who's the best controller you've worked with at another company?"
 
 **A good answer includes**
 
@@ -1199,13 +1199,13 @@ Greg's Law of Reciprocity: people give when they've received. Before you've help
 
 **Eden model answer**
 
-- "Who's the best superintendent you've worked alongside who isn't at your company now?"
-- "Who ran the [project name] job for the GC across the street?"
+- "Who's the best nurse manager you've worked alongside who isn't at your hospital now?"
+- "Who led the [system rollout or new site opening] at the company down the road?"
 
 **A good answer includes**
 
 - Specific, not 'who do you know'
-- Construction-specific
+- Specific to the niche
 - Leads to depth-chart names
 
 ### 4. You realise you're on the phone with someone outside your niche. Script how you'll end the call professionally.
@@ -1214,7 +1214,7 @@ Greg's Law of Reciprocity: people give when they've received. Before you've help
 
 **Eden model answer**
 
-"Thanks for the time. Honestly, what you do is outside what I work on, so I don't want to waste your time with roles that won't fit. If you come across superintendents or PMs in commercial construction, I'd be glad to help them. Good luck with your search."
+"Thanks for the time. Honestly, what you do is outside what I work on, so I don't want to waste your time with roles that won't fit. If you come across finance and accounting leaders in manufacturing, I'd be glad to help them. Good luck with your search."
 
 **A good answer includes**
 
@@ -1228,7 +1228,7 @@ Greg's Law of Reciprocity: people give when they've received. Before you've help
 
 **Eden model answer**
 
-- "Where do you want to be in three years: general superintendent, project executive, or something else?"
+- "Where do you want to be in three years: plant manager, director of operations, or something else?"
 - "What has your company told you you need to get there? Is that realistic?"
 - "Who's in the role you want next, and what has to happen for them to move?"
 - "If the promotion doesn't come by then, what will you do?"
@@ -1248,8 +1248,8 @@ Greg's Law of Reciprocity: people give when they've received. Before you've help
 
 - "What's a 7 in your job that could be a 10?"
 - "When you're frustrated after a long day, what's it usually about?"
-- "If you could change one thing about how your company runs jobs, what would it be?"
-- "How often do you get real time with your project executive? How do they support you?"
+- "If you could change one thing about how your company runs, what would it be?"
+- "How often do you get real time with your boss? How do they support you?"
 - "Have you raised that with them? What happened?"
 
 **A good answer includes**
@@ -1265,11 +1265,11 @@ Greg's Law of Reciprocity: people give when they've received. Before you've help
 
 **Eden model answer**
 
-Ask about the work, not the family: "How many hours a week does your current job take? How much travel or overnight work?" "What's your commute like?" "What would need to be true at home for a move to work?" "Is there anyone else involved in this decision?" Let them share what they choose; don't probe.
+Ask about the work, not the family: "How many hours a week does your current job take? How much travel, overnight or shift work?" "What's your commute like?" "What would need to be true at home for a move to work?" "Is there anyone else involved in this decision?" Let them share what they choose; don't probe.
 
 **A good answer includes**
 
-- Asks about hours, travel, commute
+- Asks about hours, travel, shifts, commute
 - Uses Eden's 'what would need to be true at home' line
 - Avoids protected topics
 - Lets the candidate volunteer
@@ -1280,14 +1280,14 @@ Ask about the work, not the family: "How many hours a week does your current job
 
 **Eden model answer**
 
-- "What's the backlog look like for next year?"
-- "How's turnover been among supers and PMs?"
-- "How does leadership make decisions on jobs?"
+- "What does the pipeline or backlog look like for next year?"
+- "How's turnover been in your group?"
+- "How does leadership make decisions?"
 - "Have there been any big changes, like ownership or leadership?"
 
 **A good answer includes**
 
-- Asks about backlog and stability
+- Asks about pipeline and stability
 - Asks about turnover
 - Asks about leadership
 - Gathers industry intel
@@ -1302,7 +1302,7 @@ Ask about the work, not the family: "How many hours a week does your current job
 
 **Eden model answer**
 
-No. Many superintendents don't have a current resume. Screen first on the phone, then ask for or help build the resume. Log the screen in Crelate and move them to the right funnel stage. The resume and screen together feed the submittal packet.
+No. Many strong passive candidates, especially plant, field and clinical people, don't have a current resume. Screen first on the phone, then ask for or help build the resume. Log the screen in Crelate and move them to the right funnel stage. The resume and screen together feed the submittal packet.
 
 **A good answer includes**
 
@@ -1387,7 +1387,7 @@ Score CLAMPS honestly. If the pain can be fixed where they are, tell them to try
 
 **Eden model answer**
 
-Eden doesn't ask about spouse income, children, marital status, birthdays, age, religion, health or pregnancy, and doesn't ask salary history where state law bars it. Instead: contact info, licenses and certifications, work authorisation, project history, willingness to travel and relocate, current compensation structure where lawful (or desired compensation), motivation (CLAMPS), timing and project lock-in. For home life, ask: "What would need to be true at home for a move to work?" and "Is anyone else involved in this decision?"
+Eden doesn't ask about spouse income, children, marital status, birthdays, age, religion, health or pregnancy, and doesn't ask salary history where state law bars it. Instead: contact info, licenses and certifications, work authorisation, work history and results, willingness to travel and relocate, current compensation structure where lawful (or desired compensation), motivation (CLAMPS), timing and commitments that lock them in. For home life, ask: "What would need to be true at home for a move to work?" and "Is anyone else involved in this decision?"
 
 **A good answer includes**
 
@@ -1403,7 +1403,7 @@ Eden doesn't ask about spouse income, children, marital status, birthdays, age, 
 **Eden model answer**
 
 - "Walk me through how the last role ended."
-- "What would your project executive say about your work there?"
+- "What would your last boss say about your work there?"
 - "What have you been doing since: any short-term or consulting work?"
 - "What are you looking for that you didn't have there?"
 
@@ -1448,7 +1448,7 @@ Eden commits:
 
 - Any must-dos not yet defined, and why each matters.
 - Who the candidate will report to, and their style.
-- The projects they'll run in the first year.
+- The work they'll own in the first year.
 - The compensation range and its flexibility.
 - The interview process and decision makers.
 - Why the last person left or why the role exists.
@@ -1456,7 +1456,7 @@ Eden commits:
 **A good answer includes**
 
 - Must-dos
-- Projects
+- First-year work
 - Compensation
 - Process
 - Why the role is open
@@ -1504,7 +1504,7 @@ When a search drags on, a recruiter starts presenting candidates who don't meet 
 - Explains harm
 - Recalibrate rather than lower the bar
 
-### 5. A superintendent is locked into a project for four more months. When do you present them, and when do you hold?
+### 5. A controller has committed to finishing a system conversion that runs four more months. When do you present them, and when do you hold?
 
 *Answer type: short*
 
@@ -1538,7 +1538,7 @@ Pre-close: "If I get you good answers on these two points, will you meet him thi
 
 **Eden model answer**
 
-"I hear you. Here's how I see it: worst case, you spend 30 minutes and you don't move forward. Best case, this is the superintendent who runs your next hospital job. When can you fit in a short, exploratory conversation?"
+"I hear you. Here's how I see it: worst case, you spend 30 minutes and you don't move forward. Best case, this is the sales leader who opens your new territory. When can you fit in a short, exploratory conversation?"
 
 **A good answer includes**
 
@@ -1570,16 +1570,16 @@ Pre-close: "If I get you good answers on these two points, will you meet him thi
 
 **Eden model answer**
 
-- "What's the biggest project you've delivered, and how did it finish against schedule and budget?"
-- "What's your safety record on your last three jobs?"
-- "Have you saved an owner money through VE or sequencing?"
-- "How many people have you trained who became supers or PMs?"
+- "What's the biggest result you've delivered, and how did it finish against the goal, deadline and budget?"
+- "How do you score on the numbers your job is judged by (quota, quality, safety, uptime, patient satisfaction)?"
+- "Have you saved your company money or time? How much?"
+- "How many people have you trained who went on to be promoted?"
 
 **A good answer includes**
 
 - Measurable results
-- Construction-specific
-- Schedule, budget, safety, people
+- Specific to the candidate's field
+- Goals, deadlines, budget, quality or safety, people
 
 ### 3. What will you tell the candidate about the hiring authority and how to handle them?
 
@@ -1587,7 +1587,7 @@ Pre-close: "If I get you good answers on these two points, will you meet him thi
 
 **Eden model answer**
 
-Background: their role, how they came up (field or office), how long at the company. Style: direct or relational, detail-focused or big-picture, and what they ask. Coach the candidate to match that style: "He came up as a superintendent and likes short answers with numbers. Lead with results."
+Background: their role, how they came up (from the front line, a technical path or another function), how long at the company. Style: direct or relational, detail-focused or big-picture, and what they ask. Coach the candidate to match that style: "She came up through the plant floor and likes short answers with numbers. Lead with results."
 
 **A good answer includes**
 
@@ -1615,7 +1615,7 @@ Background: their role, how they came up (field or office), how long at the comp
 
 **Eden model answer**
 
-A passive candidate wasn't looking, so they need to be sold on the opportunity as much as screened. The hiring authority should tell the company's story, the projects and the path, not just grill them.
+A passive candidate wasn't looking, so they need to be sold on the opportunity as much as screened. The hiring authority should tell the company's story, the work and the path, not just grill them.
 
 **A good answer includes**
 
@@ -1662,7 +1662,7 @@ Momentum: their impressions are fresh, you catch concerns before they grow, and 
 **Eden model answer**
 
 - "What did you learn that you didn't know before?"
-- "How does it compare with what you told me you wanted (advancement, projects, people)?"
+- "How does it compare with what you told me you wanted (advancement, the work, people)?"
 - "What concerns do you have?"
 - "On a scale of 1 to 10, where are you?"
 
@@ -1837,7 +1837,7 @@ Usually the candidate first: you learn their interest so you can tell the client
 
 **Eden model answer**
 
-"So we're talking about $7,500. Over a year that's about $144 a week, or under $4 an hour. Would the right general superintendent make more than $4 an hour of difference on your job?" (Illustrative numbers only; Eden's standard terms apply.)
+"So we're talking about $7,500. Over a year that's about $144 a week, or under $4 an hour. Would the right controller make more than $4 an hour of difference to your business?" (Illustrative numbers only; Eden's standard terms apply.)
 
 **A good answer includes**
 
@@ -1900,7 +1900,7 @@ Get them at intake. Background and credit checks need written disclosure and aut
 
 **Eden model answer**
 
-Yes: references are often superintendents, PMs or project executives in your market, and reference calls are well received. Set a goal, like 5 a week, and use each one for the Name Game and industry intel (with permission and without breaking confidentiality).
+Yes: references are often managers and leaders in your market, and reference calls are well received. Set a goal, like 5 a week, and use each one for the Name Game and industry intel (with permission and without breaking confidentiality).
 
 **A good answer includes**
 
@@ -1914,9 +1914,9 @@ Yes: references are often superintendents, PMs or project executives in your mar
 
 **Eden model answer**
 
-- "How did you work with them, and on what projects?"
+- "How did you work with them, and on what?"
 - "What was their biggest contribution?"
-- "How did they handle a job that went sideways?"
+- "How did they handle a project or a month that went sideways?"
 - "Would you hire them again? For what role?"
 
 **A good answer includes**
@@ -1932,9 +1932,9 @@ Yes: references are often superintendents, PMs or project executives in your mar
 
 **Eden model answer**
 
-- "What did that look like on a job?"
+- "What did that look like day to day?"
 - "For what role, and why?"
-- "How did she work with the team and the owner?"
+- "How did she work with the team and with customers?"
 - "What would have made him even better?"
 
 **A good answer includes**
@@ -1957,35 +1957,36 @@ Get the candidate's permission first. Check dates, roles and results, and ask op
 - FCRA
 - No protected topics
 
-### 5. For a full reference on a project executive, pick two starting questions in each area: opening, management style, soft skills, impact, strengths and growth areas, and alignment.
+### 5. For a full reference on a VP of operations, pick two starting questions in each area: opening, management style, soft skills, impact, strengths and growth areas, and alignment.
 
 *Answer type: long*
 
 **Eden model answer**
 
-Opening: "How long and on which projects did you work together?" "What was your role relative to theirs?" Management style: "How did they run their PMs and superintendents?" "How did they handle a PM who was struggling?" Soft skills: "Give me an example of how they handled a tough owner." "How did they communicate bad news on cost or schedule?" Impact: "What's the best result they delivered?" "What changed on the team because they were there?" Strengths and growth: "What are they best at?" "What's good that could be even better?" Alignment: "What kind of company and role would they thrive in?" "What should their next boss know to get the best from them?"
+Opening: "How long and on what did you work together?" "What was your role relative to theirs?" Management style: "How did they run their managers?" "How did they handle a manager who was struggling?" Soft skills: "Give me an example of how they handled a tough customer." "How did they communicate bad news on cost or deadlines?" Impact: "What's the best result they delivered?" "What changed on the team because they were there?" Strengths and growth: "What are they best at?" "What's good that could be even better?" Alignment: "What kind of company and role would they thrive in?" "What should their next boss know to get the best from them?"
 
 **A good answer includes**
 
 - Covers all six areas
 - Open-ended questions
-- Construction context
+- Fits the role's context
 - Asks for examples, not ratings
 
 ## F18 · Offer to day 90, with the lockdown call
 
 *NLE module 18: Offer, Acceptance, Resignation, and Transition*
 
-### 1. What pay components are specific to construction that you must cover in the compensation worksheet?
+### 1. Pay packages vary by industry. What components beyond base salary must you cover in the compensation worksheet?
 
 *Answer type: list*
 
 **Eden model answer**
 
 - Base salary.
-- Project or annual bonuses and how they're earned.
-- Truck or vehicle allowance, fuel card.
-- Per diem and travel pay.
+- Annual or project bonuses, or sales commission, and how they're earned.
+- Equity or stock (common in technology).
+- Vehicle allowance, fuel card, per diem and travel pay (common in field, operations and sales roles).
+- Shift differentials or on-call pay (common in healthcare and manufacturing).
 - Phone and laptop.
 - 401(k) match and vesting.
 - Health benefits cost.
@@ -1993,10 +1994,10 @@ Opening: "How long and on which projects did you work together?" "What was your 
 
 **A good answer includes**
 
-- Construction-specific items
-- Bonus structure
-- Vehicle
-- Per diem
+- Covers items that vary by industry
+- Bonus or commission structure
+- Equity, vehicle or per diem where relevant
+- Shift or on-call pay where relevant
 
 ### 2. Script how you'll get the candidate's desired number and their acceptable number.
 
@@ -2019,7 +2020,7 @@ Desired: "What number would have you excited to accept?" Acceptable: "What's the
 
 - A sign-on bonus.
 - A six-month review with a set raise.
-- Truck allowance or other benefits.
+- A vehicle allowance, equity or other benefits.
 - Extra PTO.
 
 **A good answer includes**
@@ -2047,7 +2048,7 @@ The recruiter, the client's recruiter and the candidate confirm the resignation 
 
 **Eden model answer**
 
-Client: a 30-day check-in, a clear first-week plan, a project assignment.
+Client: a 30-day check-in, a clear first-week plan, a first assignment.
 Candidate: call you after week one, raise concerns early.
 
 **A good answer includes**
@@ -2055,19 +2056,19 @@ Candidate: call you after week one, raise concerns early.
 - Both sides
 - Check-ins
 
-### 6. What's a realistic notice period for a superintendent or PM, and what risks come with a long one?
+### 6. What's a realistic notice period for a manager or senior individual contributor, and what risks come with a long one?
 
 *Answer type: long*
 
 **Eden model answer**
 
-Two weeks is standard; some field leaders want to see a phase through, which can stretch to three or four. Longer than that brings risk: the current employer builds a counteroffer, the candidate gets cold feet, the project wins another 'just one more month,' and the client's job sits without its leader. Agree on the date on the lockdown call and keep in touch every few days until the start date.
+Two weeks is standard; some leaders want to see a project, a close or a busy season through, which can stretch to three or four, and some executives owe longer notice by contract. Longer than that brings risk: the current employer builds a counteroffer, the candidate gets cold feet, the employer asks for 'just one more month,' and the client's seat sits empty. Agree on the date on the lockdown call and keep in touch every few days until the start date.
 
 **A good answer includes**
 
 - Realistic norm
 - Names counteroffer and cold-feet risks
-- Risk to the client's project
+- Risk to the client's business
 - Lockdown call and follow-up
 
 ### 7. Script how you'll prepare a candidate for a counteroffer before they resign.
@@ -2124,7 +2125,7 @@ Each evening (check your calendar) and Sunday for the week. Your pod leader hold
 
 **Eden model answer**
 
-One useful piece of intel: market pay for their role, who's winning work, or a career tip.
+One useful piece of intel: market pay for their role, who's hiring or growing, or a career tip.
 
 **A good answer includes**
 
@@ -2137,7 +2138,7 @@ One useful piece of intel: market pay for their role, who's winning work, or a c
 
 **Eden model answer**
 
-Example: 50 a week from the Name Game, LinkedIn and project award lists.
+Example: 50 a week from the Name Game, LinkedIn and industry lists.
 
 **A good answer includes**
 
@@ -2177,7 +2178,7 @@ Personal. Write your 10-year dream, your 5-year vision, your 3-year goal and thi
 
 **Eden model answer**
 
-Results: placements and billing from your 1-year plan. Activity: PTCs, FTIs, JOs, and the ratios between them from your Crelate data. Energy: RPs (15 a day, 75 a week), MPs, and Power Hours. Work backward from the year's goal to a weekly number and compare it to your 42-box card and Friday scorecard.
+Results: placements and billing from your 1-year plan. Activity: PTCs, FTIs, JOs, and the ratios between them from your Crelate data. Energy: RPs (20 a day, 100 a week, on track by noon), MPs, and Power Hours. Work backward from the year's goal to a weekly number and compare it to your 42-box card and Friday scorecard.
 
 **A good answer includes**
 
@@ -2192,7 +2193,7 @@ Results: placements and billing from your 1-year plan. Activity: PTCs, FTIs, JOs
 
 **Eden model answer**
 
-Examples: a field background that helps train new recruiters on Construction 101, a knack for writing that sharpens cover pages, or comfort with AI tools that could help the pod. Name one and how you'll offer it this quarter.
+Examples: years in an industry that help train new recruiters on that sector, a knack for writing that sharpens cover pages, or comfort with AI tools that could help the pod. Name one and how you'll offer it this quarter.
 
 **A good answer includes**
 
@@ -2221,6 +2222,6 @@ Example: MPs to VPs of operations. Plan: script the opener, role-play it twice w
 - Dropped: the trivia quiz items about the videos (shirt colours, props and so on). They test attention, not skill.
 - Dropped: the two 'biggest takeaway from the video clip' exercises (one in Module 5 and one in Module 10, and Greg's 'Critical Control Points' clip in Module 6). They depend on video content that isn't in the workbook.
 - Dropped or rewritten for ethics: Greg's candidate data sheet includes spouse's name, profession and income, children's names and ages, special needs and birthdays. Module 16's pre-closing section asks about the spouse's job and income and the children's ages, schools and special needs, and its 'Is It' close example asks whether the candidate's husband is on board. None of these appear here. The f11, f12 and f16 exercises use Eden's lines instead: 'What would need to be true at home for a move to work?' and 'Is there anyone else involved in this decision?'
-- Rewritten for honesty: Greg's gatekeeper Pattern Interrupt example ('I'm just calling him back') can be a pretext when no call happened. The f04 exercise keeps the idea, which is to break the expected script, but uses only true statements.
+- Gatekeeper creativity (Kev, 21 Dec): Greg's Pattern Interrupt plays, including 'I'm just calling him back', are kept. The hard lines are no impersonating a real person, client or agency, and no ruse for personal data.
 - Firm-policy questions in Module 8 (agreement mix, fee percentages, guarantees, refunds, client paper) are answered as 'know Eden's standard terms; Kev and Nick set exceptions', with no percentages printed. Reduce to the Ridiculous math in f16 is marked as illustrative.
 - Legal flags: background, credit and criminal checks need FCRA disclosure and authorisation; salary history is not asked where state law bars it; pay-transparency rules can change how a range is shared. Anything legal goes to Docket and counsel.

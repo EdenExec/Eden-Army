@@ -13,7 +13,7 @@ After this lesson you can run the call that turns a client's yes into a booked F
 
 ## Why this matters on an Eden desk
 
-The FTI is where good matches get lost for avoidable reasons. A superintendent who was lukewarm but never said so. A precon manager who froze on "tell me about a time". A candidate whose current company makes a counteroffer nobody saw coming. Greg's handout covers the whole first round, from the moment the client says "we'd like to talk to them" to the debrief. Eden adds the client side: the hiring authority gets prepared too, and every step lands in Crelate. Done well, this is Pillar 7, Execution: prepared, organised, action, follow through.
+The FTI is where good matches get lost for avoidable reasons. A plant manager who was lukewarm but never said so. A senior accountant who froze on "tell me about a time". A candidate whose current company makes a counteroffer nobody saw coming. Greg's handout covers the whole first round, from the moment the client says "we'd like to talk to them" to the debrief. Eden adds the client side: the hiring authority gets prepared too, and every step lands in Crelate. Done well, this is Pillar 7, Execution: prepared, organised, action, follow through.
 
 ## 1. The scheduling call: confirm commitment before you book
 
@@ -91,10 +91,10 @@ Greg's blunt truth: the best person for the job doesn't always get it. The perso
 
 For a phone FTI the candidate can keep the sheet in front of them.
 
-**Construction versions:**
-- **Make money:** won a negotiated GMP job through a relationship you built; brought change orders home in full.
-- **Save money:** value-engineered a façade package; brought a $42M medical office building in under GMP; cut rework by catching a clash in the model.
-- **Improve a process:** rolled out pull planning; moved the job to a new scheduling platform; brought the jobsite's safety record from a recordable a quarter to none.
+**Examples from different desks:**
+- **Make money:** a sales director who opened two distributor accounts worth $3M a year; a project manager who recovered every change order in full.
+- **Save money:** a controller who renegotiated the three largest vendor contracts and saved $400,000 a year; a plant manager who cut scrap by 18%.
+- **Improve a process:** a nurse manager who cut patient falls on her unit by a third; a logistics manager who moved three warehouses onto one system; a site leader who took safety from a recordable injury a quarter to none.
 
 ## 5. Answering experience questions: S.T.A.R.C.H.
 
@@ -111,12 +111,12 @@ Greg gives two rules for experience questions.
 
 **"I" and "we".** Use both. All "I" sounds arrogant and not a team player. All "we" sounds like a follower who can't act on their own.
 
-**Example, a superintendent asked about a schedule recovery:**
-- **Situation:** steel arrived five weeks late on a three-story clinic.
-- **Task:** hold the owner's opening date.
-- **Action:** I resequenced the interiors on the first floor, and we added a second drywall crew.
-- **Result:** opened two days early.
-- **Change:** I'd have pushed for a mill-order verification at buyout.
+**Example, a supply chain manager asked about a late shipment:**
+- **Situation:** a key component arrived five weeks late, ahead of a product launch.
+- **Task:** hold the customer's launch date.
+- **Action:** I found a second supplier for the first run, and we added a weekend shift.
+- **Result:** shipped two days early.
+- **Change:** I'd have qualified a backup supplier before we signed the first contract.
 
 **Eden take:** S.T.A.R.C.H. is Pillar 5, Transparency, in interview form. The "CH" shows the candidate learns, and it must be real.
 
@@ -134,11 +134,11 @@ Greg gives two rules for experience questions.
 - **Background:** nothing behind you that shapes their view of you. A plain wall works.
 - **Fill out the worksheet** and keep it nearby.
 
-**Eden take, for field candidates:**
-- A superintendent taking a video FTI from a jobsite trailer should book the quiet room and use a stable connection.
-- Do it in the office, not on the deck, and take the hard hat off.
+**Eden take, for candidates who don't work at a desk:**
+- A plant, warehouse, hospital or field leader taking a video FTI from work should book a quiet room and use a stable connection.
+- Do it in an office, not on the plant floor or the unit.
 - Test the link fifteen minutes early.
-- Dress to the client's culture: a field leader at a GC and an owner's rep at a hospital system dress differently.
+- Dress to the client's culture: a plant leader at a manufacturer and a director at a bank dress differently.
 
 The advice is the same for everyone. Eden doesn't give appearance tips by gender.
 
@@ -220,7 +220,7 @@ A prepared hiring authority runs a better FTI, and a fast debrief keeps a good c
 
 **Reflecting the motivator back**
 
-> That's good to hear. I keep coming back to what you told me at the start: you want to run the whole job, preconstruction through turnover, and be home at night. This interview is the first step toward exactly that.
+> That's good to hear. I keep coming back to what you told me at the start: you want to run the whole operation, not one piece of it, and be home at night. This interview is the first step toward exactly that.
 
 **The household question, Eden's way**
 
@@ -244,7 +244,7 @@ A prepared hiring authority runs a better FTI, and a fast debrief keeps a good c
 
 **Preparing the hiring authority**
 
-> Ahead of Thursday: he matches every must-do but the OSHPD one, which you can probe in the interview. He's looking because his company is being sold and he wants to stay in healthcare. Can you get me your read by end of day Friday?
+> Ahead of Thursday: he matches every must-do but union-plant experience, which you can probe in the interview. He's looking because his company is being sold and he wants to stay in food manufacturing. Can you get me your read by end of day Friday?
 
 ## Eden take
 
@@ -254,7 +254,7 @@ A prepared hiring authority runs a better FTI, and a fast debrief keeps a good c
 - The six after-interview questions plus Greg's Debrief Report are the candidate half of Eden's debrief (3.12). Debrief the hiring authority with the same headings.
 - Eden prepares the client too: packet resent, must-dos, motivation in two sentences, and a feedback time agreed.
 - Log the counteroffer read in Crelate. It sets up the offer stage and the lockdown call.
-- Video prep advice is the same for everyone. Field candidates get jobsite-trailer specifics.
+- Video prep advice is the same for everyone. Candidates calling from a plant floor, warehouse or hospital unit get specifics for that.
 
 ## Pitfalls
 
@@ -262,7 +262,7 @@ A prepared hiring authority runs a better FTI, and a fast debrief keeps a good c
 - Accepting "sure, why not" as a yes. Greg's test is that they say they want it.
 - Asking about spouses or children instead of who's involved in the decision.
 - Skipping the counteroffer question until offer day.
-- No prep call, so a strong superintendent freezes on a behavioural question about a job from 2021.
+- No prep call, so a strong nurse manager freezes on a behavioural question about a job from 2021.
 - Coaching the candidate to give a salary-history number where the law lets them decline, or to inflate it.
 - Waiting for the client to call with feedback instead of getting the candidate's email first.
 - Debriefing only the candidate and not the hiring authority.
@@ -316,7 +316,7 @@ A prepared hiring authority runs a better FTI, and a fast debrief keeps a good c
    - C. Challenge
    - D. Checklist
    - *Answer: B. Situation, Task, Action, Results, Change. It shows the candidate learns.*
-7. A superintendent's answer uses "we" for everything. What's the risk Greg names?
+7. A controller's answer uses "we" for everything. What's the risk Greg names?
    - A. No risk
    - B. Sounds arrogant
    - C. Sounds like a follower who can't act alone
@@ -346,9 +346,9 @@ A prepared hiring authority runs a better FTI, and a fast debrief keeps a good c
 
 ## Role-play: candidate
 
-**Setup:** Your client, a regional GC, wants an FTI with your senior superintendent candidate for a $90M hospital addition. You call to schedule it.
+**Setup:** Your client, a regional logistics firm, wants an FTI with your operations director candidate for a role over six warehouses. You call to schedule it.
 
-**Who the coach plays:** Drew Castellano (made up), Senior Superintendent at a commercial GC, 14 years in, finishing a medical office building. Friendly, says "sure, let's see what they say." Hidden: hasn't really talked it over with anyone at home and is unsure about the commute. Expects his boss to offer a project executive track if he resigns. Has a bonus coming in July.
+**Who the coach plays:** Drew Castellano (made up), Operations Director at a national logistics company, 14 years in, finishing a warehouse-system rollout. Friendly, says "sure, let's see what they say." Hidden: hasn't really talked it over with anyone at home and is unsure about the commute. Expects his boss to offer a VP track if he resigns. Has a bonus coming in July.
 
 **Your goal:** Get a real commitment or surface what's missing, reflect his motivators back, ask Eden's household questions, read the counteroffer risk, cover compensation and bonus timing, and book both the FTI and a prep call two days before.
 

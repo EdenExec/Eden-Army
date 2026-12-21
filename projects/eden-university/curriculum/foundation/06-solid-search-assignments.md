@@ -12,13 +12,13 @@ You will sort every client request into one of Greg's three buckets (Can't Help,
 
 ## Why it matters at Eden
 
-Every JO costs you Power Hours. A superintendent search you can't fill burns a week of RPs and a client's trust at the same time. At Eden we no longer sell, we only match, and you can only match against what you actually learned at intake. The must-dos on every cover page, the sizzle in every RP and the depth chart you own all come from this one conversation. Prescription without diagnosis is malpractice: this module is the diagnosis.
+Every JO costs you Power Hours. A plant manager search you can't fill burns a week of RPs and a client's trust at the same time. At Eden we no longer sell, we only match, and you can only match against what you actually learned at intake. The must-dos on every cover page, the sizzle in every RP and the depth chart you own all come from this one conversation. Prescription without diagnosis is malpractice: this module is the diagnosis.
 
 ## Job order versus search assignment
 
 Greg draws a line that most recruiters blur. Every need a client mentions starts life as a job order (a JO). It only becomes a search assignment once you are confident you can fill it and you judge it worth your time and resources.
 
-That line matters because your week is finite. Fifteen RPs a day only pays off if they point at searches that can close. Being selective is not arrogance. It is how you brand yourself as a professional worth both the time and the fee you ask for.
+That line matters because your week is finite. Twenty RPs a day only pays off if they point at searches that can close. Being selective is not arrogance. It is how you brand yourself as a professional worth both the time and the fee you ask for.
 
 Greg's rule of thumb: it is better to turn a client down at the start than to let them down at the end. A polite no today protects the relationship. A failed search three months from now damages it.
 
@@ -27,8 +27,8 @@ Greg's rule of thumb: it is better to turn a client down at the start than to le
 Greg sorts every JO into one of three levels. Sort before you spend effort.
 
 **1. Can't Help.** Any one of these puts it here:
-- The role is too far outside your niche. Example: a GC asks you for a controller or an IT director.
-- The candidate doesn't exist, or is so rare you can't promise them. Example: a healthcare superintendent with 20 years on occupied hospital renovations, Spanish fluency, a PE and a willingness to travel 100%, at a project engineer's pay.
+- The role is too far outside your niche. Example: a manufacturer asks your plant-operations desk for a controller or an IT director.
+- The candidate doesn't exist, or is so rare you can't promise them. Example: a CFO with 20 years in community banking, a CPA, Spanish fluency and a willingness to travel 100%, at a senior accountant's pay.
 - The terms are unrealistic. Example: a token fee, six other firms on it, or a client who keeps turning down people who fit.
 
 **2. MAPPING (Matching and Presenting).** You keep your eyes and ears open but you do not run a dedicated search. It lands here when:
@@ -62,10 +62,10 @@ Always repeat the parameters back before you turn a search down. You may have mi
 A full intake can take 30 to 60 minutes. Don't spend an hour to learn a search is Can't Help. Greg's Condensed Needs Analysis asks the 12 questions that decide the bucket, in about ten minutes. Each question has a job:
 
 - **Most urgent and critical needs.** Keep to the ones in our niche.
-- **A day in the life.** A project manager at a $40M multifamily builder and a PM on a $400M data center are different jobs with the same title.
+- **A day in the life.** A controller at a $40M family-owned distributor and a controller at a $400M private-equity-backed manufacturer are different jobs with the same title.
 - **How long open, and why.** This gauges urgency and the search's history.
 - **How they've tried to fill it.** It lets you position your approach. A long run of failures can also be a red flag.
-- **A drop-dead date, and the long-term cost of missing it.** "ASAP" is not an answer. Probe for pain the client hasn't priced yet: liquidated damages, a delayed TCO, a lost pursuit.
+- **A drop-dead date, and the long-term cost of missing it.** "ASAP" is not an answer. Probe for pain the client hasn't priced yet: lost revenue, contract penalties, a delayed launch, a deal they can't pursue.
 - **Who they've already interviewed.** You may resurface someone they couldn't land, and you learn how they interview.
 - **Offers turned down, and why.** This might mean low offers, unmotivated candidates, or a client who needs help getting people excited.
 - **Internal candidates.**
@@ -81,15 +81,15 @@ Greg's quiz points: a client posting the role on a job board is not a reason to 
 Once it is a Quality Search Assignment, take the full profile. First tell the client why you need their time: you will recruit people who are not looking, so you need to paint a picture, and those people will ask you questions you must be able to answer.
 
 Greg's two rules for the whole conversation:
-- **Ask "Why?"** Keep digging until you find what makes this search different. "Hard working" looks different at every GC. Find out what it looks like here, so you can later show how your candidate proves it.
-- **Ask "What does this mean for my candidate?"** Everything you hear goes to market. Think about how a superintendent will hear it.
+- **Ask "Why?"** Keep digging until you find what makes this search different. "Hard working" looks different at every company. Find out what it looks like here, so you can later show how your candidate proves it.
+- **Ask "What does this mean for my candidate?"** Everything you hear goes to market. Think about how a top candidate will hear it.
 
 The ten areas:
 1. **Wants and needs.** Separate the must-haves from the nice-to-haves. Ask how they measure each soft skill, which companies the best hires came from, and who you should quickly turn down.
-2. **Duties and responsibilities.** Get the job description, then ask about what it misses. What is unique to this role here? How is success measured? What must be achieved, and by when? What is the first project?
+2. **Duties and responsibilities.** Get the job description, then ask about what it misses. What is unique to this role here? How is success measured? What must be achieved, and by when? What is the first big priority?
 3. **Urgency.** When do they realistically expect it filled? If ASAP, would they make an offer tomorrow? Who is carrying the load now, and what is that costing? Could the role be eliminated mid-search?
-4. **Compensation components.** Look past base and bonus. Ask about bonus timing, relocation, ownership, standout benefits, and whether the range was checked against the market recently. In construction, add the truck or car allowance, fuel card, per diem, phone, and project or profit bonuses.
-5. **Company information.** Where they have been, where they are, where they are going: backlog, volume now against five years ago, market share and plans. Also ask what the market says about them. Every firm has ex-employees who talk, so learn the objections you will hear.
+4. **Compensation components.** Look past base and bonus. Ask about bonus timing, relocation, ownership, standout benefits, and whether the range was checked against the market recently. Ask about the extras that matter in that industry too: a vehicle or car allowance, per diem, shift differentials, commission plans, equity, sign-on bonuses and profit sharing.
+5. **Company information.** Where they have been, where they are, where they are going: revenue or volume now against five years ago, pipeline, market share and plans. Also ask what the market says about them. Every firm has ex-employees who talk, so learn the objections you will hear.
 6. **The sizzle.** Why would someone already doing this job well stop and do it here instead? Ask about success stories, where the last two people in the seat went, and what keeps the hiring authority there.
 7. **People and leadership.** People leave bosses. Ask about the manager's background, how they are measured, their next step, and who has grown fast under them.
 8. **Efforts so far.** What sources, how many interviews, and how much of the market has been covered, active or passive? What other firms are working it, how many calls did they make last week, and what must you do differently?
@@ -121,7 +121,7 @@ Never assume the client knows your process. Close the intake by saying you are i
 - Access to every decision maker.
 - A decision soon after the final interview.
 
-**When the client asks "What's your fee?" too early,** Greg uses an analogy that suits our world. Asking a recruiter's fee before describing the search is like asking a GC to price a building with no drawings, no stories, no materials and no schedule. Then he states the fee plainly, says he has never won a search by being cheapest nor lost one by being most expensive, and steers back to the need. At Eden, state Eden's standard terms. Kev and Nick set exceptions. Module 7 covers how to recommend a structure.
+**When the client asks "What's your fee?" too early,** Greg uses an analogy most clients get. Asking a recruiter's fee before describing the search is like asking a builder to price a house with no plans, no size, no materials and no schedule. Then he states the fee plainly, says he has never won a search by being cheapest nor lost one by being most expensive, and steers back to the need. At Eden, state Eden's standard terms. Kev and Nick set exceptions. Module 7 covers how to recommend a structure.
 
 ## Frameworks
 
@@ -168,44 +168,44 @@ Never assume the client knows your process. Close the intake by saying you are i
 
 **Can't Help: the role is outside Eden's niche**
 
-> Based on what you need, I'm not the right recruiter for this one, and I'd rather tell you now than let you down in two months. Here's where we are the best call you can make: superintendents, PMs, precon and operations leaders for GCs and specialty contractors. When one of those opens, I want to be your first call. Is your work email the best place to send how we work?
+> Based on what you need, I'm not the right recruiter for this one, and I'd rather tell you now than let you down in two months. Here's where we are the best call you can make: plant, operations and supply chain leaders for manufacturers and distributors. When one of those opens, I want to be your first call. Is your work email the best place to send how we work?
 
 **Can't Help: the wish list doesn't exist**
 
-> Let me make sure I have it right. You want a superintendent who has run occupied hospital renovations for 20 years, holds a PE, speaks Spanish, will travel full time, and will start at a project engineer's base. Is that accurate? I talk to healthcare supers every week, and I'm not confident that person exists at that number. I'd rather under-promise than have you counting on something I can't deliver. Which of those could we flex?
+> Let me make sure I have it right. You want a CFO who has spent 20 years in community banking, holds a CPA, speaks Spanish, will travel full time, and will start at a senior accountant's base. Is that accurate? I talk to bank finance leaders every week, and I'm not confident that person exists at that number. I'd rather under-promise than have you counting on something I can't deliver. Which of those could we flex?
 
 **MAPPING: setting expectations honestly**
 
-> I may well come across the right person, because I'm talking to estimators in this market every day. I'm not going to run a dedicated search on it right now, and I want you to know that up front. What I do need is ten minutes to understand what you're looking for and offering, because when I get that person on the phone I only get one shot. Where do you have ten minutes tomorrow?
+> I may well come across the right person, because I'm talking to financial analysts in this market every day. I'm not going to run a dedicated search on it right now, and I want you to know that up front. What I do need is ten minutes to understand what you're looking for and offering, because when I get that person on the phone I only get one shot. Where do you have ten minutes tomorrow?
 
 **Moving from qualifying into the full intake**
 
-> Here's how this works. I'll build a plan for this search, write a presentation of your opportunity that you approve, and take it to every qualified superintendent in the market, mostly people who are working and not looking. I screen on experience, chemistry and motivation, and you only see people who meet your must-dos. To do that I need to know this role as well as you do. That takes about half an hour. Can we do it now, while it's fresh?
+> Here's how this works. I'll build a plan for this search, write a presentation of your opportunity that you approve, and take it to every qualified operations leader in the market, mostly people who are working and not looking. I screen on experience, chemistry and motivation, and you only see people who meet your must-dos. To do that I need to know this role as well as you do. That takes about half an hour. Can we do it now, while it's fresh?
 
 **Prefacing the full intake**
 
-> The people I'll call aren't on job boards. They're running jobs. To get them to listen I need to tell your story better than anyone else can, and they're going to ask me hard questions about you. So I'm going to ask you the questions they'll ask me.
+> The people I'll call aren't on job boards. They're busy doing this job well somewhere else. To get them to listen I need to tell your story better than anyone else can, and they're going to ask me hard questions about you. So I'm going to ask you the questions they'll ask me.
 
 **Separating wants from needs**
 
-> You said a civil engineering degree is required. Help me understand why. Is it the degree itself, or what it usually proves, like reading drawings, running the schedule and managing the engineers? If I brought you a super with 15 years of ground-up healthcare and no degree, would you see him?
+> You said a computer science degree is required. Help me understand why. Is it the degree itself, or what it usually proves, like system design, code quality and leading other engineers? If I brought you an engineering manager with 15 years building payment systems and no degree, would you see her?
 
 **Testing urgency**
 
-> You said ASAP. If I sent you the right person this afternoon, when is the first time you could meet him? And who is covering this project right now while the seat is empty?
+> You said ASAP. If I sent you the right person this afternoon, when is the first time you could meet him? And who is covering this work right now while the seat is empty?
 
 **Client asks the fee before you know the search**
 
-> That's a bit like asking you to price a building before you've seen drawings. You'd want the stories, the materials and the schedule first. Eden's standard terms are straightforward and I'll walk you through them. We've never won a search by being the cheapest. Let's talk about what you need and what this search will take, and then I'll recommend how we work together.
+> That's a bit like asking a builder to price a house before anyone has drawn the plans. They'd want the size, the materials and the schedule first. Eden's standard terms are straightforward and I'll walk you through them. We've never won a search by being the cheapest. Let's talk about what you need and what this search will take, and then I'll recommend how we work together.
 
 ## Eden take
 
 - The client's top five screening questions become the 7 to 10 must-dos. Write them in the hiring authority's words, confirm them back before you hang up, and screen and cover-page every candidate against them.
 - Log the bucket on the JO in Crelate the same day: Can't Help (with the reason), MAPPING, or Quality Search Assignment. Only Quality Search Assignments get Power Hours and a depth chart.
-- Take the intake with the hiring authority (a VP of operations, GM, project executive or director of precon), not only with HR or a talent partner. If you can't reach the decision maker, the search isn't qualified yet.
+- Take the intake with the hiring authority (a VP of operations, GM, CFO or department head), not only with HR or a talent partner. If you can't reach the decision maker, the search isn't qualified yet.
 - A Can't Help JO still feeds the desk. Flip-market your MPC to that client the same week, and log the out-of-niche need as industry intel.
 - Turning a search down out of niche is a desk decision; offering a retained out-of-niche search is a firm decision. That one goes to Kev and Nick.
-- Use the cost-of-vacancy questions to diagnose, not to pressure. Liquidated damages, a slipped TCO and a superintendent covering two jobs are real costs the client often hasn't added up. Help them see it, then recommend.
+- Use the cost-of-vacancy questions to diagnose, not to pressure. Lost revenue, a delayed launch, contract penalties and a manager covering two roles are real costs the client often hasn't added up. Help them see it, then recommend.
 - Ask for three interview blocks two weeks out. It's the cleanest test of a committed client, and it gives you a deadline for the PTCs.
 - Seven Pillars: this is Winning (know the rules, clarity and strategy) and Transparency (an honest no beats a hopeful yes).
 
@@ -215,8 +215,8 @@ Never assume the client knows your process. Close the intake by saying you are i
 - Skipping the condensed qualify and spending an hour on a full intake for a Can't Help search.
 - Accepting "ASAP" as an answer to the urgency question.
 - Writing down every requirement as a need. Twelve "musts" usually means three must-dos and nine wants.
-- Never asking who else is in the decision, and meeting the owner's rep or the CEO for the first time at the offer.
-- Recording only base salary and missing the truck allowance, per diem, bonus and relocation that win the offer.
+- Never asking who else is in the decision, and meeting the CEO or a board member for the first time at the offer.
+- Recording only base salary and missing the vehicle allowance, commission, bonus, equity and relocation that win the offer.
 - Not asking what the market says about the client, then getting blindsided by the same objection on every RP.
 - Taking a MAPPING search and letting the client believe it is a dedicated one.
 - Quoting a fee before you have diagnosed the search, or quoting anything other than Eden's standard terms.
@@ -233,7 +233,7 @@ Never assume the client knows your process. Close the intake by saying you are i
 
 ## Check yourself
 
-**1. A multifamily GC asks you to find a CFO. They're friendly and say they'll pay a full fee. What bucket is it, and what do you do?**
+**1. A food manufacturer asks your plant-operations desk to find a CFO. They're friendly and say they'll pay a full fee. What bucket is it, and what do you do?**
 
 - A. Quality Search Assignment, because they'll pay a full fee
 - B. Can't Help, because it's outside the niche. Turn it down early, tell them what we do place, and flip-market an MPC to them
@@ -251,10 +251,10 @@ Answer: B. Outside the niche is a Can't Help reason. Turning them down rather th
 
 Answer: C. Greg's answer. Hearing the wish list aloud often moves the client, and it protects you from turning down a search you misheard.
 
-**3. A project executive says the senior PM role is needed "ASAP". Which follow-up best tests it?**
+**3. A hospital's chief nursing officer says the ICU nurse manager role is needed "ASAP". Which follow-up best tests it?**
 
 - A. "Great, I'll get started today."
-- B. "If I sent you the right person this afternoon, when could you meet them, and who is running that job right now?"
+- B. "If I sent you the right person this afternoon, when could you meet them, and who is running that unit right now?"
 - C. "Is your budget flexible?"
 - D. "How many other firms are working on it?"
 
@@ -278,20 +278,20 @@ Answer: B. Greg's quiz answer is that a posting is no reason to refuse the work.
 
 Answer: B. Greg calls this one of the most important qualifying questions. It's the one that tells you the search may already be nearly closed.
 
-**6. Which is the strongest piece of sizzle for a superintendent RP?**
+**6. Which is the strongest piece of sizzle for a distribution center manager RP?**
 
 - A. "They're an amazing team, really great people."
 - B. "They need someone ASAP."
 - C. "This is one of the best clients I've ever had."
-- D. "You'd report straight to the GM, who came up as a super himself, and the last two supers under him were promoted to general super within three years."
+- D. "You'd report straight to the GM, who came up as a site manager himself, and the last two site managers under him were promoted to regional director within three years."
 
 Answer: D. Hard facts beat soft praise. It connects to the boss and to a career path the candidate can picture.
 
-**7. The client lists 11 "requirements" for a precon manager. What is the Eden move?**
+**7. The client lists 11 "requirements" for a controller. What is the Eden move?**
 
 - A. Screen for all 11 so you're safe
 - B. Ask why behind each one, separate needs from wants, and confirm 7 to 10 must-dos for the cover page
-- C. Ignore the list and send your best estimator
+- C. Ignore the list and send your best accountant
 - D. Ask HR to rank them later
 
 Answer: B. Greg's wants-versus-needs section and Eden's must-dos are the same discipline. We match against confirmed must-dos.
@@ -300,7 +300,7 @@ Answer: B. Greg's wants-versus-needs section and Eden's must-dos are the same di
 
 - A. True. Money is the main motivator.
 - B. False. A move can be right for advancement, people, location or security, even when the package is level or lower.
-- C. True, but only for field roles
+- C. True, but only for senior roles
 - D. False, because clients never pay more
 
 Answer: B. That's why you learn every comp component and every CLAMPS driver. Money is one of five.
@@ -317,33 +317,33 @@ Answer: B. That's why you learn every comp component and every CLAMPS driver. Mo
 - **The ten areas of the Solid Search Assignment?** Wants and needs, duties, urgency, compensation, company, sizzle, people and leadership, efforts so far, hiring process, screening questions.
 - **What do the client's screening questions become at Eden?** The 7 to 10 must-dos that every candidate is screened against and every cover page shows.
 - **What should you book before hanging up on a good intake?** Three one-hour interview blocks about two weeks out.
-- **Greg's answer to "What's your fee?" too early?** Like pricing a building with no drawings. State the fee plainly, say you've never won on price, and steer back to the need.
+- **Greg's answer to "What's your fee?" too early?** Like pricing a house with no plans. State the fee plainly, say you've never won on price, and steer back to the need.
 - **Why ask what the market says about the client?** So you know the objections you'll hear on RPs and can answer them before they're raised.
 
 ## Roleplay
 
 - **Role:** client
-- **Setup:** A regional healthcare GC called in a senior superintendent need after their super walked off a hospital expansion. You have 25 minutes to qualify it, take the search, confirm the must-dos and set expectations.
-- **Persona:** Rick Halvorsen (made up), VP of Operations at a 300-person regional GC that builds healthcare and higher-ed work. Busy and a little impatient, and has used three agencies before with poor results. Hidden facts he only shares if asked well: the hospital job carries liquidated damages; an internal assistant super is being considered; the CEO must approve any hire over a set level; two offers were turned down last year over the truck policy; he will ask your fee in the first five minutes.
+- **Setup:** A regional food manufacturer called in a plant manager need after their plant manager walked out in the middle of a line expansion. You have 25 minutes to qualify it, take the search, confirm the must-dos and set expectations.
+- **Persona:** Rick Halvorsen (made up), VP of Operations at a 300-person regional food manufacturer with three plants. Busy and a little impatient, and has used three agencies before with poor results. Hidden facts he only shares if asked well: the expansion is tied to a retailer contract with penalties for late supply; an internal production manager is being considered; the CEO must approve any hire over a set level; two offers were turned down last year over the relocation policy; he will ask your fee in the first five minutes.
 - **Goal:** Decide the bucket out loud, cover the Condensed Needs Analysis, take the key areas of the full profile, confirm 7 to 10 must-dos, and leave with three interview blocks and a clear next step on terms.
 - **Scored on:**
   - Handled the early fee question without quoting anything except Eden's standard terms, and steered back to the need
-  - Uncovered the cost of the vacancy (the liquidated damages) without pressuring
+  - Uncovered the cost of the vacancy (the contract penalties) without pressuring
   - Found the internal candidate and the CEO's approval role
-  - Learned why the two past offers failed and asked about the full comp package, including vehicle
+  - Learned why the two past offers failed and asked about the full comp package, including relocation
   - Separated wants from needs and read back the must-dos for confirmation
   - Set mutual expectations and booked interview blocks
   - Never asked anything about age, family or health
 
 ## Trainer notes
 
-NLE runs this module as three video chapters (19, 23 and 30 minutes), each followed by a short quiz and collaborative questions. At Eden, run it as one 60 to 75 minute session: teach the buckets, run the condensed qualify as a live roleplay, then have each recruiter take a full intake on one of their own JOs. Greg's guide stresses one thing: tailor the forms to your industry. The Eden versions are the JO template in Crelate and the must-dos.
+NLE runs this module as three video chapters (19, 23 and 30 minutes), each followed by a short quiz and collaborative questions. At Eden, run it as one 60 to 75 minute session: teach the buckets, run the condensed qualify as a live roleplay, then have each recruiter take a full intake on one of their own JOs. Greg's guide stresses one thing: tailor the forms to your clients' industry. The Eden versions are the JO template in Crelate and the must-dos.
 
 ### Discussion questions, with the answers we want
 
 **1. What makes a JO an unequivocal Can't Help at Eden, by type of position, candidate qualifications, and terms?**
 
-Positions: anything outside construction operations, precon and leadership, such as finance, IT, HR or sales roles at a GC, or trades hires. Qualifications: combinations that don't exist or are priced far below market (a 20-year healthcare super at a PE's base). Terms: anything below Eden's standard terms that Kev and Nick haven't approved, a client with many firms working it, or a client who keeps rejecting people who meet the stated must-dos.
+Positions: anything outside the recruiter's desk niche (for example a finance or IT role asked of a plant-operations desk), or hourly hires Eden doesn't place. Before saying no, check whether another Eden desk covers it. Qualifications: combinations that don't exist or are priced far below market (a 20-year banking CFO at a senior accountant's base). Terms: anything below Eden's standard terms that Kev and Nick haven't approved, a client with many firms working it, or a client who keeps rejecting people who meet the stated must-dos.
 
 **2. Beyond urgency, what else must you see or hear to call it a Quality Search Assignment?**
 
@@ -351,7 +351,7 @@ Access to the real hiring authority, realistic must-dos, a comp range that fits 
 
 **3. What's your script for "I'm not the right recruiter" when it's outside the niche?**
 
-Look for three parts: an honest no ("rather turn you down than let you down"), a clear statement of what Eden does place, and a next step (send the overview, and ask what superintendent or PM needs are coming). Bonus if they flip-market an MPC in the same call.
+Look for three parts: an honest no ("rather turn you down than let you down"), a clear statement of what Eden does place, and a next step (send the overview, and ask what needs in our niche are coming). Bonus if they flip-market an MPC in the same call.
 
 **4. How do you tell a MAPPING client you'll keep your eyes open without running a dedicated search?**
 
@@ -359,15 +359,15 @@ Say it plainly and early, explain that dedicated effort goes to clients who have
 
 **5. The client says "as soon as possible". What follow-ups reveal the real urgency?**
 
-When could you meet someone if I sent them today? Would you make an offer tomorrow to the right person? Who is covering the work now, and what is that costing (overtime, a super running two jobs, liquidated damages, schedule slip)? Is there a milestone or a pursuit that depends on this hire? Could the role be cut mid-search?
+When could you meet someone if I sent them today? Would you make an offer tomorrow to the right person? Who is covering the work now, and what is that costing (overtime, a manager covering two roles, lost revenue, contract penalties, a slipped launch)? Is there a milestone or a pursuit that depends on this hire? Could the role be cut mid-search?
 
 **6. A client has made several offers that were all rejected. What could be behind it?**
 
-Low or rigid offers (base, vehicle, per diem), an unclear or poorly sold opportunity, a slow process that lets counteroffers land, a hiring authority who interviews poorly, unmotivated candidates who were shopping, a reputation problem in the market, or a relocation package that doesn't work. Each one changes how we would run the search.
+Low or rigid offers (base, bonus, relocation), an unclear or poorly sold opportunity, a slow process that lets counteroffers land, a hiring authority who interviews poorly, unmotivated candidates who were shopping, a reputation problem in the market, or a relocation package that doesn't work. Each one changes how we would run the search.
 
-**7. The client insists a civil engineering degree is required. How do you find out whether it's a need or a want?**
+**7. The client insists a computer science degree is required. How do you find out whether it's a need or a want?**
 
-Ask why: what does the degree prove for this role? Has anyone without one succeeded in the seat? Would you see someone with 15 years of comparable work and no degree? Is it a contract or owner requirement on this project? A requirement driven by the owner's contract is a need; a habit is a want.
+Ask why: what does the degree prove for this role? Has anyone without one succeeded in the seat? Would you see someone with 15 years of comparable work and no degree? Is it a customer, regulatory or contract requirement? A requirement driven by a customer contract or regulation is a need; a habit is a want.
 
 **8. Greg's guide references a "Critical Control Points" clip that isn't in the workbook. What is the Eden takeaway?**
 
@@ -375,7 +375,7 @@ The clip itself isn't in the written guides. Teach the idea the chapter supports
 
 **9. If the client won't go further until you state your fee, what do you say?**
 
-Use the drawings analogy, state Eden's standard terms plainly and without apology, say we don't win on price, and steer back to diagnosis. Don't negotiate on this call. Terms outside the standard go to Kev and Nick.
+Use the house-plans analogy, state Eden's standard terms plainly and without apology, say we don't win on price, and steer back to diagnosis. Don't negotiate on this call. Terms outside the standard go to Kev and Nick.
 
 **10. What's the short list of what you commit to and what you ask of the client?**
 

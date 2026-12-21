@@ -13,7 +13,7 @@ After this lesson you can work out, from your own ratios, how many hours of recr
 
 ## Why this matters on an Eden desk
 
-Greg opens with a line worth keeping: planning without action is futile, and action without planning is fatal. Eden's first two Must-Dos say the same thing. Plan the week ahead on Sunday, then don't chase the day: 15 RPs, on track by noon. This handout gives you the arithmetic behind those habits. It shows why the number of outbound calls is the one thing you must drive, and how to divide your hours across JOs so the loudest client doesn't eat the week. It is the planning half of being the CEO of your own desk.
+Greg opens with a line worth keeping: planning without action is futile, and action without planning is fatal. Eden's first two Must-Dos say the same thing. Plan the week ahead on Sunday, then don't chase the day: 20 RPs, on track by noon. This handout gives you the arithmetic behind those habits. It shows why the number of outbound calls is the one thing you must drive, and how to divide your hours across JOs so the loudest client doesn't eat the week. It is the planning half of being the CEO of your own desk.
 
 ## 1. Why plan, and when
 
@@ -48,7 +48,7 @@ Greg builds the plan from averages. His national figures:
 He's clear these are averages. Sometimes three good people turn up in 10 calls, sometimes it takes 100. The point is a starting number for dividing your time.
 
 **Eden take:**
-- Eden's activity standard is 15 RPs a day and 75 a week. Greg's figures are NLE's benchmark.
+- Eden's activity standard is 20 RPs a day and 100 a week. Greg's figures are NLE's benchmark.
 - An RP is a call to a candidate about an opportunity, logged in Crelate. Greg's "calls" include every dial and voicemail. Know which one you're counting.
 - Your real ratios are in Crelate: RPs to interested, interested to PTC, PTC to FTI, FTI to offer, offer to placement. Pull them each quarter and redo Greg's formula with your own numbers. That is desk economics (4.5).
 
@@ -68,7 +68,7 @@ Greg's central planning idea is that you must drive the number of outbound calls
 - Email is off, so you don't think about it.
 - You dial at least 25 times, or you haven't used the block well.
 
-**Eden take: Power Hours.** Eden's blocks are 60 minutes, titled POWER HOUR, and set by the time zone of the list you're calling. The standard is 15 RPs on track by noon.
+**Eden take: Power Hours.** Eden's blocks are 60 minutes, titled POWER HOUR, and set by the time zone of the list you're calling. The standard is 20 RPs a day, on track by noon.
 
 Greg's rules carry straight over:
 - email off
@@ -166,7 +166,7 @@ Greg sends a scheduling link with almost every email, so candidates and clients 
 1. A protected block for outbound calls only (Greg: 90 minutes; Eden: 60, titled POWER HOUR).
 2. One purpose: recruiting or business development.
 3. Email off.
-4. A dial target (Greg: 25 per P-90; Eden: 15 RPs on track by noon).
+4. A dial target (Greg: 25 per P-90; Eden: 20 RPs a day, on track by noon).
 5. Call the list whose time zone is in business hours.
 
 ### Greg's week (with Eden's rhythm)
@@ -189,11 +189,11 @@ Greg sends a scheduling link with almost every email, so candidates and clients 
 
 **Email to a past candidate in Crelate, with the description attached**
 
-> Hi Marcus, I wanted you to know about a superintendent search we're running for a regional GC with a strong healthcare book. With your background I thought it might fit, so the description is attached. If you'd like to know more, here's a link to my calendar for a 15-minute call: [your booking link]. If it's not for you but someone comes to mind, please pass it on; they can reach me directly. Thanks, Jordan
+> Hi Marcus, I wanted you to know about a controller search we're running for a regional bank with a strong commercial lending book. With your background I thought it might fit, so the description is attached. If you'd like to know more, here's a link to my calendar for a 15-minute call: [your booking link]. If it's not for you but someone comes to mind, please pass it on; they can reach me directly. Thanks, Jordan
 
 **LinkedIn message (honest version)**
 
-> Hi Priya, your profile came up in a search I ran for preconstruction leaders in the Portland and Vancouver market. I'm working on a precon manager role I think you'd want to hear about. Here's my calendar if a 15-minute call is easier than trading messages: [your booking link]. Jordan, Eden Partner Group
+> Hi Priya, your profile came up in a search I ran for supply chain leaders in the Portland and Vancouver market. I'm working on a supply chain manager role I think you'd want to hear about. Here's my calendar if a 15-minute call is easier than trading messages: [your booking link]. Jordan, Eden Partner Group
 
 **Booking the screen once the pre-work is back**
 
@@ -201,11 +201,11 @@ Greg sends a scheduling link with almost every email, so candidates and clients 
 
 **BD follow-up after two voicemails (Eden version)**
 
-> I've left you a couple of voicemails about the project manager role your team posted for the Boise office. I work only in construction search and I'd like 15 minutes to understand what winning looks like for this hire. My calendar's here if it's easier: [your booking link].
+> I've left you a couple of voicemails about the operations manager role your team posted for the Boise office. I'm an executive recruiter, and I'd like 15 minutes to understand what winning looks like for this hire. My calendar's here if it's easier: [your booking link].
 
 **Holding your plan when a client calls Monday at 8:05**
 
-> I hear you. The superintendent seat is urgent, and I want to give it real time, not five distracted minutes. I'm in a calling block until 9:00. Can I call you at 9:05 with three questions, so I put the right hours on it today?
+> I hear you. The nurse manager seat is urgent, and I want to give it real time, not five distracted minutes. I'm in a calling block until 9:00. Can I call you at 9:05 with three questions, so I put the right hours on it today?
 
 **Six submitted, no interviews: the diagnosis call**
 
@@ -214,7 +214,7 @@ Greg sends a scheduling link with almost every email, so candidates and clients 
 ## Eden take
 
 - Plan on Sunday (Must-Do 1). Friday is the scorecard and autopsy, due by 1:00 PM, then clean-up.
-- Eden's activity standard is 15 RPs a day and 75 a week. Greg's dial and ratio figures are NLE benchmarks.
+- Eden's activity standard is 20 RPs a day and 100 a week. Greg's dial and ratio figures are NLE benchmarks.
 - Your own ratios from Crelate replace Greg's averages. Recalculate hours per placement every quarter.
 - Eden's Power Hours are 60-minute blocks by time zone. Greg's P-90 rules (email off, one purpose, a dial target) apply inside them.
 - Three in process per JO maps to Crelate's pending PTC and interviewing stages. Six submitted without three interviews triggers a diagnosis call, not a seventh resume.
@@ -302,7 +302,7 @@ Greg sends a scheduling link with almost every email, so candidates and clients 
 - **Formula for a placement:** 3 qualified, 9 interested, 225 calls, 15 hours.
 - **The five-and-one rule:** No JO gets more than 5 hours a week until every JO has had at least 1.
 - **P-90:** Greg's 90-minute outbound-only block: email off, one purpose, 25 dials.
-- **Eden's Power Hour:** A 60-minute calling block titled POWER HOUR, by time zone; 15 RPs on track by noon.
+- **Eden's Power Hour:** A 60-minute calling block titled POWER HOUR, by time zone; 20 RPs a day, on track by noon.
 - **Greg's shape of the week:** Monday to Wednesday first-time calls; Thursday second attempts; Friday planning and admin.
 - **Eden's weekly rhythm:** Plan Sunday; Power Hours Monday to Friday morning; SET TOMORROW each evening; Friday card by 1:00 PM.
 - **Candidates in process target:** 3 per JO: interviewing, or submitted and awaiting feedback.
@@ -314,7 +314,7 @@ Greg sends a scheduling link with almost every email, so candidates and clients 
 
 **Setup:** It's Monday at 8:05 AM, five minutes into your first Power Hour on an East Coast list. Your Sunday plan gives this client's JO 3 hours this week, scheduled for Tuesday and Wednesday. The client calls your cell.
 
-**Who the coach plays:** Morgan Haskell (made up), Project Executive at a GC building a data-center campus. Stressed: a superintendent quit Friday and the owner is pressing. Wants you to drop everything today. Hidden: a decent assistant superintendent could be stepped up internally, so the real need is a general superintendent over two supers, not a like-for-like replacement. Respects recruiters who ask sharp questions; loses patience with ones who just say yes.
+**Who the coach plays:** Morgan Haskell (made up), Director of Nursing at a regional hospital system. Stressed: the ICU nurse manager quit Friday and the chief nursing officer is pressing. Wants you to drop everything today. Hidden: a strong charge nurse could be stepped up internally, so the real need is a senior nurse manager over two units, not a like-for-like replacement. Respects recruiters who ask sharp questions; loses patience with ones who just say yes.
 
 **Your goal:** Acknowledge the urgency without abandoning the plan or the Power Hour. Book a specific time today, ask diagnosis questions that uncover the real seat, and rebalance the week's hours on purpose using the ranking sheet.
 
@@ -322,7 +322,7 @@ Greg sends a scheduling link with almost every email, so candidates and clients 
 
 - Acknowledged the urgency in the first sentence
 - Offered a specific time rather than dropping the Power Hour
-- Asked what winning looks like and uncovered the real seat (general superintendent)
+- Asked what winning looks like and uncovered the real seat (a senior nurse manager over two units)
 - Confirmed the must-dos and the range before promising candidates
 - Re-ranked the JO and moved hours deliberately, keeping every other JO's minimum hour
 - Did not promise a candidate count or a date the plan couldn't support
@@ -345,5 +345,5 @@ Greg sends a scheduling link with almost every email, so candidates and clients 
 - Greg's BD email states a fee percentage and a one-year guarantee. Eden doesn't put fees or terms in outreach; Eden's standard terms apply, and Kev and Nick set exceptions. Not taught.
 - Greg's LinkedIn and database emails use "mid-project, deadline", "EXCLUSIVE SEARCH just awarded" and "you've probably heard of us". Eden uses them only when literally true, and drops the hype.
 - Scheduling tool: Greg uses a public booking link. Confirm which scheduler Eden uses and whether it's approved for candidate and client booking.
-- NLE averages (15 to 18 dials an hour, 1 in 25, 1 in 3, 3 per placement, 25 dials per P-90) are NLE benchmarks, not Eden standards. Eden's standard is 15 RPs a day, 75 a week.
+- NLE averages (15 to 18 dials an hour, 1 in 25, 1 in 3, 3 per placement, 25 dials per P-90) are NLE benchmarks, not Eden standards. Eden's standard is 20 RPs a day, 100 a week.
 - Friday planning versus Sunday planning: taught as Eden's Sunday plan plus the Friday scorecard. Trainer to confirm the Friday card time (1:00 PM PT in M04).

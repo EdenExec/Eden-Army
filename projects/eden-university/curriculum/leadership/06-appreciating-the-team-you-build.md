@@ -115,7 +115,7 @@ Seven Pillars tie-in: Transparency (radical candor and being in the know) and Ri
 
 **Specific appreciation in the Friday review**
 
-> I want to call out the competitor ladder you built for the data-center PM search. Seventy names, all in Crelate by Tuesday, and three of them turned into screens. That's why we're in front of the client next week.
+> I want to call out the competitor ladder you built for the plant controller search. Seventy names, all in Crelate by Tuesday, and three of them turned into screens. That's why we're in front of the client next week.
 
 **Responding to a high burnout score**
 

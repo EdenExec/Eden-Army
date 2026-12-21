@@ -13,7 +13,7 @@ You will be able to script a marketing opening with Greg's Four C's, test it wit
 
 ## Why it matters
 
-A VP of operations at a GC gets calls from recruiters every week, and most of them sound the same. You have about 15 seconds before they decide whether to keep listening. A scripted, specific MP is how you earn the next minute, and the next minute is where JOs, referrals and market intel come from. It's also how you build your own book, which is Must-Do 4.
+A VP of operations at a mid-size company gets calls from recruiters every week, and most of them sound the same. You have about 15 seconds before they decide whether to keep listening. A scripted, specific MP is how you earn the next minute, and the next minute is where JOs, referrals and market intel come from. It's also how you build your own book, which is Must-Do 4.
 
 ## Why script, and what the MP is for
 
@@ -22,7 +22,7 @@ Most recruiters think they sound more natural if they wing it. Greg's view, espe
 - a more differentiated, more sophisticated approach than the next recruiter
 - more confidence and a more professional sound, which matters when people decide in 15 seconds or less
 - no missed details
-- better word choices: words that paint a picture of the job, the project and the person
+- better word choices: words that paint a picture of the job, the work and the person
 
 Before you write, know what the call is for. Greg's marketing objectives must be VMA: **Valuable, Measurable and Achievable**. He gives four:
 
@@ -38,13 +38,13 @@ A call that lands none of these isn't a failed call if you learned something. A 
 Greg's Four C's build trust and legitimacy early in the call.
 
 **1. Concise introduction.** Who you are, the firm, and what you do, in one breath.
-- "Dana, [your name] with Eden Executive Search. I lead our healthcare construction practice: superintendents and project executives for builders doing hospital and medical-office work in the Northwest."
+- "Dana, [your name] with Eden Executive Search. I lead our healthcare practice: nurse leaders and clinical operations directors for hospital systems in the Northwest."
 
 **2. Clear purpose.** Why you're calling them, in their terms, with a piece of real insight.
-- "I saw you've been awarded the second phase of the regional medical campus. With that much healthcare work coming in the next two years, you'll be chasing the same small group of superintendents with occupied-hospital experience as everyone else."
+- "I saw you've announced the second phase of the regional medical campus. With two new units opening in the next two years, you'll be chasing the same small group of nurse managers with ICU leadership experience as everyone else."
 
 **3. Compelling connect.** Why they should want to talk to you. Not why you want to talk to them.
-- "I talk to those superintendents every day. There are about [a real number from your depth charts] within 100 miles who aren't looking but will take my call, and none of them is reading job ads."
+- "I talk to those nurse leaders every day. There are about [a real number from your depth charts] within 100 miles who aren't looking but will take my call, and none of them is reading job ads."
 
 **4. Call to action.** Answer the question they haven't asked: "What do you want from me?"
 - "I have five questions. The answers will tell us both whether it's worth talking further. Do you have five minutes now, or is 7am tomorrow better?"
@@ -60,7 +60,7 @@ In the MPC approach you present a strong, available candidate to a hiring author
 - active candidates you find on job boards and in your network
 - candidates who interviewed with a client but weren't the fit for that seat
 
-**The test.** An MPC must have a skill set you can market to the majority of the firms in your niche. A project executive with ten years of healthcare work is marketable to most healthcare builders. A specialist in one rare system type isn't.
+**The test.** An MPC must have a skill set you can market to the majority of the firms in your niche. A controller with ten years of multi-entity closes is marketable to most mid-size companies. A specialist in one rare piece of software isn't.
 
 **Greg's five desirable traits of an MPC**
 1. **A marketable skill** needed in volume by your clients, not too narrow.
@@ -82,14 +82,14 @@ Greg's three guiding principles:
 **1. Never read the resume.** Pick the facts that matter. In every company, in every role, someone either makes the company money or saves it money. Lead with the statements that show which.
 
 **2. Features tell, benefits sell.** A feature describes the candidate. A benefit turns it into an advantage for the client.
-- Feature: "She's run occupied-hospital renovations for eight years."
-- Benefit: "She's run occupied-hospital renovations for eight years, so your infection-control plan, your shutdown sequencing and your relationship with the hospital's facilities team are in hands that have done it many times. That's the work that costs a builder the most when it goes wrong, and it's how you win the next phase."
+- Feature: "She's run lean conversions at food plants for eight years."
+- Benefit: "She's run lean conversions at food plants for eight years, so your changeover times, your scrap rate and your relationship with the line crews are in hands that have done it many times. That's the work that costs a plant the most when it goes wrong, and it's how you hit next year's margin target."
 
 **3. Turn soft skills into hard facts.** Prove every adjective.
 - Soft: "He's a great leader."
-- Hard: "He runs a field team of 12 across three jobs and has promoted two assistant superintendents to superintendent in two years. His company opened a second market around those two."
+- Hard: "He runs a sales team of 12 across three territories and has promoted two reps to regional manager in two years. His company opened a second market around those two."
 
-**An Eden MPC body, anonymised:** "He's spent seven years as a senior superintendent with a regional builder you know well. His last job was a surgical tower he delivered three weeks early with no recordable incidents. He's moved two assistants up to run their own jobs. His company was recently acquired, and decisions now come from out of state, which is slowing work for the owners he's built relationships with. He wants a privately owned builder with a healthcare pipeline here, which is why he asked me to call you."
+**An Eden MPC body, anonymised:** "She's spent seven years as a senior engineering manager with a software company you know well. Her last release was a payments platform her team shipped three weeks early with no major incidents. She's moved two engineers up to lead their own teams. Her company was recently acquired, and decisions now come from out of state, which is slowing the product work she cares about. She wants a privately held company building its product here, which is why she asked me to call you."
 
 Every fact in that body must be true, checked and approved by the candidate for sharing.
 
@@ -97,7 +97,7 @@ Every fact in that body must be true, checked and approved by the candidate for 
 
 When you don't have a candidate to lead with, you lead with yourself: your track record, your knowledge, your Market Mastery, and what that means for the client. The structure is the same as the MPC presentation. You simply swap a known candidate for your ability to find the right one.
 
-**The body uses your market math.** For example: "In this metro there are about [number] commercial builders doing healthcare work, and most carry one to three senior superintendents with occupied-hospital experience. That's around [number] people. Take out those who won't move, those paid well beyond your range and those who won't commute, and on any given search you're dealing with a couple of dozen real prospects. That's the group I talk to every week." Use real numbers from Crelate and your depth charts.
+**The body uses your market math.** For example: "In this metro there are about [number] community and regional banks, and most carry one to three controllers or assistant controllers. That's around [number] people. Take out those who won't move, those paid well beyond your range and those who won't commute, and on any given search you're dealing with a couple of dozen real prospects. That's the group I talk to every week." Use real numbers from Crelate and your depth charts.
 
 **The fee logic, said honestly.** Greg's line, in Eden's words: "Most of my clients don't call me because they can't fill roles. They call because I work in a different pool: people who are employed, doing well and not looking. If my candidate is no better than yours, hire yours; there's no fee. But if mine is the right match and brings more than the fee is worth, it makes sense to meet them."
 
@@ -127,18 +127,18 @@ Don't flip until you know they make hiring decisions. Otherwise you're qualifyin
 - Is anyone ready to step up if someone leaves unexpectedly?
 - Any room to top-grade, or any group that's fallen short lately?
 - Which companies do you like to hire from?
-- Who else hires: other operations leaders, precon, the project executives?
+- Who else hires: other operations leaders, finance, the department heads?
 - Is there a sector you're not in that the right hire could open?
 - What would have to happen for you to have a hiring need?
 - Are you letting people go right now?
 - Has anyone strategic left in the last few years that you wish had stayed?
-- Are you in the get-work phase or the do-work phase?
-- If the best superintendent in this market called me asking about your company, should I even let you know?
+- Are you winning new business right now, or staffing work you've already won?
+- If the best operations leader in this market called me asking about your company, should I even let you know?
 
 **If they say no (not fully staffed), qualify the need:**
 - What are the most urgent and critical seats, and what does a typical day look like in each?
 - How long has it been open, and how have you tried to fill it?
-- Is there a drop-dead date? What happens to the job if it isn't filled by then?
+- Is there a drop-dead date? What happens to the work if it isn't filled by then?
 - Who have you interviewed? Who internally have you considered? Who is in process now?
 - Have offers been turned down? Why?
 - Have you used other search firms on it? What worked and what didn't?
@@ -195,15 +195,15 @@ Don't confuse this with Eden's flip marketing. Greg's Flipping the Call turns on
 
 **Concise introduction to a VP of operations**
 
-> Mike, [your name] with Eden Executive Search. I place superintendents and project managers with commercial builders across the Treasure Valley. That's all I do.
+> Mike, [your name] with Eden Executive Search. I place controllers and finance managers with manufacturers across the Treasure Valley. That's all I do.
 
 **MPC opening, with the candidate's permission**
 
-> Good morning Lisa, [your name] with Eden. I lead our MEP practice. I've been working with a senior mechanical project manager who's run data-center fit-outs for the last six years, and together we've short-listed a few contractors he'd like to talk to. You're one of them. Do you have a moment to hear why?
+> Good morning Lisa, [your name] with Eden. I lead our technology practice. I've been working with a senior DevOps manager who's run cloud migrations for the last six years, and together we've short-listed a few companies he'd like to talk to. You're one of them. Do you have a moment to hear why?
 
-**Turning a feature into a benefit (precon)**
+**Turning a feature into a benefit (sales)**
 
-> She's estimated design-build MEP packages for ten years, which means your early pricing on negotiated work comes in close enough to the final number that you stop eating the difference.
+> She's sold into national grocery chains for ten years, which means your new product line gets shelf-space conversations in the first quarter instead of the first year.
 
 **Self as MPC close**
 
@@ -211,7 +211,7 @@ Don't confuse this with Eden's flip marketing. Greg's Flipping the Call turns on
 
 **Flipping the Call on an RP**
 
-> That's helpful, thanks. It sounds like you're running eight PMs across the division. Can I ask you something from the other side: are you fully staffed right now?
+> That's helpful, thanks. It sounds like you're running eight account managers across the region. Can I ask you something from the other side: are you fully staffed right now?
 
 **Call to action with a choice**
 
@@ -223,7 +223,7 @@ Don't confuse this with Eden's flip marketing. Greg's Flipping the Call turns on
 - Market an MPC only with the candidate's permission. Describe them without identifying details, and name them or send the submittal packet only after they say yes to that company.
 - Every fact in an MPC or Self as MPC script must be true and checkable: real placements, real numbers from Crelate and your depth charts, and client names or testimonials only with the client's permission.
 - Eden's flip marketing uses this lesson: when you take a JO, market your best candidate to that client's competitors the same week, without revealing the client's confidential search.
-- Benefits in construction are usually schedule, margin, safety, rework avoided and owner relationships. Translate every feature into one of those.
+- Benefits usually come down to revenue won, cost saved, risk avoided, time saved and key relationships. In a plant that might be uptime and scrap; in finance, a faster close; in a hospital, patient outcomes and staff retention. Translate every feature into one of those.
 - Recruit the hiring authority (objective 4) only within Eden's hands-off rules. If they work at a client, they're off-limits.
 - Log every MP, the follow-up email and anything you learned in Crelate, and add new names to the depth chart.
 
@@ -261,13 +261,13 @@ Don't confuse this with Eden's flip marketing. Greg's Flipping the Call turns on
 
 2. You read your MP opening aloud and it takes 50 seconds. What does the Backpack Theory tell you to remove first?
    - A. Your firm's name.
-   - B. The project insight that shows why you're calling.
+   - B. The business insight that shows why you're calling.
    - C. Filler words and anything about you that doesn't matter to them.
    - D. The call to action.
 
    *Answer: C. Only essentials go in the pack; filler goes first.*
 
-3. Which matters least when deciding whether a superintendent is an MPC?
+3. Which matters least when deciding whether a warehouse operations manager is an MPC?
    - A. Realistic pay expectations.
    - B. Openness to a longer commute or relocation.
    - C. Checkable references.
@@ -277,8 +277,8 @@ Don't confuse this with Eden's flip marketing. Greg's Flipping the Call turns on
 
 4. Which statement is a benefit, not a feature?
    - A. He has 15 years in the industry.
-   - B. He's OSHA 30 certified.
-   - C. His jobs have run three years without a recordable, which protects your safety record when you bid work that's scored on it.
+   - B. He's a certified public accountant.
+   - C. He cut month-end close from ten days to four, which gets your board the numbers well before the lender's deadline.
    - D. He manages a team of six.
 
    *Answer: C. A benefit translates the fact into an advantage for this client.*
@@ -299,9 +299,9 @@ Don't confuse this with Eden's flip marketing. Greg's Flipping the Call turns on
 
    *Answer: B. You swap a known candidate for your ability to find the right one.*
 
-7. You're making an RP to a project executive. She isn't interested, and you learn she runs eight PMs. What's Greg's Flipping the Call move?
+7. You're making an RP to a regional sales director. She isn't interested, and you learn she runs eight account managers. What's Greg's Flipping the Call move?
    - A. Thank her and hang up.
-   - B. Ask her for her PMs' names to recruit.
+   - B. Ask her for her account managers' names to recruit.
    - C. Ask, 'Are you fully staffed right now?'
    - D. Send her your fee agreement.
 
@@ -309,7 +309,7 @@ Don't confuse this with Eden's flip marketing. Greg's Flipping the Call turns on
 
 8. The VP says, 'We're fully staffed.' What do you do?
    - A. End the call politely.
-   - B. Ask discovery questions, such as what openings they expect and whether they're in the get-work or do-work phase.
+   - B. Ask discovery questions, such as what openings they expect and whether they're winning new business or staffing work already won.
    - C. Insist they must have a need.
    - D. Offer a lower fee.
 
@@ -336,16 +336,16 @@ Don't confuse this with Eden's flip marketing. Greg's Flipping the Call turns on
 ## Roleplay
 
 - **You talk to:** client
-- **Setup:** You're making an MP to the VP of operations at a regional healthcare builder. You're presenting an MPC, a senior superintendent who has agreed to be marketed to this company but not yet named.
-- **Persona:** Grant Holloway (made up), VP of operations at a 400-person builder focused on hospitals and medical offices. Busy and polite but guarded; he's had recruiters read resumes at him. Hidden concerns: he lost a senior superintendent to a competitor last month, a hospital addition starts in the spring, and he worries any outside hire won't know how to work around an occupied hospital.
-- **Your goal:** Open with the Four C's, present the MPC in benefits and hard facts without identifying them, uncover the open seat and the spring start, and close with a question that gets to an FTI or a 20-minute intake call.
+- **Setup:** You're making an MP to the chief nursing officer at a regional hospital system. You're presenting an MPC, an ICU nurse manager who has agreed to be marketed to this company but not yet named.
+- **Persona:** Grant Holloway (made up), chief nursing officer at a 400-bed regional hospital system. Busy and polite but guarded; he's had recruiters read resumes at him. Hidden concerns: he lost an ICU nurse manager to a competitor last month, a new cardiac unit opens in the spring, and he worries any outside hire won't know how to lead a unit opening while staffing is thin.
+- **Your goal:** Open with the Four C's, present the MPC in benefits and hard facts without identifying them, uncover the open seat and the spring opening, and close with a question that gets to an FTI or a 20-minute intake call.
 - **Scored on:**
   - Opening is under 20 seconds and covers all Four C's.
   - States the purpose in Grant's terms with a real piece of insight.
   - Presents at least two benefits and two hard facts; never reads the resume.
   - Does not reveal the candidate's name or current employer.
-  - Uncovers the lost superintendent and the spring start with discovery questions.
-  - Speaks to the occupied-hospital concern with specific proof.
+  - Uncovers the lost nurse manager and the spring opening with discovery questions.
+  - Speaks to the unit-opening concern with specific proof.
   - Closes with a question and a specific next step.
 
 ## Trainer notes
@@ -354,11 +354,11 @@ Discussion questions from the NLE facilitator's guide, adapted to Eden, with the
 
 **1. Revise this rambling introduction to make it concise. (NLE gives a long opener that apologises, name-drops a colleague and asks to 'pick your brain'.)**
 
-Have the recruiter cut it to one breath. A good Eden revision: 'Jen, [your name] with Eden Executive Search. I place project managers with commercial builders here. A colleague who knows your work suggested I call you. Do you have two minutes?' Only mention a referral if it's real, and only name the referrer if they agreed.
+Have the recruiter cut it to one breath. A good Eden revision: 'Jen, [your name] with Eden Executive Search. I place accounting managers with manufacturers here. A colleague who knows your work suggested I call you. Do you have two minutes?' Only mention a referral if it's real, and only name the referrer if they agreed.
 
 **2. Describe the clear purpose of your marketing calls. How will you say it?**
 
-It must be about them and specific: a project win, a market shift, a seat you know is hard to fill. It shows you've done the industry intel sweep. 'I'm calling because...' should be followed by something about their business, not yours.
+It must be about them and specific: a contract win, a market shift, a seat you know is hard to fill. It shows you've done the industry intel sweep. 'I'm calling because...' should be followed by something about their business, not yours.
 
 **3. How will you make a compelling connect in your opening?**
 
@@ -374,15 +374,15 @@ From the week's RPs, from active candidates, and from strong candidates who inte
 
 **6. Turn this feature into a benefit: 'This candidate has been in the industry for ten years.'**
 
-For example: 'He's spent ten years building with the same three trade partners in this market, so on day one he can get crews and pricing that a newcomer would need a year to earn. That protects your schedule on the spring start.'
+For example: 'He's spent ten years working with the same carriers and suppliers in this market, so on day one he can get capacity and pricing that a newcomer would need a year to earn. That protects your service levels through peak season.'
 
 **7. Pick three of five statements for a script, and say why. (NLE's set: a $3M book; why he's interested in this firm; a top-honours degree; respected and award-winning; grew three inherited accounts 25%.)**
 
-Pick the two quantified results and the motivation, and drop the degree and the soft praise. A construction version: keep 'delivered his last two jobs on schedule with no recordables', 'cut rework on his last tower by tracking QA/QC daily', and 'interested in you because of your self-perform concrete'; drop 'graduated with honours' and 'well liked by his team'.
+Pick the two quantified results and the motivation, and drop the degree and the soft praise. A manufacturing version: keep 'ran his last two plant launches on schedule with no lost-time injuries', 'cut scrap 18% by tracking quality daily', and 'interested in you because of your automation investment'; drop 'graduated with honours' and 'well liked by his team'.
 
 **8. What skills, certifications and experience are valued in your niche?**
 
-For Eden desks: occupied-hospital and ICRA experience, OSHA 30 and safety certifications, self-perform knowledge, scheduling (P6 or similar), Procore and similar platforms, MEP coordination, BIM and clash detection for VDC, design-build and negotiated precon, PE licences for engineering-led roles, and project scale and type (ground-up, tilt-up, data center, multifamily podium).
+It depends on the niche, and each sector deep dive lists its own. Examples: a CPA and multi-entity consolidation for controllers; RN licensure, unit size and specialty for nurse leaders; lean or Six Sigma and plant size for operations leaders; languages, cloud platforms and system scale for software engineers; quota size and channel for sales leaders; licences and the size of work managed for construction roles. Push the recruiter to name the ones their clients actually screen for.
 
 **9. If you use Self as MPC, what statistics, accolades or facts will you use?**
 
@@ -390,11 +390,11 @@ Only real, permitted ones: placements in the last 12 months by role, average ten
 
 **10. A client says 'yes, we're fully staffed.' What three questions keep the conversation going?**
 
-Any three from the discovery list, for example: 'What openings do you expect in the next six months?', 'Is anyone ready to step up if a superintendent leaves?', 'Are you in the get-work or do-work phase?'
+Any three from the discovery list, for example: 'What openings do you expect in the next six months?', 'Is anyone ready to step up if a key manager leaves?', 'Are you winning new business, or staffing work you've already won?'
 
 **11. A client says 'no, we're not fully staffed.' What three questions qualify the need?**
 
-For example: 'How long has the seat been open and how have you tried to fill it?', 'What happens to the job if it isn't filled by the drop-dead date?', 'Who else is involved in the decision?'
+For example: 'How long has the seat been open and how have you tried to fill it?', 'What happens to the work if it isn't filled by the drop-dead date?', 'Who else is involved in the decision?'
 
 **12. Which of the three approaches will you use first, and why?**
 

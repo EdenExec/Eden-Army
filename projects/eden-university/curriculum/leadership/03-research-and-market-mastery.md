@@ -11,7 +11,7 @@ You will be able to set up research for a pod so that callers spend their hours 
 
 ## Why it matters at Eden
 
-Must-Do 3 says chop tomorrow's wood today. A pod only hits 15 RPs a day per recruiter if the names are ready before the morning starts. Greg's session is about turning research from something every recruiter does badly at 8am into a system the pod runs well. Done right, a new JO turns into a warm list of verified people in thirty minutes instead of a day of LinkedIn scrolling.
+Must-Do 3 says chop tomorrow's wood today. A pod only hits 20 RPs a day per recruiter if the names are ready before the morning starts. Greg's session is about turning research from something every recruiter does badly at 8am into a system the pod runs well. Done right, a new JO turns into a warm list of verified people in thirty minutes instead of a day of LinkedIn scrolling.
 
 ## What a researcher is for
 
@@ -30,14 +30,14 @@ At Eden, research is a shared service before it is a seat: Scout builds lists an
 
 ## The immersion project and the market map
 
-Greg starts every researcher with an immersion project: learn the industry, its terms and its roles in depth, so they can have real conversations later. At Eden that is Construction 101 (3.4): how a GC is organised, the title ladders, precon versus operations, self-perform and MEP.
+Greg starts every researcher with an immersion project: learn the industry, its terms and its roles in depth, so they can have real conversations later. At Eden that is the desk's sector deep dive (niche deep-dives, level 3; Construction 101 is the first): how companies in the niche are organised, the title ladders, and the words people in it use.
 
 Then come the standing research projects, each with a target completion date:
 
 - A list of every company in the niche and territory that could be a source of candidates or a client.
-- A map of where those companies are. Greg's example mapped every plant in his niche within a radius; ours maps every GC and major sub within commuting distance of a project cluster, such as data centers in the Portland metro.
+- A map of where those companies are. Greg's example mapped every plant in his niche within a radius; ours maps every company in the niche within commuting distance of a hub, such as hospitals and clinics in the Portland metro, or food plants in the Magic Valley.
 - A guide to sources of information recruiters can use.
-- Expansion markets: the spin-offs next to what the pod does now (for a superintendent desk, owners' reps or heavy civil).
+- Expansion markets: the spin-offs next to what the pod does now (for a controller desk, FP&A and internal audit; for a plant manager desk, distribution and supply chain).
 - Ongoing database re-connection projects.
 - A list of target companies for prospecting, sorted by size. Greg uses five bands, from small to giant, by headcount and revenue.
 
@@ -49,17 +49,17 @@ Greg's most important research rule: clients want to hire from their competitors
 
 At each competitor, find three people: the person with the exact title you need, the person one rung below, and anyone who held this title there in the last seven years. That gives you 60 to 80 of the most desirable candidates for the search.
 
-This is the Eden depth chart and the Name Game. For a senior superintendent JO at a regional GC, the ladder is the senior superintendents at the 15 to 20 GCs that bid against them, the superintendents one rung below, and the people who held that seat recently. A pod leader checks that every JO has this ladder in Crelate before RPs start (5.3).
+This is the Eden depth chart and the Name Game. For a controller JO at a regional bank, the ladder is the controllers at the 15 to 20 banks and credit unions that compete with them, the assistant controllers one rung below, and the people who held that seat recently. A pod leader checks that every JO has this ladder in Crelate before RPs start (5.3).
 
 ## Market mastery: verified lists in Crelate
 
 Greg's database rule is to presort it into lists by the criteria you search on most: skill, industry and location. Tags follow the same structure. The critical distinction is between information that is verified and information that is an educated guess.
 
-- Verified lists hold only people you have spoken with or whose resume you have. For Eden that might be: senior superintendent, healthcare, Treasure Valley.
+- Verified lists hold only people you have spoken with or whose resume you have. For Eden that might be: controller, banking, Treasure Valley.
 - Diamond lists, inside each verified list, hold the people you have verified as strong: good communication, good work history, real interest in hearing about roles.
 - Everyone else (names from LinkedIn or a website that nobody has talked to) is tagged, not listed.
 
-Greg ran about 1,300 such lists. The payoff: when a new JO arrives, you send a message to every relevant verified list, then widen to the same lists in neighbouring states, and personally reach the Diamond people. Total time, by his account, about thirty minutes. For Eden, a new precon manager JO in Boise goes to the verified precon lists for Idaho, then Utah, Washington and Oregon, and the Diamond names get a personal call.
+Greg ran about 1,300 such lists. The payoff: when a new JO arrives, you send a message to every relevant verified list, then widen to the same lists in neighbouring states, and personally reach the Diamond people. Total time, by his account, about thirty minutes. For Eden, a new nurse manager JO in Boise goes to the verified nurse leadership lists for Idaho, then Utah, Washington and Oregon, and the Diamond names get a personal call.
 
 Greg also teaches a small habit that makes this work: when you talk to a strong candidate, ask for the best number for when another opportunity comes up, and send them your contact card so they can find you later.
 
@@ -129,7 +129,7 @@ At Eden, the last rule matters most. When Scout or an intern builds a list again
 
 ## Words to use
 
-**End of a good call with a strong superintendent**
+**End of a good call with a strong candidate**
 
 > Is there a better number for me to use when something comes across my desk that fits you? Great. I'm texting you my card now. Save it, and if anything changes on your side, you'll find me under Eden.
 
@@ -170,9 +170,9 @@ At Eden, the last rule matters most. When Scout or an intern builds a list again
 
 **You are talking to:** pod member (coaching conversation)
 
-**Setup:** Research delivered a 70-name competitor ladder for a precon manager JO on Monday. It is Thursday. Your recruiter has made 9 RPs from it, missed 15 by noon every day, and says the list is bad. You have the Crelate activity log.
+**Setup:** Research delivered a 70-name competitor ladder for a senior software engineer JO on Monday. It is Thursday. Your recruiter has made 9 RPs from it, missed 20 by noon every day, and says the list is bad. You have the Crelate activity log.
 
-**Who Claude plays:** Casey (made up), Level 3 recruiter, eight months in, Boise. Likes to find their own names and distrusts lists they did not build. Hidden: two of the names they did call were strong and they have not logged the calls; they are also nervous about calling precon directors at big GCs.
+**Who Claude plays:** Casey (made up), Level 3 recruiter, eight months in, Boise. Likes to find their own names and distrusts lists they did not build. Hidden: two of the names they did call were strong and they have not logged the calls; they are also nervous about calling senior engineers at big tech companies.
 
 **Your goal:** Get the recruiter calling the ladder today, with the activity logged, and agree what feedback goes back to research instead of the list being thrown out.
 
@@ -188,11 +188,11 @@ At Eden, the last rule matters most. When Scout or an intern builds a list again
 
 ## Check yourself
 
-1. A new senior superintendent JO arrives from a healthcare GC. What is the first research deliverable?
-   - A. A LinkedIn keyword search for 'superintendent'
-   - B. The competitor ladder: 15 to 20 competitor GCs, three rungs each
+1. A new nurse manager JO arrives from a regional hospital system. What is the first research deliverable?
+   - A. A LinkedIn keyword search for 'nurse manager'
+   - B. The competitor ladder: 15 to 20 competing hospitals and health systems, three rungs each
    - C. A posting on every job board
-   - D. A list of every superintendent in Crelate
+   - D. A list of every nurse in Crelate
    - *Answer: B. Clients want to hire from competitors first; the ladder gives you the 60 to 80 most desirable names.*
 2. Who belongs on a verified market list?
    - A. Anyone with the right title on LinkedIn
@@ -213,8 +213,8 @@ At Eden, the last rule matters most. When Scout or an intern builds a list again
    - D. Placed candidates
    - *Answer: B. Selectively active people are unhappy and hand-pick where their resume goes, often from their phones.*
 5. Which opening sentence follows Greg's rule?
-   - A. Requirements: 10+ years as a superintendent, OSHA 30.
-   - B. Join a GC whose leadership invests in its field team and recognises the people who build its work.
+   - A. Requirements: 10+ years as a nurse manager, BSN required.
+   - B. Join a hospital whose leadership invests in its nurses and recognises the people who care for its patients.
    - C. Immediate opening, apply today.
    - D. We are an equal opportunity employer.
    - *Answer: B. Lead with appreciation plus leadership, environment or advancement.*

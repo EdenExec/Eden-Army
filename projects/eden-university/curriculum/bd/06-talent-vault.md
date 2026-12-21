@@ -10,7 +10,7 @@ You will understand Greg Doersching's Talent Vault: a short newsletter of up to 
 
 ## Why it matters on an Eden desk
 
-Most GCs only hear from recruiters when they have an opening. A steady, useful Talent Vault keeps Eden in front of VPs of operations, GMs and owners between searches, and shows them we know where the good people are. Done well, it services clients (4.10), deepens relationships (4.11) and fills the MP pipeline. Done badly, it is spam that risks candidates' confidentiality, which is why every send needs Kev's yes.
+Most companies only hear from recruiters when they have an opening. A steady, useful Talent Vault keeps Eden in front of VPs of operations, GMs and owners between searches, and shows them we know where the good people are. Done well, it services clients (4.10), deepens relationships (4.11) and fills the MP pipeline. Done badly, it is spam that risks candidates' confidentiality, which is why every send needs Kev's yes.
 
 ## What the Talent Vault is
 
@@ -28,7 +28,7 @@ It features candidates who have recently come through your process: people you h
 - A **general** version to a broad list (Greg's example is 300-plus prospects) with candidates from every focus area.
 - **Targeted** versions for specific groups of hiring authorities, with only candidates relevant to their work.
 
-For Eden, the natural targeted editions are field operations (superintendents, PMs, project executives), preconstruction and estimating, and MEP and specialty.
+For Eden, targeted editions follow the desks' niches. General examples: operations (plant, distribution and site leaders), finance and accounting, and sales and technology. Each desk picks its own.
 
 ## Building an edition
 
@@ -40,17 +40,17 @@ Greg's execution runs in three stages.
 
 **C. Follow-up and engagement.** Track opens, clicks and replies, and note which candidates draw interest. Greg is clear that the numbers vary a lot by candidate type and format; what matters is that they trend up over time. Call everyone who shows interest and turn it into a conversation about the candidate and about how Eden can help. Ask clients what they want to see, and use it to shape future editions.
 
-## Blinding a construction profile
+## Blinding a profile
 
-Greg's completed example lists a school and specific numbers for each candidate. In construction, details like that identify people fast. A superintendent's last three projects can be a fingerprint in a market like Boise or Vancouver.
+Greg's completed example lists a school and specific numbers for each candidate. In a niche or a small market, details like that identify people fast. A plant manager's last two plants, or a controller's last deal, can be a fingerprint in a market like Boise or Vancouver.
 
 Eden's blinding rules for every Vault profile:
 
 - Title and a region, not a city if the city plus the work would identify them.
-- Project type and value range ("ground-up acute care, $150M to $300M"), never project names, owners or employers.
+- Type of work and size range ("multi-site food manufacturing, $200M to $500M revenue"), never project, product or deal names, customers or employers.
 - Compensation as a range.
 - Degree type without the school, unless the candidate approves it.
-- Accomplishments described by outcome ("delivered two podium projects ahead of schedule"), not by job.
+- Accomplishments described by outcome ("cut month-end close from 12 days to 5"), not by job.
 - The candidate reads and approves their blurb in writing before it is sent.
 
 If a blurb could only describe one person, it is not blind enough.
@@ -106,22 +106,22 @@ The Vault email itself is three lines: you are sharing a number of talented peop
 
 **The Talent Vault email (cover note)**
 
-> Subject: Eden Talent Vault: Field Operations, [Month] edition
+> Subject: Eden Talent Vault: Operations, [Month] edition
 >
 > Hi [First name],
 >
-> Here are [number] strong field leaders in [region] who are ready for the right change. A short outline of each is attached. If you'd like to talk with any of them, reply here or call me at [number].
+> Here are [number] strong operations leaders in [region] who are ready for the right change. A short outline of each is attached. If you'd like to talk with any of them, reply here or call me at [number].
 >
 > [Your name]
 > Eden Partner Group
 
 **Asking a candidate to be featured**
 
-> I'd like to feature you, blinded, in our next Talent Vault. It goes to hiring leaders at builders in the region. No name, no employer, no project names. I'll send you the exact wording first, and nothing goes out until you approve it. Are you comfortable with that?
+> I'd like to feature you, blinded, in our next Talent Vault. It goes to hiring leaders at companies in the region. No name, no employer, no identifying details. I'll send you the exact wording first, and nothing goes out until you approve it. Are you comfortable with that?
 
 **Follow-up call to a client who opened or replied**
 
-> Hi [First name], [Your name] with Eden. You took a look at the precon manager in this week's Talent Vault. What caught your eye? ... Would a 20-minute conversation with them be useful?
+> Hi [First name], [Your name] with Eden. You took a look at the controller in this week's Talent Vault. What caught your eye? ... Would a 20-minute conversation with them be useful?
 
 **Pivot when a client likes the Vault but not today's people**
 
@@ -129,7 +129,7 @@ The Vault email itself is three lines: you are sharing a number of talented peop
 
 **Asking for feedback on the newsletter**
 
-> Quick question: is the Vault helpful, and what would make it more useful to you? More superintendents, more precon, a different region?
+> Quick question: is the Vault helpful, and what would make it more useful to you? More operations leaders, more finance, a different region?
 
 **Pod leader asking for submissions**
 
@@ -140,7 +140,7 @@ The Vault email itself is three lines: you are sharing a number of talented peop
 - Every send needs Kev's yes. No exceptions.
 - Every featured candidate approves their blinded blurb in writing first.
 - Blind by type and range, not names. If a blurb could only describe one person, rewrite it.
-- Targeted editions match Eden's niches: field operations, preconstruction and estimating, MEP and specialty.
+- Targeted editions match each desk's niche, for example operations, finance and accounting, and sales and technology. Each desk picks its own.
 - Recipients are hiring authorities above the line, not HR inboxes.
 - Service charge lines stay placeholders until set under Eden's standard terms; Kev and Nick set exceptions.
 - Every reply or click becomes an MP, logged in Crelate.
@@ -158,7 +158,7 @@ The Vault email itself is three lines: you are sharing a number of talented peop
 
 ## Drill: Draft an edition
 
-1. Pick three to five MPCs from your pod's pool for one targeted edition (for example, field operations).
+1. Pick three to five MPCs from your pod's pool for one targeted edition (for example, operations).
 2. Fill in an Eden submission form for each.
 3. Write the blinded blurbs in Eden's template and run the blinding check.
 4. Draft the cover email and the follow-up call line.
@@ -169,13 +169,13 @@ The Vault email itself is three lines: you are sharing a number of talented peop
 ## Role-play
 
 - **You talk to:** candidate
-- **Setup:** You want to feature a senior estimator in the next Talent Vault. Explain what it is, how they will be blinded, and get their approval of the blurb. They are nervous about their boss finding out.
-- **Who the coach plays:** Tom (made up), senior estimator at a mid-size mechanical subcontractor in the Boise area, 11 years in. Cautious, loyal to his team, worried because the local market is small. Hidden: he would move for a chief estimator role at a GC, and he will say yes only if the blurb cannot point back to the hospital bid he led last year.
+- **Setup:** You want to feature a senior quality engineer in the next Talent Vault. Explain what it is, how they will be blinded, and get their approval of the blurb. They are nervous about their boss finding out.
+- **Who the coach plays:** Tom (made up), senior quality engineer at a mid-size medical-device manufacturer in the Boise area, 11 years in. Cautious, loyal to his team, worried because the local market is small. Hidden: he would move for a quality director role at a larger manufacturer, and he will say yes only if the blurb cannot point back to the product-recall fix he led last year.
 - **Your goal:** Explain the Vault honestly, show the blinded blurb, adjust it until he is comfortable, and get written approval.
 - **Scored on:**
   - Explains who receives the Vault and how often
   - Shows the exact blurb before asking for a yes
-  - Removes the identifying hospital detail without being asked twice
+  - Removes the identifying recall detail without being asked twice
   - Does not pressure; offers to leave him out if he prefers
   - Gets written approval and logs it in Crelate
 
@@ -194,10 +194,10 @@ The Vault email itself is three lines: you are sharing a number of talented peop
    - D. As many as fit
    - *Answer: B. Five at most, two pages at most.*
 3. Which Vault line is blind enough?
-   - A. Superintendent, built the new children's hospital tower downtown
-   - B. Superintendent, ground-up acute care, $150M to $300M, Mountain West
-   - C. Superintendent at a GC you'd recognise
-   - D. Superintendent, [school], class of [year]
+   - A. Plant manager, opened the new cheese plant in Jerome last year
+   - B. Plant manager, multi-site food manufacturing, $200M to $500M revenue, Mountain West
+   - C. Plant manager at a company you'd recognise
+   - D. Plant manager, [school], class of [year]
    - *Answer: B. Type and range, no identifying names or details.*
 4. An edition is ready, blinded and approved by the candidates. What else must happen before it goes out?
    - A. Nothing
@@ -205,7 +205,7 @@ The Vault email itself is three lines: you are sharing a number of talented peop
    - C. A client's permission
    - D. Post it on LinkedIn first
    - *Answer: B. Every send needs Kev's yes.*
-5. A VP of operations clicks on a precon manager's profile. What do you do?
+5. A VP of operations clicks on a quality director's profile. What do you do?
    - A. Wait for them to reply
    - B. Call them, ask what caught their eye, and offer a conversation; log it as an MP
    - C. Send three more profiles
@@ -239,12 +239,12 @@ The Vault email itself is three lines: you are sharing a number of talented peop
 | Keeping it full | Each recruiter submits one candidate a week on the submission form. |
 | Eden's blinding test | If a blurb could only describe one person, it is not blind enough. |
 | Before any send | Candidate approvals, blinding check, pod leader review, Kev's yes. |
-| Eden's targeted editions | Field operations, preconstruction and estimating, MEP and specialty. |
+| Eden's targeted editions | One per desk niche, for example operations, finance and accounting, sales and technology. |
 
 ## Trainer notes
 
-- Show Greg's original completed example next to Eden's construction template and ask the room to spot what would identify a candidate in our markets.
-- Run a live blinding exercise: rewrite two leaky construction blurbs until they pass the "could only be one person" test.
+- Show Greg's original completed example next to Eden's template and ask the room to spot what would identify a candidate in our markets.
+- Run a live blinding exercise: rewrite two leaky blurbs from different industries until they pass the "could only be one person" test.
 - Stress that the Vault is a relationship tool first. The goal is conversations, not opens.
 - Pillar tie-in: Pillar 4, Discipline (the three-week rhythm) and Pillar 5, Transparency (candidate approval).
 - Teach b07 next; it builds the weekly operating rhythm around the Vault.

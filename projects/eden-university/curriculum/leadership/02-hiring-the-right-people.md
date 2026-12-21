@@ -23,13 +23,13 @@ Greg's profile of a person who will succeed in search has five traits. For each,
 - Superior verbal communication. A wide vocabulary, getting to the point, a natural sense of humour, quick wit.
 - Natural sales ability. They market themselves well, and they ask for the job. Instinctive closers ask.
 
-Greg names two backgrounds he loves: military recruiters moving into civilian work, and former college athletes. Eden's version adds a third we know works: people who grew up around construction, worked a trade or ran a jobsite, and can talk to a superintendent in his own language. Treat these as places to look, never as filters that exclude anyone.
+Greg names two backgrounds he loves: military recruiters moving into civilian work, and former college athletes. Eden's version adds a third we know works: people who have done the work their desk recruits for (a nurse, an accountant, a plant supervisor, someone who ran a job site) and can talk to candidates in their own language. Treat these as places to look, never as filters that exclude anyone.
 
 ## The Big 3 soft skills, and how to test them
 
 Greg's Big 3 soft skills each come with questions:
 
-- Time management and organisation. Ask: tell me how you organise your day. You want to hear that they consider the details and then prioritise. At Eden this predicts whether they will plan Sunday and be on track for 15 RPs by noon.
+- Time management and organisation. Ask: tell me how you organise your day. You want to hear that they consider the details and then prioritise. At Eden this predicts whether they will plan Sunday and be on track for 20 RPs by noon.
 - Problem solving. Ask: what were the typical problems in that job? Who was responsible for them? What did you do about them? How did you stop them happening again? What skills did you use?
 - Communication. Judge it by how they speak and how they listen. Do they answer the question that was asked? Do they take a moment to think, or rush?
 
@@ -42,7 +42,7 @@ Greg's process has five stages, and the first one is designed to almost scare pe
 1. Phone interview with the leader. Describe the job in plain, honest terms: a lot of calls every day, very self-directed, rejection is normal. Then put it in their court: if you are still interested, call me back tomorrow morning to set a time. The call-back is the first test of drive.
 2. In-person interview with the leader. They sell their skills and fit to you, and you sell a career to them. This is not a job; it is a path.
 3. Meet the team. Key team members meet them and compare notes. If it goes well, ask them to stay and listen to real RPs and MPs from a few recruiters.
-4. The Name Gathering exercise. Give them ten places and ask them to find the names of the people in a role there, timed. At Eden: ten GCs in the Treasure Valley or Portland metro, find the senior superintendents. This shows research instinct and stamina better than any question.
+4. The Name Gathering exercise. Give them ten places and ask them to find the names of the people in a role there, timed. At Eden: ten companies in the desk's niche in the Treasure Valley or Portland metro (say, ten food manufacturers or ten regional banks), find the people in one role (plant managers, controllers). This shows research instinct and stamina better than any question.
 5. An assessment test, completed online, with results sent to you.
 
 Greg adds two rules. Interview at least three people for each position and hire the best fit; do not pull the trigger too quickly. And fill the role you are trying to fill. If you need a researcher, hire a researcher; do not fall for someone's skill set and invent a different job because they walked in the door.
@@ -96,7 +96,7 @@ His remedy is training the right thing at the right time. A new hire follows a p
 
 **Closing the first phone interview**
 
-> I want to be straight with you about this job. It is a lot of calls, every day, most of them to people who are busy running jobsites. Nobody will hand you a list each morning. A lot of people love it and a lot of people don't. Sleep on it. If you still want to talk, call me tomorrow morning and we'll set a time to meet.
+> I want to be straight with you about this job. It is a lot of calls, every day, most of them to people who are busy doing their own jobs. Nobody will hand you a list each morning. A lot of people love it and a lot of people don't. Sleep on it. If you still want to talk, call me tomorrow morning and we'll set a time to meet.
 
 **Testing an honesty claim**
 
@@ -109,8 +109,8 @@ His remedy is training the right thing at the right time. A new hire follows a p
 ## The Eden take
 
 - Hire in classes. Run the interview loop for the whole class together so every candidate faces the same questions and exercises.
-- Add a construction background to Greg's favourite profiles. Someone who has worked on a jobsite earns a superintendent's trust fast.
-- Make the Name Gathering exercise construction-specific: ten GCs, find the senior superintendents and project executives.
+- Add an industry background to Greg's favourite profiles. Someone who has done the work earns a candidate's trust fast.
+- Make the Name Gathering exercise match the desk: ten companies in its niche, find the people in one role.
 - Week 0 is with Kev. The pod leader's job in hiring is the phone screen, the team meeting and the exercise, not the offer.
 - We never ask about household income, partners, children, age, health or religion, and we never record them.
 - Seven Pillars tie-in: Righteousness and Transparency. Tell candidates the truth about the job so the right ones choose it.
@@ -128,7 +128,7 @@ His remedy is training the right thing at the right time. A new hire follows a p
 
 1. Write your phone-interview description of the job in five honest sentences, including the hard parts.
 2. Write one question for each of the Big 3 soft skills and one each for emotional intelligence and motivation.
-3. Build a Name Gathering exercise: ten real construction companies in your market and the role to find. Time yourself doing it first.
+3. Build a Name Gathering exercise: ten real companies in your desk's niche in your market and the role to find. Time yourself doing it first.
 4. Write a three-line brief for pod members who meet candidates: leadership, recognition, appreciation, the arc in one sentence.
 5. Send the kit to Nick, and to Docket for a legal check on the questions and any assessment.
 
@@ -140,7 +140,7 @@ His remedy is training the right thing at the right time. A new hire follows a p
 
 **Setup:** You are running the in-person interview with an applicant for the next Boise class. They passed the phone screen and called back the next morning. You have 20 minutes to test the Big 3 soft skills, emotional intelligence and motivation, and to sell a career honestly.
 
-**Who Claude plays:** Riley (made up), worked four years as a bartender and two summers as a laborer for a concrete sub. Quick, funny, confident. Hidden: organises their day loosely and will give a vague answer unless you probe; has one story of blaming a former manager. Will ask what top people earn, and will volunteer personal details about family plans to see how you react.
+**Who Claude plays:** Riley (made up), worked four years as a bartender and two summers on a warehouse crew. Quick, funny, confident. Hidden: organises their day loosely and will give a vague answer unless you probe; has one story of blaming a former manager. Will ask what top people earn, and will volunteer personal details about family plans to see how you react.
 
 **Your goal:** Get specific evidence on time management, problem solving, communication, emotional intelligence and motivation; describe the job and the arc honestly; and keep the interview lawful.
 
@@ -203,7 +203,7 @@ His remedy is training the right thing at the right time. A new hire follows a p
 
 - Run this before a hiring class opens, with every pod leader who will meet candidates in the room.
 - Have two pod leaders role-play the phone screen in front of the group: one describes the job honestly, the other plays an applicant. Then compare how scary the honest version felt.
-- Run the Name Gathering exercise live on the pod leaders themselves. Ten GCs, ten minutes. It recalibrates what you expect from a candidate.
+- Run the Name Gathering exercise live on the pod leaders themselves. Ten companies, ten minutes. It recalibrates what you expect from a candidate.
 - Spend five minutes on the never-ask list. Practise the steer-back when a candidate volunteers family details.
 - Connect to Level 0 and the arc: hiring a class means hiring people into GPS week with Kev, not onto a full desk.
 - Time: 10 minutes on traits and soft skills, 10 on the staged process, 10 on role play, 5 on expectations and the law.

@@ -20,7 +20,7 @@ Most lost placements are not lost at the offer. They are lost weeks earlier, whe
 
 Greg's core idea is that closing is not an event at the end. It starts the first time you recruit someone, and it is built from a series of small decisions the candidate makes.
 
-The first one is an action. Greg does not take a resume and run. He sends a short questionnaire and makes the candidate put in effort before the qualifying call. A superintendent who answers five pointed questions about their largest job, delivery methods and what they want next has made a choice to pursue this. One who will not is telling you something.
+The first one is an action. Greg does not take a resume and run. He sends a short questionnaire and makes the candidate put in effort before the qualifying call. A plant manager who answers five pointed questions about their largest operation, the systems they ran and what they want next has made a choice to pursue this. One who will not is telling you something.
 
 Eden's version is about fit, not pressure. Each step is a door the candidate walks through on their own, and each one gives you information. If they stop walking, that is the match telling you the truth early, which is far cheaper than finding out at the offer.
 
@@ -32,7 +32,7 @@ On the client side, closing also starts at intake. Greg confirms the client's to
 
 Greg's critical question, from the qualifying call, is "What is it about this opportunity that made you decide to pursue it?" His motivators are quality of life, ego (would they be good at this), advancing career path and location. At Eden we score these on CLAMPS: Location, Advancement, Money, People, Security, 0 to 5 each.
 
-Greg's rule is to know them, question them, check them, then re-check them. Motivators change. The superintendent who wanted to get off travel jobs in March might be offered a local job by their own company in May.
+Greg's rule is to know them, question them, check them, then re-check them. Motivators change. The sales director who wanted to stop traveling in March might be offered a local territory by their own company in May.
 
 Greg also says to play the motivators back so the candidate believes the change was their idea. Eden keeps the first half and drops the second. We play motivators back in the candidate's own words, because hearing your own reasons is how you test whether they are still true. We never invent a motivator, inflate one, or steer someone toward a choice. If the reasons no longer hold, we want to know.
 
@@ -42,7 +42,7 @@ His other rule: **it has to be their choice.** At every stage Greg asks the same
 ## 3. References up front: crossing the bridge
 
 
-Greg asks for references early, before submittal, and asks the candidate to call their references and ask them to respond. His reasoning is psychological: telling other people you are thinking of leaving is a big mental bridge. A candidate who has told three former supervisors "I'm looking at a role with another GC" has made the move real to themselves.
+Greg asks for references early, before submittal, and asks the candidate to call their references and ask them to respond. His reasoning is psychological: telling other people you are thinking of leaving is a big mental bridge. A candidate who has told three former supervisors "I'm looking at a role with another company" has made the move real to themselves.
 
 At Eden, references are chapter 3.13, and when we take them is a search-by-search decision (see flags). The principle carries either way: the more a candidate has said out loud to people they respect, the less likely they are to be surprised by their own decision later. Never contact a current employer, or anyone who could tip one off, without the candidate's clear permission.
 
@@ -80,7 +80,7 @@ His mechanics:
 2. **Put the money in writing to the candidate.** After the call, send an email that restates base, bonus, PTO, benefits and any relocation detail, and ask them to reply that it is correct. Greg does not schedule the interview until the reply arrives.
 3. **Put the money in writing to the client.** Before the client spends time and money on a final, send the same numbers and say: as long as you can work within these, I see no reason not to proceed; if there's an issue, call me.
 
-The construction details that cause surprises: bonus timing (an unvested year-end bonus), truck or allowance, per diem on travel jobs, PTO carryover, relocation of a home or, in Greg's own example, an unusual item that costs money to move. Put each one in the email.
+The details that cause surprises in any industry: bonus timing (an unvested year-end bonus), a vehicle or car allowance, travel pay, PTO carryover, relocation of a home or, in Greg's own example, an unusual item that costs money to move. Put each one in the email.
 
 Eden adds one rule. **The numbers in the candidate's email and the client's email must match.** In Greg's sample the candidate confirms a base range and the client email states a slightly higher number with a plus sign. Eden does not do that. If the candidate's number is a range, the client sees the same range. Surprises cut both ways, and our credibility with both sides is the asset.
 
@@ -98,12 +98,12 @@ Late in a search, a candidate may have two offers, or one offer and their curren
 1. Shocked: "I didn't see this coming."
 2. Saddened: "I hate to see you go. You've been great for this company."
 3. Questioning: "Have you really thought this through?"
-4. The hidden promotion or project: "The timing is terrible; I was about to move you up to run the new hospital job."
+4. The hidden promotion or project: "The timing is terrible; I was about to move you up to run the new plant."
 5. The stall: "Let's not do anything permanent until I talk to some people."
 
 Walk the candidate through all five before they resign, so each one lands as something they expected. Then ask: "If your boss offered more money or a new title, what would you do?" If the honest answer is "I'd think about it," you are not done. Go back to CLAMPS: are the reasons they started looking going to change if they stay?
 
-Greg's last step on the path is **take away the guilt.** Field people are loyal to their crews and the people who brought them up. Help them see that leaving well is respectful: a clean two weeks, a good handoff on the job, and a thank-you to the people who trained them.
+Greg's last step on the path is **take away the guilt.** Good people are loyal to their teams and the people who brought them up. Help them see that leaving well is respectful: a clean two weeks, a good handoff on the work, and a thank-you to the people who trained them.
 
 
 ## 7. The lockdown call
@@ -178,11 +178,11 @@ After the lockdown, stay close through resignation and start. Call the evening t
 
 **Confirming the must-dos in writing after intake**
 
-> Thanks for the time today. Here's what I heard as the must-dos for this senior superintendent, and the range you're ready to offer. Please correct anything I got wrong, and as soon as you confirm, we start the search.
+> Thanks for the time today. Here's what I heard as the must-dos for this controller, and the range you're ready to offer. Please correct anything I got wrong, and as soon as you confirm, we start the search.
 
 **Asking for a fresh yes at each stage**
 
-> When those come back, I intend to present you to the client for the project executive role. Do you want to be presented for it?
+> When those come back, I intend to present you to the client for the operations director role. Do you want to be presented for it?
 
 **Debrief: testing motivators**
 
@@ -190,7 +190,7 @@ After the lockdown, stay close through resignation and start. Call the evening t
 
 **Money confirmation email to the candidate**
 
-> I want to confirm what we discussed today. I'll schedule your final interview for Friday at 10. Here is what I heard on compensation: base, bonus, PTO, truck allowance, and the timing of your current year-end bonus. Please reply that this is right, and as soon as you do, I'll lock in the interview.
+> I want to confirm what we discussed today. I'll schedule your final interview for Friday at 10. Here is what I heard on compensation: base, bonus, PTO, car allowance, and the timing of your current year-end bonus. Please reply that this is right, and as soon as you do, I'll lock in the interview.
 
 **Money confirmation email to the client**
 
@@ -220,7 +220,7 @@ After the lockdown, stay close through resignation and start. Call the evening t
 - Treating closing as one conversation at the offer instead of a series of small yeses from the first call.
 - Scheduling a final interview by email, so the candidate never has to say yes out loud.
 - Letting the client and candidate see different money numbers.
-- Leaving the bonus date, truck allowance or per diem out of the money confirmation.
+- Leaving the bonus date, car allowance or travel pay out of the money confirmation.
 - Hearing 'I'd think about it' to the counteroffer question and moving on anyway.
 - Using 'sell back the motivators' as a pressure tactic instead of a check that they are still true.
 - Asking about spouse or children in the debrief.
@@ -229,7 +229,7 @@ After the lockdown, stay close through resignation and start. Call the evening t
 ## Drill: Close the money on one live search
 
 1. Pick a candidate heading to a final interview or offer.
-2. Write the candidate money confirmation email: base, bonus and its timing, PTO, vehicle or allowance, per diem, relocation, anything they would walk away from.
+2. Write the candidate money confirmation email: base, bonus and its timing, PTO, vehicle or allowance, travel pay, relocation, anything they would walk away from.
 3. Write the client email with exactly the same numbers.
 4. Write the five-act play and your counteroffer question in your own words, and run them with the candidate.
 5. Plan the lockdown call: who, when, the four things you will confirm.
@@ -239,8 +239,8 @@ After the lockdown, stay close through resignation and start. Call the evening t
 ## Role-play: candidate
 
 - **Role:** candidate
-- **Setup:** Your candidate, a project manager at a self-perform concrete sub, has just had the client's offer call from a mid-size commercial GC in Boise: $138K base, 10 percent target bonus, truck allowance, start in three weeks. You set up the lockdown call. The client's recruiter is on the line and quiet; you lead.
-- **Persona:** Marisol Vega (made up), project manager, nine years at the sub, well liked, loyal to the owner who promoted her. She accepted on the offer call. Hidden concerns: her current owner hinted last month about making her an operations manager, she has a project topping out in four weeks that she feels responsible for, and her current bonus pays in January, about five weeks after her planned start. She has not mentioned any of this to the client.
+- **Setup:** Your candidate, a nurse manager at a community hospital, has just had the client's offer call from a regional hospital system in Boise: $138K base, 10 percent target bonus, a sign-on bonus, start in three weeks. You set up the lockdown call. The client's recruiter is on the line and quiet; you lead.
+- **Persona:** Marisol Vega (made up), nurse manager, nine years at the hospital, well liked, loyal to the chief nursing officer who promoted her. She accepted on the offer call. Hidden concerns: her chief nursing officer hinted last month about making her a director, she has a new unit opening in four weeks that she feels responsible for, and her current bonus pays in January, about five weeks after her planned start. She has not mentioned any of this to the client.
 - **Goal:** Confirm acceptance and numbers, settle the resignation plan, surface the likely counteroffer and the bonus timing, and leave no surprises for either side.
 - **Scored on:**
   - Opens warmly and explains why all three are on the call
@@ -332,7 +332,7 @@ After the lockdown, stay close through resignation and start. Call the evening t
 - Bring one real anonymised fall-off to class and autopsy it against Greg's path to closing: which step was skipped?
 - Watch for trainees who hear 'sell back the motivators' as permission to persuade. Correct it on the spot.
 - Have each trainee write their own version of the five-act play talk; Greg's wording should not be read verbatim.
-- Greg's original examples are food manufacturing. Use GC, sub and owner examples only.
+- Greg's original examples are food manufacturing. Rotate examples across industries; sector specifics belong in the sector deep dives.
 
 ## Flags
 

@@ -28,7 +28,7 @@ No fee is charged until the client hires someone you presented.
 
 **Why a client prefers contingent:**
 - No financial risk until a hire.
-- No urgent need, but they want to see strong people. Greg's example is someone who would be a "top-grade" over a current project manager.
+- No urgent need, but they want to see strong people. Greg's example is someone who would be a "top-grade" over a current manager.
 - They want to test you before committing money.
 - It's an easy agreement to sign, which speeds up a conversation about your MPC.
 - They already have candidates in process and want to be sure they hire the best.
@@ -90,14 +90,14 @@ Greg uses L.A.C.E.S. (Listen, Acknowledge, Clarify, Expand, Seek agreement) from
 **1. "Your fees are too high."** Greg gives three responses.
 - **Judge by the people.** You pay nothing unless a candidate is worth the fee. A cheap fee on the wrong person is too much; a full fee on the right person can be the deal of the decade.
 - **L.A.C.E.S. on the comparison.** Clarify that another firm agreed to less, and whether they started higher and came down. Then explain why we hold one standard fee and present on merit.
-- **Reduce to the ridiculous.** Turn the fee difference into a cost per month, week, day and hour. Then ask whether the right superintendent is worth that much an hour in schedule, margin or rework saved.
+- **Reduce to the ridiculous.** Turn the fee difference into a cost per month, week, day and hour. Then ask whether the right hire is worth that much an hour in revenue won, cost saved or mistakes avoided.
 If your candidates are worth the fee, they must be great. Their value has to exceed the fee.
 
 **2. "What if you can't find anyone?"** Clarify why they ask and whether it has happened before. It usually means one of two things. They may doubt their own spec, or they may fear you'll quit when it gets hard. Ask which. Then answer it:
 - Offer milestones (for example, the retainer isn't due until they've accepted two candidates to interview).
 - Or offer a weekly report: how many people you spoke with, from which companies, and why each was or wasn't interested. Seek agreement that the data lets you adjust the spec, the must-dos or the presentation together.
 
-**3. "What if we find someone on our own?"** Greg calls this the ripple effect. With the client's permission, a committed search uses open recruiting: you tell their story by name to everyone you speak with, which is roughly 15 a day, 75 a week and 300 a month. That is exactly Eden's RP standard. Every one gets a follow-up. Unsolicited resumes go up. The client is paying for the whole process (attract, screen, qualify, land), not for a name on a resume. And every candidate, whatever the source, goes through the same filter.
+**3. "What if we find someone on our own?"** Greg calls this the ripple effect. With the client's permission, a committed search uses open recruiting: you tell their story by name to everyone you speak with, which NLE puts at roughly 15 a day, 75 a week and 300 a month. That's NLE's benchmark. Eden's RP standard is higher: 20 a day, 100 a week and about 400 a month. Every one gets a follow-up. Unsolicited resumes go up. The client is paying for the whole process (attract, screen, qualify, land), not for a name on a resume. And every candidate, whatever the source, goes through the same filter.
 
 **4. "Let me get back to you."** Clarify which part needs approval. It's rarely the contingent agreement; it's usually the financial commitment. Greg offers to start under the contingent terms today and convert when the committed agreement is signed. If a boss must approve, ask whether the client truly wants to work together. Then coach them on how to introduce you, and ask for a call with both of them so you can answer the boss's questions yourself.
 
@@ -153,11 +153,11 @@ Never say yes to a term on the call that you can't commit Eden to.
 
 **Recommending contingent (reframe first)**
 
-> Based on what you've told me, I'd recommend we work on a contingent basis. It sounds like adding a senior estimator is more of a luxury for you right now than a necessity. Is that accurate? Then here's what that means. I'll screen everyone against the must-dos we agreed and tell you what motivates each person, but I won't be running a dedicated search. You might hear from me next week or next quarter. If it becomes critical, we'll talk about a dedicated search.
+> Based on what you've told me, I'd recommend we work on a contingent basis. It sounds like adding a senior financial analyst is more of a luxury for you right now than a necessity. Is that accurate? Then here's what that means. I'll screen everyone against the must-dos we agreed and tell you what motivates each person, but I won't be running a dedicated search. You might hear from me next week or next quarter. If it becomes critical, we'll talk about a dedicated search.
 
 **Recommending a committed search (Eden's rolling retainer)**
 
-> Given the liquidated damages on the hospital job and your 60-day window, I'd recommend a dedicated search. Here's what you get. I build a plan for this search and a presentation you approve before I make the first call. I cover the whole market, active and passive. You get first right of refusal on everyone it produces, and a weekly report. The terms are Eden's standard terms for a dedicated search, and I'll walk you through them now. What questions do you have before I send the agreement?
+> Given the revenue riding on the product launch and your 60-day window, I'd recommend a dedicated search. Here's what you get. I build a plan for this search and a presentation you approve before I make the first call. I cover the whole market, active and passive. You get first right of refusal on everyone it produces, and a weekly report. The terms are Eden's standard terms for a dedicated search, and I'll walk you through them now. What questions do you have before I send the agreement?
 
 **Stating the service charge**
 
@@ -165,19 +165,19 @@ Never say yes to a term on the call that you can't commit Eden to.
 
 **"Your fees are too high" (judge by the people)**
 
-> Fair enough to raise. Why not judge it by the people? If I don't bring you a project manager worth the fee, you don't hire them and you pay nothing. A cheap fee on the wrong PM is too much. The full fee on the right one is the best money you'll spend this year. Can we move forward on the standard terms, with a clear understanding of the quality you'll expect?
+> Fair enough to raise. Why not judge it by the people? If I don't bring you a sales manager worth the fee, you don't hire them and you pay nothing. A cheap fee on the wrong sales manager is too much. The full fee on the right one is the best money you'll spend this year. Can we move forward on the standard terms, with a clear understanding of the quality you'll expect?
 
 **"Your fees are too high" (reduce to the ridiculous)**
 
-> Let's put real numbers on it. Say the difference between our fee and the other firm's comes to $10,000. Over the first year that's about $833 a month, $200 a week, $40 a day, or $5 an hour. Would the right superintendent save you more than $5 an hour in schedule, rework or margin on that job?
+> Let's put real numbers on it. Say the difference between our fee and the other firm's comes to $10,000. Over the first year that's about $833 a month, $200 a week, $40 a day, or $5 an hour. Would the right plant manager save you more than $5 an hour in downtime, scrap or overtime?
 
 **"What if you can't find anyone?"**
 
-> Fair question. People usually ask it for one of two reasons. Either they worry the spec is too tight, or they worry the recruiter will move on when it gets hard. Which is it for you? If it's the second, a dedicated search solves it, because I'm on the hook. And every Friday I'll send you who I spoke with, from which contractors, and why each one was or wasn't interested. That way we can adjust the spec or the pitch together. Would that address it?
+> Fair question. People usually ask it for one of two reasons. Either they worry the spec is too tight, or they worry the recruiter will move on when it gets hard. Which is it for you? If it's the second, a dedicated search solves it, because I'm on the hook. And every Friday I'll send you who I spoke with, from which companies, and why each one was or wasn't interested. That way we can adjust the spec or the pitch together. Would that address it?
 
 **"What if we find someone on our own?"**
 
-> You probably will hear from more people, and here's why. With your permission, I tell your story by name to everyone I talk to, about 15 people a day and 75 a week, and each gets a follow-up. Word travels and resumes come in. That's the ripple effect. You're not paying for a name on a resume; you're paying for the whole process of attracting, screening and landing the right person. And everyone, from any source, goes through the same filter against your must-dos.
+> You probably will hear from more people, and here's why. With your permission, I tell your story by name to everyone I talk to, about 20 people a day and 100 a week, and each gets a follow-up. Word travels and resumes come in. That's the ripple effect. You're not paying for a name on a resume; you're paying for the whole process of attracting, screening and landing the right person. And everyone, from any source, goes through the same filter against your must-dos.
 
 **"Let me get back to you"**
 
@@ -188,7 +188,7 @@ Never say yes to a term on the call that you can't commit Eden to.
 - Every fee conversation starts from a finished diagnosis. If you can't state the cost of the vacancy and the must-dos, you're not ready to recommend.
 - Eden's committed option is the rolling retainer. Teach Greg's reasoning, but quote only Eden's standard terms from the current agreement. Kev and Nick set every exception.
 - Use the fee decision to move clients up the pyramid: contingent is competitive, the rolling retainer is collaborative, and a strategic retained partnership is consultative.
-- Greg's open-recruiting numbers (15 a day, 75 a week) match Eden's RP standard. A committed client gets that market coverage on their story, logged in Crelate, and reported weekly.
+- Greg's open-recruiting numbers (15 a day, 75 a week) are NLE's benchmark. Eden's RP standard is 20 a day and 100 a week, and a committed client gets that market coverage on their story, logged in Crelate, and reported weekly.
 - Weekly reports for committed clients come straight from Crelate activity: who we spoke with, which companies, and why each was in or out. Never pad them.
 - We match, we don't push. Ask for the signature clearly, but don't manufacture deadlines. The urgency we use is the client's own cost of the vacancy.
 - Don't run down another firm to justify our fee. Explain why Eden holds one standard and presents on merit, and let the client draw the conclusion.
@@ -210,8 +210,8 @@ Never say yes to a term on the call that you can't commit Eden to.
 
 1. Pick three live JOs. For each, write one line of diagnosis (the cost of the vacancy and the urgency) and the structure you'd recommend: contingent, rolling retainer, or retained.
 2. Write the professional recommendation script for one contingent and one rolling-retainer search, using Eden's standard terms exactly as written in the agreement.
-3. Write your L.A.C.E.S. answer to each of Greg's four objections, in construction terms.
-4. Do the reduce-to-the-ridiculous math for a real-looking (made-up) superintendent package, down to the hour.
+3. Write your L.A.C.E.S. answer to each of Greg's four objections, in the language of your clients' industry.
+4. Do the reduce-to-the-ridiculous math for a real-looking (made-up) plant manager package, down to the hour.
 5. Roleplay all four objections with your pod leader, who plays a VP of operations. Swap roles once.
 6. List your give, flex-for-a-trade and never-move terms, and have your pod leader check them against Eden's agreement.
 
@@ -219,7 +219,7 @@ Never say yes to a term on the call that you can't commit Eden to.
 
 ## Check yourself
 
-**1. A GC doesn't urgently need a senior PM but would like to see anyone who's a clear upgrade on their current PMs. Which structure fits best?**
+**1. A regional bank doesn't urgently need a senior credit analyst but would like to see anyone who's a clear upgrade on their current analysts. Which structure fits best?**
 
 - A. Contingent
 - B. Retained with timeline payments
@@ -228,7 +228,7 @@ Never say yes to a term on the call that you can't commit Eden to.
 
 Answer: A. That is Greg's own example: no urgent need, but they want to see top talent. Diagnose it and recommend contingent.
 
-**2. You're taking an MPC superintendent to market and a client wants to interview him this week. What do you suggest?**
+**2. You're taking an MPC nurse manager to market and a hospital wants to interview her this week. What do you suggest?**
 
 - A. A full retained search before the interview
 - B. A contingent agreement, which is the least red tape between your MPC and the interview
@@ -302,15 +302,15 @@ Answer: B. Whatever the source, every candidate goes through the same filter. Wh
 - **Reframe for a contingent recommendation?** "Sounds like this is more of a luxury than a necessity. Is that accurate?"
 - **Greg's four fee objections?** Fees too high; what if you can't find anyone; what if we find someone ourselves; let me get back to you.
 - **Reduce to the ridiculous?** Break the fee difference down per month, week, day and hour, then ask whether the right hire is worth that.
-- **The ripple effect?** Open recruiting on a committed search tells the client's story to about 15 people a day and 75 a week, so more people hear of the role and more resumes come in.
+- **The ripple effect?** Open recruiting on a committed search tells the client's story to about 20 people a day and 100 a week (Eden's RP standard; NLE's benchmark is 15 and 75), so more people hear of the role and more resumes come in.
 - **Greg's first rule of negotiation?** Never give something up without asking for something in return.
 - **"Let me get back to you": clarify what?** Which part needs approval. Usually it's the financial commitment, not the contingent agreement.
 
 ## Roleplay
 
 - **Role:** client
-- **Setup:** You've finished a strong intake for a director of preconstruction at a growing data-center GC. Their last two hires came through three contingent firms and both left within a year. You now present your professional recommendation and work through the objections.
-- **Persona:** Dana Whitcomb (made up), General Manager of a fast-growing mission-critical GC. Sharp and numbers-driven, and wary of paying anyone up front. Hidden concerns: she believes recruiters quit on hard searches; her CEO must approve any upfront payment; she'll say "Your fees are too high" first, then "What if you can't find anyone?", then "Let me get back to you."
+- **Setup:** You've finished a strong intake for a director of engineering at a fast-growing software company. Their last two hires came through three contingent firms and both left within a year. You now present your professional recommendation and work through the objections.
+- **Persona:** Dana Whitcomb (made up), COO of a fast-growing software company. Sharp and numbers-driven, and wary of paying anyone up front. Hidden concerns: she believes recruiters quit on hard searches; her CEO must approve any upfront payment; she'll say "Your fees are too high" first, then "What if you can't find anyone?", then "Let me get back to you."
 - **Goal:** Recommend a dedicated search (Eden's rolling retainer) on Eden's standard terms, handle each objection with L.A.C.E.S., and leave with a concrete next step: a call with the CEO, or a signed agreement and a date.
 - **Scored on:**
   - Restated the diagnosis (the cost of the vacancy, the failed hires) before recommending
@@ -366,7 +366,7 @@ Explain the ripple effect and the full-process value, and say every candidate go
 ### Running the session
 
 - Open with the agreement. Walk Eden's standard terms line by line before teaching any script.
-- Do the reduce-to-the-ridiculous math live on the whiteboard with a made-up superintendent package.
+- Do the reduce-to-the-ridiculous math live on the whiteboard with a made-up plant manager package.
 - Run the four objections as rapid-fire rounds: 60 seconds each, with the room scoring L.A.C.E.S.
 - Have Kev or Nick state the never-move terms in their own words.
 - Revisit any wrong quiz answers before moving on.

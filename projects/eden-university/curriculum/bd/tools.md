@@ -28,26 +28,27 @@ These are Eden's versions of the worksheets and templates that come with Greg Do
 **Position sought (the work, not just the title):**
 - Title they want: ______
 - Day-to-day work: ______
-- Project types: (for example, healthcare, data center, multifamily, K-12, industrial, heavy civil) ______
-- Project size range: ______
-- Delivery methods they want or know: (CM at risk, design-build, hard bid, negotiated) ______
+- Type of work: (for example, plant operations, month-end close, enterprise sales, acute care, cloud engineering) ______
+- Size of business or scope they want: (revenue, sites, headcount, budget) ______
+- Business models they want or know: (public or private, PE-backed or family-owned, B2B or consumer, union or non-union) ______
 - Team size they want to lead: ______
 
 **Top selling points**
-- Education and credentials: (degree type, OSHA 30, PMP, LEED, other) ______
+- Education and credentials: (degree type, licences and certifications such as CPA, RN, PMP, PE, Six Sigma) ______
 - Years in the industry: ______
 - Accomplishment 1: ______
 - Accomplishment 2: ______
 - Accomplishment 3: ______
 - Accomplishment 4: ______
 
-**Type of company wanted:** national GC / regional GC / family-owned GC / self-perform or MEP sub / owner or developer / owner's rep
+**Type of company wanted:** national / regional / family-owned / PE-backed / public / startup or growth stage / nonprofit
 **Main industry focus:** ______
 
 **Geography**
 - States: ______  Cities: ______
-- Jobsite radius from home (drawn on a map along real roads): ______
-- Travel or per diem: yes / no, how long: ______
+- Commute boundary from home (drawn on a map along real roads): ______
+- Remote or hybrid: yes / no, how many days on site: ______
+- Travel: yes / no, how much: ______
 - Relocation: yes / no, where: ______
 
 **Specific companies they want:** ______
@@ -74,15 +75,15 @@ These are Eden's versions of the worksheets and templates that come with Greg Do
 > **Before any send:** every featured candidate has approved their blurb in writing, the pod leader has checked the blinding, and **Kev has said yes to this edition**. No exceptions.
 
 **Rules (Greg's, kept):** every three weeks on a fixed day, two pages at most, five candidates at most, sent as a PDF attached to an email. One general edition plus targeted editions.
-**Eden's targeted editions:** field operations; preconstruction and estimating; MEP and specialty.
-**Eden's blinding rules:** title and region; project type and value range, never project names, owners or employers; compensation as a range; degree type without the school unless the candidate approves; accomplishments by outcome. If a blurb could only describe one person, rewrite it.
+**Eden's targeted editions:** one per desk niche. General examples: operations; finance and accounting; sales and technology. Each desk picks its own.
+**Eden's blinding rules:** title and region; type of work and size range, never project, product or deal names, customers or employers; compensation as a range; degree type without the school unless the candidate approves; accomplishments by outcome. If a blurb could only describe one person, rewrite it.
 
 ```
 [Eden Partner Group logo]
-EDEN TALENT VAULT · [Field Operations / Preconstruction / MEP and Specialty] · [Month Year]
+EDEN TALENT VAULT · [General / Operations / Finance and Accounting / Sales and Technology] · [Month Year]
 
 Welcome to this edition of the Eden Talent Vault. Every person below has come through our
-process, been vetted against what builders like yours need, and asked us to represent them.
+process, been vetted against what companies like yours need, and asked us to represent them.
 Names and employers are held in confidence. Reply to talk with anyone here.
 
 CANDIDATE [Eden ID]: [Title]
@@ -107,46 +108,56 @@ Eden Partner Group · [postal address] · [unsubscribe link]
 > This example shows the level of detail and blinding expected. Every candidate below is invented. It is not for sending.
 
 ```
-EDEN TALENT VAULT · Field Operations · [Month Year]
+EDEN TALENT VAULT · General edition · [Month Year]
 
-CANDIDATE EPG-0001: General Superintendent, Mission Critical
+CANDIDATE EPG-0001: Plant Manager, Food Manufacturing
   Region:        Treasure Valley, ID; not open to relocation
-  Compensation:  $[range] + vehicle + bonus
-  Background:    BS, construction management · 16 years · OSHA 30
-  Strengths:     Hyperscale data-center sequencing · Large field teams · Commissioning coordination
-  Track record:  - Led field operations on multiple data-center campuses in the $300M+ range
-                 - Ran peak field teams of 40-plus with a clean safety record
-                 - Delivered energisation milestones ahead of schedule on two campuses
+  Compensation:  $[range] + bonus
+  Background:    BS, industrial engineering · 16 years · Lean Six Sigma Black Belt
+  Strengths:     FDA and food-safety compliance · Multi-shift operations · Capital line start-ups
+  Track record:  - Ran plants in the $200M to $500M revenue range with 300-plus people
+                 - Cut unplanned downtime by a third in two years
+                 - Brought a new production line to full rate six weeks early
   Service charge: [Placeholder]
 
-CANDIDATE EPG-0002: Senior Project Manager, Healthcare
+CANDIDATE EPG-0002: Controller, Financial Services
   Region:        Mountain West; open to Boise or Salt Lake City
   Compensation:  $[range] + bonus
-  Background:    BS, civil engineering · 12 years · PMP
-  Strengths:     CM at risk delivery · Owner and design-team management · Infection-control phasing
-  Track record:  - Managed acute-care and medical office projects in the $75M to $200M range
-                 - Closed out two occupied-hospital renovations with no unplanned outages
-                 - Built the buyout process now used across their division
+  Background:    BS, accounting · 12 years · CPA
+  Strengths:     Month-end close · Merger integration · Regulatory reporting
+  Track record:  - Led accounting for institutions in the $1B to $3B asset range
+                 - Cut the monthly close from 12 days to 5
+                 - Ran the finance integration for a merger with clean audits both years
   Service charge: [Placeholder]
 
-CANDIDATE EPG-0003: Superintendent, Multifamily
+CANDIDATE EPG-0003: Operations Manager, Distribution
   Region:        Portland and Vancouver metro; not open to relocation
-  Compensation:  $[range] + vehicle
-  Background:    Trade background (carpentry) · 10 years
-  Strengths:     Podium and wood-frame sequencing · Trade coordination · Schedule recovery
-  Track record:  - Delivered three projects of 250-plus units on or ahead of schedule
-                 - Recovered a delayed podium job by six weeks through resequencing
-                 - Mentored two assistant superintendents into superintendent roles
+  Compensation:  $[range] + bonus
+  Background:    Came up from the floor · 10 years · Forklift trainer certified
+  Strengths:     Labor planning · Warehouse systems · Safety culture
+  Track record:  - Ran multi-shift buildings of 300,000 to 500,000 square feet
+                 - Lifted on-time shipping above 99 percent at two sites
+                 - Promoted four leads into supervisor roles
   Service charge: [Placeholder]
 
-CANDIDATE EPG-0004: Project Engineer, Commercial
+CANDIDATE EPG-0004: Senior Software Engineer, SaaS
+  Region:        Treasure Valley, ID; open to hybrid
+  Compensation:  $[range] + equity
+  Background:    BS, computer science · 7 years
+  Strengths:     Cloud architecture · Data pipelines · Mentoring
+  Track record:  - Led the move of a core product to the cloud with no customer downtime
+                 - Cut infrastructure cost by a quarter
+                 - Mentored three junior engineers into mid-level roles
+  Service charge: [Placeholder]
+
+CANDIDATE EPG-0005: Project Manager, Commercial Construction
   Region:        Treasure Valley, ID
-  Compensation:  $[range]
-  Background:    BS, construction management · 3 years
-  Strengths:     Submittals and RFIs · Procore · Owner meeting minutes and change tracking
-  Track record:  - Ran submittals and RFIs on a ground-up office project in the $20M to $40M range
-                 - Took on buyout for two tenant-improvement packages
-                 - Recognised by their PM for zero late submittals on a fast-track job
+  Compensation:  $[range] + vehicle + bonus
+  Background:    BS, construction management · 8 years · PMP
+  Strengths:     Budget and schedule control · Client management · Subcontractor buyout
+  Track record:  - Managed office and medical projects in the $20M to $60M range
+                 - Delivered three projects on or under budget
+                 - Built the change-order tracking now used across their office
   Service charge: [Placeholder]
 ```
 
@@ -171,7 +182,7 @@ Eden Partner Group
 
 A short note that can sit at the bottom of an edition or go to a client who asks.
 
-> The Eden Talent Vault features people who have recently come through our search process. They are vetted, they have asked us to represent them, and most are local to the region (some will relocate). We feature a few at a time so builders like yours can meet strong people before they are on the open market.
+> The Eden Talent Vault features people who have recently come through our search process. They are vetted, they have asked us to represent them, and most are local to the region (some will relocate). We feature a few at a time so companies like yours can meet strong people before they are on the open market.
 >
 > **Terms.** Hires from the Vault are covered by Eden's standard terms, which we will send with any introduction. [Placeholder for the payment structure. Greg's model is a flat service charge in three equal installments (within 5 days of start, day 45, day 90) with no further payments if the hire leaves voluntarily or is let go for cause in that window. Eden uses this wording only if Kev and Nick adopt it and Docket approves it.]
 
@@ -190,7 +201,7 @@ A short note that can sit at the bottom of an edition or go to a client who asks
 - Title for the Vault: ______
 - Tier (b05): Platinum STAR / Gold STAR / Silver MPC / Bronze MPC
 - Region and relocation: ______
-- Compensation range: $______ + [benefits, vehicle, bonus, PTO]
+- Compensation range: $______ + [benefits, bonus, commission, equity, vehicle, PTO]
 - Degree type and credentials: ______
 - Three key skills: 1. ______ 2. ______ 3. ______
 
@@ -201,13 +212,13 @@ A short note that can sit at the bottom of an edition or go to a client who asks
 
 **Fit and readiness**
 - CLAMPS scores: L __ A __ M __ P __ S __
-- Which edition: field operations / preconstruction and estimating / MEP and specialty
+- Which edition: general / [your desk's targeted editions, for example operations, finance and accounting, sales and technology]
 - Target hiring authorities who would want this person: ______
 
 **Confidentiality checks (all must be yes)**
 - Candidate has agreed to be featured: yes / no
 - Candidate has read and approved the exact blurb in writing (date): ______
-- No names, employers, project names, owners or schools in the blurb: yes / no
+- No names, employers, customers, project, product or deal names, or schools in the blurb: yes / no
 - Blurb could describe more than one person in our market: yes / no
 - Companies the candidate does not want to see this (to remove from the send list): ______
 

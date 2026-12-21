@@ -13,7 +13,7 @@ After this lesson you can run Greg's seven-step candidate prep (preface, pre-wor
 
 ## Why this matters on an Eden desk
 
-Greg's point: no matter how often the candidate has interviewed or the client has hired, the better you prep both sides, the better the odds they connect. A superintendent who has never interviewed in 15 years, because every job came through his old PM, will underplay a $120M hospital. A VP of operations who interviews like an interrogation will lose a passive candidate who was never looking. Prep is where we remove surprises, which is all "closing" means at Eden. It's also how you prove the value of working with and through a recruiter, and it's what moves a client from competitive to collaborative.
+Greg's point: no matter how often the candidate has interviewed or the client has hired, the better you prep both sides, the better the odds they connect. A plant manager who has never interviewed in 15 years, because every job came through his old boss, will underplay a $120M line expansion. A VP of operations who interviews like an interrogation will lose a passive candidate who was never looking. Prep is where we remove surprises, which is all "closing" means at Eden. It's also how you prove the value of working with and through a recruiter, and it's what moves a client from competitive to collaborative.
 
 **What prep does for both sides (Greg):** both are more confident and comfortable; both ask better questions and answer with the most relevant information; both know what they need to learn to decide next steps; and both are prepared to close each other on next steps, whatever those are.
 **What it does for you:** better odds of a successful match and placement; you become a collaborative partner; you're aligned with both sides for the long term; and you show the value of working through a recruiter.
@@ -36,18 +36,18 @@ Greg's two prefaces, in Eden words:
 Ask the candidate to research the company and the hiring authority, and to read your prep materials before the prep call. Put the routine tips in an emailed packet so the call is for insight, not reading a checklist aloud. Introduce it this way (Greg's script, Eden words):
 > "Before your meeting I'll send a short prep document. Print it and take a few minutes to fill in the worksheet. It saves us time, since most of the tips you can read yourself, and it gets you thinking about relevant achievements you haven't talked about in years. Can you get to it before Wednesday evening?"
 
-**The prep packet.** NLE's checklist covers attire, arrival, what to bring, conduct in the interview, things to avoid, closing and follow-up. The Eden version for construction:
-- **Attire.** Match the setting and ask the client what's expected. Office interview at a GC: business casual or a step above (pressed collared shirt, clean slacks, clean boots or shoes). Owner or developer offices may expect a jacket. Jobsite interview or site walk: clean work clothes and your own PPE (hard hat, glasses, vest, boots). Neat grooming, minimal fragrance, phone silenced and put away.
-- **Arrival.** No earlier than 15 minutes and no later than 5 minutes before. Breath mint before you go in, no gum during. Allow for traffic, parking and site check-in. Treat everyone, including the front desk and the site gate, as a decision maker.
-- **Bring.** Directions, the recruiter's number and the client's number in case you're late; a notepad or folio; three copies of the resume, identical to the one the client has; project lists, photos or schedules if relevant and non-proprietary (never bring a current employer's confidential drawings, bids or budgets); your prepared questions.
-- **During.** Aim for 50/50 talking and listening. Good posture, lean in, eye contact. Reframe open questions ("Tell me about yourself" becomes "Happy to. Is there an area you'd like me to start with?"). Clarify multi-part questions ("Would you like me to talk about my last superintendent?"). If unsure, ask them to be more specific.
+**The prep packet.** NLE's checklist covers attire, arrival, what to bring, conduct in the interview, things to avoid, closing and follow-up. The Eden version, for any setting:
+- **Attire.** Match the setting and ask the client what's expected. Most offices: business casual or a step above (pressed collared shirt, clean slacks, clean shoes). Some finance, legal and executive settings expect a suit or jacket. A plant, warehouse, hospital-floor or site tour: clean, practical clothes and any safety gear the client asks for (glasses, vest, closed-toe or safety shoes). Neat grooming, minimal fragrance, phone silenced and put away.
+- **Arrival.** No earlier than 15 minutes and no later than 5 minutes before. Breath mint before you go in, no gum during. Allow for traffic, parking and security check-in. Treat everyone, including the front desk and the security desk, as a decision maker.
+- **Bring.** Directions, the recruiter's number and the client's number in case you're late; a notepad or folio; three copies of the resume, identical to the one the client has; a portfolio, work samples or a results summary if relevant and non-proprietary (never bring a current employer's confidential files, pricing, code or budgets); your prepared questions.
+- **During.** Aim for 50/50 talking and listening. Good posture, lean in, eye contact. Reframe open questions ("Tell me about yourself" becomes "Happy to. Is there an area you'd like me to start with?"). Clarify multi-part questions ("Would you like me to talk about my last manager?"). If unsure, ask them to be more specific.
 - **Avoid.** Speaking negatively about your current company, boss or environment. Raising or answering pay questions (see the money answer below).
 - **Close.** Unless you're certain you don't want to move forward, close for next steps (the close is below).
 - **After.** Call your recruiter straight away to debrief: what you liked, what questions you still have, what questions you think they have about you, and your interest in next steps. Send each person you met a short handwritten note or email that cites specifics from the meeting and adds anything that needs supplementing.
 
 **Greg's Interview Preparation Worksheet** (the candidate fills it in):
-1. **Questions to ask.** What do you need answered to know if this is right, and to know you could thrive there? Greg's examples, construction-tuned:
-   - How do you measure success here? Tell me about the best superintendent you've had in this role and what made them different.
+1. **Questions to ask.** What do you need answered to know if this is right, and to know you could thrive there? Greg's examples, in Eden words:
+   - How do you measure success here? Tell me about the best person you've had in this role and what made them different.
    - What do your most successful people have in common?
    - What are the biggest challenges in this role? What are the two most important problems to fix in the first six months?
    - What are the key responsibilities, and which matter most? What results are expected?
@@ -61,9 +61,9 @@ Ask the candidate to research the company and the hiring authority, and to read 
 
 ### Step 3. The where and when
 
-Send a confirmation email the candidate can print and take in the truck:
+Send a confirmation email the candidate can print and take with them:
 - Who, title, date and time, address, main phone, the interviewer's direct contact if the client agrees to share it.
-- Notes that make arrival easy: where to park and whether it's validated, which entrance, which floor, where to check in at the trailer or gate if it's on site.
+- Notes that make arrival easy: where to park and whether it's validated, which entrance, which floor, where to check in at reception, security or the plant gate.
 - "Call me right after the meeting," and the time of your prep call. Attach the prep packet.
 
 ### Step 4. The who
@@ -73,13 +73,13 @@ Don't just read back the list you already sent. Help them think about issues the
 Open with what they found: "You were going to research the VP of operations. I don't want to repeat what you know. Tell me what you learned and I'll fill in from there."
 
 Then cover Greg's three things:
-- **The hiring authority's background:** how long they've been there, what they're responsible for, where they came from (often another GC or the field).
-- **Common ground:** a shared former employer, project type, trade background, school, a market they've both built in. A real connection can change the tone of the whole meeting. Keep it professional and job-related.
-- **Personality and style:** is she quiet and analytical, a talker, a former superintendent who will grill on schedule recovery, a CFO-type who wants numbers? Prepare them for it.
+- **The hiring authority's background:** how long they've been there, what they're responsible for, where they came from (often a competitor, or up through the ranks).
+- **Common ground:** a shared former employer, type of work, professional background, school, a market they've both worked in. A real connection can change the tone of the whole meeting. Keep it professional and job-related.
+- **Personality and style:** is she quiet and analytical, a talker, a former plant manager who will grill on downtime, a CFO-type who wants numbers? Prepare them for it.
 
 ### Step 5. The what
 
-Don't assume their current title is the job they're interviewing for. A "senior superintendent" at a regional multifamily builder and at a national healthcare GC are different jobs. The candidate must understand the **core functions** and be ready to **market** their skills against each. At Eden, walk the must-dos again: for each, which project and which fact proves it.
+Don't assume their current title is the job they're interviewing for. A "senior accountant" at a 50-person distributor and at a public company are different jobs. The candidate must understand the **core functions** and be ready to **market** their skills against each. At Eden, walk the must-dos again: for each, which result and which fact proves it.
 
 ### Step 6. The questions
 
@@ -92,24 +92,24 @@ Don't assume their current title is the job they're interviewing for. A "senior 
 
 1. **"Tell me about yourself."** Fit the answer to the employer's concerns: sell what the client is buying. Mostly professional, not personal. Brief: a minute or less. It's fine to reframe, but this question is guaranteed, so have a strong answer ready.
 2. **"Why are you looking?"** Never speak poorly of the current company, team or boss. Put the reason in the best light; it's another chance to show fit, not air grievances. If they weren't looking, say so honestly and explain what caught their interest. Never make it about money.
-3. **"Why do you want to work here?"** Show the research. Be specific about why this builder: the work, the reputation, the people, the support, the backlog.
+3. **"Why do you want to work here?"** Show the research. Be specific about why this company: the work, the reputation, the people, the support, the growth.
 4. **"Why should we hire you?"** By now they should know the hiring authority's short list. Answer with **Greg's S.T.A.R. method**:
    - **Situation:** the relevant project or context.
    - **Task:** what needed to happen.
    - **Action:** what they specifically did in response.
    - **Result:** what they accomplished and how it was recognised. Quantify.
-   Example: "On a 180-unit podium job we were six weeks behind after a concrete sub defaulted (S). I had to recover the schedule without blowing the GMP (T). I re-sequenced the podium pours, brought in a second crew from our self-perform group and ran a daily pull-plan with the framers (A). We topped out two weeks late instead of six and finished on the original turnover date (R)."
+   Example: "Our largest customer threatened to leave after three late shipments in one quarter (S). I had to restore on-time delivery without adding headcount (T). I re-sequenced the pick schedule, cross-trained the second shift and ran a daily huddle with our carriers (A). On-time delivery went from 82% to 97% in ten weeks, and the customer renewed for three years (R)."
 5. **"What do you want to make?"** Both sides should stay off pay in the first interview. A number too high can rule them out; too low leaves no room. Give them scripts that don't sound evasive. Eden versions:
    > "If we're both interested, I trust we'll get to a number that works for both of us, and Jordan at Eden will help with that. Today I'm here to see if this is the right next step, and I'm sure you're doing the same. What would success look like in the first year?"
    > "Fair question. I won't move for money alone; I want the right fit on every front. From what I know of your company, I'm confident the package will be competitive."
    (NLE's second script has the candidate state their current salary. Eden doesn't coach candidates to volunteer pay history. See Flags.)
 
-**Client-specific questions.** Prepare them for this hiring authority's known questions, behavioural questions or off-the-wall topics. Where appropriate, share the client's concerns so the candidate can address them ("He'll want to know why you've had three GCs in six years; here's how to explain the closeouts").
+**Client-specific questions.** Prepare them for this hiring authority's known questions, behavioural questions or off-the-wall topics. Where appropriate, share the client's concerns so the candidate can address them ("He'll want to know why you've had three employers in six years; here's how to explain the acquisition and the layoff").
 
 ### Step 7. The close
 
 The last impression counts, and people like people who like them. Unless they're certain they don't want to move forward, they close for next steps:
-> "I like what I've heard today and I'm very interested in moving forward. You need someone who has run ground-up healthcare, managed MEP coordination and owned the schedule. As we've discussed, I've done all three on the St. Example's tower and the outpatient clinic. Before I go, is there anything about my background I can clarify to help you assess the fit?"
+> "I like what I've heard today and I'm very interested in moving forward. You need someone who has grown a territory, built a sales team and owned the forecast. As we've discussed, I've done all three at my current company and the one before it. Before I go, is there anything about my background I can clarify to help you assess the fit?"
 
 Then: call the recruiter immediately, and send each interviewer a note.
 
@@ -118,7 +118,7 @@ Then: call the recruiter immediately, and send each interviewer a note.
 Greg's phone tips, plus Eden's video additions:
 - A mirror on the desk: a smile comes through in the voice.
 - Stand up at points in the call: you sound more engaged.
-- Know who's calling whom. Good reception, a quiet, private place: not the jobsite trailer with the PM next door.
+- Know who's calling whom. Good reception, a quiet, private place: not an open office with your boss next door.
 - Confirm **time zones** (Boise is Mountain, Vancouver is Pacific).
 - Have three specific dates and times ready for a face-to-face if they want to move forward.
 - Video: test the link beforehand, camera at eye level, plain background, good light, headphones, phone silenced.
@@ -139,14 +139,14 @@ Greg's quiz point, behind his basketball-agent story, is that **passive candidat
 
 ### Step 2. The where, when and who
 
-Confirm time and place. Ask who besides your contact will be in the room (the project executive, the general superintendent, the precon director, HR), what each does and what role they play in the decision.
+Confirm time and place. Ask who besides your contact will be in the room (the hiring authority's boss, a peer department head, a future team member, HR), what each does and what role they play in the decision.
 
 ### Step 3. The whys
 
 Do this pre-work yourself; leave no stone unturned.
-- **Why he's open to a move.** Be specific, as you were in the MP: "He's been promised a general superintendent role for two years and the GS above him isn't leaving."
-- **Why this client.** "He wants healthcare, and you have three hospital starts in the next 18 months." Greg's quiz point: telling the client the specific whys makes sure the hiring authority **expands on those areas** in the interview.
-- **Why not.** His concerns: "He's worried about the commute to the Nampa site and whether he'd get his own job or be an assistant on the tower." Prep the client to address them.
+- **Why he's open to a move.** Be specific, as you were in the MP: "He's been promised a director role for two years and the director above him isn't leaving."
+- **Why this client.** "He wants to build a team, and you're opening three branches in the next 18 months." Greg's quiz point: telling the client the specific whys makes sure the hiring authority **expands on those areas** in the interview.
+- **Why not.** His concerns: "He's worried about the commute to the Nampa office and whether he'd run his own region or report into another sales manager." Prep the client to address them.
 
 ### Step 4. The money
 
@@ -166,7 +166,7 @@ Explain why it's in the client's interest to leave pay for later, rather than ju
 - **Prep is how we close without pushing.** Closing at Eden means removing surprises and confirming fit. Both preps exist so nothing in the FTI or the offer is a surprise.
 - **The must-dos run through both preps.** The candidate prepares a S.T.A.R. story for each must-do; the client is reminded which must-dos the candidate meets and which one you flagged.
 - **Expectation only.** The client sees the candidate's stated expectation, never current pay; candidates are coached not to volunteer pay history.
-- **Construction-real logistics.** Site interviews need PPE and gate check-in; supers often interview at 6:00 AM or after 4:00 PM. Ask the client.
+- **Real-world logistics.** Plant, hospital and site tours may need safety gear and security check-in; shift-based and field people often interview at 6:00 AM or after 4:00 PM. Ask the client.
 - **Log both preps in Crelate,** move the stage to interviewing, and set the debrief calls for straight after the FTI (Module 15).
 - **Pillars:** Execution (prepared, organised, action, follow through) and Accountability (you committed to prep them; do it every time).
 
@@ -178,7 +178,7 @@ Explain why it's in the client's interest to leave pay for later, rather than ju
 - Letting the candidate walk in with "what's the 401(k) match?" as their first question.
 - A "why are you looking?" answer that trashes the current boss or is about money.
 - Coaching the candidate to give a number, or to state current pay.
-- Suit-and-tie advice for a jobsite walk, or no PPE.
+- Suit-and-tie advice for a plant or site tour, or no safety gear.
 - Forgetting the client prep, especially for a passive candidate.
 - Not telling the client the candidate's concerns, then hearing them for the first time in the debrief.
 - Not getting the client's next steps, so you can't set expectations with the candidate.
@@ -202,12 +202,12 @@ Explain why it's in the client's interest to leave pay for later, rather than ju
 
 **Discussion questions with Eden answers**
 1. *Your candidate preface.* The "light comes on in the room... the decision is yours, not theirs" preface above, in your own words.
-2. *Questions to surface quantifiable achievements.* What did you deliver early or under budget, and by how much? How many trades or people did you run? What process did you install that others now use? Why were you promoted, and how fast?
-3. *Logistics for your current search.* Parking, entrance, floor, site gate and trailer check-in, PPE, who meets them at the door.
-4. *The hiring authority's background.* Tenure, scope, prior employers, field or office background.
+2. *Questions to surface quantifiable achievements.* What did you deliver early or under budget, and by how much? How many people, or how big a budget, did you run? What process did you install that others now use? Why were you promoted, and how fast?
+3. *Logistics for your current search.* Parking, entrance, floor, security or plant check-in, safety gear, who meets them at the door.
+4. *The hiring authority's background.* Tenure, scope, prior employers, how they came up.
 5. *Their personality and how you'll prepare the candidate.* Name the style and give one specific tip ("She'll ask for numbers; bring your last three project values and fee percentages").
 6. *Core functions of the role.* The must-dos; the candidate maps one project fact to each.
-7. *Client's known or unusual questions.* Behavioural questions, schedule-recovery scenarios, safety record questions; ask past candidates (debrief notes in Crelate).
+7. *Client's known or unusual questions.* Behavioural questions, case or scenario questions, technical tests; ask past candidates (debrief notes in Crelate).
 8. *Script for "what do you want to make?"* The two Eden scripts above.
 9. *Phone and video tips.* Mirror, stand, private place, time zones, three dates ready, test the video link.
 10. *Client preface.* The "land him if you want to" preface above.
@@ -219,7 +219,7 @@ Explain why it's in the client's interest to leave pay for later, rather than ju
 
 - **NLE candidate script "I am currently receiving ($) annual salary"** coaches the candidate to volunteer pay history. Eden doesn't teach it; salary-history laws may apply to the client and to us. Docket and counsel to confirm.
 - **NLE client money script "You have a copy of his current compensation package"** conflicts with Eden's submittal (expectation only). Replaced.
-- **NLE attire checklist** is office-only and gendered ("Ladies, avoid open-toed shoes", nail polish, purses). Replaced with gender-neutral, setting-based construction guidance including PPE.
+- **NLE attire checklist** is office-only and gendered ("Ladies, avoid open-toed shoes", nail polish, purses). Replaced with gender-neutral, setting-based guidance, including safety gear for plant, hospital or site tours.
 - **Greg's "passive candidates need to be SOLD as much as SCREENED"** is selling language; Eden teaches the same point as "show him why the role fits". Kev to confirm the wording.
 - **Common ground:** keep it professional and job-related; don't use protected traits (religion, national origin, age) as rapport points.
 - **Personal situation in "has anything changed?":** ask about timing and anything affecting a move; don't probe family.

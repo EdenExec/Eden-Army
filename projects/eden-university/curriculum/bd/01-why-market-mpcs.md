@@ -10,11 +10,11 @@ You will be able to sort any candidate in Crelate into Greg Doersching's two mar
 
 ## Why it matters on an Eden desk
 
-Waiting for job orders makes your desk someone else's business. Marketing a great candidate is how you open doors at GCs, subs and owners who have never given Eden a search. It is the engine of Must-Do 4, build your own book, and the first rung of the client pyramid. Every MP you make about a strong superintendent or PM teaches a hiring authority that Eden brings people they cannot find themselves.
+Waiting for job orders makes your desk someone else's business. Marketing a great candidate is how you open doors at companies that have never given Eden a search. It is the engine of Must-Do 4, build your own book, and the first rung of the client pyramid. Every MP you make about a strong controller, plant manager or engineering lead teaches a hiring authority that Eden brings people they cannot find themselves.
 
 ## Why market a candidate at all
 
-The construction talent market has changed. The best superintendents, PMs and precon people are rarely on job boards, and the companies that need them often have not written a job order yet. If you only work open JOs, you only ever compete for business someone else already decided to give out.
+The talent market has changed. In almost every industry, the best operators, finance leaders, clinicians and engineers are rarely on job boards, and the companies that need them often have not written a job order yet. If you only work open JOs, you only ever compete for business someone else already decided to give out.
 
 Greg Doersching's answer is MPC marketing: you find a candidate the market wants, you get their permission, and you take them to the hiring authorities in your niche. The candidate is the reason for the call. The job order often comes after.
 
@@ -24,9 +24,9 @@ At Eden this is the MP, the marketing presentation: a call to a hiring authority
 
 Greg splits marketable candidates into two types, because each needs a different play.
 
-**MPC, most placeable candidate.** A strong person in a role where, in your niche, everyone is always looking for a good one. In construction search that is a project engineer or assistant superintendent with 2 to 5 years on commercial GC work, or a field PM with 5 to 8 years in multifamily. Plenty of companies would talk to this person this month.
+**MPC, most placeable candidate.** A strong person in a role where, in your niche, everyone is always looking for a good one. Examples: a staff accountant with 3 years of public accounting and a CPA, a production supervisor with 5 years in food manufacturing, a registered nurse with 4 years in med-surg, or a project manager with 5 to 8 years at a general contractor. Plenty of companies would talk to this person this month.
 
-**STAR, Special Talent Available and Ready.** A person with a one-off mix of skills and demands. The list of companies that could use them is short and specific. Examples: a general superintendent with 15 years of hyperscale data-center work who will not leave the Boise area, a precon director with healthcare design-build depth who will only relocate to Phoenix, or an MEP project executive who has run self-perform electrical on mission-critical jobs.
+**STAR, Special Talent Available and Ready.** A person with a one-off mix of skills and demands. The list of companies that could use them is short and specific. Examples: a plant manager with 15 years of FDA-regulated food production who will not leave the Boise area, a controller who has taken two regional banks through a merger and will only relocate to Phoenix, or a VP of sales who has built a national distribution channel for industrial parts from scratch.
 
 The test is simple. Ask yourself: "How many hiring authorities in my market would take a call about this person this week?" Dozens means MPC. A handful means STAR.
 
@@ -45,7 +45,7 @@ Greg's heading for this is "using market mastery to create your power pool", and
 On an Eden desk, your power pool is two lists you own:
 
 - The candidates in your niche who would be MPCs or STARs if they raised their hand.
-- The hiring authorities who would take a call about them: VPs of operations, GMs, owners and project executives, held in your depth charts and the Name Game.
+- The hiring authorities who would take a call about them: VPs of operations, GMs, CFOs, owners and department heads, held in your depth charts and the Name Game.
 
 The tighter your niche, the faster you can tell an MPC from an average candidate, and the more names you can call who will pick up.
 
@@ -63,11 +63,11 @@ And it stays a match, not a sale. You only market people who asked you to, to co
 
 Greg ties MPC work to a daily coaching rhythm, because the number one reason new recruiters are slow on the phones is poor planning. Fix the plan at the start of the day, not after a bad one.
 
-**Morning stand-up, 5 to 10 minutes.** Check the plan. Set measurable goals for the day ("talk to 15 people", "4 hours on the phone", "recruit two candidates for this JO", "find two MPC leads"). Give one brief piece of coaching aimed at that goal, such as the three best transition questions for spotting an MPC on an RP. Then leave them to work.
+**Morning stand-up, 5 to 10 minutes.** Check the plan. Set measurable goals for the day ("talk to 20 people", "4 hours on the phone", "recruit two candidates for this JO", "find two MPC leads"). Give one brief piece of coaching aimed at that goal, such as the three best transition questions for spotting an MPC on an RP. Then leave them to work.
 
 **30-minute recap at day's end.** Compare actual results to the goal. People only fall short a couple of times before they stop falling short. Then walk through the actual list of presentations made. Greg insists on the printed list: without it you are coaching their memory of the day, not the day. Finish with the coaching that will make tomorrow stronger.
 
-At Eden the list is the Crelate activity log for the day: RPs, MPs and notes. The standard is 15 RPs a day, on track by noon, and MPC leads come out of those calls.
+At Eden the list is the Crelate activity log for the day: RPs, MPs and notes. The standard is 20 RPs a day, on track by noon, and MPC leads come out of those calls.
 
 ## Frameworks
 
@@ -98,19 +98,19 @@ At Eden the list is the Crelate activity log for the day: RPs, MPs and notes. Th
 
 **Transition question on an RP to spot an MPC lead**
 
-> Forget the job I called about for a second. If you could design your next move, what would it look like: what kind of work, what size of job, how far from home?
+> Forget the job I called about for a second. If you could design your next move, what would it look like: what kind of work, what size of company, how far from home?
 
 **Transition question to test market demand**
 
-> When other GCs try to hire you away, what do they usually come at you with?
+> When other companies try to hire you away, what do they usually come at you with?
 
 **Transition question to surface a STAR**
 
-> What have you built that most supers in this market haven't? If I said your name to a VP of operations, what would they remember?
+> What have you done that most people in your role in this market haven't? If I said your name to a VP of operations, what would they remember?
 
 **Recap: coaching from the Crelate log**
 
-> Walk me through this MP to the VP of operations. What did they say about the superintendent, and what's the next step on the calendar?
+> Walk me through this MP to the VP of operations. What did they say about the plant manager, and what's the next step on the calendar?
 
 ## Eden take
 
@@ -118,12 +118,12 @@ At Eden the list is the Crelate activity log for the day: RPs, MPs and notes. Th
 - Flip marketing is the fastest MPC trigger: a new JO means calling that client's competitors about your best candidate this week; a placement means calling the company the candidate left.
 - Aim every MPC call one rung up the client pyramid: from one more source, to the heavy lifts, to retained.
 - We match, we don't sell. Only market people who asked you to, to companies they approved.
-- MPC hunting lives inside the 15 RPs a day, not instead of them.
+- MPC hunting lives inside the 20 RPs a day, not instead of them.
 - Pod leaders run the stand-up and recap from the Crelate activity log, not from memory.
 
 ## Pitfalls
 
-- Treating a STAR like an MPC and blasting a rare general superintendent to 200 inboxes.
+- Treating a STAR like an MPC and blasting a rare plant manager to 200 inboxes.
 - Calling someone an MPC because you like them, not because the market wants them.
 - Marketing a candidate who never agreed to be marketed.
 - Skipping the recap list and coaching from a recruiter's summary of their day.
@@ -141,8 +141,8 @@ At Eden the list is the Crelate activity log for the day: RPs, MPs and notes. Th
 ## Role-play
 
 - **You talk to:** candidate
-- **Setup:** You are making an RP to a project manager about a JO at a multifamily GC. They are not interested in that job. Use transition questions to find out whether they are an MPC or STAR worth marketing, and if so, earn permission for a follow-up discovery call.
-- **Who the coach plays:** Dana (made up), field PM with 7 years at a mid-size multifamily GC in the Portland and Vancouver area. Polite, a little guarded, says "I'm pretty happy." Hidden: they were passed over for senior PM twice and would move for a clear path to project executive, but will not relocate.
+- **Setup:** You are making an RP to a senior accountant about a JO at a manufacturing company. They are not interested in that job. Use transition questions to find out whether they are an MPC or STAR worth marketing, and if so, earn permission for a follow-up discovery call.
+- **Who the coach plays:** Dana (made up), senior accountant with 7 years at a mid-size healthcare services company in the Portland and Vancouver area. Polite, a little guarded, says "I'm pretty happy." Hidden: they were passed over for accounting manager twice and would move for a clear path to controller, but will not relocate.
 - **Your goal:** Surface what would make them move, judge MPC or STAR, and book a discovery conversation.
 - **Scored on:**
   - Lets go of the original JO gracefully
@@ -153,17 +153,17 @@ At Eden the list is the Crelate activity log for the day: RPs, MPs and notes. Th
 
 ## Check yourself
 
-1. A project engineer with 3 years on commercial tilt-up and office work at a regional GC wants to stay in the Treasure Valley. Which type and play?
+1. A staff accountant with 3 years in public accounting and a fresh CPA wants to stay in the Treasure Valley. Which type and play?
    - A. STAR: call first, email later
    - B. MPC: one wide email to many hiring authorities, work who replies first
    - C. Neither: wait for a JO
    - D. STAR: newsletter only
-   - *Answer: B. Plenty of GCs always want a good PE. That is an MPC, and the play is a wide email.*
-2. A general superintendent with 15 years of hyperscale data-center work will only consider jobs within an hour of Boise. What is the right play?
-   - A. Blast a group email to every GC in the region
+   - *Answer: B. Plenty of companies always want a good staff accountant. That is an MPC, and the play is a wide email.*
+2. A plant manager with 15 years of FDA-regulated food production will only consider jobs within an hour of Boise. What is the right play?
+   - A. Blast a group email to every manufacturer in the region
    - B. Put them in the next Talent Vault with no calls
    - C. Call each of a short list of targets personally, then follow with email
-   - D. Wait until a data-center JO comes in
+   - D. Wait until a plant manager JO comes in
    - *Answer: C. That is a STAR. Short list, rare profile: call first, email later.*
 3. What is the best quick test for MPC or STAR?
    - A. Their current salary
@@ -171,8 +171,8 @@ At Eden the list is the Crelate activity log for the day: RPs, MPs and notes. Th
    - C. Whether they have a degree
    - D. How long you have known them
    - *Answer: B. Breadth of demand decides the play.*
-4. You take a JO for a senior PM at a healthcare GC. What does flip marketing tell you to do this week?
-   - A. Market your best healthcare PM to that client's competitors
+4. You take a JO for a nurse manager at a hospital system. What does flip marketing tell you to do this week?
+   - A. Market your best nurse leader to that client's competitors
    - B. Send the JO to every candidate in Crelate
    - C. Wait until the JO is filled
    - D. Ask the client for referrals
@@ -183,8 +183,8 @@ At Eden the list is the Crelate activity log for the day: RPs, MPs and notes. Th
    - C. To count dials only
    - D. Because clients ask for it
    - *Answer: B. Without the list, you coach their interpretation of the day.*
-6. A recruiter wants to market a superintendent they met once, who said "keep me in mind". What comes first?
-   - A. Send the resume to ten VPs of operations
+6. A recruiter wants to market a software engineering manager they met once, who said "keep me in mind". What comes first?
+   - A. Send the resume to ten VPs of engineering
    - B. Get clear permission and the candidate's view of where they want to go
    - C. Post the resume on LinkedIn
    - D. Price the service charge
@@ -214,7 +214,7 @@ At Eden the list is the Crelate activity log for the day: RPs, MPs and notes. Th
 
 ## Trainer notes
 
-- Open with the question: "How many of you have a candidate right now that you'd hire if you were a GC?" That person is your first MPC.
+- Open with the question: "How many of you have a candidate right now that you'd hire tomorrow if you ran the company that needs them?" That person is your first MPC.
 - Spend most of the time on the MPC vs STAR test. Have the class sort five real (anonymised) profiles out loud.
 - Show a real Crelate activity log and run a mock recap from it, so the room sees the difference between list-based and memory-based coaching.
 - Tie to Pillar 7, Execution: prepared, organised, action, follow through. The stand-up is the preparation.

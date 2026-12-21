@@ -16,7 +16,7 @@
   ],
   "minutes": 30,
   "summary": "After this lesson you can work out, from your own ratios, how many hours of recruiting a placement costs, plan your week around that number on Sunday, protect your Power Hours, and rank your JOs by likelihood of placement instead of by who called last. You'll also know the two guardrails that keep a search out of a black hole: three in process, and no more than six submitted.",
-  "why": "Greg opens with a line worth keeping: planning without action is futile, and action without planning is fatal. Eden's first two Must-Dos say the same thing. Plan the week ahead on Sunday, then don't chase the day: 15 RPs, on track by noon. This handout gives you the arithmetic behind those habits. It shows why the number of outbound calls is the one thing you must drive, and how to divide your hours across JOs so the loudest client doesn't eat the week. It is the planning half of being the CEO of your own desk.",
+  "why": "Greg opens with a line worth keeping: planning without action is futile, and action without planning is fatal. Eden's first two Must-Dos say the same thing. Plan the week ahead on Sunday, then don't chase the day: 20 RPs, on track by noon. This handout gives you the arithmetic behind those habits. It shows why the number of outbound calls is the one thing you must drive, and how to divide your hours across JOs so the loudest client doesn't eat the week. It is the planning half of being the CEO of your own desk.",
   "sections": [
     {
       "h": "1. Why plan, and when",
@@ -24,7 +24,7 @@
     },
     {
       "h": "2. The math of a placement",
-      "body": "Greg builds the plan from averages. His national figures:\n\n- A recruiter makes 15 to 18 dial-outs an hour, counting connects and voicemails.\n- For every 25 people you try to reach, about 1 is interested.\n- About 1 in 3 interested people is also qualified: they meet his Golden Rule, the three critical control points from the attraction lesson.\n- About 3 qualified candidates interviewed produce 1 placement.\n\nGreg's formula for a placement:\n- 1 placement needs 3 qualified submittals.\n- 3 qualified submittals need 9 interested candidates.\n- 9 interested candidates need 225 calls (9 × 25).\n- At 15 calls an hour, that's 15 hours of dedicated recruiting time per placement.\n\nHe's clear these are averages. Sometimes three good people turn up in 10 calls, sometimes it takes 100. The point is a starting number for dividing your time.\n\nEden take:\n- Eden's activity standard is 15 RPs a day and 75 a week. Greg's figures are NLE's benchmark.\n- An RP is a call to a candidate about an opportunity, logged in Crelate. Greg's \"calls\" include every dial and voicemail. Know which one you're counting.\n- Your real ratios are in Crelate: RPs to interested, interested to PTC, PTC to FTI, FTI to offer, offer to placement. Pull them each quarter and redo Greg's formula with your own numbers. That is desk economics (4.5)."
+      "body": "Greg builds the plan from averages. His national figures:\n\n- A recruiter makes 15 to 18 dial-outs an hour, counting connects and voicemails.\n- For every 25 people you try to reach, about 1 is interested.\n- About 1 in 3 interested people is also qualified: they meet his Golden Rule, the three critical control points from the attraction lesson.\n- About 3 qualified candidates interviewed produce 1 placement.\n\nGreg's formula for a placement:\n- 1 placement needs 3 qualified submittals.\n- 3 qualified submittals need 9 interested candidates.\n- 9 interested candidates need 225 calls (9 × 25).\n- At 15 calls an hour, that's 15 hours of dedicated recruiting time per placement.\n\nHe's clear these are averages. Sometimes three good people turn up in 10 calls, sometimes it takes 100. The point is a starting number for dividing your time.\n\nEden take:\n- Eden's activity standard is 20 RPs a day and 100 a week. Greg's figures are NLE's benchmark.\n- An RP is a call to a candidate about an opportunity, logged in Crelate. Greg's \"calls\" include every dial and voicemail. Know which one you're counting.\n- Your real ratios are in Crelate: RPs to interested, interested to PTC, PTC to FTI, FTI to offer, offer to placement. Pull them each quarter and redo Greg's formula with your own numbers. That is desk economics (4.5)."
     },
     {
       "h": "3. Share the hours: the five-and-one rule",
@@ -32,7 +32,7 @@
     },
     {
       "h": "4. Protect the calling time: P-90s and Eden's Power Hours",
-      "body": "Greg's central planning idea is that you must drive the number of outbound calls made each week. Everything else depends on it. To guarantee it, he uses P-90s: 90-minute blocks where the only activity is outbound calls with one purpose, either business development or recruiting.\n\nHis rules for a P-90:\n- Email is off, so you don't think about it.\n- You dial at least 25 times, or you haven't used the block well.\n\nEden take: Power Hours. Eden's blocks are 60 minutes, titled POWER HOUR, and set by the time zone of the list you're calling. The standard is 15 RPs on track by noon.\n\nGreg's rules carry straight over:\n- email off\n- one purpose per block\n- a dial target for the block\n\nTake Power Hours seriously and show up 5 minutes early (\"5 minutes early is the bare minimum\"). Greg's 25 dials per P-90 is NLE's benchmark. Set your own dial target per hour from your Crelate connect rate."
+      "body": "Greg's central planning idea is that you must drive the number of outbound calls made each week. Everything else depends on it. To guarantee it, he uses P-90s: 90-minute blocks where the only activity is outbound calls with one purpose, either business development or recruiting.\n\nHis rules for a P-90:\n- Email is off, so you don't think about it.\n- You dial at least 25 times, or you haven't used the block well.\n\nEden take: Power Hours. Eden's blocks are 60 minutes, titled POWER HOUR, and set by the time zone of the list you're calling. The standard is 20 RPs a day, on track by noon.\n\nGreg's rules carry straight over:\n- email off\n- one purpose per block\n- a dial target for the block\n\nTake Power Hours seriously and show up 5 minutes early (\"5 minutes early is the bare minimum\"). Greg's 25 dials per P-90 is NLE's benchmark. Set your own dial target per hour from your Crelate connect rate."
     },
     {
       "h": "5. The shape of the week",
@@ -72,7 +72,7 @@
         "A protected block for outbound calls only (Greg: 90 minutes; Eden: 60, titled POWER HOUR).",
         "One purpose: recruiting or business development.",
         "Email off.",
-        "A dial target (Greg: 25 per P-90; Eden: 15 RPs on track by noon).",
+        "A dial target (Greg: 25 per P-90; Eden: 20 RPs a day, on track by noon).",
         "Call the list whose time zone is in business hours."
       ]
     },
@@ -100,11 +100,11 @@
   "scripts": [
     {
       "situation": "Email to a past candidate in Crelate, with the description attached",
-      "line": "Hi Marcus, I wanted you to know about a superintendent search we're running for a regional GC with a strong healthcare book. With your background I thought it might fit, so the description is attached. If you'd like to know more, here's a link to my calendar for a 15-minute call: [your booking link]. If it's not for you but someone comes to mind, please pass it on; they can reach me directly. Thanks, Jordan"
+      "line": "Hi Marcus, I wanted you to know about a controller search we're running for a regional bank with a strong commercial lending book. With your background I thought it might fit, so the description is attached. If you'd like to know more, here's a link to my calendar for a 15-minute call: [your booking link]. If it's not for you but someone comes to mind, please pass it on; they can reach me directly. Thanks, Jordan"
     },
     {
       "situation": "LinkedIn message (honest version)",
-      "line": "Hi Priya, your profile came up in a search I ran for preconstruction leaders in the Portland and Vancouver market. I'm working on a precon manager role I think you'd want to hear about. Here's my calendar if a 15-minute call is easier than trading messages: [your booking link]. Jordan, Eden Partner Group"
+      "line": "Hi Priya, your profile came up in a search I ran for supply chain leaders in the Portland and Vancouver market. I'm working on a supply chain manager role I think you'd want to hear about. Here's my calendar if a 15-minute call is easier than trading messages: [your booking link]. Jordan, Eden Partner Group"
     },
     {
       "situation": "Booking the screen once the pre-work is back",
@@ -112,11 +112,11 @@
     },
     {
       "situation": "BD follow-up after two voicemails (Eden version)",
-      "line": "I've left you a couple of voicemails about the project manager role your team posted for the Boise office. I work only in construction search and I'd like 15 minutes to understand what winning looks like for this hire. My calendar's here if it's easier: [your booking link]."
+      "line": "I've left you a couple of voicemails about the operations manager role your team posted for the Boise office. I'm an executive recruiter, and I'd like 15 minutes to understand what winning looks like for this hire. My calendar's here if it's easier: [your booking link]."
     },
     {
       "situation": "Holding your plan when a client calls Monday at 8:05",
-      "line": "I hear you. The superintendent seat is urgent, and I want to give it real time, not five distracted minutes. I'm in a calling block until 9:00. Can I call you at 9:05 with three questions, so I put the right hours on it today?"
+      "line": "I hear you. The nurse manager seat is urgent, and I want to give it real time, not five distracted minutes. I'm in a calling block until 9:00. Can I call you at 9:05 with three questions, so I put the right hours on it today?"
     },
     {
       "situation": "Six submitted, no interviews: the diagnosis call",
@@ -125,7 +125,7 @@
   ],
   "eden_take": [
     "Plan on Sunday (Must-Do 1). Friday is the scorecard and autopsy, due by 1:00 PM, then clean-up.",
-    "Eden's activity standard is 15 RPs a day and 75 a week. Greg's dial and ratio figures are NLE benchmarks.",
+    "Eden's activity standard is 20 RPs a day and 100 a week. Greg's dial and ratio figures are NLE benchmarks.",
     "Your own ratios from Crelate replace Greg's averages. Recalculate hours per placement every quarter.",
     "Eden's Power Hours are 60-minute blocks by time zone. Greg's P-90 rules (email off, one purpose, a dial target) apply inside them.",
     "Three in process per JO maps to Crelate's pending PTC and interviewing stages. Six submitted without three interviews triggers a diagnosis call, not a seventh resume.",
@@ -268,7 +268,7 @@
     },
     {
       "q": "Eden's Power Hour",
-      "a": "A 60-minute calling block titled POWER HOUR, by time zone; 15 RPs on track by noon."
+      "a": "A 60-minute calling block titled POWER HOUR, by time zone; 20 RPs a day, on track by noon."
     },
     {
       "q": "Greg's shape of the week",
@@ -298,12 +298,12 @@
   "roleplay": {
     "role": "client",
     "setup": "It's Monday at 8:05 AM, five minutes into your first Power Hour on an East Coast list. Your Sunday plan gives this client's JO 3 hours this week, scheduled for Tuesday and Wednesday. The client calls your cell.",
-    "persona": "Morgan Haskell (made up), Project Executive at a GC building a data-center campus. Stressed: a superintendent quit Friday and the owner is pressing. Wants you to drop everything today. Hidden: a decent assistant superintendent could be stepped up internally, so the real need is a general superintendent over two supers, not a like-for-like replacement. Respects recruiters who ask sharp questions; loses patience with ones who just say yes.",
+    "persona": "Morgan Haskell (made up), Director of Nursing at a regional hospital system. Stressed: the ICU nurse manager quit Friday and the chief nursing officer is pressing. Wants you to drop everything today. Hidden: a strong charge nurse could be stepped up internally, so the real need is a senior nurse manager over two units, not a like-for-like replacement. Respects recruiters who ask sharp questions; loses patience with ones who just say yes.",
     "goal": "Acknowledge the urgency without abandoning the plan or the Power Hour. Book a specific time today, ask diagnosis questions that uncover the real seat, and rebalance the week's hours on purpose using the ranking sheet.",
     "success": [
       "Acknowledged the urgency in the first sentence",
       "Offered a specific time rather than dropping the Power Hour",
-      "Asked what winning looks like and uncovered the real seat (general superintendent)",
+      "Asked what winning looks like and uncovered the real seat (a senior nurse manager over two units)",
       "Confirmed the must-dos and the range before promising candidates",
       "Re-ranked the JO and moved hours deliberately, keeping every other JO's minimum hour",
       "Did not promise a candidate count or a date the plan couldn't support"
@@ -314,7 +314,7 @@
     "Greg's BD email states a fee percentage and a one-year guarantee. Eden doesn't put fees or terms in outreach; Eden's standard terms apply, and Kev and Nick set exceptions. Not taught.",
     "Greg's LinkedIn and database emails use \"mid-project, deadline\", \"EXCLUSIVE SEARCH just awarded\" and \"you've probably heard of us\". Eden uses them only when literally true, and drops the hype.",
     "Scheduling tool: Greg uses a public booking link. Confirm which scheduler Eden uses and whether it's approved for candidate and client booking.",
-    "NLE averages (15 to 18 dials an hour, 1 in 25, 1 in 3, 3 per placement, 25 dials per P-90) are NLE benchmarks, not Eden standards. Eden's standard is 15 RPs a day, 75 a week.",
+    "NLE averages (15 to 18 dials an hour, 1 in 25, 1 in 3, 3 per placement, 25 dials per P-90) are NLE benchmarks, not Eden standards. Eden's standard is 20 RPs a day, 100 a week.",
     "Friday planning versus Sunday planning: taught as Eden's Sunday plan plus the Friday scorecard. Trainer to confirm the Friday card time (1:00 PM PT in M04)."
   ]
 }

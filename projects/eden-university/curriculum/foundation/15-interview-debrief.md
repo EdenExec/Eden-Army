@@ -13,11 +13,11 @@ After this lesson you can debrief a candidate with Greg's five sections (recap, 
 
 ## Why this matters on an Eden desk
 
-Greg's line: the debrief makes you a **participant** in the process instead of a **spectator**. If you don't debrief both sides thoroughly after every interview, first and later rounds, you miss the chance to build trust and rapport and to arm yourself to play the consultative role through to the close. At Eden "closing" means removing surprises and confirming fit. The debrief is where the surprises surface: the general superintendent nobody planned for, the commute the candidate didn't like, the question about OSHPD the client is still chewing on. Catch them the same day and you can deal with them. Miss them and you hear about them when the offer is declined.
+Greg's line: the debrief makes you a **participant** in the process instead of a **spectator**. If you don't debrief both sides thoroughly after every interview, first and later rounds, you miss the chance to build trust and rapport and to arm yourself to play the consultative role through to the close. At Eden "closing" means removing surprises and confirming fit. The debrief is where the surprises surface: the senior manager nobody planned for, the commute the candidate didn't like, the question about a license or certification the client is still chewing on. Catch them the same day and you can deal with them. Miss them and you hear about them when the offer is declined.
 
 ## The quick tip: pre-set debrief times
 
-Book exact times for **both** debriefs before the FTI happens: the candidate calls you from the truck as soon as they leave; you call the hiring authority at a set time that afternoon or next morning. Tell both sides why it matters and what it signals if they miss it. To the candidate: "If I don't hear from you within the hour, the client will hear from me before I've heard from you, and I can't represent you well." To the client: "He'll call me straight after. If we talk at 4:00, I can tell you where his head is before he cools off or takes another call."
+Book exact times for **both** debriefs before the FTI happens: the candidate calls you from the car as soon as they walk out; you call the hiring authority at a set time that afternoon or next morning. Tell both sides why it matters and what it signals if they miss it. To the candidate: "If I don't hear from you within the hour, the client will hear from me before I've heard from you, and I can't represent you well." To the client: "He'll call me straight after. If we talk at 4:00, I can tell you where his head is before he cools off or takes another call."
 
 Greg's quiz answer: have **pre-set** times for both debriefs.
 
@@ -38,7 +38,7 @@ Greg's quiz answer: have **pre-set** times for both debriefs.
 
 - "How long did it last?"
 - "You were meeting the VP of operations. Who else did you meet? Anyone we didn't plan for? Tell me about that person and that conversation. What were your impressions of each?"
-- "Walk me through the day. I haven't been to their office yet, so start from the **beginning**: parking, the front desk, the trailer."
+- "Walk me through the day. I haven't been to their office yet, so start from the **beginning**: parking, the front desk, the walk to the meeting room."
 - "What questions did they ask? Did any catch you off guard? Which of the ones we prepared came up?"
 - "On the phone the VP is all business. What was he like face to face? What was the **tone** of the meeting?"
 
@@ -48,8 +48,8 @@ Greg's intent: **never send more than your first candidate to an interview witho
 
 Help the candidate line up the wants they gave you on the screen with what they just **learned**.
 - "What impressed you most about the VP? About the role?"
-- "When we first talked, your top three were running your own ground-up jobs, healthcare work and a shorter drive. How does this **compare** on each?" (Use their CLAMPS scores: Location, Advancement, Money, People, Security.)
-- "How do you see yourself fitting with the team? What's most compelling about working for the general super you met?"
+- "When we first talked, your top three were leading your own team, a company that's growing and a shorter drive. How does this **compare** on each?" (Use their CLAMPS scores: Location, Advancement, Money, People, Security.)
+- "How do you see yourself fitting with the team? What's most compelling about working for the manager you met?"
 - "What does this let you do that you can't do now?"
 - "What concerns do you have about what you **saw** or heard? The commute or location? What they expect in the first months?"
 - "Where do you still need more information? Anything that needs clarifying?"
@@ -127,7 +127,7 @@ At Eden the client already has the candidate's stated expectation from the cover
 Now give the candidate's side:
 - His likes and his concerns, specifically.
 - Areas where he needs more information.
-- If he has hesitations, agree a **plan of action** with the client (a site visit, a call with the project executive, a look at the backlog).
+- If he has hesitations, agree a **plan of action** with the client (a second visit, a call with a future peer, a look at next year's plan).
 - His thoughts on next **steps**, so the client knows what he expects.
 
 ### Section 6. The next steps
@@ -151,7 +151,7 @@ Get the timeframe clear so you can set the candidate's expectations honestly.
 **2. The client is interested but needs time** (more candidates to see, or more to evaluate).
 - **Educate** the candidate on why more time is needed in a way that keeps their interest and doesn't make them feel like the runner-up. Stay truthful: "They're finishing their interviews this week so they can decide properly."
 - **Over-extend the timeframe** (Greg's quiz answer). If the client says a week, tell the candidate two. Early news is a pleasant surprise; late news erodes trust.
-- Have the candidate keep **working** on any area the client was unsure about (a project list, a schedule sample, a reference).
+- Have the candidate keep **working** on any area the client was unsure about (a list of results, a work sample, a reference).
 - Keep the candidate interviewing elsewhere. Rule of 3.
 
 **3. Both sides want to move.** Keep pre-closing and qualifying both parties (Module 16): what has to be true for the candidate to say yes, what the client's offer will look like, start date, notice, counteroffer risk. Then the offer, and after the client's offer call, the **lockdown call** with the client's recruiter and the candidate to confirm the resignation and surface any counteroffer.
@@ -161,7 +161,7 @@ Get the timeframe clear so you can set the candidate's expectations honestly.
 - **Same-day debriefs, both sides, booked before the FTI.** It's Execution and Accountability in one habit.
 - **Alignment runs on the must-dos.** The client debrief walks the same list as the cover page, so the submittal, the FTI and the debrief all measure the same thing.
 - **The continued sell is a two-sided check.** Honest about the candidate's interest and options; no invented competing offers, no pressure.
-- **Feedback stays lawful.** If a client's reason for passing touches age, family, health, religion, national origin or any protected trait ("he's a bit old for the field", "she has young kids"), don't pass it on and don't act on it. Write it down and tell Kev the same day.
+- **Feedback stays lawful.** If a client's reason for passing touches age, family, health, religion, national origin or any protected trait ("he's a bit old for our pace", "she has young kids"), don't pass it on and don't act on it. Write it down and tell Kev the same day.
 - **Crelate after every debrief:** notes, CLAMPS update, stage moved (interviewing, references, offer or DQ/decline) and the next step dated. The recap becomes the next candidate's prep.
 - **Releasing well is BD.** The candidate you release with respect today is tomorrow's MPC, referral or hiring authority.
 - **Pillars:** Transparency (honest feedback both ways) and Execution (follow through on every step).

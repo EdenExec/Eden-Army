@@ -131,7 +131,7 @@ Taken out or rewritten in every lesson:
 | Greg's material | Eden's version |
 |---|---|
 | Questions about spouse, children, marital status, birthdays, mortgage or home equity, "the household's main earner", criminal history on a screen, video tips about makeup and skirts | "Is there anyone else involved in this decision?" and "What would need to be true at home for a move to work?" Dress advice is neutral, with PPE for site walks |
-| Pretext lines: "I'm just calling him back", "lost the post-it", calling accounts receivable for names | Honest versions only |
+| Greg's front-desk plays ("I'm just calling him back", "lost the post-it", calling another department for names) | Kept and taught with confidence (Kev, 21 Dec: "be creative, don't be so stuffy"). Hard lines: never impersonate a real person, a client or an agency; no ruse for personal or protected data; never mislead candidates or clients about the job or the client |
 | Invented placement stories, and "any reason" why a candidate wasn't placed | Real, anonymised stories and true reasons |
 | Pressure closes: "take the job away strenuously", "close them to the umm", "make them think it was their idea" | Matching language: remove surprises, confirm fit, play the candidate's own words back as a check |
 | Sending different money numbers to the candidate and the client | Identical numbers to both sides, in writing |

@@ -38,7 +38,7 @@ Greg names five personalities a growing team needs. Look for them in your pod an
 
 - The Persuader: lands new business and can change direction mid-conversation. The hardest to find.
 - The Lead Generator: happy on the phone as long as the call is short. Their mission is to set up conversations for someone else.
-- The Story-Teller: happy on the phone as long as it does not feel like sales. This is the personality you can develop, and in a candidate-short market like construction, it is the one you need most.
+- The Story-Teller: happy on the phone as long as it does not feel like sales. This is the personality you can develop, and in a candidate-short market (skilled trades, nursing, engineering and many more), it is the one you need most.
 - The Inquisitor: keeps digging, finds the truth and reads between the lines. This is who should run the in-depth screen.
 - The Data Miner: does not want to be on the phone but can find, organise and run lists and campaigns. The one we overlook.
 
@@ -50,10 +50,10 @@ Greg lays out the complete recruiting cycle in nine steps: client prospecting, t
 
 Two working rules follow:
 
-- Research is unbelievably time-consuming. Greg's rule of thumb is that about two hours of research feeds one hour of calling. That is NLE's benchmark; Eden's version is that a recruiter on 15 RPs a day needs tomorrow's names built today (Must-Do 3: chop tomorrow's wood today).
+- Research is unbelievably time-consuming. Greg's rule of thumb is that about two hours of research feeds one hour of calling. That is NLE's benchmark; Eden's version is that a recruiter on 20 RPs a day needs tomorrow's names built today (Must-Do 3: chop tomorrow's wood today).
 - People who are good on the phone stay on the phone. When a strong caller spends the morning building lists or formatting packets, the pod loses its most expensive hours.
 
-At Eden, this is desk economics (4.5). If a recruiter is not on track for 15 RPs by noon, ask what else ate the morning. Often it is research or admin that belongs somewhere else.
+At Eden, this is desk economics (4.5). If a recruiter is not on track for 20 RPs by noon, ask what else ate the morning. Often it is research or admin that belongs somewhere else.
 
 ## How a pod grows, one hand-off at a time
 
@@ -121,7 +121,7 @@ Then close the loop on the must-dos. Greg reads back the top six things he heard
 
 **Closing an intake when someone else in the pod will run the RPs**
 
-> That's everything I need to get started, and the work starts tonight. Do you have ten minutes tomorrow? Tonight I'll sit down with the recruiter leading this search and go through my notes. Tomorrow they'll pitch this role to you as if you were the superintendent we're calling. You'll hear exactly how we'll represent you, and you can fix anything before we make a single call.
+> That's everything I need to get started, and the work starts tonight. Do you have ten minutes tomorrow? Tonight I'll sit down with the recruiter leading this search and go through my notes. Tomorrow they'll pitch this role to you as if you were the candidate we're calling. You'll hear exactly how we'll represent you, and you can fix anything before we make a single call.
 
 **After the pitch-back, confirming the must-dos**
 
@@ -132,7 +132,7 @@ Then close the loop on the must-dos. Greg reads back the top six things he heard
 - Greg's top six becomes Eden's 7 to 10 must-dos, and the read-back becomes the cover page on every submittal packet.
 - The full-desk person who needs help is the pod leader. They keep a Level 4 desk while leading, the same way a new operations lead keeps their desk while seasoning in under Nick.
 - Research and admin at Eden are shared services first: Scout's lists, the Lead Log, intern-ops and Claude workflows (4.7). Hire a person only when those are full.
-- Use 15 RPs a day, on track by noon, as the test of whether a caller is being kept on the phone. Greg's two hours of research per hour of calls is NLE's benchmark.
+- Use 20 RPs a day, on track by noon, as the test of whether a caller is being kept on the phone. Greg's two hours of research per hour of calls is NLE's benchmark.
 - Seven Pillars tie-in: Winning means clarity and strategy. You cannot win a pod you have not mapped.
 - Kev decides when a pod adds a seat; Nick owns the standard for how the work is split.
 
@@ -164,7 +164,7 @@ Then close the loop on the must-dos. Greg reads back the top six things he heard
 
 **Who Claude plays:** Jordan (made up), Level 4 recruiter in a Vancouver pod, three years in, excellent on the phone, a Story-Teller who hates list-building and formatting packets. Frustrated, a little defensive. Hidden: she spends about three hours a day on research and admin, and she would stay if she felt someone saw the problem. She will mention the competitor's calls but will not bring up pay unless pushed.
 
-**Your goal:** Use the 360 desk to find where her hours go, agree one hand-off this week, and agree how she gets back on track for 15 RPs by noon and an on-time scorecard, without promising anything about pay or a new hire that only Kev can decide.
+**Your goal:** Use the 360 desk to find where her hours go, agree one hand-off this week, and agree how she gets back on track for 20 RPs by noon and an on-time scorecard, without promising anything about pay or a new hire that only Kev can decide.
 
 **You are scored on:**
 
@@ -184,13 +184,13 @@ Then close the loop on the must-dos. Greg reads back the top six things he heard
    - C. Lower her RP target to 10 a day
    - D. Have her stop building lists and call whoever is in Crelate
    - *Answer: B. People who are good on the phone stay on the phone; research is a separate piece of the desk.*
-2. Which of Greg's five personalities is the one you can most easily develop, and the one construction search needs most?
+2. Which of Greg's five personalities is the one you can most easily develop, and the one candidate-short markets need most?
    - A. The Persuader
    - B. The Data Miner
    - C. The Story-Teller
    - D. The Inquisitor
    - *Answer: C. In candidate-short markets you need people who tell the opportunity's story well, and it can be taught.*
-3. You took a VP of Ops intake for a senior superintendent. A first-year recruiter will make the RPs. What is the right next step?
+3. You took a VP of Finance intake for a plant controller. A first-year recruiter will make the RPs. What is the right next step?
    - A. Forward your intake notes and let them start calling
    - B. Book ten minutes tomorrow so the recruiter can pitch the role back to the VP as if he were the candidate
    - C. Make the first 20 RPs yourself, then hand it over
@@ -234,5 +234,5 @@ Then close the loop on the must-dos. Greg reads back the top six things he heard
 
 - Kev decision: how Greg's roles (Researcher, Project Coordinator, SDR, Account Manager) map onto Eden titles and pods. This lesson proposes a mapping; Kev and Nick confirm it.
 - Greg's handout shows revenue totals for each team stage. They are left out on purpose; Eden does not teach team revenue or anyone's pay in training.
-- Greg's research-to-calls ratio and call loads are 2021 NLE benchmarks, not Eden standards. Eden's standard is 15 RPs a day, 75 a week.
+- Greg's research-to-calls ratio and call loads are 2021 NLE benchmarks, not Eden standards. Eden's standard is 20 RPs a day, 100 a week.
 - Shared services named here (Scout, intern-ops, the Lead Log) should be checked against what each pod can actually use today.

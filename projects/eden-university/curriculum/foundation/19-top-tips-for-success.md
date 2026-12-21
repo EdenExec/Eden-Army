@@ -25,16 +25,16 @@ Greg calls a search career a marathon, not a sprint. Most recruiters who wash ou
 No two recruiters are alike in niche, tenure, fee size or how long a search takes, so the only numbers that matter are your own. Greg tracks three areas:
 
 - **Results:** what you want to bill, your average fee, and the placements you need each month.
-- **Activity:** the ratios that get you there. Greg's worked example: about 8 first-time interviews per placement, 2 candidates presented per FTI, 3 candidates recruited per presentation, and 6 recruiting presentations per candidate recruited. That comes out at 14 to 15 RPs a day. On the client side: about 15 marketing presentations per job order, around 6 MPs a day.
+- **Activity:** the ratios that get you there. Greg's worked example: about 8 first-time interviews per placement, 2 candidates presented per FTI, 3 candidates recruited per presentation, and 6 recruiting presentations per candidate recruited. That comes out at 14 to 15 RPs a day, NLE's benchmark. On the client side: about 15 marketing presentations per job order, around 6 MPs a day.
 - **Energy:** the attempts behind each presentation (Greg's example: 3 attempts per RP, 5 per MP) and total connect time, about 4 hours a day.
 
 The longer you collect your numbers, the better your diagnosis. As your skill, the market and your goals shift, so should your ratios.
 
-**At Eden:** 15 RPs a day, 75 a week, on track by noon, is the standard, and it lines up with NLE's benchmark. The Friday scorecard and the 42-box card are where you track it. Must-Do 5 (autopsy your work) is where you adjust it.
+**At Eden:** 20 RPs a day, 100 a week, on track by noon, is the standard. It sits above NLE's benchmark of 14 to 15 on purpose: Eden's floor is 20. The Friday scorecard and the 42-box card are where you track it. Must-Do 5 (autopsy your work) is where you adjust it.
 
 ## Tactical tips 5 to 7: be worth talking to, grow names, add value
 
-**5. Be someone others want to talk to.** Top recruiters have energy, presence and a positive outlook. More than that, they share something useful on every call: something that helps the person do their job better, be more valuable to their company, or get further in their career. Don't just pitch a job or a candidate. At Eden this is industry intel: the news sweep, being the consultant. Tell a super which GCs just won work in his market, or what precon pay is doing.
+**5. Be someone others want to talk to.** Top recruiters have energy, presence and a positive outlook. More than that, they share something useful on every call: something that helps the person do their job better, be more valuable to their company, or get further in their career. Don't just pitch a job or a candidate. At Eden this is industry intel: the news sweep, being the consultant. Tell a controller which companies in her market just made an acquisition, or what finance leadership pay is doing.
 
 **6. Constantly add new names and build your database.** It's easy when you're new and everyone is a stranger. The rut is 'I know everyone'. Set a weekly target, ask name-gathering questions on every call, and research off-hours. Greg suggests an org chart for every source company: departments, titles, who reports to whom. At Eden that's the depth chart and the Name Game.
 
@@ -72,7 +72,7 @@ Greg's second chapter is about mindset. Your emotional intelligence matters as m
 
 **9. Remember your 'why'.** When the why is strong enough, the how figures itself out. Write it down, break it into steps, make it measurable, and give someone you trust permission to hold you to it. At Eden, your why is your 10-5-3-1: the 10-year dream that the 1-year plan and this week's numbers serve.
 
-**10. Create a continual learning process.** Slow down and look at your weak points honestly. Pick one 'box' a week: read one industry article a day, write down every acronym you don't know (RFI, GMP, CMAR, TI), or learn a day in the life of a superintendent. Greg's point: it takes patience to build the bridge from current achievement to underlying potential. Don't try to be an expert overnight; improve a little each week. Leaders are readers. Learners are earners.
+**10. Create a continual learning process.** Slow down and look at your weak points honestly. Pick one 'box' a week: read one industry article a day, write down every acronym you don't know (EBITDA, ARR, EHR, SKU: whatever your market says), or learn a day in the life of the role you recruit most. Greg's point: it takes patience to build the bridge from current achievement to underlying potential. Don't try to be an expert overnight; improve a little each week. Leaders are readers. Learners are earners.
 
 ## Putting it to work: the Friday autopsy
 
@@ -125,7 +125,7 @@ Every 30 days, review your three committed changes. Keep the ones that worked, r
 
 1. Plan: Must-Do 1, Sunday plan, evening calendar check
 2. Metrics: Friday scorecard, 42-box card, Must-Do 5 autopsy
-3. Be on the phone: Power Hours, Must-Do 2, 15 RPs by noon
+3. Be on the phone: Power Hours, Must-Do 2, 20 RPs a day, on track by noon
 4. Names: the Name Game and depth charts, Must-Do 6
 5. Ownership: Must-Do 4, CEO of your own desk
 6. Why: 10-5-3-1
@@ -135,11 +135,11 @@ Every 30 days, review your three committed changes. Keep the ones that worked, r
 
 **Opening a call with something worth hearing (tip 5)**
 
-> Before I tell you why I called: a couple of the big multifamily starts in Meridian got pushed to spring. Three GCs I talk to are moving supers onto TI work to fill the gap. Is that hitting your company?
+> Before I tell you why I called: two of the big distribution centers planned around Boise got pushed to spring. Three logistics companies I talk to are moving their site managers onto other buildings to fill the gap. Is that hitting your company?
 
 **Name gathering at the end of an RP (tip 6)**
 
-> Who's the best super you've worked with who isn't at your company now? And who's running your precon these days?
+> Who's the best engineer you've worked with who isn't at your company now? And who's running your product team these days?
 
 **Asking for a role-play (tip 3)**
 
@@ -160,10 +160,10 @@ Every 30 days, review your three committed changes. Keep the ones that worked, r
 ## Eden take
 
 - Greg's tips are already built into Eden's six Must-Dos. This lesson is the 'why' behind them.
-- Track your own ratios on the Friday scorecard. Eden's 15 RPs a day and 75 a week sit right on NLE's benchmark of 14 to 15.
+- Track your own ratios on the Friday scorecard. Eden's standard is 20 RPs a day and 100 a week, above NLE's benchmark of 14 to 15.
 - Power Hours are protected time on the phone. Greg's 'four hours of connect time' is the long-run target.
 - Record calls only where the state allows it, and with consent when in doubt.
-- Add names every week to the depth charts. Know who runs every department at your top GCs and subs.
+- Add names every week to the depth charts. Know who runs every department at your top clients and their competitors.
 - Radical candor is mental tip 3 in practice: go to the source, kindly and directly.
 - Your 'why' is your 10-5-3-1. Bring it to the autopsy when the week was hard.
 - Leaders are readers. Learners are earners. Pick one learning 'box' a week.
@@ -182,7 +182,7 @@ Every 30 days, review your three committed changes. Keep the ones that worked, r
 ## Drill: Your numbers and three changes
 
 1. Work out your own Results, Activity and Energy ratios from the last 8 weeks in Crelate: attempts, RPs, PTCs, FTIs, placements; MPs and JOs.
-2. Compare them with Eden's standard (15 RPs a day) and NLE's worked example.
+2. Compare them with Eden's standard (20 RPs a day) and NLE's worked example.
 3. Find the biggest leak in your funnel.
 4. Pick one tactical tip and one mental tip that fix it, and write a measurable action for each.
 5. Add a third change of your choice.
@@ -192,9 +192,9 @@ Every 30 days, review your three committed changes. Keep the ones that worked, r
 
 ## Role-play
 
-**You face:** the candidate. You're in Power Hours calling a superintendent who isn't looking. Practise tips 5 and 6: be someone he wants to talk to, and leave with new names, whether or not he's interested.
+**You face:** the candidate. You're in Power Hours calling a hospital director of surgical services who isn't looking. Practise tips 5 and 6: be someone he wants to talk to, and leave with new names, whether or not he's interested.
 
-**Persona:** Luis Ortega (made up), senior superintendent at a self-perform concrete contractor in Vancouver, WA, 16 years in. Busy, a bit curt with recruiters who pitch straight away. Warms up if given real market news (who's winning work, what's happening to field pay). Not looking, but knows two strong supers who are frustrated, and his own company's precon lead just left.
+**Persona:** Luis Ortega (made up), director of surgical services at a regional hospital system in Vancouver, WA, 16 years in. Busy, a bit curt with recruiters who pitch straight away. Warms up if given real market news (which systems are expanding, what's happening to nurse leader pay). Not looking, but knows two strong nurse managers who are frustrated, and his own hospital's perioperative education director just left.
 
 **Goal:** Earn the conversation by sharing something genuinely useful about his market, run a light RP, and leave with at least two names and one possible lead, logged in Crelate.
 
@@ -204,7 +204,7 @@ Every 30 days, review your three committed changes. Keep the ones that worked, r
 - Asks about his world before the opportunity
 - Respects that he isn't looking
 - Asks specific name-gathering questions
-- Picks up on the precon vacancy as a possible marketing lead
+- Picks up on the education director vacancy as a possible marketing lead
 - Ends with a reason to call again and logs the names
 
 ## Check yourself
@@ -232,7 +232,7 @@ Every 30 days, review your three committed changes. Keep the ones that worked, r
 
 4. Which best shows tip 5, 'be someone others want to talk to'?
    - Opening with the job
-   - **Sharing which GCs just won work in their market before asking anything** (answer)
+   - **Sharing useful news from their market before asking anything** (answer)
    - Calling more often
    - Sending a long email
    - Why: Share something that helps them do their job, be more valuable, or advance.
@@ -277,11 +277,11 @@ At Eden: the Sunday weekly plan (Must-Do 1), a short end-of-day plan for tomorro
 
 **2. What are your numbers in Results, Activity and Energy?**
 
-Each recruiter works them out from Crelate, not from memory. Compare with Eden's 15 RPs a day and NLE's worked example (about 6 RPs per recruit, 3 recruits per presentation, 2 presentations per FTI, 8 FTIs per placement; 15 MPs per JO; 3 attempts per RP, 5 per MP; 4 hours connect). The point is your ratios, tracked long enough to trust.
+Each recruiter works them out from Crelate, not from memory. Compare with Eden's 20 RPs a day and NLE's worked example (about 6 RPs per recruit, 3 recruits per presentation, 2 presentations per FTI, 8 FTIs per placement; 15 MPs per JO; 3 attempts per RP, 5 per MP; 4 hours connect). The point is your ratios, tracked long enough to trust.
 
 **3. What useful piece of information will you leave with every candidate?**
 
-Something from industry intel: who's winning work in their market, where field and precon pay is moving, which owners are delaying starts, a change (VDC, prefab, safety) they'll want to know about.
+Something from industry intel: who's growing or cutting in their market, where pay for their role is moving, which companies are expanding or delaying, a change (new technology, a regulation, a merger) they'll want to know about.
 
 **4. How many new names a week, and from where?**
 

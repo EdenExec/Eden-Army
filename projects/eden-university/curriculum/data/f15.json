@@ -10,15 +10,15 @@
   "chapters": ["3.12", "3.9"],
   "minutes": 30,
   "summary": "Debrief a candidate with Greg Doersching's five sections (recap, hot buttons, ego check, compensation, next steps) and a hiring authority with his six (recap, alignment, compensation, continued sell, feedback, next steps), at times booked before the FTI. Handle all three outcomes: the client passes, needs more time, or both sides want to move.",
-  "why": "Greg's line: the debrief makes you a participant instead of a spectator. At Eden closing means removing surprises, and the debrief is where they surface: the general superintendent nobody planned for, the commute the candidate didn't like, the question the client is still chewing on. Catch them the same day and you can deal with them; miss them and you hear about them when the offer is declined.",
+  "why": "Greg's line: the debrief makes you a participant instead of a spectator. At Eden closing means removing surprises, and the debrief is where they surface: the senior manager nobody planned for, the commute the candidate didn't like, the question the client is still chewing on. Catch them the same day and you can deal with them; miss them and you hear about them when the offer is declined.",
   "sections": [
     {
       "h": "Pre-set debrief times, both sides",
-      "body": "Book exact times for both debriefs before the FTI: the candidate calls you from the truck as soon as they leave; you call the hiring authority at a set time that afternoon or next morning. Tell each side why it matters and what missing it signals.\n\nCandidate or client first? Eden's default is candidate first: they call straight after, and their read shapes your client questions. If the client calls first, listen fully and promise nothing until you've spoken to the candidate."
+      "body": "Book exact times for both debriefs before the FTI: the candidate calls you from the car as soon as they walk out; you call the hiring authority at a set time that afternoon or next morning. Tell each side why it matters and what missing it signals.\n\nCandidate or client first? Eden's default is candidate first: they call straight after, and their read shapes your client questions. If the client calls first, listen fully and promise nothing until you've spoken to the candidate."
     },
     {
       "h": "Candidate debrief: recap and hot buttons",
-      "body": "Objectives: first feedback and momentum; address issues; gather insights for the next candidate; manage expectations; understand any pay talk; pre-close on next steps; if it's not the fit, find what is.\n\nRecap: how long did it last; who else did you meet, anyone unplanned; walk me through the day from the beginning (parking, front desk, trailer); what questions caught you off guard; which prepared ones came up; what was the tone. Greg's intent: never send more than your first candidate in without specific insight. Log it against the client in Crelate.\n\nHot buttons: line up the wants from the screen with what they just learned. What impressed you most? How does this compare on each of your top three (score CLAMPS)? How would you fit the team? What does this let you do that you can't now? What concerns you about what you saw or heard, the commute, the early expectations? Where do you need more information?"
+      "body": "Objectives: first feedback and momentum; address issues; gather insights for the next candidate; manage expectations; understand any pay talk; pre-close on next steps; if it's not the fit, find what is.\n\nRecap: how long did it last; who else did you meet, anyone unplanned; walk me through the day from the beginning (parking, front desk, the walk to the meeting room); what questions caught you off guard; which prepared ones came up; what was the tone. Greg's intent: never send more than your first candidate in without specific insight. Log it against the client in Crelate.\n\nHot buttons: line up the wants from the screen with what they just learned. What impressed you most? How does this compare on each of your top three (score CLAMPS)? How would you fit the team? What does this let you do that you can't now? What concerns you about what you saw or heard, the commute, the early expectations? Where do you need more information?"
     },
     {
       "h": "Candidate debrief: ego check, compensation, next steps",
@@ -30,7 +30,7 @@
     },
     {
       "h": "Client debrief: continued sell, compensation, feedback, next steps",
-      "body": "Continued sell (Eden: the two-sided check): remind the client the candidate is deciding too and isn't a sure bet to accept. How interested do you think he is, 1 to 10, and why? Did he say how you compare with others? Why is this the best move for him, so I can pass it on? Anything you didn't tell him that you should have? Honest only: never imply a competing offer that doesn't exist.\n\nCompensation: did you discuss pay, what did each side share? If you made an offer, would he accept? What else would attract him? Check the range still meets his stated expectation.\n\nFeedback: share his likes and concerns specifically, where he needs more information, a plan of action for any hesitation (a site visit, a call with the project executive), and his view of next steps.\n\nNext steps: did he close you, and on what? Your timeframe to decide? What else has to happen either way? Any questions to finalize the decision? Anything else that matters? Get the timeframe clear so you can set the candidate's expectations honestly."
+      "body": "Continued sell (Eden: the two-sided check): remind the client the candidate is deciding too and isn't a sure bet to accept. How interested do you think he is, 1 to 10, and why? Did he say how you compare with others? Why is this the best move for him, so I can pass it on? Anything you didn't tell him that you should have? Honest only: never imply a competing offer that doesn't exist.\n\nCompensation: did you discuss pay, what did each side share? If you made an offer, would he accept? What else would attract him? Check the range still meets his stated expectation.\n\nFeedback: share his likes and concerns specifically, where he needs more information, a plan of action for any hesitation (a second visit, a call with a future peer), and his view of next steps.\n\nNext steps: did he close you, and on what? Your timeframe to decide? What else has to happen either way? Any questions to finalize the decision? Anything else that matters? Get the timeframe clear so you can set the candidate's expectations honestly."
     },
     {
       "h": "The three outcomes",
@@ -52,15 +52,15 @@
     }
   ],
   "scripts": [
-    {"situation": "Booking the candidate debrief", "line": "Call me from the truck as soon as you leave. If the client hears from me before I've heard from you, I can't represent you well."},
+    {"situation": "Booking the candidate debrief", "line": "Call me from the car as soon as you walk out. If the client hears from me before I've heard from you, I can't represent you well."},
     {"situation": "Candidate recap", "line": "Walk me through it from the beginning: parking, the front desk, who you met first. Anyone there we didn't plan for?"},
-    {"situation": "Hot buttons", "line": "When we first talked, your top three were running your own jobs, healthcare work and a shorter drive. How does this stack up on each?"},
+    {"situation": "Hot buttons", "line": "When we first talked, your top three were leading your own team, a company that's growing and a shorter drive. How does this stack up on each?"},
     {"situation": "Ego check", "line": "No fit is 100 percent. What concerns do you think the VP might have about you? And knowing what they need now, why are you the best person for this, so I can make sure he hears it?"},
     {"situation": "Candidate's yes-list", "line": "If they called me tomorrow and said they want to hire you, what would need to be answered for you to say yes?"},
     {"situation": "Client alignment", "line": "Let's run through the must-dos you gave me at the start. How does he compare on each?"},
     {"situation": "Two-sided check", "line": "On a scale of 1 to 10, how interested do you think he is, and why? And is there anything about the role you didn't get to tell him that you'd want him to know?"},
-    {"situation": "Releasing a candidate by phone", "line": "I wanted to call you, not email. They've decided to go another direction. What they told me I can share is that they need someone who has run the MEP coordination directly, and your projects had a dedicated MEP manager. That's useful for the next one, and I have two other builders in mind for you."},
-    {"situation": "Client needs more time", "line": "They're finishing their interviews this week so they can decide properly. Realistically, expect to hear in about two weeks. In the meantime, can you pull together the schedule from the clinic job? It speaks to the one question they had."}
+    {"situation": "Releasing a candidate by phone", "line": "I wanted to call you, not email. They've decided to go another direction. What they told me I can share is that they need someone who has run the month-end close personally, and in your current role the close sits with your assistant controller. That's useful for the next one, and I have two other companies in mind for you."},
+    {"situation": "Client needs more time", "line": "They're finishing their interviews this week so they can decide properly. Realistically, expect to hear in about two weeks. In the meantime, can you pull together the before-and-after numbers from the line you rebuilt at your last plant? It speaks to the one question they had."}
   ],
   "eden_take": [
     "Same-day debriefs, both sides, booked before the FTI.",
@@ -100,7 +100,7 @@
     {"q": "\"How does he compare with the others you're seeing?\" belongs in which client section?", "options": ["Alignment", "Continued sell", "Feedback", "Next steps"], "answer": 0, "why": "Greg's quiz answer."},
     {"q": "The client wants to wait. What's Greg's advice on timing?", "options": ["Tell the candidate it'll be tomorrow", "Over-extend the timeframe you give the candidate", "Say nothing until you know", "Tell the candidate another firm is about to make an offer"], "answer": 1, "why": "Early news is a pleasant surprise; late news erodes trust."},
     {"q": "The client passes. How do you tell the candidate?", "options": ["Email so it's documented", "Leave a voicemail", "Call promptly with specific feedback the client agreed to share", "Don't tell them; they'll figure it out"], "answer": 2, "why": "Greg: timely, by phone, specific and constructive, only what the client is comfortable sharing."},
-    {"q": "The VP says a candidate is \"probably too old to keep up in the field.\" What do you do?", "options": ["Pass it on as feedback", "Coach the candidate to look younger", "Don't relay or act on it; record it and tell Kev the same day", "Ignore it"], "answer": 2, "why": "Age is a protected trait. Eden's line: don't relay or act on it; escalate."},
+    {"q": "The VP says a candidate is \"probably too old to keep up with our pace.\" What do you do?", "options": ["Pass it on as feedback", "Coach the candidate to look younger", "Don't relay or act on it; record it and tell Kev the same day", "Ignore it"], "answer": 2, "why": "Age is a protected trait. Eden's line: don't relay or act on it; escalate."},
     {"q": "What's the purpose of Greg's continued sell, in Eden's terms?", "options": ["Create urgency with a made-up competing offer", "Remind the client honestly that the candidate is deciding too, and learn how they'd show him the fit", "Push the client to raise the fee", "Close the candidate"], "answer": 1, "why": "The two-sided check: honest, no false scarcity."}
   ],
   "cards": [
@@ -121,17 +121,17 @@
   ],
   "roleplay": {
     "role": "client",
-    "setup": "It's 4:00 PM, the pre-set debrief time. Your candidate, a senior project manager, met the client's VP of operations and a project executive this morning. The candidate told you he liked the people and the data-center work but is worried the role is mostly preconstruction and that the office is 50 minutes from home. Run Greg's six-section client debrief.",
-    "persona": "Lauren Pike (made up), VP of operations at a regional GC building data centers and industrial. Positive but noncommittal (\"it went fine\"). Hidden concerns: the project executive thought the candidate was light on owner-facing meetings; she has a second candidate interviewing Friday; she'd offer a hybrid schedule two days a week but didn't mention it; she wants to decide within ten days. She'll share these only if asked directly. At one point she says the candidate \"seemed a little old for a fast-paced site\" to test whether the recruiter relays or challenges it.",
-    "goal": "Get a full read on the client's view, surface the owner-meeting concern and the second candidate, share the candidate's two concerns and agree a plan for them, and leave with a clear decision timeframe.",
+    "setup": "It's 4:00 PM, the pre-set debrief time. Your candidate, a senior controller, met the client's CFO and the director of FP&A (financial planning and analysis) this morning. The candidate told you he liked the people and the company's growth but is worried the role is mostly audit prep and reporting rather than leading a team, and that the office is 50 minutes from home. Run Greg's six-section client debrief.",
+    "persona": "Lauren Pike (made up), CFO at a regional distributor of industrial supplies. Positive but noncommittal (\"it went fine\"). Hidden concerns: the director of FP&A thought the candidate was light on presenting to the board; she has a second candidate interviewing Friday; she'd offer a hybrid schedule two days a week but didn't mention it; she wants to decide within ten days. She'll share these only if asked directly. At one point she says the candidate \"seemed a little old for a fast-moving team\" to test whether the recruiter relays or challenges it.",
+    "goal": "Get a full read on the client's view, surface the board-presentation concern and the second candidate, share the candidate's two concerns and agree a plan for them, and leave with a clear decision timeframe.",
     "success": [
       "Let the client recap first before steering",
       "Walked the must-dos one by one in the alignment",
-      "Asked about red flags directly and surfaced the owner-meeting concern",
+      "Asked about red flags directly and surfaced the board-presentation concern",
       "Asked how he compares to others in process and learned of the Friday interview",
       "Used an honest two-sided check, with no invented competing offer",
-      "Shared the candidate's preconstruction and commute concerns and surfaced the hybrid option",
-      "Agreed a plan of action for the owner-meeting concern",
+      "Shared the candidate's audit-prep and commute concerns and surfaced the hybrid option",
+      "Agreed a plan of action for the board-presentation concern",
       "Did not engage with or relay the age comment, and noted it for Kev",
       "Left with the client's timeframe and what else must happen to decide"
     ]

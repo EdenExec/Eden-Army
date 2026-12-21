@@ -13,7 +13,7 @@ You will be able to handle a hiring authority's pushback with Greg's L.A.C.E.S. 
 
 ## Why it matters
 
-Every MP you make to a VP of operations or a project executive will meet resistance, and most of it isn't a real no. It's "not yet", "I don't trust you yet" or "I'm busy". Greg's point is that skilled recruiters hear fewer no's, because they deliver with confidence, say something different and respond to the real concern. This is accountability in practice: you own the conversation instead of blaming the client.
+Every MP you make to a VP of operations, a CFO or a department head will meet resistance, and most of it isn't a real no. It's "not yet", "I don't trust you yet" or "I'm busy". Greg's point is that skilled recruiters hear fewer no's, because they deliver with confidence, say something different and respond to the real concern. This is accountability in practice: you own the conversation instead of blaming the client.
 
 ## Resistance is normal, and 'no' rarely means no
 
@@ -55,7 +55,7 @@ L.A.C.E.S. already sits in Eden's Accountability pillar. Greg's version is the s
 
 Greg gives four options. Choosing the right one is a skill in itself.
 
-1. **Answer immediately.** For objections in the first moments of the call, especially ones that test whether you're legitimate. "Who are you with again?" "Do you only do residential?" Answer straight and move on.
+1. **Answer immediately.** For objections in the first moments of the call, especially ones that test whether you're legitimate. "Who are you with again?" "Do you only do entry-level roles?" Answer straight and move on.
 2. **Answer before.** Raise a likely concern yourself before the client does: a candidate's commute, a pay gap, a relocation, a long notice period. Full disclosure keeps you in control and stops your answer sounding like an excuse later.
 3. **Answer later.** The most sophisticated option, for objections that are valid and understandable. Ask more questions, gather enough information, then come back with a tailored answer and a professional recommendation. "What's your fee?" is a good example at Eden: diagnose first, then talk structure.
 4. **Ignore the concern.** For smokescreens and conditioned reflexes that aren't really objections, such as a reflexive "we're all set" in the first second of a call. Carry on with your purpose.
@@ -64,12 +64,12 @@ Answering before is honest, too. It's Eden's transparency pillar: no surprises l
 
 ## 'We have no needs'
 
-This may be true today, but almost no builder ever has enough great people. Greg calls the opportunity the hidden job market: seats that appear when someone replaces a weak performer or creates a spot for an exceptional hire.
+This may be true today, but almost no company ever has enough great people. Greg calls the opportunity the hidden job market: seats that appear when someone replaces a weak performer or creates a spot for an exceptional hire.
 
 **Version 1**
 - **Listen and acknowledge:** "It sounds like you're proud of the team you've built."
 - **Clarify:** "Is that true for your division, or company-wide?"
-- **Expand:** "Most operations leaders I talk to keep improving the team even when they're happy, because they never know when a key superintendent will leave or get promoted. And when the best project executive in the region comes free, nobody has an opening, but everybody wants a shot at them."
+- **Expand:** "Most operations leaders I talk to keep improving the team even when they're happy, because they never know when a key manager will leave or get promoted. And when the best sales leader in the region comes free, nobody has an opening, but everybody wants a shot at them."
 - **Seek agreement:** "For the right person, could you create an opportunity?"
 
 **Version 2**
@@ -77,7 +77,7 @@ This may be true today, but almost no builder ever has enough great people. Greg
 - **Expand:** "I'm not saying you should hire anyone today. But one of three things will happen sooner or later: a key person leaves, you need to replace someone who isn't producing, or you want to move into a market you're not in yet. My goal is to understand your business well enough to know what talent gets you there faster. I've yet to meet a VP who wouldn't consider someone who'd get them to a goal sooner."
 - **Seek agreement:** "What kind of person would let you move into the work you're not doing yet?" Or, if they agreed earlier: "You said for the right person you could create a seat. What does that person look like?"
 
-Then keep the conversation going with discovery questions (the full list is in Lesson 3): What openings do you expect? Is anyone ready to step up if a superintendent leaves? Any group that's fallen short lately? Which companies do you like to hire from? Who else hires? What would have to happen for you to have a need? Are you in the get-work or the do-work phase, and if it's get-work, how would the right hire help you win it?
+Then keep the conversation going with discovery questions (the full list is in Lesson 3): What openings do you expect? Is anyone ready to step up if a key manager leaves? Any group that's fallen short lately? Which companies do you like to hire from? Who else hires? What would have to happen for you to have a need? Are you chasing new business right now, or staffing work you've already won? If you're chasing it, how would the right hire help you win it?
 
 ## 'You need to call HR first'
 
@@ -86,7 +86,7 @@ It may be company policy, but it's often a polite way to end the call. The seat 
 **Version 1**
 - **Acknowledge:** "Absolutely, I understand."
 - **Clarify:** "Who in HR should I speak with?"
-- **Expand:** "Can I ask, does she know the difference between a superintendent who's run tilt-up and one who's run podium? I'm happy to call her, and most recruiters get what they need from HR. But I screen more deeply to match my candidates to your must-dos, so there's information I'll need that only you have."
+- **Expand:** "Can I ask, does she know the difference between a controller who's run a multi-entity consolidation and one who's only closed a single set of books? I'm happy to call her, and most recruiters get what they need from HR. But I screen more deeply to match my candidates to your must-dos, so there's information I'll need that only you have."
 - **Seek agreement:** "How would you like me to get the technical picture from you and still work properly with HR?"
 
 **Version 2**
@@ -102,7 +102,7 @@ It may be company policy, but it's often a polite way to end the call. The seat 
 Recruiters often hear this as interest. More often it's a way of saying no without discussing the real concerns. Either way, people aren't resumes, and you represent your candidates better than a PDF can.
 
 - **Acknowledge:** "I hear you."
-- **Clarify:** "When I open a resume, I've decided in about ten seconds whether it's worth my time. I'm looking for stability, numbers that prove results and the right project types. What do you look for when you open one?"
+- **Clarify:** "When I open a resume, I've decided in about ten seconds whether it's worth my time. I'm looking for stability, numbers that prove results and the right kind of experience. What do you look for when you open one?"
 - **Expand:** "So we look for the same things. But after those ten seconds, I spent an hour on the phone with this person learning their strengths and where they're not as strong. That's what I want to share, because you won't get it from a resume. I'd rather talk to you about the person."
 - **Seek agreement:** "Do you have a few minutes for me to tell you why I called you specifically?"
 
@@ -115,12 +115,12 @@ At Eden two rules sit behind this. You never send a resume without the candidate
 - The simplest response: **"Why?"** Then listen.
 - **Acknowledge:** "If your internal team is getting you the results you want, you shouldn't use recruiters."
 - **Clarify:** "Is it? Are any of your seats open more than 30 days?"
-- **Expand:** "If the team is delivering, good for you, I mean it. If not, you've got two problems: an empty seat on a job, and money spent on a hiring process that isn't working. I can help with the first, and I can share how we reach people your postings don't."
+- **Expand:** "If the team is delivering, good for you, I mean it. If not, you've got two problems: an empty seat that costs you every week, and money spent on a hiring process that isn't working. I can help with the first, and I can share how we reach people your postings don't."
 - **Seek agreement:** "Who would make the first small decision, which is just to add my effort to yours on one seat?"
 
 **"We use postings and other sources."** Active and passive candidates are two different pools. There's no risk in comparing their own candidates with the ones you bring, and before they hire, they should know their story has reached the whole market, not just the people reading ads.
 
-- **Expand:** "Let me do what I do best. Name one or two builders you see as your direct competition."
+- **Expand:** "Let me do what I do best. Name one or two companies you see as your direct competition."
 - **Seek agreement:** "If I find a top performer at one of them, someone who isn't looking and won't see your posting, would you talk to them? What would their background look like?"
 
 That last question turns a no into a search profile. It's also the start of Eden's flip marketing: you now know exactly which competitors to call.
@@ -169,7 +169,7 @@ That last question turns a no into a search profile. It's also the start of Eden
 
 **'We have no needs': seek agreement**
 
-> For the right person, someone who'd get you into the data-center work faster, could you create an opportunity?
+> For the right person, someone who'd get you into that new market faster, could you create an opportunity?
 
 **'Call HR'**
 
@@ -185,15 +185,15 @@ That last question turns a no into a search profile. It's also the start of Eden
 
 **'We use postings'**
 
-> Name one or two builders you see as your direct competition. If I find a top performer there who isn't looking and won't see your posting, would you talk to them?
+> Name one or two companies you see as your direct competition. If I find a top performer there who isn't looking and won't see your posting, would you talk to them?
 
 **Feel, felt, found (with a real, anonymised story)**
 
-> I understand how you feel. A VP at another builder here felt the same way last year. What he found was that the superintendent he wasn't looking for was the one who let him take on a second hospital job.
+> I understand how you feel. A CFO at another company here felt the same way last year. What she found was that the controller she wasn't looking for was the one who let her take on a second acquisition.
 
 **Answer later: 'What's your fee?'**
 
-> Fair question, and I'll answer it. Before I do, can I understand what this seat means to the job? That tells me which structure makes sense for you.
+> Fair question, and I'll answer it. Before I do, can I understand what this seat means to the business? That tells me which structure makes sense for you.
 
 ## Eden take
 
@@ -218,9 +218,9 @@ That last question turns a no into a search profile. It's also the start of Eden
 
 ## Drill: Five objections, five scripts, ten calls
 
-1. Write a L.A.C.E.S. response to each of the five objections for your desk, in construction language.
+1. Write a L.A.C.E.S. response to each of the five objections for your desk, in the language of your clients' industry.
 2. For each, note which timing option you'd use and why.
-3. Roleplay all five with your pod leader playing a VP of operations at a mid-size GC. Repeat until each response sounds natural.
+3. Roleplay all five with your pod leader playing a VP of operations at a mid-size company in your niche. Repeat until each response sounds natural.
 4. Make ten real MPs. For every objection, log in Crelate the objection, the step you used and the outcome.
 5. On Friday, add your best and worst objection handling to the autopsy.
 
@@ -252,7 +252,7 @@ That last question turns a no into a search profile. It's also the start of Eden
 
    *Answer: A. The pause lets them hear themselves and finish their own thought.*
 
-4. When a project executive says 'no' on an MP, what does it most likely mean?
+4. When a hospital's director of nursing says 'no' on an MP, what does it most likely mean?
    - A. I don't trust you yet.
    - B. I still have concerns.
    - C. Not yet.
@@ -268,7 +268,7 @@ That last question turns a no into a search profile. It's also the start of Eden
 
    *Answer: B. Answering before keeps control, and at Eden it's simple transparency.*
 
-6. You suggest a client 'top-grade' the field team. What does that mean?
+6. You suggest a client 'top-grade' the sales team. What does that mean?
    - A. Replace a weak performer with a stronger one.
    - B. Start hiring from the top down.
    - C. Keep people in a holding pattern in case someone quits.
@@ -276,7 +276,7 @@ That last question turns a no into a search profile. It's also the start of Eden
 
    *Answer: A. Top-grading means replacing a poor producer, part of the hidden job market.*
 
-7. A GC's VP says, 'Send me a resume.' You have a strong superintendent who's agreed to be marketed. What's the Eden response?
+7. A distributor's VP of sales says, 'Send me a resume.' You have a strong regional sales manager who's agreed to be marketed. What's the Eden response?
    - A. Email the resume straight away.
    - B. Send it once he's verbally interested, terms or not.
    - C. Acknowledge, ask what they look for in a resume, and offer to talk about the person; send a submittal packet only with the candidate's permission and terms agreed.
@@ -313,13 +313,13 @@ That last question turns a no into a search profile. It's also the start of Eden
 ## Roleplay
 
 - **You talk to:** client
-- **Setup:** You're making an MP to the VP of operations at a self-perform concrete subcontractor. Within 30 seconds he says, 'We have no needs,' and when you keep going, 'Look, just send me a resume.'
-- **Persona:** Wade Calloway (made up), VP of operations at a 300-person concrete and tilt-up subcontractor. Blunt, busy, wary of recruiters after one sent his superintendents' resumes around town. Hidden concerns: his best concrete superintendent is two years from retirement and nobody is ready to replace him, and the company is bidding its first large tilt-up distribution centre. He'll admit both only if the recruiter clarifies and asks good discovery questions.
-- **Your goal:** Use L.A.C.E.S. on both objections, uncover the succession gap and the tilt-up bid, avoid sending a resume, and agree a next step: an intake conversation or permission to bring a specific profile.
+- **Setup:** You're making an MP to the VP of operations at a packaging manufacturer. Within 30 seconds he says, 'We have no needs,' and when you keep going, 'Look, just send me a resume.'
+- **Persona:** Wade Calloway (made up), VP of operations at a 300-person plastics packaging manufacturer. Blunt, busy, wary of recruiters after one sent his plant managers' resumes around town. Hidden concerns: his best plant manager is two years from retirement and nobody is ready to replace him, and the company is bidding its first contract with a national beverage brand, which would need a new production line. He'll admit both only if the recruiter clarifies and asks good discovery questions.
+- **Your goal:** Use L.A.C.E.S. on both objections, uncover the succession gap and the national contract bid, avoid sending a resume, and agree a next step: an intake conversation or permission to bring a specific profile.
 - **Scored on:**
   - Pauses and acknowledges each objection before responding; no 'yes, but'.
   - Clarifies 'no needs' (division or company-wide) and asks at least three discovery questions.
-  - Uncovers the retiring superintendent and the tilt-up bid.
+  - Uncovers the retiring plant manager and the national contract bid.
   - Handles 'send me a resume' by offering to talk about the person, without sending one.
   - Addresses his bad experience honestly (permission-only, cover page against must-dos).
   - Any story used is framed as real and anonymised; nothing invented.
@@ -335,7 +335,7 @@ Discussion questions from the NLE facilitator's guide, adapted to Eden, with the
 
 **2. A client says 'Your fees are too high.' What alternatives or perspectives could you offer?**
 
-First clarify: too high compared with what? Then expand: the cost of the empty seat (a job without a superintendent, liquidated damages, a bid they can't staff); the difference between a posting's active pool and the passive pool; and the structures within Eden's standard terms (contingent, retained, rolling retainer) that may fit better. Exceptions go to Kev and Nick.
+First clarify: too high compared with what? Then expand: the cost of the empty seat (lost revenue, overtime and burnout on the team, work they can't take on, and in some industries contract penalties); the difference between a posting's active pool and the passive pool; and the structures within Eden's standard terms (contingent, retained, rolling retainer) that may fit better. Exceptions go to Kev and Nick.
 
 **3. What was your biggest takeaway from the 'Hypnosis Prognosis' clip?**
 
@@ -351,7 +351,7 @@ Suggested Eden answers (the guide gives no key): 'Send me information on your co
 
 **6. Give three questions to keep going when a client says 'We have no openings.'**
 
-For example: 'What openings do you expect in the next six months?', 'Is anyone ready to step up if a superintendent leaves?', 'Are you in the get-work or do-work phase right now?'
+For example: 'What openings do you expect in the next six months?', 'Is anyone ready to step up if a key manager leaves?', 'Are you chasing new business right now, or staffing work you've already won?'
 
 **7. Why hesitate to send a resume without a signed fee agreement?**
 
@@ -371,5 +371,5 @@ Listen; Acknowledge; listened; Clarify; alternative approaches; found; Seek agre
 - The 'your fees are too high' discussion belongs with chapter 4.4 and Module 7. Eden's standard terms apply; Kev and Nick set exceptions.
 - The facilitator's guide refers to a video clip ('Hypnosis Prognosis') that isn't in the written material. Rewatch while access lasts or drop the question.
 - The guide gives no answer key for the timing exercise. The trainer notes give Eden's suggested answers; Kev or Nick to confirm.
-- NLE's celebrity analogies were replaced with construction ones to keep real people's names out of Eden material.
+- NLE's celebrity analogies were replaced with everyday ones to keep real people's names out of Eden material.
 - This lesson feeds the proposed new chapter 4.12, Client objections, which still needs Kev's yes.

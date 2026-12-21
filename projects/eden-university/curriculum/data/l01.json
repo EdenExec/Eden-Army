@@ -28,11 +28,11 @@
     },
     {
       "h": "Five personalities, one team",
-      "body": "Greg names five personalities a growing team needs. Look for them in your pod and in every hiring class:\n\n- The Persuader: lands new business and can change direction mid-conversation. The hardest to find.\n- The Lead Generator: happy on the phone as long as the call is short. Their mission is to set up conversations for someone else.\n- The Story-Teller: happy on the phone as long as it does not feel like sales. This is the personality you can develop, and in a candidate-short market like construction, it is the one you need most.\n- The Inquisitor: keeps digging, finds the truth and reads between the lines. This is who should run the in-depth screen.\n- The Data Miner: does not want to be on the phone but can find, organise and run lists and campaigns. The one we overlook.\n\nNone of these is better than the others. A pod that is all Story-Tellers will make great RPs and lose candidates at the offer. A pod that is all Persuaders will open clients nobody services. Your job is to know who you have."
+      "body": "Greg names five personalities a growing team needs. Look for them in your pod and in every hiring class:\n\n- The Persuader: lands new business and can change direction mid-conversation. The hardest to find.\n- The Lead Generator: happy on the phone as long as the call is short. Their mission is to set up conversations for someone else.\n- The Story-Teller: happy on the phone as long as it does not feel like sales. This is the personality you can develop, and in a candidate-short market (skilled trades, nursing, engineering and many more), it is the one you need most.\n- The Inquisitor: keeps digging, finds the truth and reads between the lines. This is who should run the in-depth screen.\n- The Data Miner: does not want to be on the phone but can find, organise and run lists and campaigns. The one we overlook.\n\nNone of these is better than the others. A pod that is all Story-Tellers will make great RPs and lose candidates at the offer. A pod that is all Persuaders will open clients nobody services. Your job is to know who you have."
     },
     {
       "h": "The math does not add up",
-      "body": "Greg lays out the complete recruiting cycle in nine steps: client prospecting, the sale and fee negotiation, taking the search, research and lists, recruiting calls, in-depth qualifying, submittal, interviewing, and the final close. Then he puts a realistic weekly load on each step. Done properly, the full cycle comes to roughly 430 calls and about 136 hours a week, or more than 27 hours a day. One person cannot do it.\n\nTwo working rules follow:\n\n- Research is unbelievably time-consuming. Greg's rule of thumb is that about two hours of research feeds one hour of calling. That is NLE's benchmark; Eden's version is that a recruiter on 15 RPs a day needs tomorrow's names built today (Must-Do 3: chop tomorrow's wood today).\n- People who are good on the phone stay on the phone. When a strong caller spends the morning building lists or formatting packets, the pod loses its most expensive hours.\n\nAt Eden, this is desk economics (4.5). If a recruiter is not on track for 15 RPs by noon, ask what else ate the morning. Often it is research or admin that belongs somewhere else."
+      "body": "Greg lays out the complete recruiting cycle in nine steps: client prospecting, the sale and fee negotiation, taking the search, research and lists, recruiting calls, in-depth qualifying, submittal, interviewing, and the final close. Then he puts a realistic weekly load on each step. Done properly, the full cycle comes to roughly 430 calls and about 136 hours a week, or more than 27 hours a day. One person cannot do it.\n\nTwo working rules follow:\n\n- Research is unbelievably time-consuming. Greg's rule of thumb is that about two hours of research feeds one hour of calling. That is NLE's benchmark; Eden's version is that a recruiter on 20 RPs a day needs tomorrow's names built today (Must-Do 3: chop tomorrow's wood today).\n- People who are good on the phone stay on the phone. When a strong caller spends the morning building lists or formatting packets, the pod loses its most expensive hours.\n\nAt Eden, this is desk economics (4.5). If a recruiter is not on track for 20 RPs by noon, ask what else ate the morning. Often it is research or admin that belongs somewhere else."
     },
     {
       "h": "How a pod grows, one hand-off at a time",
@@ -94,7 +94,7 @@
   "scripts": [
     {
       "situation": "Closing an intake when someone else in the pod will run the RPs",
-      "line": "That's everything I need to get started, and the work starts tonight. Do you have ten minutes tomorrow? Tonight I'll sit down with the recruiter leading this search and go through my notes. Tomorrow they'll pitch this role to you as if you were the superintendent we're calling. You'll hear exactly how we'll represent you, and you can fix anything before we make a single call."
+      "line": "That's everything I need to get started, and the work starts tonight. Do you have ten minutes tomorrow? Tonight I'll sit down with the recruiter leading this search and go through my notes. Tomorrow they'll pitch this role to you as if you were the candidate we're calling. You'll hear exactly how we'll represent you, and you can fix anything before we make a single call."
     },
     {
       "situation": "After the pitch-back, confirming the must-dos",
@@ -105,7 +105,7 @@
     "Greg's top six becomes Eden's 7 to 10 must-dos, and the read-back becomes the cover page on every submittal packet.",
     "The full-desk person who needs help is the pod leader. They keep a Level 4 desk while leading, the same way a new operations lead keeps their desk while seasoning in under Nick.",
     "Research and admin at Eden are shared services first: Scout's lists, the Lead Log, intern-ops and Claude workflows (4.7). Hire a person only when those are full.",
-    "Use 15 RPs a day, on track by noon, as the test of whether a caller is being kept on the phone. Greg's two hours of research per hour of calls is NLE's benchmark.",
+    "Use 20 RPs a day, on track by noon, as the test of whether a caller is being kept on the phone. Greg's two hours of research per hour of calls is NLE's benchmark.",
     "Seven Pillars tie-in: Winning means clarity and strategy. You cannot win a pod you have not mapped.",
     "Kev decides when a pod adds a seat; Nick owns the standard for how the work is split."
   ],
@@ -142,7 +142,7 @@
       "why": "People who are good on the phone stay on the phone; research is a separate piece of the desk."
     },
     {
-      "q": "Which of Greg's five personalities is the one you can most easily develop, and the one construction search needs most?",
+      "q": "Which of Greg's five personalities is the one you can most easily develop, and the one candidate-short markets need most?",
       "options": [
         "The Persuader",
         "The Data Miner",
@@ -153,7 +153,7 @@
       "why": "In candidate-short markets you need people who tell the opportunity's story well, and it can be taught."
     },
     {
-      "q": "You took a VP of Ops intake for a senior superintendent. A first-year recruiter will make the RPs. What is the right next step?",
+      "q": "You took a VP of Finance intake for a plant controller. A first-year recruiter will make the RPs. What is the right next step?",
       "options": [
         "Forward your intake notes and let them start calling",
         "Book ten minutes tomorrow so the recruiter can pitch the role back to the VP as if he were the candidate",
@@ -235,7 +235,7 @@
     },
     {
       "q": "NLE's research benchmark",
-      "a": "About two hours of research feeds one hour of calls. Eden: tomorrow's names built today, 15 RPs on track by noon."
+      "a": "About two hours of research feeds one hour of calls. Eden: tomorrow's names built today, 20 RPs on track by noon."
     },
     {
       "q": "Greg's fundamental rule for expansion",
@@ -262,7 +262,7 @@
     "role": "pod member (coaching conversation)",
     "setup": "Your strongest recruiter asked for a one-to-one. She has six open JOs, is behind on RPs every day, missed last Friday's scorecard, and says another search firm has been calling her. She thinks the answer is to take fewer searches.",
     "persona": "Jordan (made up), Level 4 recruiter in a Vancouver pod, three years in, excellent on the phone, a Story-Teller who hates list-building and formatting packets. Frustrated, a little defensive. Hidden: she spends about three hours a day on research and admin, and she would stay if she felt someone saw the problem. She will mention the competitor's calls but will not bring up pay unless pushed.",
-    "goal": "Use the 360 desk to find where her hours go, agree one hand-off this week, and agree how she gets back on track for 15 RPs by noon and an on-time scorecard, without promising anything about pay or a new hire that only Kev can decide.",
+    "goal": "Use the 360 desk to find where her hours go, agree one hand-off this week, and agree how she gets back on track for 20 RPs by noon and an on-time scorecard, without promising anything about pay or a new hire that only Kev can decide.",
     "success": [
       "Asks questions before offering a fix, and listens for where the hours really go",
       "Names the pieces of the 360 desk she is doing that are not recruiting",
@@ -276,7 +276,7 @@
   "flags": [
     "Kev decision: how Greg's roles (Researcher, Project Coordinator, SDR, Account Manager) map onto Eden titles and pods. This lesson proposes a mapping; Kev and Nick confirm it.",
     "Greg's handout shows revenue totals for each team stage. They are left out on purpose; Eden does not teach team revenue or anyone's pay in training.",
-    "Greg's research-to-calls ratio and call loads are 2021 NLE benchmarks, not Eden standards. Eden's standard is 15 RPs a day, 75 a week.",
+    "Greg's research-to-calls ratio and call loads are 2021 NLE benchmarks, not Eden standards. Eden's standard is 20 RPs a day, 100 a week.",
     "Shared services named here (Scout, intern-ops, the Lead Log) should be checked against what each pod can actually use today."
   ]
 }

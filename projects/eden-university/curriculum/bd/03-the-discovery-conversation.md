@@ -10,7 +10,7 @@ You will be able to run Greg Doersching's five-part discovery conversation with 
 
 ## Why it matters on an Eden desk
 
-You cannot market someone well if you do not know exactly what they want. A sloppy discovery call sends a superintendent's profile to builders they would never join and burns the relationship. A sharp one gives you a target list the candidate owns, a number you can defend, and a candidate who trusts you. It is diagnosis before prescription, applied to the candidate.
+You cannot market someone well if you do not know exactly what they want. A sloppy discovery call sends a candidate's profile to companies they would never join and burns the relationship. A sharp one gives you a target list the candidate owns, a number you can defend, and a candidate who trusts you. It is diagnosis before prescription, applied to the candidate.
 
 ## What discovery is for
 
@@ -20,13 +20,13 @@ At Eden the discovery conversation sits next to CLAMPS. Greg's five areas map on
 
 ## The five areas, in order
 
-**1. Location.** Ask whether they want to stay where they live. If yes, how far is a reasonable commute? Greg's tip: get out a map and draw the boundary along real roads, not a circle. In construction, also ask how far they will drive to a jobsite, whether they will travel on per diem, and for how long. If they would move, ask which places they would honestly find desirable.
+**1. Location.** Ask whether they want to stay where they live. If yes, how far is a reasonable commute? Greg's tip: get out a map and draw the boundary along real roads, not a circle. If the role involves travel (field sales, multi-site operations, consulting, project work), also ask how much travel they will take and for how long. If they would move, ask which places they would honestly find desirable.
 
-**2. Role.** Titles mislead, so ask what they want to do day to day. A "senior PM" at one GC runs $5M tenant improvements; at another it runs $150M hospitals. Get the work: the project types, the size, owner-facing or field-facing, precon involvement, the size of team they want to lead.
+**2. Role.** Titles mislead, so ask what they want to do day to day. A "director" at one company runs a team of three; at another it runs a 200-person division. Get the work: the scope, the size of the business, customer-facing or internal, strategic or hands-on, the size of team they want to lead.
 
 **3. Marketable strengths.** Ask them to sell themselves: if they had to pitch themselves to a VP of operations, what would they lead with? Their answer tells you what they value, and gives you the first lines of the blinded profile.
 
-**4. Company.** Big national builder, regional GC, family-owned sub, or something in between? Which companies would they love to join, and which would they rather avoid? The avoid list matters as much as the wish list.
+**4. Company.** Big national company, strong regional player, family-owned business, private-equity backed, or something in between? Which companies would they love to join, and which would they rather avoid? The avoid list matters as much as the wish list.
 
 **5. Salary.** Money matters. Ask what compensation would make a move worth it. Use the money sequence in the next section.
 
@@ -40,7 +40,7 @@ Greg's sequence is short and you should run it word for word until it is natural
 4. **Find the floor.** Their answers show what they really prioritise. Listen for the "uh-huh" number: the lowest figure they would say yes to.
 5. **Remember.** With an MPC or STAR you do not have to fit a salary range. Companies will accept or reject the candidate on the compensation.
 
-In construction, total cash often includes a bonus, a truck or vehicle allowance, per diem, and sometimes profit share. Get each piece separately.
+Total cash often includes pieces beyond base: a bonus, commission, a vehicle allowance, shift differentials, equity or profit share, depending on the industry. Get each piece separately.
 
 Eden's line: ask what they want, not what they make. Never ask for salary history where state law bars it (Washington, for example, restricts it), and if "how did you come up with that number" leads them to volunteer current pay, let it come from them.
 
@@ -70,7 +70,7 @@ Greg's process description is what makes the candidate trust you, because they a
 4. **A blinded profile.** For companies that want more, you send a blinded profile. You show the candidate exactly what it looks like first, and they tell you if it is blind enough.
 5. **Then you go from there.** "Does that sound like a good plan?"
 
-In a small construction market a profile can be identified by its projects alone. "Superintendent, 220-bed hospital, Boise, finished last year" names the person. Blind the details: project type and size range, not project names.
+In a small market or a narrow niche a profile can be identified by its details alone. "Controller, led the merger of the two biggest credit unions in Boise last year" names the person. Blind the details: type of work and size range, not deal, product or project names.
 
 ## Frameworks
 
@@ -108,15 +108,15 @@ In a small construction market a profile can be identified by its projects alone
 
 **Location**
 
-> Location matters to most people. Do you want to stay where you live? If so, how far is a reasonable drive to a jobsite? Let's pull up a map and draw it along the roads you'd actually take.
+> Location matters to most people. Do you want to stay where you live? If so, how far is a reasonable commute? Let's pull up a map and draw it along the roads you'd actually take.
 
 **Location: travel and relocation**
 
-> Would you travel for the right project, on per diem? For how long? And if you'd move, where would you honestly want to live?
+> Would you travel for the right role? How much, and for how long? And if you'd move, where would you honestly want to live?
 
 **Role**
 
-> Titles mean different things at every builder. Forget the title for a second. What do you want to be doing every day? What kind of project, what size, and how big a team?
+> Titles mean different things at every company. Forget the title for a second. What do you want to be doing every day? What kind of work, what size of business, and how big a team?
 
 **Marketable strengths**
 
@@ -124,7 +124,7 @@ In a small construction market a profile can be identified by its projects alone
 
 **Company**
 
-> What kind of company do you want to be part of: a national builder, a strong regional GC, a family-owned shop, or something in between? Any you'd love to join? Any you'd rather I never call?
+> What kind of company do you want to be part of: a national company, a strong regional player, a family-owned business, or something in between? Any you'd love to join? Any you'd rather I never call?
 
 **Money: start**
 
@@ -132,7 +132,7 @@ In a small construction market a profile can be identified by its projects alone
 
 **Money: clarify**
 
-> Is that total, or base? ... And how much of that would you want in base? How do you think about the truck allowance and bonus?
+> Is that total, or base? ... And how much of that would you want in base? How do you think about the bonus and any other pieces?
 
 **Money: the basis**
 
@@ -144,7 +144,7 @@ In a small construction market a profile can be identified by its projects alone
 
 **The spin script, Eden's version**
 
-> Based on what you've told me, here's what I'd suggest. We take a small number of people to market each year. Instead of waiting for the right job to be posted, we go to the builders on a list you approve and ask whether they'd make room for someone like you. I can't promise anyone creates a seat, but I'll ask the right people. It costs you nothing. Does that sound like something you'd want?
+> Based on what you've told me, here's what I'd suggest. We take a small number of people to market each year. Instead of waiting for the right job to be posted, we go to the companies on a list you approve and ask whether they'd make room for someone like you. I can't promise anyone creates a seat, but I'll ask the right people. It costs you nothing. Does that sound like something you'd want?
 
 **Explaining the process**
 
@@ -153,12 +153,12 @@ In a small construction market a profile can be identified by its projects alone
 ## Eden take
 
 - Score CLAMPS 0 to 5 during discovery and log it in Crelate. Greg's five areas map onto it.
-- Draw commute boundaries on a real map, and in construction add jobsite radius, travel and per diem.
-- Get total cash piece by piece: base, bonus, vehicle, per diem, profit share.
+- Draw commute boundaries on a real map, and add travel limits where the role involves travel.
+- Get total cash piece by piece: base, bonus, commission, allowances, equity or profit share.
 - Ask what they want, never what they make where the law bars it. Check the state.
 - Never ask about spouse, children, marital status, age, religion or health. Ask what would need to be true at home.
 - The candidate approves every company before you call it. This is matching, not selling.
-- Blind by project type and size range, not project name; small markets make people easy to identify.
+- Blind by type of work and size range, not deal, product or project name; small markets and narrow niches make people easy to identify.
 
 ## Pitfalls
 
@@ -167,7 +167,7 @@ In a small construction market a profile can be identified by its projects alone
 - Asking about current pay in a state that bars salary-history questions.
 - Promising that a company will create a role.
 - Calling companies before the candidate approved the list.
-- A "blinded" profile that names the hospital they just built.
+- A "blinded" profile that names the merger they just led.
 - Offering the service to someone who would only move for money and will take the counteroffer.
 
 ## Drill: Full discovery, scored
@@ -183,26 +183,26 @@ In a small construction market a profile can be identified by its projects alone
 ## Role-play
 
 - **You talk to:** candidate
-- **Setup:** Discovery call with a precon manager who answered your "happier" email. Run all five areas and the money sequence, decide MPC or STAR, and if it fits, offer the service and explain the process.
-- **Who the coach plays:** Priya (made up), precon manager at a large national GC's Seattle office, 9 years in, healthcare and life-science work. Thoughtful and precise. Gives a total-comp number first. Hidden: wants to lead precon at a smaller regional GC where she sits at the table with owners, would move only to Boise or Spokane, and has a firm floor about 8 percent above her first number.
+- **Setup:** Discovery call with an FP&A director who answered your "happier" email. Run all five areas and the money sequence, decide MPC or STAR, and if it fits, offer the service and explain the process.
+- **Who the coach plays:** Priya (made up), director of FP&A at a large national healthcare company's Seattle office, 9 years in, with strong M&A and budgeting work. Thoughtful and precise. Gives a total-comp number first. Hidden: wants to run finance as controller or VP of finance at a smaller regional company where she sits at the table with the CEO, would move only to Boise or Spokane, and has a firm floor about 8 percent above her first number.
 - **Your goal:** Complete discovery, find the floor, classify her correctly (STAR), and get agreement to the four-step process.
 - **Scored on:**
   - Covers all five areas in Greg's order
   - Runs the money sequence: total vs base, how did you come up with it, finds the floor
   - Does not ask current salary (Washington)
-  - Asks role, not title, and gets project types and size
+  - Asks role, not title, and gets the scope, company size and team
   - Classifies her as a STAR and explains why
   - Explains the four-step process and gets a clear yes
 
 ## Check yourself
 
-1. A PM says they want to be a "senior PM". What's the best next question?
-   - A. What does your current company pay senior PMs?
-   - B. What do you want to be doing day to day: what project types, size and team?
-   - C. How old were you when you became a PM?
+1. An IT manager says they want to be a "director". What's the best next question?
+   - A. What does your current company pay directors?
+   - B. What do you want to be doing day to day: what scope, company size and team?
+   - C. How old were you when you became a manager?
    - D. Would you take any senior title?
    - *Answer: B. Titles mislead. Greg asks for the work, not the label.*
-2. A superintendent says "I'd need $160K." What does Greg's sequence say next?
+2. A regional sales manager says "I'd need $160K." What does Greg's sequence say next?
    - A. That's too high.
    - B. Is that total or base?
    - C. What do you make now?
@@ -227,11 +227,11 @@ In a small construction market a profile can be identified by its projects alone
    - D. It isn't needed
    - *Answer: B. They own the list. We match, we don't sell.*
 6. Which blinded profile line is safest?
-   - A. Superintendent, built the new 220-bed hospital in Boise last year
-   - B. Superintendent, ground-up acute care hospital in the $200M to $300M range, Mountain West
-   - C. Superintendent at [GC name]
-   - D. Superintendent, lives on [street]
-   - *Answer: B. Type and range, not project name or employer.*
+   - A. Controller, led the merger of the two biggest credit unions in Boise last year
+   - B. Controller, led a bank merger in the $1B to $3B asset range, Mountain West
+   - C. Controller at [bank name]
+   - D. Controller, lives on [street]
+   - *Answer: B. Type and range, not deal name or employer.*
 7. Discovery shows a candidate would only move for 20 percent more money and loves their team. What should you do?
    - A. Market them hard anyway
    - B. Be honest that a counteroffer will likely keep them and hold off on the MPC service
@@ -260,12 +260,12 @@ In a small construction market a profile can be identified by its projects alone
 | Four process steps | Compile a list, candidate reviews it, confidential calls, blinded profile the candidate approves. |
 | Greg's five areas mapped to CLAMPS | Location to L, role to A, salary to M, company to P and S. |
 | Eden's home question | What would need to be true at home for a move to work? |
-| How to blind in a small market | Project type and size range, not project names or employer. |
+| How to blind in a small market | Type of work and size range, not deal, product or project names, or employer. |
 
 ## Trainer notes
 
 - Practise the money sequence in pairs until "and how did you come up with that number?" comes out without a pause. Greg stresses the no-hesitation delivery.
-- Put a real map on the screen and draw a commute boundary for a made-up superintendent living in Meridian. Show how a river or interstate changes it.
+- Put a real map on the screen and draw a commute boundary for a made-up plant manager living in Meridian. Show how a river or interstate changes it.
 - Bring two blinded profiles, one leaky and one clean, and have the room spot what gives the person away.
 - Pillar tie-in: Pillar 5, Transparency (no promises we can't keep) and the rule that prescription without diagnosis is malpractice.
 - Greg's PDF points to session 5 for the MPC and STAR tiers; teach b05 soon after this one.

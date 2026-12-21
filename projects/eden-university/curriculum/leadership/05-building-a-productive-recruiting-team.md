@@ -31,7 +31,7 @@ Eden's version is the same promise in our language: every JO we accept gets a co
 
 Greg's arithmetic: one dedicated caller making 200 recruiting calls a week for a 13-week quarter makes about 2,600 calls. Divide by the effort per search and one person gives you the horsepower to fully work dozens of searches a quarter.
 
-Run the same arithmetic on Eden's standard. A recruiter on 15 RPs a day makes 75 a week and about 975 a quarter. Divide that by the number of unique people a search needs, and you know roughly how many searches that recruiter can fully work. If the pod has more JOs than that, either the JOs are being under-worked or the pod needs more callers. Both are conversations for the Friday review.
+Run the same arithmetic on Eden's standard. A recruiter on 20 RPs a day makes 100 a week and about 1,300 a quarter. Divide that by the number of unique people a search needs, and you know roughly how many searches that recruiter can fully work. If the pod has more JOs than that, either the JOs are being under-worked or the pod needs more callers. Both are conversations for the Friday review.
 
 Greg's caution: one person gives you the horsepower, but only if you put them into a process. Small shops run on instinct. When you add people, the things you did instinctively have to be written down and passed on. At Eden that process is the Level 2 modules, the submittal packet, the Crelate funnel and the scorecard.
 
@@ -55,7 +55,7 @@ The most important skill a new recruiter has to master, Greg says, is cold-call 
 
 Greg's RP script has an introduction, four chapters and a closing question:
 
-- Introduction: your name, Eden, that you work with this title in this part of construction, how you came across them (only if true), and that you could use their help. Ask for a couple of minutes.
+- Introduction: your name, Eden, that you work with this title in this industry, how you came across them (only if true), and that you could use their help. Ask for a couple of minutes.
 - Chapter 1, Company sizzle: three or four things that make the client stand out.
 - Chapter 2, Features and benefits: how the company values and appreciates its people, beyond the benefits package.
 - Chapter 3, The role: the scope they would own.
@@ -147,9 +147,9 @@ At Eden this is servicing clients (4.10) and the review pack: a weekly update to
 
 ## Words to use
 
-**RP introduction to a superintendent at work**
+**RP introduction to a controller at work**
 
-> Hi Sam, this is Alex with Eden. We work with superintendents on commercial and healthcare work around Boise. I'm calling because I could use your help with something. Have you got a couple of minutes?
+> Hi Sam, this is Alex with Eden. We work with finance leaders at manufacturers and distributors around Boise. I'm calling because I could use your help with something. Have you got a couple of minutes?
 
 **The closing question and the test**
 
@@ -193,7 +193,7 @@ At Eden this is servicing clients (4.10) and the review pack: a weekly update to
 
 **You are talking to:** pod member (coaching conversation)
 
-**Setup:** It is Monday. Your newer recruiter missed Friday's scorecard. Crelate shows 41 RPs last week against a standard of 75, and two candidates they screened themselves and sent straight to a client without a packet. The client called you confused about one of them.
+**Setup:** It is Monday. Your newer recruiter missed Friday's scorecard. Crelate shows 41 RPs last week against a standard of 100, and two candidates they screened themselves and sent straight to a client without a packet. The client called you confused about one of them.
 
 **Who Claude plays:** Taylor (made up), Level 3 recruiter, five months in, Vancouver. Eager, wants to close deals, thinks RPs are beneath them now. Hidden: skipped the scorecard because the numbers looked bad; spent most of Thursday and Friday on the two screens. Will get defensive if they feel accused, and will open up if asked what they are trying to achieve.
 
@@ -204,7 +204,7 @@ At Eden this is servicing clients (4.10) and the review pack: a weekly update to
 - Names the missed scorecard and the packet issue directly and kindly
 - Asks what Taylor is trying to achieve before correcting
 - Explains Greg's Recruit-stage logic and the arc in plain terms
-- Agrees a specific RP plan (15 a day, on track by noon) and a scorecard on time this Friday
+- Agrees a specific RP plan (20 a day, on track by noon) and a scorecard on time this Friday
 - Offers a path: listen in on two screens this week and run the five questions
 - Agrees how the confused client will be handled, and who calls them
 - Keeps it to work: no questions about personal life or health

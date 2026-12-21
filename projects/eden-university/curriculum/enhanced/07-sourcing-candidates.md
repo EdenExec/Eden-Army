@@ -9,13 +9,13 @@
 
 ## Summary
 
-After this lesson you can build a full sourcing plan for a construction JO before you make your first RP. You will define the target with Greg Doersching's Skills, Industry and Geography model, build a competitor map of 15 to 20 companies and two titles at each, write Boolean and X-ray strings that find the people who never post a resume, and turn it all into a call list of 60 to 90 names worked in priority order.
+After this lesson you can build a full sourcing plan for any JO before you make your first RP. You will define the target with Greg Doersching's Skills, Industry and Geography model, build a competitor map of 15 to 20 companies and two titles at each, write Boolean and X-ray strings that find the people who never post a resume, and turn it all into a call list of 60 to 90 names worked in priority order.
 
 ## Why this matters on an Eden desk
 
-The best superintendents, PMs and precon leaders in our markets are not looking. They are on a jobsite at 6 a.m., they do not have an updated LinkedIn, and they would never post a resume. That is who our clients pay us to find. A recruiter who sources from job boards and open-to-work badges gets the same names every other agency and internal recruiter already called. Sourcing is where Eden earns the fee: knowing every name at every competitor, role by role, so when a JO lands you already own the depth chart.
+The best plant managers, controllers and nurse leaders in our markets are not looking. They are on the floor at 6 a.m. or closing the books at 9 p.m., they do not have an updated LinkedIn, and they would never post a resume. That is who our clients pay us to find. A recruiter who sources from job boards and open-to-work badges gets the same names every other agency and internal recruiter already called. Sourcing is where Eden earns the fee: knowing every name at every competitor, role by role, so when a JO lands you already own the depth chart.
 
-## 1. Who we are looking for: passive, offline, construction people
+## 1. Who we are looking for: passive, offline people
 
 
 Greg divides candidates into three kinds:
@@ -24,7 +24,7 @@ Greg divides candidates into three kinds:
 - **Selectively active:** unhappy in their role and open to a change, but they hand-pick where their resume goes. They do not post it.
 - **Passive:** satisfied where they are, not thinking about a move at all.
 
-Eden's targets are the passive and the selectively active, and especially the offline ones: the general superintendent whose LinkedIn was last touched in 2017, the MEP project manager who only answers a phone call from someone who knows the trade. We call the opposite **digital rentals**: people visibly open to work on boards and LinkedIn, who every recruiter in the region is already shopping. A digital rental is not automatically a bad candidate, but they are not why a GC pays a fee, and they rarely become the MPC that moves a client up the pyramid.
+Eden's targets are the passive and the selectively active, and especially the offline ones: the plant manager whose LinkedIn was last touched in 2017, the controller who only answers a phone call from someone who knows the work. We call the opposite **digital rentals**: people visibly open to work on boards and LinkedIn, who every recruiter in the region is already shopping. A digital rental is not automatically a bad candidate, but they are not why a client pays a fee, and they rarely become the MPC that moves a client up the pyramid.
 
 Greg's own pipeline agrees. When he does use a resume board, he prefers people whose last activity was 3 to 12 months ago, not this week. They have stopped being shopped, and they may have landed somewhere and be ready to hear from you a year later.
 
@@ -34,30 +34,30 @@ Greg's own pipeline agrees. When he does use a resume board, he prefers people w
 
 Greg defines a strong candidate by three overlapping circles:
 
-1. **Skills:** they have done this job. Superintendent for superintendent, estimator for estimator.
-2. **Industry:** where they built those skills. In construction this is the sector and the side of the table: GC, self-perform sub or owner; healthcare, multifamily, data center, heavy civil.
+1. **Skills:** they have done this job. Plant manager for plant manager, controller for controller.
+2. **Industry:** where they built those skills. This is the sector, and often the side of the table: a bank or the firm that audits it, a manufacturer or its supplier, a hospital or a clinic group, a software vendor or its customer.
 3. **Geography:** clients want people close to home.
 
 He numbers the overlaps:
 
-- **Area 1, all three:** the candidates a client cannot ignore. A senior superintendent who has run ground-up hospital work for a competing GC 20 minutes from your client's office.
-- **Area 2, skills and industry but not geography:** where you search when the client will relocate. A data center superintendent in Phoenix for a mission-critical GC in the Treasure Valley.
-- **Area 3, skills and geography but not industry:** where you search when the client will not relocate. A local superintendent who has run big multifamily but not healthcare.
-- **Area 4, industry and geography without the skills:** the dead zone. A great project engineer is not a superintendent. Searching outside the skill set is never what the client pays us for.
+- **Area 1, all three:** the candidates a client cannot ignore. A controller who has run the close at a competing regional bank 20 minutes from your client's office.
+- **Area 2, skills and industry but not geography:** where you search when the client will relocate. A cold-chain warehouse manager in Phoenix for a refrigerated logistics firm in the Treasure Valley.
+- **Area 3, skills and geography but not industry:** where you search when the client will not relocate. A local controller who has run a big manufacturer's books but never a bank's.
+- **Area 4, industry and geography without the skills:** the dead zone. A great staff accountant is not a controller. Searching outside the skill set is never what the client pays us for.
 
-Construction adds a wrinkle: many field leaders travel. A superintendent who lives in Boise and has spent three years on jobs in Nevada may be in Area 1 for a Boise GC. Ask where they live, not just where their last job was.
+Some roles add a wrinkle: field sales, regional operations and other travel-heavy seats. A regional manager who lives in Boise and has spent three years covering Nevada may be in Area 1 for a Boise client. Ask where they live, not just where their last job was.
 
 
 ## 3. Know what clients really want
 
 
-Greg lists three hiring realities. They hold in construction.
+Greg lists three hiring realities. They hold in every industry.
 
-1. **Clients get most excited about people from their direct competitors.** People who left a competitor 2 to 5 years ago are almost as attractive. When a VP of operations at a healthcare GC sees a superintendent from the GC they lost the last hospital bid to, you have their attention.
-2. **Clients want people who can hit the ground running.** The skills and industry combination matters more than geography. A data center superintendent from another market beats a local warehouse superintendent for a mission-critical job.
-3. **Clients would often rather hire at the low end of the range** and accept a slightly longer learning curve than pay top of range for more experience. A strong assistant superintendent ready to step up can beat a superintendent at the ceiling.
+1. **Clients get most excited about people from their direct competitors.** People who left a competitor 2 to 5 years ago are almost as attractive. When a VP of sales sees a sales director from the distributor that just took their biggest account, you have their attention.
+2. **Clients want people who can hit the ground running.** The skills and industry combination matters more than geography. A cold-chain warehouse manager from another market beats a local dry-goods manager for a refrigerated operation.
+3. **Clients would often rather hire at the low end of the range** and accept a slightly longer learning curve than pay top of range for more experience. A strong assistant controller ready to step up can beat a controller at the ceiling.
 
-So you always start with the competitors. And you always ask at intake: "Which companies do you like hiring from? Who do you lose bids to? Who has the people you wish you had?" Greg puts asking the client first on his company priority list. They will tell you, and it goes straight onto the competitor map.
+So you always start with the competitors. And you always ask at intake: "Which companies do you like hiring from? Who do you lose business to? Who has the people you wish you had?" Greg puts asking the client first on his company priority list. They will tell you, and it goes straight onto the competitor map.
 
 
 ## 4. The competitor map
@@ -71,16 +71,16 @@ This is the core of Greg's pipeline and Eden's chapter 3.3.
 
 Also capture anyone who held those roles at those companies in the last seven years. They are now somewhere else, and often somewhere better.
 
-For a senior PM search at a commercial GC, your map might list 18 regional GCs, each with their senior PMs and PMs, plus the people who left those seats since 2019. For an estimating search, map the GCs' chief estimators and senior estimators, and the MEP subs' estimators who know the trade cold.
+For a controller search at a regional bank, your map might list 18 banks and credit unions, each with their controller and assistant controller, plus the people who left those seats since 2019. For a nurse manager search, map the hospitals' nurse managers and charge nurses on the same type of unit, and the clinic groups' leaders who know the specialty cold.
 
 **Where the companies come from,** in Greg's priority order:
 1. **Ask the client.** They know who they compete with and who they like.
 2. **Your own database.** Look at the resumes of your best-fit candidates and note every employer, current and past.
-3. **A company directory.** Greg used ReferenceUSA, searchable by product, industry code and geography. At Eden that is ZoomInfo and the industry lists: the local business journal's top contractors, AGC and ABC chapter member and award lists, ENR regional rankings.
+3. **A company directory.** Greg used ReferenceUSA, searchable by product, industry code and geography. At Eden that is ZoomInfo and the industry lists: the local business journal's book of lists, trade association member and award lists, and industry rankings.
 4. **The client's LinkedIn company page:** where its people worked before.
 5. **The profiles of people previously hired into this seat:** which companies did they come from?
 
-**Find the person who has the job now.** Greg's favorite move: take a great candidate's old company and find who holds that job today. If your diamond superintendent left a GC two years ago, whoever replaced them was hired to the same standard.
+**Find the person who has the job now.** Greg's favorite move: take a great candidate's old company and find who holds that job today. If your diamond controller left a bank two years ago, whoever replaced them was hired to the same standard.
 
 At Eden the competitor map is the depth chart's raw material. Every name you find goes into Crelate under the company, by role. That is the Name Game: when the next JO comes, you already own the names.
 
@@ -101,22 +101,22 @@ Those lists become your strings.
 
 **Boolean basics.** AND narrows, OR widens, NOT removes, quotes keep a phrase together, parentheses group the ORs.
 
-- Titles: ("superintendent" OR "site superintendent" OR "project superintendent" OR "general superintendent")
-- Industry: (hospital OR healthcare OR "medical office" OR "acute care" OR ICRA)
-- Remove noise: NOT (assistant OR intern OR "property manager")
-- Together: ("superintendent" OR "project superintendent") AND (hospital OR healthcare OR ICRA) NOT (assistant OR intern)
+- Titles: ("controller" OR "financial controller" OR "corporate controller" OR "director of accounting")
+- Industry: (bank OR banking OR "credit union" OR "financial institution")
+- Remove noise: NOT (assistant OR intern OR "air traffic")
+- Together: ("controller" OR "financial controller") AND (bank OR "credit union") NOT (assistant OR intern)
 
-Build the one-rung-below string separately: ("assistant superintendent" OR "field engineer") AND (healthcare OR hospital).
+Build the one-rung-below string separately: ("assistant controller" OR "accounting manager") AND (bank OR "credit union").
 
-**X-ray** means using Google to search inside one site: site:linkedin.com/in ("project superintendent" OR "superintendent") ("data center" OR "mission critical") Boise. X-ray finds profiles the platform's own search hides behind limits, and it works on other sites too:
-- GC websites' team and project pages, which name superintendents and PMs
-- project award announcements and groundbreaking press releases
+**X-ray** means using Google to search inside one site: site:linkedin.com/in ("plant manager" OR "operations manager") ("food manufacturing" OR "food processing") Boise. X-ray finds profiles the platform's own search hides behind limits, and it works on other sites too:
+- company websites' leadership and team pages, which name managers and directors
+- press releases on promotions, new plants, new contracts and openings
 - association award lists and conference speaker pages
-- the local business journal's project coverage
+- the local business journal's people-on-the-move coverage
 
 Search engines change how they handle these operators, so test a string and adjust it.
 
-Greg's warning: **LinkedIn is not a resume database.** Many of the best field people barely use it. A profile tells you a name, a company and a rough title. It is a lead for a phone call, not a qualified candidate. The real work happens on the RP.
+Greg's warning: **LinkedIn is not a resume database.** Many of the best people in operations, healthcare and finance barely use it. A profile tells you a name, a company and a rough title. It is a lead for a phone call, not a qualified candidate. The real work happens on the RP.
 
 
 ## 6. Greg's Master Recruiting Strategy, the Eden way
@@ -135,14 +135,14 @@ At Eden, posting is a minor lane, because posted jobs mostly attract digital ren
 
 **Step 2: email your own database twice.**
 - **Blast 1, on-target:** people at the right level, by core skill, industry and title keywords, and a zip and radius unless relocation is offered.
-- **Blast 2, "who do you know":** people too senior for the role who know the people who fit. A VP of operations will not take a PM job, but they know every good PM they ever worked with. Ask for help, attach the description, and make it easy to forward.
+- **Blast 2, "who do you know":** people too senior for the role who know the people who fit. A CFO will not take a controller job, but they know every good controller they ever worked with. Ask for help, attach the description, and make it easy to forward.
 
 **Step 3: build a call list of 60 to 90 names.**
 - 20 to 30 from your own database: diamond candidates first (the most unique keyword plus industry plus title), then Greg's boss's-alma-mater search (people from the hiring manager's school, in the industry, at the right title)
 - 20 to 30 from LinkedIn and X-ray: the top 15 competitors, closest in geography and type of work
 - 20 to 30 from paid databases: fresh profiles first (15 at most), then old diamond profiles (15 at most)
 
-At Eden the order is competitor map first, then your own Crelate database and the Name Game, then referrals from Blast 2 and from RPs, then everything else. The list feeds your Power Hours. At 15 RPs a day, a 75-name list is one full week of calling on a single JO.
+At Eden the order is competitor map first, then your own Crelate database and the Name Game, then referrals from Blast 2 and from RPs, then everything else. The list feeds your Power Hours. At 20 RPs a day, a 100-name list is one full week of calling on a single JO.
 
 
 ## 7. Turning a list into RPs
@@ -153,9 +153,9 @@ Sourcing is not finished when the list exists. It is finished when the names are
 - Every company from the map goes into Crelate. Every name goes under its company and role. Missing names are gaps to fill.
 - Sort the list: Area 1 first, then Area 2 or 3 depending on whether the client relocates.
 - Work it in Power Hours. Log every RP.
-- Ask every RP who does not fit, "Who's the best superintendent you've ever worked with?" Each RP should give you at least one new name.
+- Ask every RP who does not fit, "Who's the best person in this seat you've ever worked with?" Each RP should give you at least one new name.
 - Bounce-backs are leads. Greg points out that an email that bounces usually means the person left the company. Find where they went, and find who replaced them.
-- Watch the news sweep. A GC that just lost a big job or a leadership change is a map full of selectively active people.
+- Watch the news sweep. A company that just lost a big contract or changed leaders is a map full of selectively active people.
 
 Every name you add makes the next JO faster. That is how you become the niche expert.
 
@@ -215,33 +215,33 @@ Every name you add makes the next JO faster. That is how you become the niche ex
 
 **Intake: getting the competitor list from the client**
 
-> Which companies do you like hiring from? Who do you lose bids to? If you could hire one person from any competitor, who would it be and from where?
+> Which companies do you like hiring from? Who do you lose business to? If you could hire one person from any competitor, who would it be and from where?
 
 **Email to an on-target candidate**
 
-> I'm working on a senior superintendent search for a healthcare GC in the Treasure Valley, and with your hospital work I thought it might be worth a look. The one-page summary is attached. If you want to hear more, here's my calendar for a 15-minute call. If it's not for you, I'd value a name of someone it might fit.
+> I'm working on a nurse manager search for a hospital system in the Treasure Valley, and with your ICU leadership I thought it might be worth a look. The one-page summary is attached. If you want to hear more, here's my calendar for a 15-minute call. If it's not for you, I'd value a name of someone it might fit.
 
 **'Who do you know' email to a senior leader**
 
-> I could use your help. I'm searching for a senior project manager for a commercial GC. It's probably not the right role for you, but you've worked with more good PMs than almost anyone I know. The summary is attached. If someone comes to mind, feel free to forward it, or send me a name.
+> I could use your help. I'm searching for a senior software engineer for a SaaS company. It's probably not the right role for you, but you've worked with more good engineers than almost anyone I know. The summary is attached. If someone comes to mind, feel free to forward it, or send me a name.
 
 **Asking every RP for a referral**
 
-> Sounds like this one isn't for you, and that's fine. Who's the best superintendent you've ever worked with? Where are they now?
+> Sounds like this one isn't for you, and that's fine. Who's the best plant manager you've ever worked with? Where are they now?
 
 **Calling the person who replaced a diamond candidate**
 
-> I've heard good things about the field team at your company and I'm calling the people who run the hospital work there. Do you have five minutes, or is after six better?
+> I've heard good things about the finance team at your bank and I'm calling the people who run the close there. Do you have five minutes, or is after six better?
 
 ## Eden take
 
-- Eden targets passive, offline construction people, not digital rentals who are open to work and already being shopped by everyone.
+- Eden targets passive, offline people, not digital rentals who are open to work and already being shopped by everyone.
 - Posting is a minor lane at Eden. The attraction-based description earns its keep as the one-pager attached to RP follow-ups.
 - The competitor map is Eden chapter 3.3 and the raw material of the depth chart. Every name goes into Crelate by company and role.
-- Eden adds Boolean and X-ray to Greg's process so you can find field people who never post a resume. LinkedIn finds a name; the RP qualifies.
-- Swap ReferenceUSA for ZoomInfo and construction lists: business journal top contractors, AGC and ABC chapter lists, regional ENR rankings, project press releases.
+- Eden adds Boolean and X-ray to Greg's process so you can find people who never post a resume. LinkedIn finds a name; the RP qualifies.
+- Swap ReferenceUSA for ZoomInfo and industry lists: the business journal's book of lists, trade association member and award lists, industry rankings, press releases.
 - Every RP should end with a referral ask. Bounce-backs and news sweeps are leads.
-- Call the list in Power Hours at 15 RPs a day. A 75-name list is one week of calling on one JO.
+- Call the list in Power Hours at 20 RPs a day. A 100-name list is one week of calling on one JO.
 - Say 'exclusive' or 'retained' only when it is true, and name the client only with their permission.
 
 ## Pitfalls
@@ -253,7 +253,7 @@ Every name you add makes the next JO faster. That is how you become the niche ex
 - Writing a posting or email that lists requirements instead of what is in it for the candidate.
 - Calling 'exclusive search' a search that isn't, or naming the client in a blast without permission.
 - Building a list and not logging the names in Crelate, so the next JO starts from zero.
-- Forgetting that field leaders travel. Ask where they live, not just where their last job was.
+- Forgetting that regional and field roles travel. Ask where they live, not just where their last job was.
 
 ## Drill: Build one competitor map and one string
 
@@ -268,28 +268,28 @@ Every name you add makes the next JO faster. That is how you become the niche ex
 ## Role-play: candidate
 
 - **Role:** candidate
-- **Setup:** You are sourcing a project superintendent for a multifamily GC in the Portland and Vancouver, WA area. You are calling a general superintendent from your competitor map. He is too senior for the role. Your aim is a 'who do you know' conversation that ends with names, and to put him in Crelate as a future candidate for a GM or VP search.
-- **Persona:** Ray Ostrander (made up), general superintendent at a regional multifamily GC, 25 years in the field. Gruff at first, busy, suspicious of recruiters because they always pitch him jobs below his level. Warms up if you respect his time and know the work. He knows three strong project superintendents, one of whom is frustrated because his company keeps sending him to travel jobs. He will not give names until he trusts you won't burn them.
+- **Setup:** You are sourcing a senior software engineer for a healthcare software company in the Portland and Vancouver, WA area. You are calling a VP of engineering from your competitor map. He is too senior for the role. Your aim is a 'who do you know' conversation that ends with names, and to put him in Crelate as a future candidate for a GM or VP search.
+- **Persona:** Ray Ostrander (made up), VP of engineering at a mid-size software company, 25 years in the industry. Gruff at first, busy, suspicious of recruiters because they always pitch him jobs below his level. Warms up if you respect his time and know the work. He knows three strong senior engineers, one of whom is frustrated because his company keeps moving him between teams. He will not give names until he trusts you won't burn them.
 - **Goal:** Earn trust quickly, get at least two referrals with context, and learn what would move him someday.
 - **Scored on:**
   - Opens honestly and says up front this role is probably below his level
   - Asks for help rather than pitching
-  - Shows knowledge of multifamily work (podium, wood frame, unit counts)
-  - Asks who the best superintendents he has worked with are, and where they are now
+  - Shows knowledge of the work (the tech stack, team size, what they ship)
+  - Asks who the best engineers he has worked with are, and where they are now
   - Promises discretion on referrals and means it
   - Learns at least one CLAMPS signal for him for the future
   - Logs a plan for follow-up in Crelate
 
 ## Check yourself
 
-1. You take a JO for a data center superintendent at a GC that will pay relocation. Where should most of your early search go?
-   - **Area 2: data center superintendents in other markets**
-   - Area 4: local data center project engineers
+1. You take a JO for a cold-chain warehouse manager at a logistics firm that will pay relocation. Where should most of your early search go?
+   - **Area 2: cold-chain warehouse managers in other markets**
+   - Area 4: local cold-chain warehouse clerks
    - Job board applicants in the metro
-   - Area 3: local superintendents from any sector
+   - Area 3: local warehouse managers from any sector
    - *Why:* With relocation, skills plus industry matter more than geography. Area 2 is where you search.
 
-2. Which is the strongest first source for a senior PM search?
+2. Which is the strongest first source for a VP of sales search?
    - A job board posting
    - Open-to-work profiles on LinkedIn
    - **The client's direct competitors and the people who left them recently**
@@ -308,19 +308,19 @@ Every name you add makes the next JO faster. That is how you become the niche ex
    - **Someone visibly open to work whom every recruiter is already shopping**
    - A candidate found through X-ray
    - A candidate from a paid database
-   - *Why:* Eden targets passive, offline people. Digital rentals are not why a GC pays a fee.
+   - *Why:* Eden targets passive, offline people. Digital rentals are not why a client pays a fee.
 
-5. Which string finds healthcare superintendents and removes assistants?
-   - "superintendent healthcare" AND assistant
-   - superintendent AND hospital AND healthcare AND ICRA AND assistant
-   - superintendent OR healthcare OR assistant
-   - **("superintendent" OR "project superintendent") AND (hospital OR healthcare) NOT assistant**
+5. Which string finds bank controllers and removes assistants?
+   - "controller bank" AND assistant
+   - controller AND bank AND banking AND "credit union" AND assistant
+   - controller OR bank OR assistant
+   - **("controller" OR "financial controller") AND (bank OR "credit union") NOT assistant**
    - *Why:* OR widens within a group, AND joins groups, NOT removes noise.
 
-6. A great superintendent you placed two years ago left a regional GC. What is Greg's sourcing move?
+6. A great controller you placed two years ago left a regional bank. What is Greg's sourcing move?
    - **Find who holds that job at the old company now**
-   - Ask the placed superintendent to come back on the market
-   - Post the role on the GC's local job board
+   - Ask the placed controller to come back on the market
+   - Post the role on the bank's local job board
    - Nothing; that company is now a client
    - *Why:* Whoever replaced a diamond candidate was hired to the same standard.
 
@@ -328,7 +328,7 @@ Every name you add makes the next JO faster. That is how you become the niche ex
    - It only has active candidates
    - Its search does not support Boolean
    - It is too expensive
-   - **Profiles are a lead for a call, not a qualified candidate, and many field people barely use it**
+   - **Profiles are a lead for a call, not a qualified candidate, and many of the best people barely use it**
    - *Why:* A profile gives a name and a company. The RP does the qualifying.
 
 8. What is a job posting for, in Greg's model?
@@ -341,7 +341,7 @@ Every name you add makes the next JO faster. That is how you become the niche ex
 ## Flashcards
 
 - **Greg's three kinds of candidates:** Active, selectively active, passive.
-- **Eden's sourcing target:** Passive, offline construction people, not digital rentals who are open to work.
+- **Eden's sourcing target:** Passive, offline people, not digital rentals who are open to work.
 - **Skills, Industry, Geography: Area 1:** All three. The candidates a client cannot ignore.
 - **Area 4:** Industry and geography without the skills. The dead zone. Never source there.
 - **Greg's three hiring realities:** Competitors' people first (and those who left 2 to 5 years ago); hit the ground running; low end of range with a learning curve is often preferred.
@@ -360,7 +360,7 @@ Every name you add makes the next JO faster. That is how you become the niche ex
 - Have each trainee write their Boolean strings and test them in front of you. Most first strings are too narrow (one title) or have no NOT clause.
 - Search engines change how they handle site: and quoted phrases. Re-test the X-ray examples before each class.
 - Tie this lesson to the Name Game and the depth chart. The goal is that no JO in our niche ever starts from an empty list.
-- Greg's original examples are cheese plants and maintenance managers. Every example in class should be a GC, a sub or an owner.
+- Greg's original examples are cheese plants and maintenance managers. Rotate class examples across industries; sector specifics belong in the sector deep dives.
 - Reinforce the digital rentals stance with a scorecard autopsy: where did last quarter's placements come from?
 
 ## Flags

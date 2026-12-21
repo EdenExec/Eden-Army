@@ -10,7 +10,7 @@ You'll know why, when and with whom references are checked, how to run Greg's Co
 
 ## Why it matters on an Eden desk
 
-A reference is the last independent voice before a client trusts us with a hire. Done well, it confirms the superintendent we're representing is the superintendent we think he is, it hands the hiring authority real proof (schedules recovered, punch lists closed, crews kept), and it tests the candidate's interest. Done badly, or not at all, it's how a bad hire with our name on it gets through. And reference contacts are some of the warmest names in construction: owners' reps, project executives and supers who already respect the candidate.
+A reference is the last independent voice before a client trusts us with a hire. Done well, it confirms the candidate we're representing is the person we think they are, it hands the hiring authority real proof (costs cut, deadlines recovered, teams kept), and it tests the candidate's interest. Done badly, or not at all, it's how a bad hire with our name on it gets through. And reference contacts are some of the warmest names in any market: former bosses, clients and peers who already respect the candidate.
 
 ## Why check references (Greg's five reasons)
 
@@ -33,12 +33,12 @@ Greg gives two windows: before you present the candidate, or later, after the fi
 - **Before you market a candidate as an MPC:** a quick Condensed check (one or two references) is good practice, so your name only goes behind people worth endorsing. This is optional and depends on the deal.
 - **At the offer stage:** the hiring authority calls the references. The candidate moves to the 'references' stage in Crelate. Our job is to send the hiring authority the contacts, a short guide (Greg's six areas below), and to collect the feedback.
 
-Why the hiring authority? A VP of operations who hears a former project executive say 'she recovered six weeks on that hospital' believes it far more than when we say it. It also keeps the client owning the hiring decision.
+Why the hiring authority? A CFO who hears a former boss say 'she got the month-end close down from twelve days to five' believes it far more than when we say it. It also keeps the client owning the hiring decision.
 
 ## Who to call, and who not to
 
 - **Never call the current employer** unless the candidate gives explicit permission. One careless call can cost someone their job.
-- **Most useful:** former managers (a former PM or project executive for a super), past co-workers, past clients (an owner's rep or a developer's construction manager), and former direct reports (an assistant super or project engineer they ran).
+- **Most useful:** former managers (the people they reported to), past co-workers, past clients or customers (the buyer at a key account, say), and former direct reports (someone they hired, trained or led).
 - **Only references the candidate gave you.** Calling people the candidate didn't name (backdoor references) is a legal and trust risk. Laws vary by state and country.
 - If you want a different angle, ask the candidate or the reference for another name. Don't go around them.
 
@@ -54,7 +54,7 @@ For a preliminary check: confirming someone is worth endorsing and getting a few
 6. **Close.** This was a preliminary check. Later in the process, I or the client may want to follow up. Are you open to that? What's the best email?
 7. **Walk away without pitching.** Thank them, say you'll send a short note, and that you'd like to learn where they and their company are headed once this search is done. Greg's point: when you don't recruit or market on the reference call, the reference values your time more, and the follow-up call is warmer.
 
-In construction, 'make, save, improve' sounds like: won the next job for the GC because the owner trusted him, recovered a schedule, cut rework, fixed the closeout process, kept a crew through a hard summer.
+Across industries, 'make, save, improve' sounds like: grew a key account by 20 percent, cut scrap on a production line, shortened a hospital unit's discharge time, fixed a slow month-end close, kept a team together through a hard year.
 
 ## The Complete Reference Check: six areas
 
@@ -68,28 +68,28 @@ Rules for the conversation: avoid yes or no questions; ask open questions that l
 
 The six areas, with a starter question each:
 1. **Opening:** 'How long did you work together, and what was the reporting relationship?' Confirm dates, title and scope.
-2. **Management style:** 'How did he run his crews and subs? More leader or more manager, and why?'
-3. **Soft skills:** 'How did he handle conflict, with an owner's rep or a sub, say? Can you give me an example?'
-4. **Impact:** 'What was his biggest accomplishment on your projects?'
+2. **Management style:** 'How did he run his team? More leader or more manager, and why?'
+3. **Soft skills:** 'How did he handle conflict, with a difficult customer or another department, say? Can you give me an example?'
+4. **Impact:** 'What was his biggest accomplishment while you worked together?'
 5. **Strengths and weaknesses:** 'Nobody's perfect. What should he keep developing? Where did he need the most support?'
-6. **Alignment and closing:** 'He's being considered for a general super role over three ground-up multifamily jobs. Is that a fit? What would he need to succeed? Would you hire him again? Is there anything we haven't covered that matters for this decision?'
+6. **Alignment and closing:** 'He's being considered for a regional operations director role over three distribution centers. Is that a fit? What would he need to succeed? Would you hire him again? Is there anything we haven't covered that matters for this decision?'
 
 ## Turning vague answers into evidence
 
 References often give pleasant, empty answers. Greg's exercise is to drill each one.
 
-- 'She was one of the hardest workers we had.' Ask: 'What did that look like on a typical week? Can you give me an example from a specific job?'
+- 'She was one of the hardest workers we had.' Ask: 'What did that look like on a typical week? Can you give me an example from a specific project?'
 - 'I'd hire him again.' Ask: 'For what role, and why? Is there a role you wouldn't put him in?'
-- 'She didn't need much direction; kept to herself.' Ask: 'How did she keep you and the team updated? How did she work with the field or the subs?'
+- 'She didn't need much direction; kept to herself.' Ask: 'How did she keep you updated? How did she work with other teams?'
 - 'We never had any issues with him.' Ask: 'What was he best at? What would have made him even better?'
 
-Write down the exact words of the best answers. A quote from a former project executive goes straight into the submittal packet or the offer-stage update to the client (with the reference's permission).
+Write down the exact words of the best answers. A quote from a former boss goes straight into the submittal packet or the offer-stage update to the client (with the reference's permission).
 
 ## When a reference comes back lukewarm or negative
 
 Don't pull the candidate straight away. Greg's next steps:
 
-1. **Analyse relevance.** Does the concern matter for this role? A precon manager who was 'not great in the field' may be exactly right for a precon seat.
+1. **Analyse relevance.** Does the concern matter for this role? A financial analyst who was 'not great in front of customers' may be exactly right for a role that rarely meets them.
 2. **Check more references.** One voice isn't a verdict. Look for a pattern.
 3. **Address it with the candidate first.** Give them the chance to explain before anything reaches the client.
 4. **Keep a balanced perspective.** You're building a long career in this industry. Protect the client, protect the candidate's dignity, and protect your own name.
@@ -144,7 +144,7 @@ At Eden, if a reference surfaces something that changes the match against the hi
 
 **Collecting references at the screen**
 
-> Before we go further, give me three professional references: someone you reported to, a client or owner's rep, and someone who reported to you. Nobody at your current company unless you're comfortable. Can you give each of them a heads-up that they may hear from me or a hiring manager?
+> Before we go further, give me three professional references: someone you reported to, a client or customer, and someone who reported to you. Nobody at your current company unless you're comfortable. Can you give each of them a heads-up that they may hear from me or a hiring manager?
 
 **Condensed check: introduction**
 
@@ -152,11 +152,11 @@ At Eden, if a reference surfaces something that changes the match against the hi
 
 **Condensed check: the core question**
 
-> Everyone we place, in any role, is hired to make the company money, save it money, or improve a process. While Chris ran your jobs, is there anything he did that stands out in any of those three?
+> Everyone we place, in any role, is hired to make the company money, save it money, or improve a process. While Chris ran your plant, is there anything he did that stands out in any of those three?
 
 **Condensed check: the number one reason**
 
-> If I were presenting Chris to you, what's the single biggest reason you'd want him over another super with a similar resume?
+> If I were presenting Chris to you, what's the single biggest reason you'd want him over another plant manager with a similar resume?
 
 **Condensed check: close without pitching**
 
@@ -168,7 +168,7 @@ At Eden, if a reference surfaces something that changes the match against the hi
 
 **Addressing a lukewarm reference with the candidate**
 
-> One of your references said the closeout on the Meridian job dragged. Before I think about what it means, tell me what happened there.
+> One of your references said the Meridian product launch slipped. Before I think about what it means, tell me what happened there.
 
 ## Eden take
 
@@ -176,7 +176,7 @@ At Eden, if a reference surfaces something that changes the match against the hi
 - The hiring authority calls the references at offer stage. We supply the contacts, the six-area guide, and the debrief afterwards.
 - Use a Condensed check before marketing someone as an MPC when the deal warrants it. Your name goes behind every candidate you present.
 - References are warm names. Add each one to Crelate and to the right depth chart. Follow up after the search, not on the reference call.
-- Translate 'make, save, improve' into construction: schedule recovered, rework cut, owner kept, crew retained, closeout fixed, safety record.
+- Translate 'make, save, improve' into the candidate's world: revenue grown, costs cut, customers kept, team retained, a process fixed, a safety or quality record.
 - A reference quote is proof. With permission, it belongs in the submittal packet or the offer-stage update to the client.
 - If a reference changes the match against the must-dos, tell the client. Transparency beats a fee.
 
@@ -193,7 +193,7 @@ At Eden, if a reference surfaces something that changes the match against the hi
 
 ## Drill: One Condensed check, one client guide
 
-1. Pick a candidate you're about to market (for example a senior superintendent on ground-up multifamily).
+1. Pick a candidate you're about to market (for example a senior software engineer at a SaaS company).
 2. Confirm their three reference contacts are in Crelate. If not, get them today.
 3. Run a Condensed check on one reference, aiming for one quantified example of make, save or improve.
 4. Write the best quote word for word.
@@ -204,9 +204,9 @@ At Eden, if a reference surfaces something that changes the match against the hi
 
 ## Role-play
 
-**You face:** the reference. You're running a Condensed Reference Check before marketing a superintendent as an MPC. The candidate gave this reference and told him you'd call.
+**You face:** the reference. You're running a Condensed Reference Check before marketing a plant manager as an MPC. The candidate gave this reference and told him you'd call.
 
-**Persona:** Rick Dalton (made up), project executive at a mid-size commercial GC in Spokane, worked above the candidate for four years on medical office and tilt-up jobs. Friendly but busy, answers in generalities ('great guy, hard worker'). If drilled well he'll share that the candidate recovered five weeks on a clinic job by resequencing the MEP rough-in. Hidden: he's short two supers himself and might be a client, but he'll only mention it if the recruiter doesn't pitch.
+**Persona:** Rick Dalton (made up), VP of operations at a mid-size food manufacturer in Spokane, worked above the candidate for four years across two plants. Friendly but busy, answers in generalities ('great guy, hard worker'). If drilled well he'll share that the candidate cut changeover time on the main line by 40 percent, worth about five extra production days a quarter. Hidden: he's short two plant managers himself and might be a client, but he'll only mention it if the recruiter doesn't pitch.
 
 **Goal:** Get one quantified make, save or improve example, the number one reason a client would choose the candidate, permission to follow up by email, and end without pitching.
 
@@ -222,7 +222,7 @@ At Eden, if a reference surfaces something that changes the match against the hi
 
 ## Check yourself
 
-1. A PM's resume says he ran a $40M hospital job. His reference says $25M. What does this tell you about why we check references?
+1. A sales director's resume says he grew his territory to $40M. His reference says $25M. What does this tell you about why we check references?
    - References are often wrong
    - **Verifying what the candidate told us is the first reason we check** (answer)
    - Never present this candidate
@@ -257,7 +257,7 @@ At Eden, if a reference surfaces something that changes the match against the hi
    - It saves time
    - Why: Restraint builds trust. Follow up after the search.
 
-6. One of three references says a superintendent 'struggled with subs'. Best next step?
+6. One of three references says an IT manager 'struggled with vendors'. Best next step?
    - Pull him immediately
    - Ignore it
    - **Check relevance, check other references, and ask the candidate first** (answer)
@@ -272,9 +272,9 @@ At Eden, if a reference surfaces something that changes the match against the hi
    - Why: Hard facts are verifiable history. The rest are soft skills, which need examples.
 
 8. Which question should an Eden recruiter not ask a reference?
-   - How did he handle conflict with an owner's rep?
+   - How did he handle conflict with a key customer?
    - **How much sick time did he take?** (answer)
-   - What was his biggest accomplishment on your jobs?
+   - What was his biggest accomplishment on your team?
    - Would you hire him again, and for what?
    - Why: Sick time and health questions are a disability-law risk. Stick to the work.
 
@@ -284,9 +284,9 @@ Greg's run time is 52 minutes (Condensed 24, Complete 28). On the page, about 35
 
 ### Discussion questions, with answers for Eden
 
-**1. In construction search, is a Condensed check a good segue into recruiting or marketing? How many a week?**
+**1. In executive search, is a Condensed check a good segue into recruiting or marketing? How many a week?**
 
-Yes, but later, not on the call. Reference contacts are project executives, owners' reps and supers, which is our market. A sensible target is two to three Condensed checks a week across live MPCs, each one logged with a follow-up. Kev and Nick can set a pod number.
+Yes, but later, not on the call. Reference contacts are former bosses, clients and peers of the people we place, which is our market in any industry. A sensible target is two to three Condensed checks a week across live MPCs, each one logged with a follow-up. Kev and Nick can set a pod number.
 
 **2. Give four Condensed questions that confirm endorsement and get selling points.**
 
@@ -294,15 +294,15 @@ What did they do to make money, save money or improve a process? What were their
 
 **3. Drill these: 'hardest worker', 'I'd hire him again', 'didn't need direction, kept to herself', 'never had issues'.**
 
-'What did that look like on a specific job?' / 'For what role, and is there one you wouldn't put him in?' / 'How did she keep you and the field updated?' / 'What was he best at, and what would have made him better?'
+'What did that look like on a specific project or week?' / 'For what role, and is there one you wouldn't put him in?' / 'How did she keep you and the team updated?' / 'What was he best at, and what would have made him better?'
 
 **4. What does a reference check include at Eden? Profiling, testing, background, criminal, credit, degree verification?**
 
 Our reference work is conversations with candidate-named professional references. Background, criminal and credit checks are the client's process, through a screening company, with the candidate's written FCRA disclosure and authorisation. Degree or licence verification is a client decision. Ask about all of it at intake and log it on the JO.
 
-**5. Pick two starter questions in each of the six areas for a general superintendent role.**
+**5. Pick two starter questions in each of the six areas for a regional operations director role.**
 
-Opening: relationship and dates; scope of jobs. Management: how he ran subs; leader or manager. Soft skills: conflict with an owner's rep; how he kept the PM updated. Impact: biggest accomplishment; schedule or cost result. Strengths and weaknesses: what to keep developing; where he needed support. Alignment: fit for three concurrent ground-up jobs; would you rehire, and for what.
+Opening: relationship and dates; scope of the role (sites, people, budget). Management: how he ran his managers; leader or manager. Soft skills: conflict with a key customer; how he kept his boss updated. Impact: biggest accomplishment; a cost, service or safety result. Strengths and weaknesses: what to keep developing; where he needed support. Alignment: fit for running three sites at once; would you rehire, and for what.
 
 ## Flags
 

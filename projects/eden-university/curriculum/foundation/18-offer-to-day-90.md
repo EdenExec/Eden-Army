@@ -10,7 +10,7 @@ You'll build an offer in Greg's five steps, close the candidate on 'Do you want 
 
 ## Why it matters on an Eden desk
 
-This is where a search turns into a placement, or quietly falls apart. A superintendent who says yes on Tuesday can be back at his old GC by Friday with a bigger truck allowance and a 'we can't lose you' speech. The offer, the resignation and the first 90 days are where we earn the guarantee, keep the hiring authority's trust, and set up the next search. Done right, nobody is surprised: not the candidate, not the client, not us.
+This is where a search turns into a placement, or quietly falls apart. A plant manager who says yes on Tuesday can be back at his old company by Friday with a bigger bonus and a 'we can't lose you' speech. The offer, the resignation and the first 90 days are where we earn the guarantee, keep the hiring authority's trust, and set up the next search. Done right, nobody is surprised: not the candidate, not the client, not us.
 
 ## Build the offer, don't haggle it
 
@@ -24,11 +24,11 @@ Where the compensation picture comes from: the candidate data sheet and screen, 
 4. Close the client on the offer.
 5. Extend the offer. At Eden, the hiring authority makes the offer call, and we run the lockdown call straight after.
 
-**The Candidate Compensation Worksheet.** Send it ahead, ask the candidate to fill in what they choose to share, then book a call to walk through it. It stops 'lost in translation' between what they said and what you wrote. For construction, cover:
+**The Candidate Compensation Worksheet.** Send it ahead, ask the candidate to fill in what they choose to share, then book a call to walk through it. It stops 'lost in translation' between what they said and what you wrote. Whatever the industry, cover:
 - Base, and when the next raise is due.
 - Bonus: annual or per project, how it's calculated, when it pays, whether it's guaranteed. A bonus paying out in six weeks is a timing issue, not just a number.
-- Truck or vehicle allowance, fuel card, phone, laptop, per diem and travel.
-- 401(k) match and vesting, ESOP or profit-sharing (common at construction firms), and what is unvested if they leave.
+- Vehicle or car allowance, phone, laptop, remote-work stipend, per diem and travel.
+- 401(k) match and vesting, ESOP, equity or profit-sharing (stock options at a tech company, an ESOP at an employee-owned firm), and what is unvested if they leave.
 - Health, dental and vision cost and coverage; PTO.
 - Licences, certifications, tuition, and any repayment if they leave early.
 - The client's side of each line, so the two can be compared.
@@ -61,7 +61,7 @@ Three situations:
 2. **Hovering just at the minimum.** Ask for more. Remind them the candidate wants this, has committed to accept on the spot and resign, and needs a specific number.
 3. **Below the minimum.** Bridge the gap, or set expectations.
 
-To bridge, first ask the hiring authority how they've solved this before. It lets them own the answer. Then suggest: raise other parts of the package (truck allowance, PTO), a bigger relocation amount, a guaranteed first-year bonus, a 90-day or six-month review with measurable goals and a raise attached, or a sign-on bonus to cover the gap or the forfeited bonus.
+To bridge, first ask the hiring authority how they've solved this before. It lets them own the answer. Then suggest: raise other parts of the package (vehicle allowance, PTO, remote days), a bigger relocation amount, a guaranteed first-year bonus, a 90-day or six-month review with measurable goals and a raise attached, or a sign-on bonus to cover the gap or the forfeited bonus.
 
 **Greg's five negotiation techniques:**
 - **Conditional close:** remove the issue and ask for commitment. 'Assuming the PTO matches, is there anything else stopping you accepting when it comes?'
@@ -92,16 +92,16 @@ Log the lockdown in Crelate and move the candidate to the offer stage with the d
 
 ## Prepare the resignation
 
-Open by sharing their excitement, then remind them of your promise: you committed to prepare them for every step, and this is the step most people get wrong. Paths cross again in construction. Leave well.
+Open by sharing their excitement, then remind them of your promise: you committed to prepare them for every step, and this is the step most people get wrong. Paths cross again in every industry. Leave well.
 
 **The rules:**
 - Don't resign until the written offer is in hand.
-- Agree a realistic notice period. Two weeks is the norm for most field and office roles. A super may want to hand off a phase properly; a very long notice adds risk.
+- Agree a realistic notice period. Two weeks is the norm for most roles. A senior leader may want a little longer to hand off open projects properly; a very long notice adds risk.
 - Prepare both the written and the verbal resignation.
 
 **The written resignation:** short and basic. Name, date, who it's to, notice that they're leaving, the last day, a thank-you, an offer to help with the handover, and a clear line that the decision is final. No complaints, no parting shots.
 
-**Help them picture it (do this before the offer, too).** 'When people have left your company before, what happened? Red carpet, or a box and an escort?' 'Who will you hand the letter to? How do you think he'll react? How do you feel about that?' 'Which conversation gives you the most anxiety?' 'How will your crew take it? Who will take it hardest?' 'Where and when will you do it? How long will it take? What are you doing straight after?' The more they rehearse the feeling, the less the real moment shocks them.
+**Help them picture it (do this before the offer, too).** 'When people have left your company before, what happened? Red carpet, or a box and an escort?' 'Who will you hand the letter to? How do you think he'll react? How do you feel about that?' 'Which conversation gives you the most anxiety?' 'How will your team take it? Who will take it hardest?' 'Where and when will you do it? How long will it take? What are you doing straight after?' The more they rehearse the feeling, the less the real moment shocks them.
 
 **What to expect:** questions about where they're going (decide what to say and stick to it), a reaction, nerves, and a counteroffer.
 
@@ -114,8 +114,8 @@ Greg's warning: if you cover the counteroffer to save your deal, the candidate w
 **Start early.** At the screen: 'Have you ever resigned before? What made you stay? What was promised, and was it kept?' 'What have you already done to fix what's bothering you? Before we go further, would you ask for those changes now instead of when you resign?' If a candidate can fix it internally, better they do it before a client invests in them.
 
 **Greg's three types of counteroffer:**
-1. **Financial.** The first question will be 'What are they paying you?' Whatever they hear, they'll try to match or beat it. If the candidate has decided to go, it's easier not to share the number. Help them see the arithmetic: the raise is often next year's raise brought forward, and it's still cheaper than replacing them (the gap in pay, plus a search fee, plus lost time on the job).
-2. **Emotional.** 'I thought you were happy. The team needs you. This job will fall apart without you.' Real friendships will survive a resignation. The owner runs a business and makes hard calls for it; the candidate may make one for their career. Someone else will be running that job within weeks.
+1. **Financial.** The first question will be 'What are they paying you?' Whatever they hear, they'll try to match or beat it. If the candidate has decided to go, it's easier not to share the number. Help them see the arithmetic: the raise is often next year's raise brought forward, and it's still cheaper than replacing them (the gap in pay, plus a search fee, plus lost time and output).
+2. **Emotional.** 'I thought you were happy. The team needs you. This place will fall apart without you.' Real friendships will survive a resignation. The owner runs a business and makes hard calls for it; the candidate may make one for their career. Someone else will be running that work within weeks.
 3. **The best week ever.** Nothing at resignation, then suddenly the corner office, the dream project, the promotion that wasn't possible a month ago. If that were normal, they'd never have looked.
 
 **Why counteroffers tend to go wrong** (Greg's reasons): if you had to resign to be valued, is that where you want the rest of your career? Loyalty is now in question at promotion time and in a downturn. The things that made them look usually come back. The team may see them differently. It can burn bridges with the new company and with us.
@@ -128,7 +128,7 @@ The placement isn't done at acceptance. Eden's follow-through:
 
 - **Resignation day:** call the candidate that evening. How did it go? Was there a counteroffer? Update the client's recruiter.
 - **During notice:** a short check-in each week. Has the counteroffer turned into a best week ever? Is the background check done? Any paperwork stuck?
-- **The day before start:** confirm time, place, who meets them, what to bring, where to park at the office or the jobsite.
+- **The day before start:** confirm time, place, who meets them, what to bring, where to park or how to log in on day one.
 - **Day 1 or 2:** a quick call to the candidate. Ask the hiring authority how the first day went.
 - **Day 30, day 60, day 90:** call both sides. Is it what the candidate expected? Is the hire meeting the must-dos? Fix small issues before they grow.
 
@@ -194,7 +194,7 @@ The placement isn't done at acceptance. Eden's follow-through:
 
 **The critical question**
 
-> Before we talk numbers: if the offer's right, do you want to go to work for this GC?
+> Before we talk numbers: if the offer's right, do you want to go to work for this company?
 
 **Getting the lowest acceptable number**
 
@@ -210,11 +210,11 @@ The placement isn't done at acceptance. Eden's follow-through:
 
 **Bridging a gap with the client**
 
-> You've had this before. When base was capped, what have you done to land the person you wanted? A sign-on for the bonus he's leaving, a six-month review, a bigger truck allowance?
+> You've had this before. When base was capped, what have you done to land the person you wanted? A sign-on for the bonus he's leaving, a six-month review, an extra remote day?
 
 **Market mastery, with real data only**
 
-> Here's something I'd want to know in your seat. Of the general superintendent hires I've seen in the Treasure Valley this year, most landed above where you're offering. I can share the ranges, anonymised.
+> Here's something I'd want to know in your seat. Of the controller hires I've seen in the Treasure Valley this year, most landed above where you're offering. I can share the ranges, anonymised.
 
 **Client insists on an offer below the minimum**
 
@@ -257,8 +257,8 @@ The placement isn't done at acceptance. Eden's follow-through:
 
 ## Drill: Offer to lockdown, on paper
 
-1. Take your next offer-stage deal (for example a project director moving from a regional GC to a national one on data-center work).
-2. Send the compensation worksheet adapted for construction and walk through it, including bonus timing, truck allowance, and unvested 401(k) or ESOP.
+1. Take your next offer-stage deal (for example a senior software engineer moving from a startup to a larger SaaS company).
+2. Send the compensation worksheet adapted for the candidate's industry and walk through it, including bonus timing, allowances, and unvested 401(k), equity or ESOP.
 3. Write the desired and lowest acceptable numbers and how the candidate got to each.
 4. Write your reduce-to-the-ridiculous breakdown for the likely gap.
 5. Draft the lockdown call agenda with names, dates and the counteroffer question.
@@ -268,9 +268,9 @@ The placement isn't done at acceptance. Eden's follow-through:
 
 ## Role-play
 
-**You face:** the counteroffer boss. Your candidate, a senior superintendent, resigned this morning and called you at lunch, rattled. You run a practice call: you coach him, then he rehearses tomorrow's follow-up meeting with his boss, played by the coach. He has a signed written offer from a commercial GC and a start date in two weeks.
+**You face:** the counteroffer boss. Your candidate, a regional operations manager at a logistics company, resigned this morning and called you at lunch, rattled. You run a practice call: you coach him, then he rehearses tomorrow's follow-up meeting with his boss, played by the coach. He has a signed written offer from a national logistics firm and a start date in two weeks.
 
-**Persona:** Gary Holm (made up), VP of operations at a 300-person regional GC in Boise, the candidate's boss for nine years. Genuinely likes him. Opens emotional ('after everything, mid-job?'), then financial (asks what the new company is paying, offers to match plus a new truck), then hints at a GM track 'opening up next year'. Gets frustrated if the candidate is evasive, respects a calm, final answer.
+**Persona:** Gary Holm (made up), VP of operations at a 300-person regional trucking and warehousing company in Boise, the candidate's boss for nine years. Genuinely likes him. Opens emotional ('after everything, right before peak season?'), then financial (asks what the new company is paying, offers to match plus a company car), then hints at a GM track 'opening up next year'. Gets frustrated if the candidate is evasive, respects a calm, final answer.
 
 **Goal:** Coach the candidate to stay calm, thank Gary, decline to share the offer figure, restate the decision is final, offer a clean handover, and not react to the pressure. Then debrief: report to the client's recruiter and log it.
 
@@ -320,7 +320,7 @@ The placement isn't done at acceptance. Eden's follow-through:
    - Email the other candidates
    - Why: The lockdown call removes surprises between acceptance and day one.
 
-6. A PM wants to resign today; the written offer arrives Monday. Your advice?
+6. A finance manager wants to resign today; the written offer arrives Monday. Your advice?
    - Resign today to show commitment
    - **Wait for the written offer before resigning** (answer)
    - Resign by email tonight
@@ -334,12 +334,12 @@ The placement isn't done at acceptance. Eden's follow-through:
    - A threat of legal action
    - Why: It's designed to make the candidate doubt the decision.
 
-8. Two weeks after a super starts, which follow-through step uses flip marketing?
+8. Two weeks after a nurse manager starts, which follow-through step uses flip marketing?
    - Asking him for a testimonial
-   - **Calling the GC he left, which now has an opening** (answer)
+   - **Calling the hospital he left, which now has an opening** (answer)
    - Re-checking his references
    - Emailing the runner-ups that the job's filled
-   - Why: The company he left needs a super. Call it once he's gone.
+   - Why: The hospital he left needs a nurse manager. Call it once he's gone.
 
 ## Trainer notes
 
@@ -347,9 +347,9 @@ Greg's run time is 104 minutes in three chapters (33, 27, 44). On the page, abou
 
 ### Discussion questions, with answers for Eden
 
-**1. What should the compensation worksheet add or drop for construction?**
+**1. What should the compensation worksheet add or drop for the industry you recruit in?**
 
-Add: truck or vehicle allowance, fuel card, per diem and travel, project versus annual bonus and payout dates, ESOP and profit-sharing vesting, licences and certifications paid, union or prevailing-wage considerations for some field roles. Drop or reword: current salary questions where salary-history bans apply.
+Add what that industry pays in: vehicle allowance and per diem for travelling roles, commission plans and draws in sales, equity and vesting in tech, shift differentials and sign-on bonuses in healthcare, project versus annual bonus and payout dates, ESOP and profit-sharing vesting, licences and certifications paid, and union or prevailing-wage rules for some hourly roles. Sector deep dives go further. Drop or reword: current salary questions where salary-history bans apply.
 
 **2. What's the risk if your candidates keep turning down offers you told the client to make?**
 
@@ -371,9 +371,9 @@ Don't play games with it. Quote the number the candidate needs to accept (normal
 
 'Assuming they match your PTO, is there anything else stopping you accepting?' / 'If they covered that bonus with a sign-on, would you accept when it's extended?' / 'Assume this is truly their max. Is there anything else they could do that would secure your yes?'
 
-**7. What's a realistic notice period in construction, and the risks of a long one?**
+**7. What's a realistic notice period, and the risks of a long one?**
 
-Usually two weeks; some supers and PMs want a little longer to hand off a phase. Risks of a long notice: the candidate checks out and leaves a bad last impression, loses excitement for the new job, gets worn down by a best-week-ever counteroffer, or gets an offer from an old colleague.
+Usually two weeks; some senior leaders want a little longer to hand off open projects. Risks of a long notice: the candidate checks out and leaves a bad last impression, loses excitement for the new job, gets worn down by a best-week-ever counteroffer, or gets an offer from an old colleague.
 
 **8. Why is accepting a counteroffer usually not in the candidate's interest?**
 

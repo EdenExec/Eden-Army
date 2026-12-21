@@ -10,7 +10,7 @@ You will be able to sort Crelate into Greg Doersching's three layers of data, us
 
 ## Why it matters on an Eden desk
 
-Crelate is full of superintendents, PMs and estimators nobody has called in years. Some of them have grown into exactly the people GCs are fighting over. Farming the database turns old records into today's MPCs without buying a single new lead, and it builds the deep relationships (chapter 4.11) that make a desk last.
+Crelate is full of accountants, engineers, operations managers and sales leaders nobody has called in years. Some of them have grown into exactly the people companies are fighting over. Farming the database turns old records into today's MPCs without buying a single new lead, and it builds the deep relationships (chapter 4.11) that make a desk last.
 
 ## The three layers of your database
 
@@ -33,14 +33,14 @@ Greg's key insight: candidates have specific windows in their careers when they 
 - Third window: 5 to 7 years
 - Fourth window: 7 to 10 years
 
-In construction those windows line up with the steps of the ladder:
+In most industries those windows line up with the steps of the ladder. A few examples (each desk maps its own):
 
-- **18 months to 3 years:** project engineers ready for assistant PM; field engineers ready for assistant superintendent.
-- **3 to 5 years:** assistant PMs and assistant supers ready to run their own job.
-- **5 to 7 years:** PMs and superintendents ready for bigger, more complex work, or for senior titles that mean something.
-- **7 to 10 years:** senior PMs and senior supers knocking on project executive or general superintendent.
+- **18 months to 3 years:** staff accountants ready for senior accountant; associate software engineers ready for a full engineer role; project engineers ready for assistant PM.
+- **3 to 5 years:** people ready to run their own work: a senior accountant ready to own the close, a shift supervisor ready for an area, a charge nurse ready for a unit.
+- **5 to 7 years:** managers ready for bigger, more complex scope, or for senior titles that mean something.
+- **7 to 10 years:** senior managers knocking on director, controller, plant manager or regional VP.
 
-Here is the point. Someone you spoke to four years ago as a 2-year PE is now a 6-year PM, sitting in the third window. Your database is full of people who have walked into a window since you last called. That is a huge supply of MPCs waiting to hear from you.
+Here is the point. Someone you spoke to four years ago as a 2-year staff accountant is now a 6-year accounting manager, sitting in the third window. Your database is full of people who have walked into a window since you last called. That is a huge supply of MPCs waiting to hear from you.
 
 ## How to find them in Crelate
 
@@ -68,7 +68,7 @@ The goal of the reconnect call is to re-establish the relationship and explain h
 
 1. **Genuine interest.** Tell them, honestly, what impressed you in their background.
 2. **The talent agent approach.** Explain that you manage careers in their specialty the way an agent manages a performer or athlete.
-3. **What their employer will not do.** Their company wants them to stay put. Warn them about title-only promotions: "senior PM" on the card, but the same size of job and the same pay.
+3. **What their employer will not do.** Their company wants them to stay put. Warn them about title-only promotions: "senior manager" on the card, but the same scope and the same pay.
 4. **What you offer, ongoing.** You are always watching for what they want, you act as their professional friend-of-a-friend, and you stay in touch.
 5. **Catch up and look ahead.** Ask what they have done in the last couple of years, then talk about what the next move might look like, however happy they are now.
 
@@ -76,7 +76,7 @@ On an Eden desk, close the call by scoring CLAMPS and deciding whether they move
 
 ## Keep the farm honest
 
-- Every number you quote in a message must be real. If you say "we've helped 40 superintendents", that has to be true.
+- Every number you quote in a message must be real. If you say "we've helped 40 controllers", that has to be true.
 - Bulk email has rules: a real sender, a working opt-out, and Eden's address. Honour every opt-out in Crelate straight away.
 - Never invent a "prior call" to get a callback. If you have their resume but never spoke, say exactly that.
 - If someone says they are not interested, log it, thank them, and set a sensible next touch, or none if they ask.
@@ -91,10 +91,10 @@ On an Eden desk, close the call by scoring CLAMPS and deciding whether they move
 
 ### The four career windows
 
-1. 18 months to 3 years (PE to APM, field engineer to assistant super)
-2. 3 to 5 years (ready to run their own job)
-3. 5 to 7 years (bigger, more complex work; senior titles)
-4. 7 to 10 years (project executive, general superintendent)
+1. 18 months to 3 years (first step up: staff to senior, associate to full role)
+2. 3 to 5 years (ready to run their own work)
+3. 5 to 7 years (bigger, more complex scope; senior titles)
+4. 7 to 10 years (director, controller, plant manager, regional leader)
 
 ### Reconnect talking points
 
@@ -112,7 +112,7 @@ On an Eden desk, close the call by scoring CLAMPS and deciding whether they move
 >
 > Hi [First name],
 >
-> The construction job market has shifted a lot in the last couple of years. Superintendents, PMs and estimators who move well are landing bigger work, better titles and better pay. What fewer people realise is that you can shape your next move: the kind of builder, the size and type of project, how far from home, and the package.
+> The job market in your field has shifted a lot in the last couple of years. People who move well are landing bigger roles, better titles and better pay. What fewer people realise is that you can shape your next move: the kind of company, the size and type of work, how far from home, and the package.
 >
 > That is where a good recruiter earns their keep. At Eden we work more like a talent agent than a headhunter. We represent you and what you want, and it costs you nothing.
 >
@@ -127,10 +127,10 @@ On an Eden desk, close the call by scoring CLAMPS and deciding whether they move
 >
 > Hi [First name],
 >
-> Hope the season's treating you well. Since we last spoke, I'm guessing your projects and your role have grown.
+> Hope the season's treating you well. Since we last spoke, I'm guessing your work and your role have grown.
 >
-> Right now, good people in construction can shape their next move:
-> - What kind of builder do you want to work for?
+> Right now, good people in your field can shape their next move:
+> - What kind of company do you want to work for?
 > - What size and type of work excites you?
 > - How far from home is right?
 > - What package would make a move worth it?
@@ -146,11 +146,11 @@ On an Eden desk, close the call by scoring CLAMPS and deciding whether they move
 
 **Voicemail 2: later the same week**
 
-> Hi [Name], [Your name] at Eden again, following up on my message from earlier this week. We work with [real number] superintendents and PMs like you to find moves that grow their careers and their pay. Give me a call at [number] and I'll tell you how we do it. Hope to talk soon.
+> Hi [Name], [Your name] at Eden again, following up on my message from earlier this week. We work with [real number] people in your field to find moves that grow their careers and their pay. Give me a call at [number] and I'll tell you how we do it. Hope to talk soon.
 
 **Reconnect call: genuine interest**
 
-> I was looking back at your background. Going from PE to running your own tilt-up jobs in under five years is not common. You've made yourself valuable.
+> I was looking back at your background. Going from staff accountant to running the close for a whole division in under five years is not common. You've made yourself valuable.
 
 **Reconnect call: the talent agent approach**
 
@@ -158,11 +158,11 @@ On an Eden desk, close the call by scoring CLAMPS and deciding whether they move
 
 **Reconnect call: what the employer won't do**
 
-> Your company is never going to manage your career for you. They want you to stay put. And watch out for title-only promotions: you're a senior PM now, but are the jobs bigger and is the pay different?
+> Your company is never going to manage your career for you. They want you to stay put. And watch out for title-only promotions: you're a senior manager now, but is the scope bigger and is the pay different?
 
 **Reconnect call: what you offer**
 
-> Here's what I do for you: I keep an eye out for exactly what you want, I'm your professional friend-of-a-friend at the builders in this market, and I stay in touch whether you're looking or not.
+> Here's what I do for you: I keep an eye out for exactly what you want, I'm your professional friend-of-a-friend at the companies in this market, and I stay in touch whether you're looking or not.
 
 **Reconnect call: catch up and look ahead**
 
@@ -172,7 +172,7 @@ On an Eden desk, close the call by scoring CLAMPS and deciding whether they move
 
 - Crelate is the database. Tag layer and career window on every record you touch, and log every activity.
 - Score CLAMPS on every reconnect call; the scores tell you whether they are an MPC now or a nurture for later.
-- Map Greg's windows to the construction ladder: PE, APM, PM, senior PM, PX; field engineer, assistant super, super, senior super, general super.
+- Map Greg's windows to the ladder in your niche. Accounting: staff, senior, manager, controller, CFO. Operations: supervisor, area manager, plant manager, director. Each desk writes its own.
 - Best of the best is your MPC list. Review it every week as part of Must-Do 3, audit your inventory.
 - Never claim a conversation or a result that did not happen. Pillar 5, Transparency.
 - "Happier" is a match question, not a sales line: we are finding what would truly fit, not talking anyone into a move.
@@ -199,27 +199,27 @@ On an Eden desk, close the call by scoring CLAMPS and deciding whether they move
 ## Role-play
 
 - **You talk to:** candidate
-- **Setup:** Crelate shows a superintendent you spoke to three and a half years ago, then an assistant superintendent. They called back after your voicemail. Run the reconnect call.
-- **Who the coach plays:** Marcus (made up), now a superintendent on ground-up medical office buildings at a regional GC in the Boise area. Friendly but busy, on site, says he's happy. Hidden: his company gave him a "senior superintendent" title last year with no raise and the same size jobs, and he wants to run a hospital job.
+- **Setup:** Crelate shows an operations manager you spoke to three and a half years ago, then a shift supervisor. They called back after your voicemail. Run the reconnect call.
+- **Who the coach plays:** Marcus (made up), now an operations manager at a regional distribution center for a third-party logistics firm in the Boise area. Friendly but busy, on the floor, says he's happy. Hidden: his company gave him a "senior operations manager" title last year with no raise and the same building, and he wants to run a multi-site region.
 - **Your goal:** Re-establish the relationship, explain the talent agent approach, surface what would make him happier, and decide whether he's an MPC.
 - **Scored on:**
   - Opens with genuine, specific interest, not a job
   - Explains the talent agent approach in plain words
   - Uses the title-only promotion point naturally
-  - Uncovers the hospital ambition and the pay gap without prying into personal life
+  - Uncovers the multi-site ambition and the pay gap without prying into personal life
   - Scores at least three CLAMPS factors and books a discovery conversation
 
 ## Check yourself
 
-1. You spoke to a project engineer four years ago when they had two years in. Where are they likely now?
+1. You spoke to an associate software engineer four years ago when they had two years in. Where are they likely now?
    - A. Still in the first window
-   - B. Around 6 years: the third window, likely a PM ready for bigger work
+   - B. Around 6 years: the third window, likely a senior engineer or team lead ready for bigger work
    - C. Out of all the windows
    - D. In the fourth window
    - *Answer: B. Two years plus four is about six: the 5 to 7 year window.*
 2. Which record counts as Layer 2, verified data?
    - A. A name imported from a list with no notes
-   - B. A superintendent whose resume you have, or who you've talked to about their background
+   - B. A controller whose resume you have, or who you've talked to about their background
    - C. Anyone with a LinkedIn profile
    - D. Anyone who opened an email
    - *Answer: B. Verified means you have the resume or you have asked them directly.*
@@ -229,7 +229,7 @@ On an Eden desk, close the call by scoring CLAMPS and deciding whether they move
    - C. You should be looking anyway.
    - D. I have a job that pays more, interested?
    - *Answer: B. Greg's whole hook is the gap between happy and happier.*
-4. Your voicemail says "we've helped 50 PMs like you." Eden has helped about 20. What should you do?
+4. Your voicemail says "we've helped 50 nurse leaders like you." Eden has helped about 20. What should you do?
    - A. Keep 50; everyone rounds up
    - B. Use the real number or drop the claim
    - C. Say "hundreds"

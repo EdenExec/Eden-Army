@@ -35,13 +35,13 @@ Look for companies advertising an opening in your space, and go after that openi
 
 Greg pairs this with an 11-week cadence. Week one: call the hiring manager Monday, call back Thursday, follow up by email or InMail Friday. Week two: the same rhythm with HR. Then a follow-up to both around day 19, a progress-check call around day 30, emails around days 33 and 45, another progress check around day 64, and a final email around day 77 that says, in effect, it sounds like you do not need us.
 
-Eden's version keeps the cadence but always leads with the hiring authority (the VP of Ops, GM or project executive), selling above the line (4.8). The talent acquisition contact is the second thread, treated as a partner, not a gate. Bookmark every target company's careers page so you see new openings the day they post.
+Eden's version keeps the cadence but always leads with the hiring authority (the VP of Ops, GM, CFO or department head), selling above the line (4.8). The talent acquisition contact is the second thread, treated as a partner, not a gate. Bookmark every target company's careers page so you see new openings the day they post.
 
 ## Strategy 2: Targeted Prospecting
 
 Pick specific companies in your niche and go after them. Greg profiles each company on four components: geography, company size, technical profile, and points of contact.
 
-His plan is 50 companies with 3 contacts each, 150 people, split into two groups of 25. That gives six lists: the top executive at Group A, then at Group B; HR at A, then B; the VP at A, then B. At Eden, for a GC the three contacts are the president or GM, the VP of Operations, and the talent acquisition lead.
+His plan is 50 companies with 3 contacts each, 150 people, split into two groups of 25. That gives six lists: the top executive at Group A, then at Group B; HR at A, then B; the VP at A, then B. At Eden, for a typical mid-size company the three contacts are the president or GM, the VP who owns the work (operations, finance, sales or engineering), and the talent acquisition lead.
 
 The rhythm:
 
@@ -94,7 +94,7 @@ You can build variations, and Greg shows two sample plans that trade a smaller p
 Greg's three-step way to explain engaged terms:
 
 1. Remove the obvious fears. For example, a refund of the engagement fee if no candidates are presented in an agreed window, and credit to the next search if they hire someone they found themselves.
-2. Show why engaged is better for the company. Exclusivity makes candidates feel hand-picked, and it tells them the role matters enough to invest in. Five recruiters calling the same superintendent about the same job makes the company look desperate.
+2. Show why engaged is better for the company. Exclusivity makes candidates feel hand-picked, and it tells them the role matters enough to invest in. Five recruiters calling the same controller about the same job makes the company look desperate.
 3. Give the buyer a win, within the boundaries you were given.
 
 Once the search is signed, run the pitch-back bridge from Session 1 so the recruiting side tells the client's story exactly as the client wants it told.
@@ -149,19 +149,19 @@ Once the search is signed, run the pitch-back bridge from Session 1 so the recru
 
 **Open Position Strategy, around day 30, to a VP of Operations**
 
-> I noticed your project manager opening for the Nampa hospital job has been up about a month. I place PMs with GCs in healthcare across the Treasure Valley, so I know who's moving and who isn't. How's the search going? If it's coming along, great. If it's not, I'd like to understand what you're seeing.
+> I noticed your production manager opening at the Nampa plant has been up about a month. I place operations leaders with manufacturers across the Treasure Valley, so I know who's moving and who isn't. How's the search going? If it's coming along, great. If it's not, I'd like to understand what you're seeing.
 
 **Explaining why engaged is better for the client**
 
-> Here's what it does for you with candidates. When I call a superintendent about an engaged search, they know it's exclusive and that you've invested in getting this right. They feel hand-picked. When five recruiters call him about the same job, he wonders what's wrong with the company.
+> Here's what it does for you with candidates. When I call a controller about an engaged search, they know it's exclusive and that you've invested in getting this right. They feel hand-picked. When five recruiters call him about the same job, he wonders what's wrong with the company.
 
 **Final email in the open-position cadence**
 
-> I've reached out a few times about your estimator opening and haven't heard back, so I'll take it you've got it covered. If anything changes, or you'd like a read on the precon market, I'm a call away.
+> I've reached out a few times about your sales manager opening and haven't heard back, so I'll take it you've got it covered. If anything changes, or you'd like a read on the sales talent market, I'm a call away.
 
 ## The Eden take
 
-- Lead with the hiring authority, not HR. Greg's cadence starts with the hiring manager, and Eden goes further: sell above the line to the VP of Ops, GM or PX.
+- Lead with the hiring authority, not HR. Greg's cadence starts with the hiring manager, and Eden goes further: sell above the line to the VP of Ops, GM, CFO or department head.
 - Diagnose before you prescribe terms. Fees follow what winning looks like for the client.
 - Terms are Eden's standard terms; Kev and Nick set exceptions. Greg's sample plans are examples of structure, not Eden's numbers.
 - MPC marketing is the MP, and flip marketing is the same-week version. Always with the candidate's permission.
@@ -181,8 +181,8 @@ Once the search is signed, run the pitch-back bridge from Session 1 so the recru
 
 ## Drill: Build your 50-company plan
 
-1. Profile your niche on Greg's four components and pick 50 target companies (GCs, subs or owners' reps).
-2. For each, find three contacts: president or GM, VP of Operations, talent acquisition lead. Bookmark each careers page.
+1. Profile your niche on Greg's four components and pick 50 target companies (for example, manufacturers, regional banks, health systems or distributors in your territory).
+2. For each, find three contacts: president or GM, the VP who owns the work, talent acquisition lead. Bookmark each careers page.
 3. Split into Groups A and B and build the six lists in Crelate.
 4. Put the six-week call rotation and the email lag on your calendar as Power Hours.
 5. Work out how many new searches you want this quarter and the activity that takes, using your own ratios if you have them.
@@ -193,9 +193,9 @@ Once the search is signed, run the pitch-back bridge from Session 1 so the recru
 
 **You are talking to:** client
 
-**Setup:** A regional GC's project executive opening has been on their careers page for about 35 days. You reached the VP of Operations on your second call. He has used contingent recruiters before and got a stack of resumes he did not like.
+**Setup:** A regional distributor's director of operations opening has been on their careers page for about 35 days. You reached the VP of Operations on your second call. He has used contingent recruiters before and got a stack of resumes he did not like.
 
-**Who Claude plays:** Dale (made up), VP of Operations at a 300-person commercial GC in the Portland metro. Direct, busy, sceptical of recruiters. Hidden: his top candidate turned down an offer last week after a counteroffer, and his own TA lead is stretched across 12 field openings. He will ask for your fee in the first two minutes.
+**Who Claude plays:** Dale (made up), VP of Operations at a 300-person industrial distributor in the Portland metro. Direct, busy, sceptical of recruiters. Hidden: his top candidate turned down an offer last week after a counteroffer, and his own TA lead is stretched across 12 warehouse and driver openings. He will ask for your fee in the first two minutes.
 
 **Your goal:** Diagnose what winning looks like for this search before discussing terms, then explain why an engaged search could serve him better, staying inside Eden's standard terms and booking a proper intake.
 
@@ -210,7 +210,7 @@ Once the search is signed, run the pitch-back bridge from Session 1 so the recru
 
 ## Check yourself
 
-1. A GC posted a senior PM role 60 days ago and it is still up. Why is this a good time to call, by Greg's model?
+1. A hospital system posted a nurse manager role 60 days ago and it is still up. Why is this a good time to call, by Greg's model?
    - A. It is too late; they have filled it
    - B. Companies who thought they had it solved often realise they did not, such as after a turned-down offer
    - C. HR will be more willing to talk
@@ -222,12 +222,12 @@ Once the search is signed, run the pitch-back bridge from Session 1 so the recru
    - C. STAR marketing
    - D. The six-list rotation
    - *Answer: B. Crash sales is BD in a panic; the fix is a planned, steady rhythm.*
-3. In the targeted plan, who are the three contacts at a GC for Eden?
-   - A. Three project managers
+3. In the targeted plan, who are the three contacts at a mid-size manufacturer for Eden?
+   - A. Three engineers
    - B. President or GM, VP of Operations, talent acquisition lead
-   - C. Three superintendents
+   - C. Three plant supervisors
    - D. The receptionist, HR and payroll
-   - *Answer: B. Greg's top executive, VP and HR, translated to a GC.*
+   - *Answer: B. Greg's top executive, VP and HR, translated to Eden's above-the-line approach.*
 4. A client asks for your best fee before telling you about the search. What is Eden's first move?
    - A. Quote the lowest contingent rate
    - B. Offer a flat fee
@@ -256,7 +256,7 @@ Once the search is signed, run the pitch-back bridge from Session 1 so the recru
 ## Trainer notes
 
 - Open with a show of hands: who did BD last week because their JOs were thin? That is crash sales.
-- Build one six-list plan live for a real niche (for example, data-center GCs in the Portland metro) so people see how fast 150 contacts come together with Scout's help.
+- Build one six-list plan live for a real niche (for example, food manufacturers in the Portland metro) so people see how fast 150 contacts come together with Scout's help.
 - Role-play the 30-day open-position call twice: once leading with the fee (wrong) and once leading with diagnosis.
 - On terms, teach the reasoning of each option. Do not put Eden's actual percentages on a slide; they are Kev and Nick's to state.
 - For pod leaders, spend five minutes on the lead-generation development timeline and how it maps to 5.4.
