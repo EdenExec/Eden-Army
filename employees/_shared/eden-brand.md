@@ -18,6 +18,8 @@ Utilitarian. For web: dark, industrial, clean, almost secretive. Luxury without 
 - **Client first:** in anything for a client, the client's name always comes before Eden's ("Carmel Partners & Eden Partner Group", never the reverse). Kev, 10 Nov 2026: "that is Eden 101."
 - **Which name (Kev, 10 October 2026):** "All mentions of Eden Partner Group should move to KDTW Group for any home projects, family projects and projects not focused on recruiting." Recruiting, clients, candidates, invoices and the weekday Eden Daily carry Eden Partner Group. Atlas, Marlowe, the Atlas Desk, home and ranch plans, the Sunday Edition and the Eden Journal carry KDTW GROUP in the same place, with no website in the footer (KDTW Group has none). In code: `identity("kdtw")` in `workshop/brand/eden.ts`; documents take `org: kdtw` in the front matter; boards default to KDTW. The paper's own name, The Eden Daily, does not change.
 
+The build sheet with color tokens, components and a pre-flight checklist is `employees/_shared/DESIGN.md`. Hand it to any agent that builds a page, board or artifact.
+
 ## Writing rules (documents and chat replies alike)
 
 1. **White space is king.** Key sections are 3 to 4 lines. A document should ideally fit on one scannable page.
