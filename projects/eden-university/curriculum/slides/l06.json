@@ -1,0 +1,23 @@
+{"why":"Pods are built one hire at a time and lost the same way. Eat-what-you-kill pay doesn't fit the people we hire or the market we work in. When credit feels unfair, teams stop sharing candidates and clients. When appreciation is missing, good people leave for a firm that notices them. A pod leader can't set pay, but can make credit clear and appreciation constant.",
+"slides":[
+{"t":"cover","h":"Keep the pod\nyou built","sub":"Credit, process and appreciation.","min":35,
+ "notes":"**Process only.** Every figure from Greg’s handout is left out on purpose. Don’t add Eden’s. Eden’s credit rules, cash-in, timing and guarantees are Kev and Tally’s. Draws and deductions touch wage law (Docket and counsel). Never ask about or record health or family; adjustments go to Kev."},
+{"t":"quote","ey":"Start here","q":"“The absence of criticism is not praise.”","sub":"Greg Doersching."},
+{"t":"table","dark":true,"ey":"NLE’s model","h":"Greg’s four-column credit system","head":["Column","Earned by"],
+ "rows":[["Client development","Signing the client in the last 12 months"],["Client management","Running the client side; writing the description"],["Candidate management","Qualifying, the packet, references"],["Candidate recruitment","Finding and recruiting the candidate"]],
+ "lede":"**Taught as NLE’s model, not Eden policy.** The point: reward teamwork by crediting each piece of the work.",
+ "notes":"Each column is a quarter. Example: one recruiter recruits and manages the candidate (half), a colleague manages the client (quarter), the pod leader brought the client (quarter)."},
+{"t":"cards","ey":"Questions every plan answers","h":"Whatever the numbers",
+ "cards":[{"k":"Cash-in","b":"What counts as received?"},{"k":"Timing","b":"When is credit paid?"},{"k":"Fall-offs","b":"What happens inside the guarantee?"},{"k":"Proof","b":"What must be on file to claim a column?"}],
+ "notes":"At Eden, Kev and Tally answer these. Pod leaders explain the process, never anyone’s figures."},
+{"t":"table","ey":"What makes people stay","h":"Six things a leader controls","head":["","What it looks like"],
+ "rows":[["Appreciation","Specific, heartfelt, from you"],["Being in the know","The big picture and where they fit"],["Understanding in a crisis","Temporary adjustments, routed through Kev"],["Growth","Don’t hold good people back"],["Tactful discipline","Clear, with dignity"],["Fun","A light touch, the job still done"]]},
+{"t":"script","ey":"The Friday review","h":"Specific beats general",
+ "lines":[{"who":"Pod leader","text":"“I want to call out the competitor ladder you built for the plant controller search. Seventy names, all in Crelate by Tuesday, and three turned into screens. That’s why we’re ahead on it.”"}]},
+{"t":"rules","ey":"The Eden way","h":"Clear credit, constant appreciation","ft":"Integrity",
+ "items":["Never share anyone’s figures. Explain how credit works instead.","Never ask about or record health, family or personal circumstances.","Name one specific win for each person every Friday."]},
+{"t":"table","ey":"Drill","h":"The six-point appreciation audit","head":["Step","What you do","Proof"],
+ "rows":[["1","List everyone in your pod","List"],["2","For each of the six, when did you last do it?","Audit"],["3","Circle the blanks; plan one action each","Plan"],["4","Do them before next Friday","Done"]]},
+{"t":"check","qs":[{"q":"Recruiter recruited and managed the candidate; colleague ran the client; you brought the client.","a":"Recruiter half; colleague a quarter; you a quarter."},{"q":"What’s needed to claim candidate recruitment?","a":"Their résumé and questionnaire from the past 12 months."},{"q":"Someone asks what a teammate made last month.","a":"We never share figures. Offer to explain how credit works."}]},
+{"t":"quote","ey":"One line to keep","q":"“Pods are built one hire at a time, and lost the same way.”","sub":"End of the Leadership track."}
+]}

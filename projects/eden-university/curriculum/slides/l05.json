@@ -1,0 +1,23 @@
+{"why":"The biggest mistake when we add recruiting help is expecting the new person to be like us, and to be like us within 60 days. Our arc exists to stop that: Level 2, then 3, then 4, nobody skipping. This is the day-to-day method for a pod leader: what a new recruiter should and shouldn't be doing, what full effort on a search looks like, and how to coach one skill before the next.",
+"slides":[
+{"t":"cover","h":"Growing\nrecruiters","sub":"Full effort on every search, one skill at a time.","min":40,
+ "notes":"**Open items:** salary-history rules in qualifying (teach expectations); the RP source must always be true; whether Eden adopts a minimum unique-people standard (Kev and Nick; NLE’s 75/100/125 are benchmarks); recording consent for listen-ins."},
+{"t":"split","ey":"A change in philosophy","h":"No optional searches","label":"Greg’s rule",
+ "quotes":["If you tell a company you’re taking a search, you’ve committed to a level of effort on their behalf."],
+ "side":[{"k":"NLE’s minimum","b":"Contingent 75, engaged 100, retained 125 unique people, each called twice and emailed twice. Eden’s standard is Kev and Nick’s call."}]},
+{"t":"table","ey":"The placement process","h":"Where rookies belong","head":["","Stage","Who"],
+ "rows":[["1","Recruit: calls, the story, a pre-screen","New recruiters start here"],["2","Qualify: in-depth screen, money, motivation","Level 4 or pod leader; rookie listens"],["3","Submit: the packet","Level 4, reviewed by Kev"],["4","Interview: prep and debrief","Level 4"],["5","Close","Pod leader"]]},
+{"t":"script","ey":"One script","h":"Rookies don’t develop their own style yet",
+ "lines":[{"who":"RP opening","text":"“Hi Sam, this is Alex with Eden. We work with finance leaders at manufacturers around Boise. I’m calling because I could use your help with something. Have you got a couple of minutes?”"},{"who":"Close","text":"“Does this sound like the kind of opportunity you personally might like more information on?”"}],
+ "notes":"Style comes after two or three years. Start simple and repeatable. Every source in the opening must be true."},
+{"t":"table","dark":true,"ey":"Listen before asking","h":"Greg’s questions after a listen-in","head":["","Ask the new recruiter"],
+ "rows":[["1","Did you hear anything that sounded like a real motivator?"],["2","Anything that worried you?"],["3","What would you have asked next?"],["4","Does this person match the must-dos?"],["5","What happens next, and when?"]]},
+{"t":"table","ey":"Patience","h":"One skill at a time","head":["Skill","Typical time","Eden level"],
+ "rows":[["Cold-call sales and sourcing","3–6 months each","Level 2–3"],["Cold-call recruiting","6–12 months","Level 3"],["Candidate and account management","6–12 months each","Level 4"],["New-business closing","Year two on","Level 5, by invitation"]]},
+{"t":"cards","ey":"Never go dark","h":"What the client hears from us",
+ "cards":[{"k":"Weekly","b":"A status report and market feedback."},{"k":"With candidates","b":"A full packet, prep, debriefs."},{"k":"Always","b":"Replies inside 24 to 48 hours."}]},
+{"t":"table","ey":"Drill","h":"Effort audit and one listen-in","head":["Step","What you do","Proof"],
+ "rows":[["1","Count unique people reached on every open JO","Crelate"],["2","Mark each fully worked, under-worked, or shouldn’t have been taken","Audit"],["3","Plan the hours for each under-worked JO","Plan"],["4","One listen-in with the five questions","Notes"]]},
+{"t":"check","qs":[{"q":"Placed after 12 RPs; wants to make it the model.","a":"A search we take gets full effort."},{"q":"Level 2 gets a strong yes. Who runs the screen?","a":"Level 4 or the pod leader; the new recruiter listens."},{"q":"Closing question in Greg’s script?","a":"“Does this sound like something you’d like more information on?”"}]},
+{"t":"quote","ey":"One line to keep","q":"“Don’t expect them to be you in 60 days.”","sub":"Next: appreciating the team you build."}
+]}

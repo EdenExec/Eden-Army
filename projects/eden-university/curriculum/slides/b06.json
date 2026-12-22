@@ -1,0 +1,22 @@
+{"why":"Most companies only hear from recruiters when they have an opening. A steady, useful Talent Vault keeps us in front of VPs, GMs and owners between searches, and shows them we know where the good people are. Done badly, it's spam that risks candidates' confidentiality, which is why every send needs my yes.",
+"slides":[
+{"t":"cover","h":"The Talent\nVault","sub":"A newsletter that keeps Eden in front of hiring authorities between searches.","min":30,
+ "notes":"**Open decisions:** every send needs Kev’s yes; written approval of every blurb; bulk email setup (Docket); whether a charge appears and at what amount (Kev and Nick); editions, lists and send day (Kev)."},
+{"t":"cards","ey":"What it is","h":"Proof we know where the good people are",
+ "cards":[{"k":"Useful","b":"Top candidates, recent and relevant."},{"k":"Regular","b":"Keeps contact between searches."},{"k":"Positioning","b":"Eden as the go-to source in our niches."}]},
+{"t":"cards","grid":true,"fill":false,"ey":"Greg’s three rules","h":"Consistency, length, variations",
+ "cards":[{"k":"Consistency","b":"Every three weeks, same day and time, without fail."},{"k":"Length","b":"Two pages, five candidates at most, PDF attached."},{"k":"Variations","b":"A general edition, plus targeted editions by area."},{"k":"Eden","b":"Every send needs Kev’s yes."}]},
+{"t":"flow","ey":"Building an edition","h":"Three stages",
+ "steps":[{"k":"A · Prepare","b":"Five candidates: target role and place, expectation, skills, accomplishments."},{"k":"B · Blind","b":"Remove anything that fingerprints them. The candidate approves in writing."},{"k":"C · Send","b":"After Kev’s yes, to the right list, on schedule."}]},
+{"t":"split","ey":"Blinding a profile","h":"In a small market, details are fingerprints","label":"Too specific",
+ "quotes":["“Plant manager, ran the Nampa and Caldwell plants for [company], 2019–2025.”"],
+ "side":[{"k":"Blind enough","b":"“Plant manager, multi-site food manufacturing, $200M to $500M revenue, Mountain West.”"}]},
+{"t":"cards","ey":"Keeping it full","h":"A requirement, not a hope",
+ "cards":[{"k":"Greg","b":"Every recruiter submits one candidate a week on a form."},{"k":"Eden","b":"Each pod puts candidates forward on a deadline; the pod leader picks."}]},
+{"t":"rules","ey":"The Eden way","h":"Useful, consistent, confidential","ft":"Integrity",
+ "items":["Kev says yes to every send.","Every blurb approved in writing by the candidate.","Real sender, Eden’s address, a working opt-out."]},
+{"t":"table","ey":"Drill","h":"Draft an edition","head":["Step","What you do","Proof"],
+ "rows":[["1","Pick 3–5 MPCs for one targeted edition","List"],["2","Submission form for each","Forms"],["3","Write and blind the blurbs","Draft"],["4","Candidate approvals, then to Kev","Approvals"]]},
+{"t":"check","qs":[{"q":"How often does Greg send it?","a":"Every three weeks, without fail."},{"q":"Maximum candidates per edition?","a":"Five."},{"q":"Which line is blind enough?","a":"Multi-site food manufacturing, $200M to $500M, Mountain West."}]},
+{"t":"quote","ey":"One line to keep","q":"“Consistency is the whole strategy.”","sub":"Next: running the Vault and the farm together."}
+]}

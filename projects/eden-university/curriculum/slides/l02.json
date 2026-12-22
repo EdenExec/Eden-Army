@@ -1,0 +1,22 @@
+{"why":"We hire in classes: two to five people starting the same Monday, no more than one class every six to eight weeks. Every seat is weeks of my time, Nick's and the operations lead's. A mis-hire costs that time, the class's momentum and real money. Make the interview do the filtering, so the people who arrive on Monday already know what the job is and want it anyway.",
+"slides":[
+{"t":"cover","h":"Hiring for\nan Eden class","sub":"Who to look for, and how to interview.","min":35,
+ "notes":"**Open items:** question set, any assessment test and transcript use checked by Docket and counsel; ad wording and pay-range rules (Washington requires a range); whether Eden adopts a formal test (Kev). Offers and pay are Kev’s; pod leaders never discuss figures."},
+{"t":"cards","ey":"Five traits","h":"Greg’s profile of someone who’ll succeed",
+ "cards":[{"k":"Will to win","b":"A competitive, measured record."},{"k":"Hospitality","b":"Service work is great training."},{"k":"Drive","b":"They come to you."},{"k":"Verbal skill","b":"Gets to the point, with some wit."},{"k":"Sales instinct","b":"They market themselves and ask for the job."}]},
+{"t":"table","ey":"Big 3 soft skills","h":"And how to test them","head":["Skill","Ask"],
+ "rows":[["Time and organisation","“How do you organise your day?”"],["Problem solving","“What were the typical problems? What did you do? How did you stop them recurring?”"],["Communication","Judge how they speak and listen: do they answer the question?"],["Emotional intelligence","“What would your least favourite supervisor say about you?”"]],
+ "notes":"Best EQ sign: “That boss was tough on me, and here’s what I changed.” Be wary of all-glowing or all-blame answers."},
+{"t":"table","dark":true,"ey":"A staged interview","h":"Built so people can opt out","head":["","Stage","Tests"],
+ "rows":[["1","Phone, honest about the hard parts; “call me back tomorrow”","Drive: do they call?"],["2","In person with the leader","Fit; a path, not a job"],["3","Meet the team; listen to real RPs","Reality check"],["4","Name Gathering: ten companies, one role, timed","Research instinct and stamina"],["5","Assessment, if Kev adopts one","Pending decision"]]},
+{"t":"script","ey":"Stage 1","h":"Closing the phone interview",
+ "lines":[{"who":"You","text":"“I want to be straight with you. It’s a lot of calls, every day, mostly to busy people. Nobody hands you a list. A lot of them say no. If you’re still interested, call me back tomorrow morning and we’ll set a time.”"}]},
+{"t":"rules","ey":"Never ask","h":"Lawful, every time","ft":"Righteousness",
+ "items":["Age, family, spouse, children, health, religion.","Whether they’re the main earner in the household.","Anything about pay. Offers are Kev’s."]},
+{"t":"cards","ey":"Honest expectations","h":"Don’t sell the dream",
+ "cards":[{"k":"Greg’s warning","b":"Promising top-desk earnings sets an expectation most won’t reach."},{"k":"Instead","b":"Be honest about the path, the effort and the Level 0 to 4 arc."},{"k":"Then train in order","b":"One skill at a time. Nobody skips a level."}]},
+{"t":"table","ey":"Drill","h":"Your interview kit for the next class","head":["Step","What you do","Proof"],
+ "rows":[["1","Five honest sentences about the job","Script"],["2","One question per soft skill, plus EQ","Questions"],["3","Name Gathering exercise for your niche","Exercise"],["4","Brief your team on how to talk about Eden","Notes"]]},
+{"t":"check","qs":[{"q":"Great on the phone, never calls back as asked.","a":"The call-back is the first test of drive. They didn’t pass."},{"q":"Which question is off limits?","a":"“Is your income the main one in your household?”"},{"q":"Best EQ answer?","a":"“That boss was tough on me, and here’s what I changed.”"}]},
+{"t":"quote","ey":"One line to keep","q":"“Let the interview do the filtering.”","sub":"Next: research that keeps callers calling."}
+]}

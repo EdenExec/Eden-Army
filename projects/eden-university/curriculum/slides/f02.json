@@ -1,36 +1,276 @@
-{"why":"Most slow desks aren't short of effort. They're short of a plan. Don't mistake activity for achievement. When you know your goal and your ratios, you know exactly how many conversations today needs, and you stop worrying about the year. That's how 20 RPs a day, on track by noon, stops being a rule and becomes the obvious number. Chop tomorrow's wood today.",
-"slides":[
-{"t":"cover","h":"Plan the work,\nwork the plan","sub":"From billing goal to Power Hours, one number at a time.","min":35,
- "notes":"**Facilitator:** pod leader. **Before you start:** each recruiter brings their billing goal and average fee from their 10-5-3-1.\nOpen with Greg’s line: don’t mistake activity for achievement."},
-{"t":"flow","ey":"Work backwards","h":"From the year to today","fill":false,
- "steps":[{"k":"The year","h":"$300K goal","b":"÷ $25K average fee = 12 placements. One a month."},{"k":"The month","h":"The funnel","b":"8 FTIs → 16 PTCs → 48 recruited → 288 RPs."},{"k":"The day","h":"The number","b":"About 15 RPs and 6 MPs a day. Eden’s standard is 20 RPs."}],
- "notes":"NLE’s worked example. Run it on the whiteboard with one real recruiter’s numbers.\nWhy 20 and not 15? So one bad ratio doesn’t cost you the month."},
-{"t":"table","ey":"Your ratios","h":"Every weak ratio tells you what to coach","head":["If you see","It means","Fix it upstream"],
- "rows":[["7 PTCs per FTI","You’re presenting people who don’t match","Better must-dos at intake; screen on CLAMPS; present fewer"],["25 MPs per JO","Your marketing isn’t landing","Call hiring authorities, not HR; lead with a real MPC; use news triggers"],["Lots of dials, few RPs","Wrong names or wrong times","Better plan; call before 8 and after 4"]],
- "notes":"Ratios live on the Friday scorecard. The autopsy question is always: which ratio broke and why?"},
-{"t":"cards","ey":"Begin with the end in mind","h":"Build tomorrow from Friday’s target",
- "cards":[{"k":"Recruiting","h":"2 presented by Friday","b":"≈ 36 RPs. Two of three dials miss. So ≈ 110 recruiting calls this week."},{"k":"Marketing","h":"2 new JOs this week","b":"≈ 30 MPs. Four of five dials miss. So ≈ 150 marketing calls."}],
- "lede":"**The more time you spend on the plan, the more you get done in the day.** Build it the night before, and the week on Sunday.",
- "notes":"Sources for the plan: Crelate, depth charts, company news, LinkedIn, associations, referrals from every call."},
-{"t":"rules","ey":"Who not to plan","h":"Leave these off. Call everyone else.",
- "items":["Anyone in a podmate’s funnel or already in process.","Anyone at a client company, inside the hands-off rules.","Anyone the firm touched inside the hands-off window.","People who’ve left with no valid contact (track them down after Power Hours).","More than a couple from one company in a morning."],
- "notes":"Everything else goes on. Don’t drop a name because a three-year-old note says “not interested”."},
-{"t":"cards","grid":true,"fill":false,"ey":"Three ways to run it","h":"Priority, spiral and zone",
- "cards":[{"k":"Priority","h":"Most urgent first","b":"Rank JOs with your pod leader. The plant manager for a line opening in six weeks goes first."},{"k":"Spiral","h":"Closest first","b":"For on-site roles, start at the site and work outwards. Builds Market Mastery fast."},{"k":"Zone","h":"Like calls together","b":"RPs, then MPs, then prep, debrief, reference and lockdown calls. Rhythm wins."},{"k":"Mix","h":"A normal Eden morning","b":"Zone the blocks, prioritise inside each, spiral the names."}],
- "notes":"Before every block ask: what is the purpose of these calls, and which Friday number do they move?"},
-{"t":"table","ey":"Running the day","h":"Greg’s ten tips, short version","head":["","Tip"],
- "rows":[["1","Block the day: 40 minutes of calls, 20 of admin, every hour"],["2","Email, chat and phone notifications off in blocks"],["3","No recruiter shuffle. Celebrate at the break"],["4","Under a minute between calls. Research is planning time"],["5","Start each hour with ten dials in a row"],["6–10","Log in the admin slot, track each hour, protect Power Hours"]],
- "notes":"The shuffle is the one that costs the whole pod. Something great happens, you walk over, and two people lose 20 minutes."},
-{"t":"script","ey":"Say it like this","h":"Protecting the block",
- "lines":[{"who":"A podmate walks over","text":"“I want to hear it. I’m in a calling block until 9:40. Can I find you at 9:45?”"},{"who":"A candidate in process calls","text":"“Glad you called. Anything urgent, like an interview change? If not, I’ll call you at 12:15 with my full attention.”"}],
- "notes":"Role-play both in pairs. The goal is warm and firm, not rude."},
-{"t":"table","dark":true,"ey":"Win every day","h":"Greg’s Prime Directives","head":["","If you can’t hit the one above…"],
- "rows":[["1","Make a placement"],["2","Set up an FTI"],["3","Recruit 2 placeable candidates, or secure a JO"],["4","Make your 20 RPs"],["5","Spend 4 hours on the phone"],["6","Make 120 attempted calls"]],
- "notes":"Even a day with no wins on the board ends with 5 or 6 done. That’s how you stay in the game until the ratios pay you.\nReview them each evening when you build tomorrow."},
-{"t":"table","ey":"Drill · tomorrow","h":"Your numbers and tomorrow’s plan","head":["Step","What you do","Proof"],
- "rows":[["1","Fill in the annual planning form with your goal, fee and ratios","Completed form"],["2","Work it down to RPs, MPs and dials a day","Daily numbers"],["3","Build tomorrow: enough names for 20 RPs, each with a purpose and zone","The plan"],["4","Block the day in 40/20 slots with hourly targets","Calendar"],["5","Run it, track each hour, note the directive you hit","Hourly tracker to your pod leader"]],
- "notes":"Steps 1 to 4 in the room. Step 5 is tomorrow."},
-{"t":"check","qs":[{"q":"Goal $360,000, average fee $30,000. Placements needed?","a":"12."},{"q":"FTI-to-placement is 12 to 1 and you want 2 placements. FTIs needed?","a":"24."},{"q":"A software engineer is interviewing through a podmate’s search. On your plan?","a":"No. They’re in someone else’s funnel."}]},
-{"t":"quote","ey":"One line to keep","q":"“Chop tomorrow’s wood today.”","sub":"Kev’s line. Build the plan tonight. Next: Lesson 3, the Name Game.",
- "notes":"Homework: everyone leaves with tomorrow’s plan built."}
-]}
+{
+"why": "Most slow desks aren't short of effort. They're short of a plan. Don't mistake activity for achievement. When you know your goal and your ratios, you know exactly how many conversations today needs, and you stop worrying about the year. That's how 20 RPs a day, on track by noon, stops being a rule and becomes the obvious number. Chop tomorrow's wood today.",
+"slides": [
+{
+"t": "cover",
+"h": "Plan the work,\nwork the plan",
+"sub": "From billing goal to Power Hours, one number at a time.",
+"min": 35,
+"notes": "**Facilitator:** pod leader. **Before you start:** each recruiter brings their billing goal and average fee from their 10-5-3-1.\nOpen with Greg’s line: don’t mistake activity for achievement."
+},
+{
+"t": "flow",
+"ey": "Work backwards",
+"h": "From the year to today",
+"fill": false,
+"steps": [
+{
+"k": "The year",
+"h": "$300K goal",
+"b": "÷ $25K average fee = 12 placements. One a month."
+},
+{
+"k": "The month",
+"h": "The funnel",
+"b": "8 FTIs → 16 PTCs → 48 recruited → 288 RPs."
+},
+{
+"k": "The day",
+"h": "The number",
+"b": "About 15 RPs and 6 MPs a day. Eden’s standard is 20 RPs."
+}
+],
+"notes": "NLE’s worked example. Run it on the whiteboard with one real recruiter’s numbers.\nWhy 20 and not 15? So one bad ratio doesn’t cost you the month."
+},
+{
+"t": "table",
+"ey": "Your ratios",
+"h": "Every weak ratio tells you what to coach",
+"head": [
+"If you see",
+"It means",
+"Fix it upstream"
+],
+"rows": [
+[
+"7 PTCs per FTI",
+"You’re presenting people who don’t match",
+"Better must-dos at intake; screen on CLAMPS; present fewer"
+],
+[
+"25 MPs per JO",
+"Your marketing isn’t landing",
+"Call hiring authorities, not HR; lead with a real MPC; use news triggers"
+],
+[
+"Lots of dials, few RPs",
+"Wrong names or wrong times",
+"Better plan; call before 8 and after 4"
+]
+],
+"notes": "Ratios live on the Friday scorecard. The autopsy question is always: which ratio broke and why?"
+},
+{
+"t": "cards",
+"ey": "Begin with the end in mind",
+"h": "Build tomorrow from Friday’s target",
+"cards": [
+{
+"k": "Recruiting",
+"h": "2 presented by Friday",
+"b": "≈ 36 RPs. Two of three dials miss. So ≈ 110 recruiting calls this week."
+},
+{
+"k": "Marketing",
+"h": "2 new JOs this week",
+"b": "≈ 30 MPs. Four of five dials miss. So ≈ 150 marketing calls."
+}
+],
+"lede": "**The more time you spend on the plan, the more you get done in the day.** Build it the night before, and the week on Sunday.",
+"notes": "Sources for the plan: Crelate, depth charts, company news, LinkedIn, associations, referrals from every call."
+},
+{
+"t": "rules",
+"ey": "Who not to plan",
+"h": "Leave these off. Call everyone else.",
+"items": [
+"Anyone in a podmate’s funnel or in process.",
+"Anyone at a client company.",
+"Anyone the firm touched inside the hands-off window.",
+"More than a couple from one company in a morning."
+],
+"notes": "Also leave off people who’ve left with no valid contact; track them down after Power Hours. Everyone else goes on."
+},
+{
+"t": "cards",
+"grid": true,
+"fill": false,
+"ey": "Three ways to run it",
+"h": "Priority, spiral and zone",
+"cards": [
+{
+"k": "Priority",
+"h": "Most urgent first",
+"b": "Rank JOs with your pod leader. The plant manager for a line opening in six weeks goes first."
+},
+{
+"k": "Spiral",
+"h": "Closest first",
+"b": "For on-site roles, start at the site and work outwards. Builds Market Mastery fast."
+},
+{
+"k": "Zone",
+"h": "Like calls together",
+"b": "RPs, then MPs, then prep, debrief, reference and lockdown calls. Rhythm wins."
+},
+{
+"k": "Mix",
+"h": "A normal Eden morning",
+"b": "Zone the blocks, prioritise inside each, spiral the names."
+}
+],
+"notes": "Before every block ask: what is the purpose of these calls, and which Friday number do they move?"
+},
+{
+"t": "table",
+"ey": "Running the day",
+"h": "Greg’s ten tips, short version",
+"head": [
+"",
+"Tip"
+],
+"rows": [
+[
+"1",
+"Block the day: 40 minutes of calls, 20 of admin, every hour"
+],
+[
+"2",
+"Email, chat and phone notifications off in blocks"
+],
+[
+"3",
+"No recruiter shuffle. Celebrate at the break"
+],
+[
+"4",
+"Under a minute between calls. Research is planning time"
+],
+[
+"5",
+"Start each hour with ten dials in a row"
+],
+[
+"6–10",
+"Log in the admin slot, track each hour, protect Power Hours"
+]
+],
+"notes": "The shuffle is the one that costs the whole pod. Something great happens, you walk over, and two people lose 20 minutes."
+},
+{
+"t": "script",
+"ey": "Say it like this",
+"h": "Protecting the block",
+"lines": [
+{
+"who": "A podmate walks over",
+"text": "“I want to hear it. I’m in a calling block until 9:40. Can I find you at 9:45?”"
+},
+{
+"who": "A candidate in process calls",
+"text": "“Glad you called. Anything urgent, like an interview change? If not, I’ll call you at 12:15 with my full attention.”"
+}
+],
+"notes": "Role-play both in pairs. The goal is warm and firm, not rude."
+},
+{
+"t": "table",
+"dark": true,
+"ey": "Win every day",
+"h": "Greg’s Prime Directives",
+"head": [
+"",
+"If you can’t hit the one above…"
+],
+"rows": [
+[
+"1",
+"Make a placement"
+],
+[
+"2",
+"Set up an FTI"
+],
+[
+"3",
+"Recruit 2 placeable candidates, or secure a JO"
+],
+[
+"4",
+"Make your 20 RPs"
+],
+[
+"5",
+"Spend 4 hours on the phone"
+],
+[
+"6",
+"Make 120 attempted calls"
+]
+],
+"notes": "Even a day with no wins on the board ends with 5 or 6 done. That’s how you stay in the game until the ratios pay you.\nReview them each evening when you build tomorrow."
+},
+{
+"t": "table",
+"ey": "Drill · tomorrow",
+"h": "Your numbers and tomorrow’s plan",
+"head": [
+"Step",
+"What you do",
+"Proof"
+],
+"rows": [
+[
+"1",
+"Fill in the annual planning form with your goal, fee and ratios",
+"Completed form"
+],
+[
+"2",
+"Work it down to RPs, MPs and dials a day",
+"Daily numbers"
+],
+[
+"3",
+"Build tomorrow: enough names for 20 RPs, each with a purpose and zone",
+"The plan"
+],
+[
+"4",
+"Block the day in 40/20 slots with hourly targets",
+"Calendar"
+],
+[
+"5",
+"Run it, track each hour, note the directive you hit",
+"Hourly tracker to your pod leader"
+]
+],
+"notes": "Steps 1 to 4 in the room. Step 5 is tomorrow."
+},
+{
+"t": "check",
+"qs": [
+{
+"q": "Goal $360,000, average fee $30,000. Placements needed?",
+"a": "12."
+},
+{
+"q": "FTI-to-placement is 12 to 1 and you want 2 placements. FTIs needed?",
+"a": "24."
+},
+{
+"q": "A software engineer is interviewing through a podmate’s search. On your plan?",
+"a": "No. They’re in someone else’s funnel."
+}
+]
+},
+{
+"t": "quote",
+"ey": "One line to keep",
+"q": "“Chop tomorrow’s wood today.”",
+"sub": "Kev’s line. Build the plan tonight. Next: Lesson 3, the Name Game.",
+"notes": "Homework: everyone leaves with tomorrow’s plan built."
+}
+]
+}

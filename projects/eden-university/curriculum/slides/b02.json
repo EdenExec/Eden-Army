@@ -1,0 +1,23 @@
+{"why":"Crelate is full of people nobody has called in years. Some have grown into exactly the people companies are fighting over. Farming the database turns old records into today's MPCs without buying a single new lead, and builds the deep relationships that make a desk last.",
+"slides":[
+{"t":"cover","h":"Farming\nCrelate","sub":"Old records, today’s MPCs.","min":30,
+ "notes":"**Open items:** bulk email must meet commercial email rules (Docket); any “people we’ve helped” number must be real (Kev to confirm); which Crelate fields hold layer and window (Kev and Nick); the scheduling-link tool."},
+{"t":"cards","ey":"Three layers","h":"What’s in your database",
+ "cards":[{"k":"Raw data","b":"The big pile. 90% never spoken to, or not in two years."},{"k":"Verified","b":"You have their résumé or you’ve talked to them."},{"k":"Best of the best","b":"The small group you always think of first."}]},
+{"t":"table","dark":true,"ey":"Career windows","h":"When people move, and when they’re most wanted","head":["Window","Experience","Often"],
+ "rows":[["1st","18 months to 3 years","Ready for the first real step"],["2nd","3 to 5 years","Senior or lead"],["3rd","5 to 7 years","Team lead, manager"],["4th","7+ years","Director and above"]],
+ "notes":"Someone you spoke to four years ago at two years in is now around six: the third window."},
+{"t":"flow","ey":"Find them","h":"Build the farming list first",
+ "steps":[{"k":"Filter","b":"Your niche titles, no activity in 18+ months."},{"k":"Estimate","b":"Where they sit in the windows today, from the last résumé or conversation."},{"k":"Prioritise","b":"Verified first, then the best of the raw pile."}]},
+{"t":"split","ey":"The message","h":"Be their talent agent","label":"Reply to “I’m pretty happy”",
+ "quotes":["“Most people are. What would make you happier?”"],
+ "side":[{"k":"The idea","b":"Almost anyone can custom-build their next move, but only with someone who knows the market. That’s us."}]},
+{"t":"table","ey":"The reconnect call","h":"Five beats, not a pitch","head":["","Beat"],
+ "rows":[["1","Genuine interest: what impressed you in their background"],["2","What’s changed in their market"],["3","How we work: as their agent, at no cost to them"],["4","What would make them happier"],["5","Permission to stay in touch, and a date"]]},
+{"t":"rules","ey":"The Eden way","h":"Keep the farm honest","ft":"Integrity",
+ "items":["Every number you quote is real.","Bulk email: real sender, Eden’s address, a working opt-out.","Honour every opt-out in Crelate straight away."]},
+{"t":"table","ey":"Drill","h":"Fifty from the farm","head":["Step","What you do","Proof"],
+ "rows":[["1","Filter 50 people, 18+ months quiet","List"],["2","Estimate each window and current title","Notes"],["3","Send the short “happier” email","Sent"],["4","Reconnect calls on every reply","Crelate"]]},
+{"t":"check","qs":[{"q":"Associate engineer four years ago at two years in. Now?","a":"About six years: the third window."},{"q":"Which record is Layer 2?","a":"Someone whose résumé you have or you’ve talked to."},{"q":"“I’m pretty happy where I am.”","a":"“Most people are. What would make you happier?”"}]},
+{"t":"quote","ey":"One line to keep","q":"“What would make you happier?”","sub":"Next: the MPC discovery conversation."}
+]}

@@ -1,0 +1,22 @@
+{"why":"Most lost placements aren't lost at the offer. They're lost weeks earlier, when nobody confirmed the client's real range, nobody heard the bonus pays in December, or nobody asked what the candidate would do if the boss offered a raise. Then the offer lands and both sides are surprised. We match, we don't push. A candidate pushed into a job is a counteroffer, a fall-off or a 90-day quit, and the client remembers who sent them.",
+"slides":[
+{"t":"cover","h":"Closing\nwithout\npushing","sub":"No surprises, confirmed fit.","min":30},
+{"t":"quote","ey":"Start here","q":"“Closing starts the first time you recruit someone.”","sub":"It’s a series of small decisions the candidate makes, not an event at the end."},
+{"t":"table","ey":"The path to closing","h":"Greg’s sequence","head":["","Step"],
+ "rows":[["1","Make them take an action before you qualify"],["2","Test the prime motivators on the qualifying call"],["3","References up front: they call their references"],["4","Schedule interviews live, on the phone"],["5","Re-verify motivators after every interview"],["6","Close the money before the final interview, in writing"],["7","Take away the guilt at resignation"]]},
+{"t":"cards","ey":"Small psychology, big effect","h":"Why the early steps matter",
+ "cards":[{"k":"Effort","b":"Answering five questions makes the move real."},{"k":"References","b":"Telling three old bosses “I’m looking” crosses a mental bridge."},{"k":"Out loud","b":"A yes said on the phone sticks better than one typed in email."}]},
+{"t":"split","ey":"The money","h":"98% of negotiation happens before the final interview","label":"Greg’s rule",
+ "quotes":["An offer is not the place to discover the candidate needs $15K more."],
+ "side":[{"k":"Candidate","b":"Base, bonus and timing, PTO, allowances, relocation, and the floor. Confirmed in writing."},{"k":"Client","b":"Exactly what the candidate confirmed. $140K to $145K means $140K to $145K."}]},
+{"t":"cards","ey":"Weighing options","h":"Greg’s five tell-all questions",
+ "cards":[{"k":"Money","b":"Would this improve me financially?"},{"k":"Life","b":"My quality of life, at work and outside it?"},{"k":"Ego","b":"Would I be good at it?"},{"k":"Path","b":"A step forward, even if not a step up?"},{"k":"People","b":"Would I work with people I respect?"}]},
+{"t":"table","dark":true,"ey":"The final close","h":"The lockdown call","head":["Who","What it confirms"],
+ "rows":[["You, the client’s rep, the candidate","Accepted; numbers match the written confirmation"],["","Resignation plan: when, to whom"],["","The counteroffer, discussed in the open"],["","Start date and first-week logistics"]]},
+{"t":"rules","ey":"The Eden way","h":"Match, don’t push","ft":"Transparency",
+ "items":["If a close only works by pressure, don’t use it.","Pass numbers exactly as confirmed. Never round them.","Counteroffers are discussed early and openly, and the choice is theirs."]},
+{"t":"table","ey":"Drill","h":"Close the money on one live search","head":["Step","What you do","Proof"],
+ "rows":[["1","Candidate money confirmation email","Email"],["2","Client confirmation email, same numbers","Email"],["3","Script the five tell-all questions","Script"],["4","Plan the lockdown call","Plan"]]},
+{"t":"check","qs":[{"q":"When does closing start?","a":"The first time you recruit the candidate."},{"q":"98% of negotiation happens when?","a":"Before the final interview."},{"q":"Candidate confirms $140K to $145K. What goes to the client?","a":"$140K to $145K, exactly."}]},
+{"t":"quote","ey":"One line to keep","q":"“A candidate pushed into a job is a counteroffer waiting to happen.”","sub":"Next: the final round."}
+]}

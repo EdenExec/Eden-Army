@@ -1,0 +1,22 @@
+{"why":"Sessions 1 to 6 give you the plays. This one turns them into a machine that runs every week without anyone remembering to start it. For a pod leader it's lead-generation operations: a steady flow of warmed-up hiring authorities and freshly farmed MPCs, so recruiters spend Power Hours on conversations, not on building lists.",
+"slides":[
+{"t":"cover","h":"The weekly\nMPC engine","sub":"Running the Vault and the farm together.","min":35,
+ "notes":"**Open decisions:** whether Eden creates a CEC role and who does it (Kev and Nick); emails in a pod leader’s name need their consent; bulk email rules; every Vault send still needs Kev’s yes; fit Greg’s chart around Power Hours and 20 RPs, don’t replace them."},
+{"t":"cards","ey":"The idea","h":"Two engines, one rhythm",
+ "cards":[{"k":"Talent Vault","b":"Warms up hiring authorities."},{"k":"Database farming","b":"Turns old Crelate records into new MPCs."},{"k":"Together","b":"The farm fills the Vault; the Vault gives the calls a reason."}]},
+{"t":"flow","ey":"Steps 1 to 3","h":"Areas, lists and order",
+ "steps":[{"k":"1 · Areas","b":"Three that fit your desk: say operations, finance, sales and tech."},{"k":"2 · Lists","b":"Hiring authorities above the line for each area."},{"k":"3 · Order","b":"One area per week, in rotation."}]},
+{"t":"table","dark":true,"ey":"Steps 4 and 5","h":"One week of the engine","head":["Day","What happens"],
+ "rows":[["Thursday (before)","Targeted Vault to the area’s full list"],["Friday (before)","Pre-call email to 50 hiring authorities; farming emails to 50 in each other area"],["Monday","Call the 50 hiring authorities; call the first farmed names"],["Tuesday","More calls, both sides"],["Wednesday","Callbacks to Monday’s hiring authorities"],["Thursday–Friday","Next area’s warm-up"]]},
+{"t":"script","ey":"The opening line","h":"Warm, not cold",
+ "lines":[{"who":"You","text":"“I’m calling on behalf of [pod leader], who sent you a note last week about a leader you may want to meet.”"}],
+ "notes":"Only with the pod leader’s consent, and they must be ready to take the call."},
+{"t":"table","ey":"The rotation","h":"Four weeks, three areas","head":["Week","Clients called","Candidates farmed"],
+ "rows":[["1","Operations","Finance, sales and tech"],["2","Finance","Operations, sales and tech"],["3","Sales and tech","Operations, finance"],["4","Catch-up and review","Refill lists"]]},
+{"t":"rules","ey":"The Eden way","h":"A machine around Power Hours","ft":"Accountability",
+ "items":["The engine feeds Power Hours; it doesn’t replace 20 RPs a day.","Every Vault send still needs Kev’s yes.","Emails in someone’s name only with their consent."]},
+{"t":"table","ey":"Drill","h":"Plan one full cycle","head":["Step","What you do","Proof"],
+ "rows":[["1","Name three areas; 50 hiring authorities for one","Crelate list"],["2","Two farming lists of 50","Lists"],["3","Lay out the four-week grid","Grid"],["4","Review with your pod leader","Sign-off"]]},
+{"t":"check","qs":[{"q":"Why does the Vault go out Thursday before Friday’s email?","a":"So they’ve seen it before the phone rings."},{"q":"Operations clients being called. Who’s farmed?","a":"Candidates in the other two areas."},{"q":"What happens Wednesday?","a":"Callbacks to Monday’s hiring authorities."}]},
+{"t":"quote","ey":"One line to keep","q":"“Build it once. Run it every week.”","sub":"End of Business Development."}
+]}
