@@ -1,24 +1,24 @@
 ---
 title: Eden Staffing · draft note to Nick
-subtitle: DRAFT for Kev to send, not sent · refreshed 11 November 2026
+subtitle: DRAFT for Kev to send, not sent · refreshed 22 December 2026
 author: Pam
-date: 2026-11-11
+date: 2026-12-22
 toc: false
 cover: false
 ---
 
-**DRAFT for Kev. Nothing here has been sent.** Covers ES-03 (trades list, due Tue 27 Oct, slipped) and ES-05 (provider shortlist, due Fri 30 Oct, slipped). Dates refreshed 11 Nov; send Thu 12 Nov, before Friday sunset.
+**DRAFT for Kev. Nothing here has been sent.** Covers ES-03 (trades list, due Tue 27 Oct, slipped) and ES-05 (provider shortlist, due Fri 30 Oct, slipped). Dates refreshed 22 Dec; send Wed 23 Dec.
 
-To: Nick. From: Kev. Suggested send: Thu 12 Nov. Your yes is needed first (standing rule: nothing goes to Nick without it).
+To: Nick. From: Kev. Suggested send: Wed 23 Dec. Your yes is needed first (standing rule: nothing goes to Nick without it).
 
-Subject: Eden Staffing: trades list by Monday
+Subject: Eden Staffing: trades list by Monday 28 December
 
 Nick,
 
 Two things for the temp-staffing launch, in this order.
 
-1. By Mon 16 Nov: the list of trades Eden will staff, with the class code for each. I use it to write one set of quote requests.
-2. By Wed 18 Nov: a shortlist of two employer-of-record and two business-as-a-service providers that take those class codes and are registered in Florida, Idaho and Oregon.
+1. By Mon 28 Dec: the list of trades Eden will staff, with the class code for each. I use it to write one set of quote requests.
+2. By Wed 30 Dec: a shortlist of two employer-of-record and two business-as-a-service providers that take those class codes and are registered in Florida, Idaho and Oregon.
 
 Reply to me with each list as plain text. If a trade or a state is unclear, send what you have and I will fill the gap.
 
