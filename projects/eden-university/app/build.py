@@ -27,6 +27,13 @@ for p in sorted(glob.glob(os.path.join(src, '[febl][0-9][0-9].json'))):
         order = free + pin
         q['answer'] = order.index(q['answer'])
         q['options'] = [opts[i] for i in order]
+    sp = os.path.join(here, '..', 'curriculum', 'slides', x['id'] + '.json')
+    if os.path.exists(sp):
+        d = json.load(open(sp))
+        x['slides'] = d.get('slides', [])
+        if d.get('why'): x['why'] = d['why']
+        for k, s in enumerate(x['slides']):
+            if not s.get('t'): bad.append((x['id'], f'slide {k+1} has no type'))
     x.pop('source_files', None)
     out.append(x)
 json.dump(out, open(os.path.join(here, 'lessons.json'), 'w'), ensure_ascii=False, separators=(',', ':'))

@@ -101,6 +101,65 @@ th{font-size:12px;color:var(--mut);font-weight:700}
 .foot{border-top:1px solid var(--line);font-size:12px;color:var(--mut)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.msg{max-width:95%}}
 @media(max-width:700px){.top{position:static}body::before{display:none}#q{order:3;width:100%}.brand{margin-right:auto}}
+@font-face{font-family:Norwester;src:url(norwester.woff2) format("woff2");font-display:swap}
+.dk{margin:0 0 22px}
+.dk-stage{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#161615;border-radius:6px;cursor:pointer;outline-offset:3px}
+.dk-stage:fullscreen{border-radius:0;background:#000;display:flex;align-items:center;justify-content:center;aspect-ratio:auto}
+.dk-s{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;--cream:#F6F4EF;--paper:#FBFBF8;--k-ink:#141413;--k-body:#4A4740;--k-mut:#7A766D;--rule:#DEDAD1;--ox:#823030;background:var(--cream);color:var(--k-ink);font-family:Montserrat,Arial,sans-serif;padding:128px 128px 160px;box-sizing:border-box;display:flex;flex-direction:column;animation:dkin .35s ease-out}
+@keyframes dkin{from{opacity:.0}to{opacity:1}}
+.dk-s.dark{background:#161615;color:#F2EFE8}
+.dk-s *{box-sizing:border-box}
+.dk-s p{font-size:32px;line-height:1.4;color:var(--k-body);margin:0}
+.dk-s.dark p{color:#C9C4B8}
+.dk-s .ey{font-family:Norwester,Montserrat,Arial,sans-serif;font-size:32px;letter-spacing:.08em;color:var(--ox);margin:0 0 24px;text-transform:uppercase;font-weight:400}
+.dk-s.dark .ey{color:#C99A8E}
+.dk-s h1{font-family:Norwester,Montserrat,Arial,sans-serif;font-weight:400;font-size:150px;line-height:1;margin:0;letter-spacing:.02em;text-transform:uppercase}
+.dk-s h2{font-size:64px;font-weight:700;line-height:1.1;margin:0 0 56px;color:inherit}
+.dk-s h3{font-size:40px;font-weight:700;line-height:1.15;margin:0 0 16px;color:inherit}
+.dk-s .lede{font-size:40px;line-height:1.35;color:var(--k-ink);font-weight:500}
+.dk-s.dark .lede{color:#F2EFE8}
+.dk-s .sm{font-size:24px;line-height:1.4;color:var(--k-mut)}
+.dk-s .ft{position:absolute;left:128px;bottom:64px;width:1664px;margin:0;font-size:24px;letter-spacing:.12em;color:var(--k-mut);display:flex;justify-content:space-between;white-space:nowrap;text-transform:uppercase}
+.dk-s.dark .ft{color:#8C877C}
+.dk-s .row{display:flex;gap:32px;flex-wrap:nowrap}
+.dk-s .cd{flex:1;background:var(--paper);border:2px solid var(--rule);padding:48px;min-width:0}
+.dk-s.dark .cd{background:#1F1F1D;border-color:#34332F}
+.dk-s .cd .k{font-family:Norwester,Montserrat,Arial,sans-serif;font-size:32px;color:var(--ox);letter-spacing:.08em;margin:0 0 16px;text-transform:uppercase}
+.dk-s.dark .cd .k{color:#C99A8E}
+.dk-s .cd h3+p{margin-top:0}
+.dk-s .g2{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.dk-s .q{font-size:44px;line-height:1.35;font-weight:600;font-style:italic;color:var(--k-ink);margin:0}
+.dk-s.dark .q{color:#F2EFE8}
+.dk-s .sc{background:var(--paper);border-left:8px solid var(--ox);padding:44px 56px}
+.dk-s .sc p{font-size:34px;line-height:1.45;color:var(--k-ink)}
+.dk-s .sc .who{font-size:24px;letter-spacing:.12em;color:var(--ox);font-weight:700;margin:0 0 14px;text-transform:uppercase}
+.dk-s .tag{font-size:24px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ox);margin:0 0 20px}
+.dk-s .lt{display:flex;border-top:2px solid var(--k-ink)}
+.dk-s .lt>div{flex:1;padding:40px 32px 0 0}
+.dk-s .lt .big{font-family:Norwester,Montserrat,Arial,sans-serif;font-size:150px;line-height:1;color:var(--k-ink);margin:0 0 24px}
+.dk-s .lt .big.hl{color:var(--ox)}
+.dk-s .lt h3{font-size:36px}
+.dk-s .lt p{font-size:28px}
+.dk-s table{border-collapse:collapse;width:100%;font-size:30px}
+.dk-s th{font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:var(--k-mut);text-align:left;padding:0 24px 20px 0;border-bottom:2px solid var(--k-ink);font-weight:700}
+.dk-s td{font-size:30px;line-height:1.35;color:var(--k-body);padding:22px 24px 22px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.dk-s td:first-child{color:var(--k-ink);font-weight:700}
+.dk-s.dark th{color:#8C877C;border-color:#F2EFE8}.dk-s.dark td{color:#C9C4B8;border-color:#34332F}.dk-s.dark td:first-child{color:#F2EFE8}
+.dk-s .arw{flex:0 0 56px;display:flex;align-items:center;justify-content:center;font-size:56px;color:var(--ox);font-weight:700}
+.dk-s .rl{display:flex;gap:48px;padding:52px 0;border-bottom:1px solid #34332F}
+.dk-s .rl:first-child{border-top:1px solid #34332F}
+.dk-s .rl .ey{width:120px;margin:0}
+.dk-s .ans{font-size:28px;color:var(--ox);font-weight:700;margin-top:16px;transition:opacity .3s}
+.dk-s .ans.hide{opacity:0}
+.dk-s .wm{position:absolute;right:128px;top:112px;width:96px;height:96px;filter:invert(1);opacity:.85}
+.dk-bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.dk-bar .ct{font-size:13px;color:var(--mut);min-width:64px;text-align:center}
+.dk-notes{margin-top:10px;border:1px solid var(--line);border-left:4px solid var(--ink);border-radius:4px;padding:12px 16px;background:var(--bg);font-size:14px}
+.dk-notes p{margin:0 0 8px}.dk-notes ul{margin:0 0 8px;padding-left:18px}
+.dk-dots{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.dk-dots button{width:22px;height:6px;border:0;border-radius:3px;background:var(--line);padding:0;cursor:pointer}
+.dk-dots button[aria-current=true]{background:var(--ink)}
+.lf-h{margin:26px 0 10px;padding-top:18px;border-top:3px solid var(--ink)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -158,6 +217,48 @@ function home(){
  <div class="band" style="padding-top:0"><div class="wrap">${tracks||'<p class="empty">No lessons match that search.</p>'}${q?'':`<section class="track"><header><h2>Sector deep dives</h2><span class="mut small">The core tracks work in any industry. Deep dives teach one sector's roles, language, hiring authorities and market.</span></header><div class="chips">${SECTORS.map(x=>`<div class="lc" aria-disabled="true"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div></section>`}</div></div>`;
 }
 
+/* ---------- slide deck ---------- */
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
+const notesHTML=s=>{const out=[];let ul=null;String(s||'').split('\n').forEach(l=>{const t=l.trim();if(/^- /.test(t)){if(!ul){ul=[];out.push(ul)}ul.push(t.slice(2))}else{ul=null;if(t)out.push(t)}});return out.map(x=>Array.isArray(x)?'<ul>'+x.map(i=>'<li>'+md(i)+'</li>').join('')+'</ul>':'<p>'+md(x)+'</p>').join('')};
+const cardH=c=>`<div class="cd">${c.k?`<p class="k">${md(c.k)}</p>`:''}${c.h?`<h3>${md(c.h)}</h3>`:''}${c.b?`<p>${md(c.b)}</p>`:''}${c.q?`<p class="q" style="font-size:40px">${md(c.q)}</p>`:''}</div>`;
+function slideHTML(x,s,i,n,rev){
+ const code=(x.chapters||[])[0]||'';const dark=s.dark||['cover','rules','quote'].includes(s.t)&&s.dark!==false;
+ const ey=s.ey?`<p class="ey">${md(s.ey)}</p>`:'';const h2=s.h?`<h2>${md(s.h)}</h2>`:'';
+ const ft=s.t==='cover'?'':`<p class="ft"><span>Eden Partner Group · Eden University ${esc(code)}${s.ft?' · '+esc(s.ft):''}</span><span>${String(i+1).padStart(2,'0')}</span></p>`;
+ let b='';
+ switch(s.t){
+  case 'cover': b=`<img class="wm" src="eden-globe.png" alt=""><p class="ey" style="margin:0">${md(s.ey||('Eden University · Level '+x.level+(code?' · Chapter '+code:'')))}</p>
+   <div style="margin-top:auto"><h1 style="${s.size?'font-size:'+s.size+'px':''}">${md(s.h||x.eden_title).replace(/\n/g,'<br>')}</h1>${s.sub?`<p class="lede" style="margin-top:40px;max-width:1400px">${md(s.sub)}</p>`:''}</div>
+   <div style="display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid #34332F;padding-top:32px;margin-top:72px;gap:48px"><p class="sm" style="color:#8C877C">${md(x.credit||'Adapted from Next Level Exchange training by Greg Doersching')} (${md(x.title)}). Eden’s language and standards; his framework.</p><p class="sm" style="color:#8C877C;white-space:nowrap">${esc(s.min||x.minutes||30)} MIN</p></div>`;break;
+  case 'cards': {const cs=s.cards||[];b=ey+h2+`<div class="${s.grid?'g2':'row'}" style="${s.fill===false?'':'flex:1;'}align-items:stretch">${cs.map(cardH).join('')}</div>${s.lede?`<p class="lede" style="margin-top:44px">${md(s.lede)}</p>`:''}`;break}
+  case 'model': b=ey+h2+`<div class="lt" style="flex:1">${(s.steps||[]).map((st,j)=>`<div><p class="big${j===s.hl?' hl':''}">${md(st.l)}</p><h3>${md(st.h)}</h3><p>${md(st.b||'')}</p></div>`).join('')}</div>`;break;
+  case 'table': b=ey+h2+`<table>${s.head?`<tr>${s.head.map(c=>`<th>${md(c)}</th>`).join('')}</tr>`:''}${(s.rows||[]).map(r=>`<tr>${r.map(c=>`<td>${md(c)}</td>`).join('')}</tr>`).join('')}</table>${s.lede?`<p class="lede" style="margin-top:40px">${md(s.lede)}</p>`:''}`;break;
+  case 'script': b=ey+h2+`<div style="display:flex;flex-direction:column;gap:32px">${(s.lines||[]).map(l=>`<div class="sc"><p class="who">${md(l.who)}</p><p>${md(l.text)}</p></div>`).join('')}</div>`;break;
+  case 'flow': {const st=s.steps||[];b=ey+h2+`<div style="display:flex;gap:16px;align-items:stretch${s.fill===false?'':';flex:1'}">${st.map((c,j)=>(j?'<div class="arw">→</div>':'')+cardH(c)).join('')}</div>${s.lede?`<p class="lede" style="margin-top:44px">${md(s.lede)}</p>`:''}`;break}
+  case 'split': b=ey+h2+`<div class="row" style="flex:1"><div style="flex:1.1;display:flex;flex-direction:column;gap:24px">${s.label?`<p class="tag">${md(s.label)}</p>`:''}${(s.quotes||[]).map(q=>`<p class="q">${md(q)}</p>`).join('')}${(s.items||[]).map(q=>`<p>${md(q)}</p>`).join('')}</div><div style="flex:1;align-self:flex-start;display:flex;flex-direction:column;gap:24px">${(s.side||[]).map(cardH).join('')}</div></div>`;break;
+  case 'rules': b=ey+h2+`<div style="display:flex;flex-direction:column">${(s.items||[]).map((r,j)=>`<div class="rl"><p class="ey">${String(j+1).padStart(2,'0')}</p><p class="lede" style="flex:1">${md(r)}</p></div>`).join('')}</div>`;break;
+  case 'check': b=`<p class="ey">${md(s.ey||'Check yourself')}</p><h2>${md(s.h||'Three questions before you leave')}</h2><div class="row" style="flex:1">${(s.qs||[]).map((q,j)=>`<div class="cd"><h3>${j+1}</h3><p style="color:#141413">${md(q.q)}</p><p class="ans${rev?'':' hide'}">${md(q.a)}</p></div>`).join('')}</div>`;break;
+  case 'quote': b=`<div style="margin:auto 0">${ey}<p class="q" style="font-size:${s.size||72}px;line-height:1.2;max-width:1500px">${md(s.q)}</p>${s.sub?`<p class="sm" style="margin-top:48px">${md(s.sub)}</p>`:''}</div>`;break;
+  default: b=ey+h2+(s.body?`<p class="lede">${md(s.body)}</p>`:'');
+ }
+ return `<div class="dk-s${dark?' dark':''}" role="img" aria-label="Slide ${i+1} of ${n}: ${esc((s.h||s.q||x.eden_title||'').replace(/\*/g,''))}">${b}${ft}</div>`}
+let DK={id:null,i:0,rev:false,notes:false};
+function deck(x){const S=x.slides||[];if(!S.length)return '';if(DK.id!==x.id)DK={id:x.id,i:0,rev:false,notes:DK.notes};
+ return `<section class="dk" aria-label="Slide deck"><div class="dk-stage" id="dk-stage" tabindex="0" aria-roledescription="slide deck" title="Click or use the arrow keys">${slideHTML(x,S[DK.i],DK.i,S.length,DK.rev)}</div>
+ <div class="dk-bar"><button class="btn ghost sm" type="button" id="dk-prev" aria-label="Previous slide">←</button><span class="ct" id="dk-ct">${DK.i+1} / ${S.length}</span><button class="btn ghost sm" type="button" id="dk-next" aria-label="Next slide">→</button><button class="btn ghost sm" type="button" id="dk-nt" aria-pressed="${DK.notes}">Trainer notes</button><button class="btn ghost sm" type="button" id="dk-fs">Present</button><div class="dk-dots">${S.map((_,j)=>`<button type="button" data-dk="${j}" aria-label="Slide ${j+1}" aria-current="${j===DK.i}"></button>`).join('')}</div></div>
+ <div class="dk-notes" id="dk-notes" ${DK.notes?'':'hidden'}>${notesHTML(S[DK.i].notes)||'<p class="mut">No notes for this slide.</p>'}</div></section>`}
+function deckWire(x){const S=x.slides||[];const st=$('#dk-stage');if(!st)return;
+ const fit=()=>{const s=st.querySelector('.dk-s');if(!s)return;const w=st.clientWidth,h=st.clientHeight,k=Math.min(w/1920,h/1080);s.style.transform=`scale(${k})`;s.style.left=((w-1920*k)/2)+'px';s.style.top=((h-1080*k)/2)+'px'};
+ const draw=()=>{st.innerHTML=slideHTML(x,S[DK.i],DK.i,S.length,DK.rev);$('#dk-ct').textContent=`${DK.i+1} / ${S.length}`;document.querySelectorAll('[data-dk]').forEach(b=>b.setAttribute('aria-current',String(+b.dataset.dk===DK.i)));$('#dk-notes').innerHTML=notesHTML(S[DK.i].notes)||'<p class="mut">No notes for this slide.</p>';fit()};
+ const go=d=>{const s=S[DK.i];if(d>0&&s.t==='check'&&!DK.rev){DK.rev=true;return draw()}const j=Math.max(0,Math.min(S.length-1,DK.i+d));if(j===DK.i)return;DK.i=j;DK.rev=false;draw()};
+ $('#dk-prev').onclick=()=>go(-1);$('#dk-next').onclick=()=>go(1);
+ st.onclick=e=>{const r=st.getBoundingClientRect();go(e.clientX-r.left<r.width/3?-1:1)};
+ st.onkeydown=e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(1)}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(-1)}};
+ document.querySelectorAll('[data-dk]').forEach(b=>b.onclick=()=>{DK.i=+b.dataset.dk;DK.rev=false;draw()});
+ $('#dk-nt').onclick=e=>{DK.notes=!DK.notes;e.currentTarget.setAttribute('aria-pressed',String(DK.notes));$('#dk-notes').hidden=!DK.notes};
+ $('#dk-fs').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else if(st.requestFullscreen)st.requestFullscreen().then(()=>st.focus()).catch(()=>{})};
+ if(window.ResizeObserver)new ResizeObserver(fit).observe(st);document.addEventListener('fullscreenchange',fit);fit()}
+
 /* ---------- lesson ---------- */
 let tab='learn',cur=null;
 function lesson(id,t){cur=byId(id);if(!cur){location.hash='';return}tab=t||tab||'learn';if(!st(id).r)setSt(id,{r:1,ra:new Date().toISOString()});
@@ -178,7 +279,7 @@ function lesson(id,t){cur=byId(id);if(!cur){location.hash='';return}tab=t||tab||
 function nav(id){const same=L.filter(x=>x.track===byId(id).track).sort((a,b)=>a.order-b.order),i=same.findIndex(x=>x.id===id);
  return (i>0?`<a class="btn ghost" href="#l-${esc(same[i-1].id)}">← ${esc(same[i-1].eden_title||same[i-1].title)}</a>`:'')+(i<same.length-1?`<a class="btn ghost" href="#l-${esc(same[i+1].id)}">${esc(same[i+1].eden_title||same[i+1].title)} →</a>`:'')}
 function learn(x){
- $('#pane').innerHTML=`<div class="prose">
+ $('#pane').innerHTML=deck(x)+`${(x.slides||[]).length?'<h2 class="lf-h">The full lesson</h2><p class="mut small">The long form, to read and digest after the deck.</p>':''}<div class="prose">
   <p style="font-size:17px;font-weight:500">${esc(x.summary)}</p>${x.why?`<h3>Why it matters at Eden</h3>${para(x.why)}`:''}
   ${(x.sections||[]).map(s=>`<h3>${esc(s.h)}</h3>${para(s.body)}`).join('')}
   ${(x.frameworks||[]).length?`<h3>Frameworks</h3>${x.frameworks.map(f=>`<div class="fw"><b>${esc(f.name)}</b><ol>${(f.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>`).join('')}`:''}
@@ -186,7 +287,7 @@ function learn(x){
   ${(x.eden_take||[]).length?`<h3>The Eden take</h3><ul>${x.eden_take.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}
   ${(x.pitfalls||[]).length?`<h3>Pitfalls</h3><ul>${x.pitfalls.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}
   ${(x.flags||[]).length?`<div class="flag"><b>Trainer check before teaching</b><ul style="margin:6px 0 0;padding-left:18px">${x.flags.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}
-  <div class="row" style="margin-top:18px"><a class="btn" href="#l-${esc(x.id)}-quiz">Take the quiz</a>${x.roleplay?`<a class="btn ghost" href="#l-${esc(x.id)}-role">Practise the call</a>`:''}</div></div>`}
+  <div class="row" style="margin-top:18px"><a class="btn" href="#l-${esc(x.id)}-quiz">Take the quiz</a>${x.roleplay?`<a class="btn ghost" href="#l-${esc(x.id)}-role">Practise the call</a>`:''}</div></div>`;deckWire(x)}
 function quiz(x){const qs=x.quiz||[];let ans={};
  const draw=()=>{const n=Object.keys(ans).length,right=qs.filter((q,i)=>ans[i]===q.answer).length;
   $('#pane').innerHTML=`<p class="mut">${qs.length} questions. Pick the best answer; you'll see why straight away. 80% passes.</p>`+qs.map((q,i)=>`<div class="qz"><b>${i+1}. ${esc(q.q)}</b>${(q.options||[]).map((o,j)=>{const a=ans[i];const cls=a==null?'':j===q.answer?'right':j===a?'wrong':'';return `<button type="button" class="opt ${cls}" data-q="${i}" data-o="${j}" ${a!=null?'disabled':''}>${esc(o)}</button>`}).join('')}${ans[i]!=null?`<div class="why">${ans[i]===q.answer?'Right. ':'Not quite. '}${esc(q.why||'')}</div>`:''}</div>`).join('')+
