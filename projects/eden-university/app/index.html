@@ -249,7 +249,8 @@ function deck(x){const S=x.slides||[];if(!S.length)return '';if(DK.id!==x.id)DK=
  <div class="dk-notes" id="dk-notes" ${DK.notes?'':'hidden'}>${notesHTML(S[DK.i].notes)||'<p class="mut">No notes for this slide.</p>'}</div></section>`}
 function deckWire(x){const S=x.slides||[];const st=$('#dk-stage');if(!st)return;
  const fit=()=>{const s=st.querySelector('.dk-s');if(!s)return;const w=st.clientWidth,h=st.clientHeight,k=Math.min(w/1920,h/1080);s.style.transform=`scale(${k})`;s.style.left=((w-1920*k)/2)+'px';s.style.top=((h-1080*k)/2)+'px'};
- const draw=()=>{st.innerHTML=slideHTML(x,S[DK.i],DK.i,S.length,DK.rev);$('#dk-ct').textContent=`${DK.i+1} / ${S.length}`;document.querySelectorAll('[data-dk]').forEach(b=>b.setAttribute('aria-current',String(+b.dataset.dk===DK.i)));$('#dk-notes').innerHTML=notesHTML(S[DK.i].notes)||'<p class="mut">No notes for this slide.</p>';fit()};
+ const draw=()=>{st.innerHTML=slideHTML(x,S[DK.i],DK.i,S.length,DK.rev);$('#dk-ct').textContent=`${DK.i+1} / ${S.length}`;document.querySelectorAll('[data-dk]').forEach(b=>b.setAttribute('aria-current',String(+b.dataset.dk===DK.i)));$('#dk-notes').innerHTML=notesHTML(S[DK.i].notes)||'<p class="mut">No notes for this slide.</p>';shrink();fit()};
+ const shrink=()=>{const s=st.querySelector('.dk-s');if(!s)return;const ft=s.querySelector('.ft');const kids=[...s.children].filter(c=>c!==ft&&!c.classList.contains('wm'));kids.forEach(c=>c.style.zoom='');const sr=()=>s.getBoundingClientRect();const k=()=>sr().height/1080||1;const lim=(ft?(ft.getBoundingClientRect().top-sr().top)/k():1080-128)-24;const over=()=>Math.max(...kids.map(c=>(c.getBoundingClientRect().bottom-sr().top)/k()))>lim;let z=1;while(over()&&z>.62){z-=.04;kids.forEach(c=>c.style.zoom=z)}};
  const go=d=>{const s=S[DK.i];if(d>0&&s.t==='check'&&!DK.rev){DK.rev=true;return draw()}const j=Math.max(0,Math.min(S.length-1,DK.i+d));if(j===DK.i)return;DK.i=j;DK.rev=false;draw()};
  $('#dk-prev').onclick=()=>go(-1);$('#dk-next').onclick=()=>go(1);
  st.onclick=e=>{const r=st.getBoundingClientRect();go(e.clientX-r.left<r.width/3?-1:1)};
@@ -257,7 +258,7 @@ function deckWire(x){const S=x.slides||[];const st=$('#dk-stage');if(!st)return;
  document.querySelectorAll('[data-dk]').forEach(b=>b.onclick=()=>{DK.i=+b.dataset.dk;DK.rev=false;draw()});
  $('#dk-nt').onclick=e=>{DK.notes=!DK.notes;e.currentTarget.setAttribute('aria-pressed',String(DK.notes));$('#dk-notes').hidden=!DK.notes};
  $('#dk-fs').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else if(st.requestFullscreen)st.requestFullscreen().then(()=>st.focus()).catch(()=>{})};
- if(window.ResizeObserver)new ResizeObserver(fit).observe(st);document.addEventListener('fullscreenchange',fit);fit()}
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{shrink();fit()});if(window.ResizeObserver)new ResizeObserver(fit).observe(st);document.addEventListener('fullscreenchange',fit);fit()}
 
 /* ---------- lesson ---------- */
 let tab='learn',cur=null;

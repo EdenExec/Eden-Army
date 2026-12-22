@@ -1,0 +1,23 @@
+{"why":"The debrief makes you a participant instead of a spectator. Closing at Eden means removing surprises, and the debrief is where they surface: the senior manager nobody planned for, the commute the candidate didn't like, the question the client is still chewing on. Catch them the same day and you can deal with them. Miss them and you hear about them when the offer is declined.",
+"slides":[
+{"t":"cover","h":"The debrief","sub":"Both sides, same day, nothing left unsaid.","min":30,
+ "notes":"**Facilitator:** pod leader. Short session, heavy on role-play. Pair people up for candidate and client debriefs."},
+{"t":"cards","ey":"Before the FTI","h":"Book both debriefs at exact times",
+ "cards":[{"k":"Candidate first","b":"They call you from the car as soon as they walk out."},{"k":"Then the client","b":"You call the hiring authority at a set time that afternoon or next morning."},{"k":"Say why","b":"Tell each side why it matters, and what missing it signals."}]},
+{"t":"script","ey":"Say it like this","h":"Booking the candidate debrief",
+ "lines":[{"who":"You","text":"“Call me from the car as soon as you walk out. If the client hears from me before I’ve heard from you, I can’t represent you well.”"},{"who":"Recap","text":"“Walk me through it from the beginning: parking, the front desk, who you met first. Anyone there we didn’t plan for?”"}]},
+{"t":"table","ey":"Candidate debrief","h":"Greg’s five sections","head":["","Section","Ask"],
+ "rows":[["1","Recap","How long, who, anyone unplanned?"],["2","Hot buttons","What excited you? What concerned you?"],["3","Ego check","No offer yet, nobody’s a shoo-in. What might worry them about you?"],["4","Compensation","Did pay come up? What was said exactly?"],["5","Next steps","If they offer, are you ready to say yes?"]],
+ "notes":"The ego check matters most when they “crushed it”. Manage expectations."},
+{"t":"table","dark":true,"ey":"Client debrief","h":"Greg’s six sections","head":["","Section","Ask"],
+ "rows":[["1","Recap","“How did it go from your side?” Let them talk."],["2","Alignment","Walk every must-do, one by one"],["3","Compensation","Any pay talk? Still within range?"],["4","Two-sided check","“How interested is he, 1 to 10, and why?”"],["5","Feedback","What can I share with him?"],["6","Next steps","What else has to happen to decide?"]],
+ "notes":"When the VP says “fine”, that’s your cue to walk the must-dos and ask about red flags."},
+{"t":"cards","ey":"Three outcomes","h":"Decide which one you’re in, and act the same day",
+ "cards":[{"k":"Client passes","b":"Release the candidate by phone, promptly, specifically. Keep them close for other JOs."},{"k":"Needs time","b":"Give the true reason. Over-extend the timeframe. Keep working concerns and interest."},{"k":"Moving forward","b":"Next interview or offer. Start pre-closing both sides."}]},
+{"t":"rules","ey":"The Eden way","h":"Honest on both sides","ft":"Transparency",
+ "items":["Same-day debriefs, booked before the interview.","No invented competing offers. No pressure.","Share only feedback the client is comfortable with, and stay lawful."]},
+{"t":"table","ey":"Drill · next FTI","h":"Two debriefs, one live interview","head":["Step","What you do","Proof"],
+ "rows":[["1","Book both debrief times before the FTI","Calendar"],["2","Candidate debrief, all five sections","Notes"],["3","Client debrief, every must-do","Notes"],["4","Decide the outcome and act the same day","Crelate stage"]]},
+{"t":"check","qs":[{"q":"When do you book the debriefs?","a":"Before the FTI, at exact times with both sides."},{"q":"“I crushed it, when’s the offer?” Which section?","a":"The ego check."},{"q":"The VP says it went “fine”. Next move?","a":"Walk the must-dos one by one and ask about red flags."}]},
+{"t":"quote","ey":"One line to keep","q":"“The debrief makes you a participant instead of a spectator.”","sub":"Greg Doersching’s line. Next: Lesson 16, pre-closing."}
+]}
