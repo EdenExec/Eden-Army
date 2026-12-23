@@ -8,17 +8,20 @@ Dean reads this every Thursday (`employees/dean/skills/scorecard-prep.md`). One 
 
 | Person | Slug | Role | Start | First scorecard | Card type | Still needed |
 |---|---|---|---|---|---|---|
-| Austin Miller | austin | Recruiter (A, Kev to confirm) | January 2027, date TBD (ask Nick) | First Friday after start | Recruiter | Folder, picker, Crelate id, CloudTalk seat |
-| Riley Hilgart | riley | Recruiting coordinator (back-end support) | January 2027, date TBD (ask Nick) | First Friday after start | Coordinator (fields below; Kev to confirm) | Kev's yes on the fields; then the coordinator card on the page (Q) |
+| Austin Miller | austin | Recruiter (A, Kev to confirm) | January 2027, date TBD (ask Nick) | First Friday after start | Recruiter | Folder done (23 Dec, Kev's comment). Still: picker, Crelate id, CloudTalk seat |
+| Riley Hilgart | riley | Recruiting coordinator (back-end support) | January 2027, date TBD (ask Nick) | First Friday after start | Coordinator (fields below; Kev to confirm) | Folder done (23 Dec). Still: Kev's yes on the fields; then the coordinator card on the page (Q) |
 | Henry Demsky | henry | Recruiter / BD with Noah (A) | 1 Jan 2027 (offer signed 11 Dec) | First Friday after start | Recruiter | Folder done (Dean, 16 Dec: `people/henry`, group incoming). Still: picker + `SC_ROSTER` (publish, queue before his first Friday), Crelate id and CloudTalk seat (ticket to Q) |
-| Sadie Kienzle | sadie | Operations / executive assistant (intern) | Started; scorecard from her first full week | Next Friday | Operations (draft in projects/workforce/2026-12-11/scorecard-review-actions.md; Kev and Nick to confirm) | Kev's yes on fields; then the operations card on the page (Q); folder; picker |
+| Sadie Kienzle | sadie | Operations / executive assistant (intern) | Started; scorecard from her first full week | Next Friday | Operations (draft in projects/workforce/2026-12-11/scorecard-review-actions.md; Kev and Nick to confirm) | Folder done (23 Dec). Still: Kev's yes on fields; then the operations card on the page (Q); picker |
+| Harrison (last name TBD) | harrison | Role TBD | TBD (ask Nick) | TBD | TBD | Folder done (23 Dec). Still: last name, role, start |
+| Duane Hogge | duane | Senior Recruiter / Rainmaker (A) | TBD (ask Nick) | TBD | Recruiter (A) | Folder done (23 Dec, Kev listed him to add). Still: role, start, picker, Crelate id, CloudTalk seat |
+| Brendan Caine | brendan | Recruiting partner (1099, A) | TBD (ask Nick) | TBD | TBD (Kev to say if a partner gets one) | Folder done (23 Dec). Still: role, start |
 | Others joining in January (headcount to 14, 15 Dec Ryan Whitford call) | | | | | | Kev or Nick to name them |
 
 ## Visiting, not a confirmed start (no row here yet)
 
 | Person | Status | Note |
 |---|---|---|
-| Duane Hogge | Visiting Boise week of 15 Dec; Senior Recruiter / Rainmaker JD drafted for Kev, not sent (`hiring/jd-senior-recruiter-rainmaker.md`); RHETI code assigned 23 Nov, ON HOLD | No scorecard setup until Kev confirms a start date |
+| Duane Hogge | Moved to Coming 23 Dec (Kev's Round Table comment). Was: visiting Boise week of 15 Dec; Senior Recruiter / Rainmaker JD drafted for Kev, not sent (`hiring/jd-senior-recruiter-rainmaker.md`); RHETI code assigned 23 Nov, ON HOLD | No scorecard setup until Kev confirms a start date |
 
 ## Set up
 
