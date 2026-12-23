@@ -109,6 +109,9 @@ th{font-size:12px;color:var(--mut);font-weight:700}
 .dk{margin:0 0 22px}
 .dk-stage{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#161615;border-radius:6px;cursor:pointer;outline-offset:3px}
 .dk-stage:fullscreen{border-radius:0;background:#000;display:flex;align-items:center;justify-content:center;aspect-ratio:auto}
+.dk-stage.dk-pres{position:fixed;inset:0;z-index:9999;width:100vw;height:100vh;height:100dvh;aspect-ratio:auto;border-radius:0;background:#000;outline:none}
+body.dk-presenting{overflow:hidden}
+.dk-x{position:fixed;top:14px;right:14px;z-index:10000;width:44px;height:44px;border-radius:22px;border:1px solid rgba(255,255,255,.35);background:rgba(20,20,19,.75);color:#fff;font:600 22px/1 Montserrat,Arial,sans-serif;cursor:pointer;opacity:.55}.dk-x:hover,.dk-x:focus-visible{opacity:1}
 .dk-s{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;--cream:#F6F4EF;--paper:#FBFBF8;--k-ink:#141413;--k-body:#4A4740;--k-mut:#7A766D;--rule:#DEDAD1;--ox:#823030;background:var(--cream);color:var(--k-ink);font-family:Montserrat,Arial,sans-serif;padding:128px 128px 160px;box-sizing:border-box;display:flex;flex-direction:column;animation:dkin .35s ease-out}
 @keyframes dkin{from{opacity:.0}to{opacity:1}}
 .dk-s.dark{background:#161615;color:#F2EFE8}
@@ -259,7 +262,7 @@ function deck(x){const S=x.slides||[];if(!S.length)return '';if(DK.id!==x.id)DK=
  return `<section class="dk" aria-label="Slide deck"><div class="dk-stage" id="dk-stage" tabindex="0" aria-roledescription="slide deck" title="Click or use the arrow keys">${slideHTML(x,S[DK.i],DK.i,S.length,DK.rev)}</div>
  <div class="dk-bar"><button class="btn ghost sm" type="button" id="dk-prev" aria-label="Previous slide">←</button><span class="ct" id="dk-ct">${DK.i+1} / ${S.length}</span><button class="btn ghost sm" type="button" id="dk-next" aria-label="Next slide">→</button><button class="btn ghost sm" type="button" id="dk-nt" aria-pressed="${DK.notes}">Trainer notes</button><button class="btn ghost sm" type="button" id="dk-fs">Present</button><div class="dk-dots">${S.map((_,j)=>`<button type="button" data-dk="${j}" aria-label="Slide ${j+1}" aria-current="${j===DK.i}"></button>`).join('')}</div></div>
  <div class="dk-notes" id="dk-notes" ${DK.notes?'':'hidden'}>${notesHTML(S[DK.i].notes)||'<p class="mut">No notes for this slide.</p>'}</div></section>`}
-function deckWire(x){const S=x.slides||[];const st=$('#dk-stage');if(!st)return;
+function deckWire(x){document.body.classList.remove('dk-presenting');document.querySelectorAll('.dk-x').forEach(b=>b.remove());const S=x.slides||[];const st=$('#dk-stage');if(!st)return;
  const fit=()=>{const s=st.querySelector('.dk-s');if(!s)return;const w=st.clientWidth,h=st.clientHeight,k=Math.min(w/1920,h/1080);s.style.transform=`scale(${k})`;s.style.left=((w-1920*k)/2)+'px';s.style.top=((h-1080*k)/2)+'px'};
  const draw=()=>{st.innerHTML=slideHTML(x,S[DK.i],DK.i,S.length,DK.rev);$('#dk-ct').textContent=`${DK.i+1} / ${S.length}`;document.querySelectorAll('[data-dk]').forEach(b=>b.setAttribute('aria-current',String(+b.dataset.dk===DK.i)));$('#dk-notes').innerHTML=notesHTML(S[DK.i].notes)||'<p class="mut">No notes for this slide.</p>';shrink();fit()};
  const shrink=()=>{const s=st.querySelector('.dk-s');if(!s)return;const ft=s.querySelector('.ft');const kids=[...s.children].filter(c=>c!==ft&&!c.classList.contains('wm'));kids.forEach(c=>c.style.zoom='');const sr=()=>s.getBoundingClientRect();const k=()=>sr().height/1080||1;const lim=(ft?(ft.getBoundingClientRect().top-sr().top)/k():1080-128)-24;const over=()=>Math.max(...kids.map(c=>(c.getBoundingClientRect().bottom-sr().top)/k()))>lim;let z=1;while(over()&&z>.62){z-=.04;kids.forEach(c=>c.style.zoom=z)}};
@@ -269,7 +272,9 @@ function deckWire(x){const S=x.slides||[];const st=$('#dk-stage');if(!st)return;
  st.onkeydown=e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(1)}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(-1)}};
  document.querySelectorAll('[data-dk]').forEach(b=>b.onclick=()=>{DK.i=+b.dataset.dk;DK.rev=false;draw()});
  $('#dk-nt').onclick=e=>{DK.notes=!DK.notes;e.currentTarget.setAttribute('aria-pressed',String(DK.notes));$('#dk-notes').hidden=!DK.notes};
- $('#dk-fs').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else if(st.requestFullscreen)st.requestFullscreen().then(()=>st.focus()).catch(()=>{})};
+ const exitP=()=>{st.classList.remove('dk-pres');document.body.classList.remove('dk-presenting');const x=document.querySelector('.dk-x');if(x)x.remove();document.removeEventListener('keydown',pk);if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen().catch(()=>{});fit();st.focus()};
+ const pk=e=>{if(e.key==='Escape'){e.preventDefault();exitP()}else if(document.activeElement!==st){if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(1)}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(-1)}}};
+ $('#dk-fs').onclick=()=>{if(st.classList.contains('dk-pres'))return exitP();st.classList.add('dk-pres');document.body.classList.add('dk-presenting');const x=document.createElement('button');x.type='button';x.className='dk-x';x.setAttribute('aria-label','Exit presentation');x.textContent='×';x.onclick=e=>{e.stopPropagation();exitP()};document.body.appendChild(x);document.addEventListener('keydown',pk);const el=document.documentElement;if(el.requestFullscreen)el.requestFullscreen().catch(()=>{});fit();st.focus()};
  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{shrink();fit()});if(window.ResizeObserver)new ResizeObserver(fit).observe(st);document.addEventListener('fullscreenchange',fit);fit()}
 
 /* ---------- lesson ---------- */
