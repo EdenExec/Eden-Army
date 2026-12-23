@@ -31,6 +31,17 @@ Kev runs Headhunter Training on Wednesdays. The Eden Recruiter Training project 
 - Suggest next week's topics from the trends (for example, PTCs per 100 RPs falling suggests a pitch drill). Suggestions go to Kev as a draft; Kev picks.
 - Never send the draft or the notes to the team; Kev and Radar do that.
 
+### Skipped dates (assumed, pending Kev)
+
+Kev has not confirmed these. Dean assumed them in `projects/workforce/eden-university/2026-12-16-headhunter-training.md:97` (searched 21 Dec 2026; no statement from Kev found in the repo). Change Status to "confirmed (Kev, date)" only on his word.
+
+| Skipped Wednesday | Why | Status |
+|---|---|---|
+| 2026-12-23 | Christmas week | assumed, pending Kev |
+| 2026-12-30 | New Year's week | assumed, pending Kev |
+
+Next session if both are skipped (assumed): 2027-01-06.
+
 ## Certification checklists
 
 Each checklist is 5 to 10 lines, each a thing a manager can observe, with the evidence (a Crelate count, a recorded role-play reference, a shadowed call date). The sign-off is in person by Kev or Nick. You record the date it was signed off, nothing else about the person.

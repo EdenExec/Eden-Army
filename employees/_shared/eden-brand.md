@@ -9,14 +9,16 @@ Utilitarian. For web: dark, industrial, clean, almost secretive. Luxury without 
 
 ## Visual rules
 
-- **Typeface:** Montserrat is mandatory for all brand materials, including resumes, letterheads and internal documents. Fallback only when it cannot load: Helvetica Neue, Arial.
-- **Palette:** white, cream or off-white backgrounds with simple black lettering. White backgrounds for documents and files. Web pages may offer a matte dark mode. No colour other than black, white, cream and greys, except muted semantic colours for state (done, problem).
+- **Typeface:** Montserrat is mandatory for all brand materials, including resumes, letterheads and internal documents. Fallback only when it cannot load: Helvetica Neue, Arial. **Accent face (Kev, 21 Dec 2026):** Norwester, a condensed all-caps display face, for short accents only: a cover title, a section label, a wordmark. Never body text. Font files and OFL license are in `employees/_shared/fonts/norwester/` (regular weight only). If it cannot load, fall back to Montserrat 700 uppercase when it cannot load.
+- **Palette:** white, cream or off-white backgrounds with simple black lettering. White backgrounds for documents and files. Web pages may offer a matte dark mode. Accent colours (Kev, 21 Dec 2026, from the Canva palette): oxblood #823030, forest #27452c, sage #6b8970 and sand #ceb290, one per page at most and never as a large fill. Otherwise only black, white, cream and greys, plus muted state colours (done, problem). Full tokens in `DESIGN.md`.
 - **White space:** prioritise significant white space for a high-impact, uncluttered layout.
 - **Headers:** bold. Data goes in tables or graphs whenever possible.
 - **Structure:** break information up with page breaks when sections are divisible. Give a cover page whenever necessary, and an executive summary or table of contents for larger documents.
 - **Identity:** the header reads EDEN PARTNER GROUP, with the document title in bold italic beneath. The footer carries edenpartnergroup.com and EDEN PARTNER GROUP. The Eden globe (`docs/brand/logos/eden-globe-black-600.png`) may sit small and quiet on a cover.
 - **Client first:** in anything for a client, the client's name always comes before Eden's ("Carmel Partners & Eden Partner Group", never the reverse). Kev, 10 Nov 2026: "that is Eden 101."
 - **Which name (Kev, 10 October 2026):** "All mentions of Eden Partner Group should move to KDTW Group for any home projects, family projects and projects not focused on recruiting." Recruiting, clients, candidates, invoices and the weekday Eden Daily carry Eden Partner Group. Atlas, Marlowe, the Atlas Desk, home and ranch plans, the Sunday Edition and the Eden Journal carry KDTW GROUP in the same place, with no website in the footer (KDTW Group has none). In code: `identity("kdtw")` in `workshop/brand/eden.ts`; documents take `org: kdtw` in the front matter; boards default to KDTW. The paper's own name, The Eden Daily, does not change.
+
+The build sheet with color tokens, components and a pre-flight checklist is `employees/_shared/DESIGN.md`. Hand it to any agent that builds a page, board or artifact.
 
 ## Writing rules (documents and chat replies alike)
 

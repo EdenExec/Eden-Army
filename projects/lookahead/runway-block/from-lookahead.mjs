@@ -1,5 +1,6 @@
 // Turns a dump of the Look Ahead page's `items` collection into the runway JSON (schema: see sample.json).
-// Usage: node from-lookahead.mjs <dir with the items/*.json files> <out.json> [--asof YYYY-MM-DD] [--audience kev|jenny] [--weeks 8|12]
+// Usage: node from-lookahead.mjs <dir with the items/*.json files> <out.json> [--asof YYYY-MM-DD] [--audience kev|jenny] [--weeks 8|12] [--overdue]
+// --overdue keeps decisions still open past their decide-by date (the Command Center card shows them as "Overdue"); without it they drop off with the window.
 // The dump comes from ArtifactData list on https://claude.ai/artifact/W6m2KGscEaeG7i2Q2w3CHU, collection items, with out_dir.
 // Family items carry their title and date only (no notes). Medical items are dropped. Audience "jenny" shows family items as "Family".
 import fs from "node:fs";
@@ -36,7 +37,8 @@ for (const f of files) {
   if (!it || it.hidden || !it.title || !it.start) { skipped++; continue; }
   if (MEDICAL.test(it.title) || MEDICAL.test(it.note || "")) { skipped++; continue; }
   const s = parse(it.start), e = parse(it.end) || s;
-  if (!s || e < startD || s > endD) { skipped++; continue; }
+  const overdue = args.includes("--overdue") && it.kind === "decision" && it.status === "open" && s && s < startD;
+  if (!s || (e < startD && !overdue) || s > endD) { skipped++; continue; }
   const family = it.lane === "family";
   if (it.kind === "decision") {
     openDecisions.push({ title: audience === "jenny" && family ? "Family decision" : it.title, decideBy: iso(s) });

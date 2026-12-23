@@ -74,6 +74,12 @@ describe("office lights", () => {
   test("a returned call raises nothing", () => {
     assert.equal(buildAlerts(base({ calls: [{ who: "A", at: "2026-10-21T16:00:00Z", returned: true }] })).length, 0);
   });
+  test("a ledger row due today is not overdue after 4pm Pacific, when the UTC day has turned", () => {
+    const row = { item: "Due today", owner: "Kev", due: "2026-12-21" };
+    assert.equal(buildAlerts(base({ now: new Date("2026-12-22T02:45:00Z"), ledger: [row] })).filter((a) => a.source === "ledger").length, 0);
+    assert.equal(buildAlerts(base({ now: new Date("2026-12-22T09:00:00Z"), ledger: [row] })).filter((a) => a.source === "ledger").length, 1);
+  });
+
   test("overdue ledger rows map owners to agents; Kev's go to Radar and need him; Marlowe maps to housing-architect", () => {
     const a = buildAlerts(base({ ledger: [
       { item: "Send deck", owner: "Kev", due: "2026-10-20", status: "Not started" },
