@@ -64,6 +64,8 @@ p{margin:0 0 12px}
 .pill.warn{background:var(--warns);color:var(--warn)}
 .lhead{display:grid;gap:6px;margin-bottom:6px}
 .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0;border-bottom:1px solid var(--line);padding-bottom:10px}
+.tabs .cmp{margin-left:auto}
+.cmp.is-done{background:#27452c;border-color:#27452c;color:#fff}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:clamp(16px,3vw,28px)}
 .prose{max-width:72ch}
 .prose ul{padding-left:20px;margin:0 0 12px}
@@ -190,7 +192,7 @@ const para=s=>{const out=[];let ul=null;String(s||'').split('\n').forEach(l=>{co
 let L=[],WB={},db=null,user=null,uid=null,sample=null,ME={L:{}},TEAM={},NAMES={},loaded=false,saveT=null;
 const byId=id=>L.find(x=>x.id===id);
 function st(id){return (ME.L&&ME.L[id])||{}}
-function status(id){const s=st(id);const parts=[s.r,s.q>=80,s.d,(s.rp||0)>=7].filter(Boolean).length;return s.q>=80&&s.d?'done':parts?'started':''}
+function status(id){const s=st(id);const parts=[s.r,s.q>=80,s.d,(s.rp||0)>=7].filter(Boolean).length;return s.cm||(s.q>=80&&s.d)?'done':parts?'started':''}
 function setSt(id,patch){ME.L=ME.L||{};ME.L[id]=Object.assign({},ME.L[id],patch);ME.updated=new Date().toISOString();save()}
 function save(){try{localStorage.setItem('eta-me',JSON.stringify(ME))}catch(e){}
  if(!db||!uid||!loaded)return;clearTimeout(saveT);saveT=setTimeout(()=>{db.doc('done/'+uid).set(JSON.parse(JSON.stringify(ME))).catch(()=>{})},800)}
@@ -212,7 +214,7 @@ function home(){
   <p class="credit">Built on Next Level Exchange training by Greg Doersching, adapted for Eden: our language, our standards, his frameworks.</p>
   <div class="row">${next?`<button class="btn" type="button" data-go="${esc(next.id)}">${status(next.id)?'Continue':'Start'}: ${esc(next.eden_title||next.title)}</button>`:''}<a class="btn ghost" href="#team">Team board</a></div>
   <div class="stats"><div class="stat"><b>${done}</b><span>lessons done</span></div><div class="stat"><b>${avg==null?'–':avg+'%'}</b><span>quiz average</span></div><div class="stat"><b>${rps}</b><span>role-plays run</span></div></div>
-  <p class="note">A lesson is done when you score 80% or more on its quiz and log its desk drill. Your progress is visible to the team and Kev.</p>
+  <p class="note">A lesson is done when you press Mark complete, or score 80% or more on its quiz and log its desk drill. Your progress is visible to the team and Kev.</p>
  </div><div class="ladder" aria-label="Progress by Eden University level">${ladder||'<span>Levels fill in as lessons load.</span>'}</div></div></div>
  <div class="band" style="padding-top:0"><div class="wrap">${tracks||'<p class="empty">No lessons match that search.</p>'}${q?'':`<section class="track"><header><h2>Sector deep dives</h2><span class="mut small">The core tracks work in any industry. Deep dives teach one sector's roles, language, hiring authorities and market.</span></header><div class="chips">${SECTORS.map(x=>`<div class="lc" aria-disabled="true"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div></section>`}</div></div>`;
 }
@@ -272,11 +274,13 @@ function lesson(id,t){cur=byId(id);if(!cur){location.hash='';return}tab=t||tab||
   <div class="lhead"><span class="mut small">${esc(tr?tr.n:'')} · Level ${esc(x.level)} ${(x.chapters||[]).length?'· Chapters '+esc(x.chapters.join(', ')):''} · ${esc(x.minutes||20)} min</span>
   <h1 style="margin:0">${esc(x.eden_title||x.title)}</h1>
   <span class="mut small">${esc(x.title)}. ${esc(x.credit||'Adapted from Next Level Exchange training by Greg Doersching')}.</span></div>
-  <nav class="tabs" aria-label="Lesson parts">${tabs.map(([k,n])=>`<a class="btn ghost sm" href="#l-${esc(id)}-${k}" aria-current="${k===tab}">${esc(n)}</a>`).join('')}</nav>
+  <nav class="tabs" aria-label="Lesson parts">${tabs.map(([k,n])=>`<a class="btn ghost sm" href="#l-${esc(id)}-${k}" aria-current="${k===tab}">${esc(n)}</a>`).join('')}${cmpBtn(id,'sm')}</nav>
   <div class="panel" id="pane"></div>
-  <div class="row" style="margin-top:14px">${nav(id)}</div>
+  <div class="row" style="margin-top:14px">${cmpBtn(id,'')}${nav(id)}</div>
  </div></div>`;
- ({learn,quiz,cards,role,wb:wbook,drill}[tab])(x);window.scrollTo(0,0)}
+ ({learn,quiz,cards,role,wb:wbook,drill}[tab])(x);wireCmp(id);window.scrollTo(0,0)}
+function cmpBtn(id,sz){const s=st(id),d=status(id)==='done';return `<button type="button" class="btn ${sz} cmp${d?' is-done':''}" aria-pressed="${d}" title="${d?'Lesson finished. Press to undo.':'Mark this lesson as finished'}">${d?'✓ Completed'+(s.cma?' '+esc(new Date(s.cma).toLocaleDateString(undefined,{month:'short',day:'numeric'})):''):'Mark complete'}</button>`}
+function wireCmp(id){document.querySelectorAll('.cmp').forEach(b=>b.onclick=()=>{const s=st(id);if(s.cm)setSt(id,{cm:0,cma:null});else setSt(id,{cm:1,cma:new Date().toISOString()});document.querySelectorAll('.cmp').forEach(o=>o.outerHTML=cmpBtn(id,o.classList.contains('sm')?'sm':''));wireCmp(id)})}
 function nav(id){const same=L.filter(x=>x.track===byId(id).track).sort((a,b)=>a.order-b.order),i=same.findIndex(x=>x.id===id);
  return (i>0?`<a class="btn ghost" href="#l-${esc(same[i-1].id)}">← ${esc(same[i-1].eden_title||same[i-1].title)}</a>`:'')+(i<same.length-1?`<a class="btn ghost" href="#l-${esc(same[i+1].id)}">${esc(same[i+1].eden_title||same[i+1].title)} →</a>`:'')}
 function learn(x){
@@ -341,12 +345,12 @@ function drill(x){const d=x.drill||{},s=st(x.id);
  $('#logd').onclick=()=>{const v=$('#proof').value.trim();if(!v){$('#dmsg').textContent='Write what you did first.';return}setSt(x.id,{d:v.slice(0,1500),da:new Date().toISOString()});$('#dmsg').textContent=(status(x.id)==='done'?'Logged. Lesson done.':'Logged. Pass the quiz to finish the lesson.')}}
 
 /* ---------- team ---------- */
-async function team(){$('#app').innerHTML=`<div class="band"><div class="wrap"><h1>Team board</h1><p class="mut">Who has done what. A lesson counts as done at 80% on the quiz plus a logged desk drill.</p><div id="tb" class="panel"><p class="mut">Loading…</p></div></div></div>`;
+async function team(){$('#app').innerHTML=`<div class="band"><div class="wrap"><h1>Team board</h1><p class="mut">Who has done what. A lesson counts as done when it’s marked complete, or at 80% on the quiz plus a logged desk drill.</p><div id="tb" class="panel"><p class="mut">Loading…</p></div></div></div>`;
  if(!db){$('#tb').innerHTML='<p class="empty">Sign in to see the team board.</p>';return}
  try{const sn=await db.collection('done').get();TEAM={};sn.docs.forEach(d=>{TEAM[d.id]=d.data()})}catch(e){$('#tb').innerHTML='<p class="empty">Couldn\'t load the team board.</p>';return}
  const ids=Object.keys(TEAM);if(!ids.length){$('#tb').innerHTML='<p class="empty">No one has started yet. Be first.</p>';return}
  try{if(user&&user.profiles){const ps=await user.profiles(ids);ids.forEach(i=>{NAMES[i]=(ps[i]&&ps[i].name)||''})}}catch(e){}
- const rows=ids.map(i=>{const P=(TEAM[i]&&TEAM[i].L)||{};const per=TRACKS.map(t=>{const ls=L.filter(x=>x.track===t.k);const d=ls.filter(x=>{const s=P[x.id]||{};return s.q>=80&&s.d}).length;return [d,ls.length]});
+ const rows=ids.map(i=>{const P=(TEAM[i]&&TEAM[i].L)||{};const per=TRACKS.map(t=>{const ls=L.filter(x=>x.track===t.k);const d=ls.filter(x=>{const s=P[x.id]||{};return s.cm||(s.q>=80&&s.d)}).length;return [d,ls.length]});
   const qs=Object.values(P).map(s=>s.q).filter(v=>v!=null);const last=TEAM[i].updated;return {i,per,tot:per.reduce((a,b)=>a+b[0],0),avg:qs.length?Math.round(qs.reduce((a,b)=>a+b,0)/qs.length):null,rp:Object.values(P).filter(s=>s.rp!=null).length,last}}).sort((a,b)=>b.tot-a.tot);
  $('#tb').innerHTML=`<div class="scroll"><table class="stack"><thead><tr><th>Person</th>${TRACKS.map(t=>`<th>${esc(t.n.split(':')[0])}</th>`).join('')}<th>Quiz avg</th><th>Role-plays</th><th>Last active</th></tr></thead><tbody>${rows.map(r=>`<tr><td><b>${esc(NAMES[r.i]||'Someone')}${r.i===uid?' (you)':''}</b></td>${r.per.map(([d,n])=>`<td>${d} of ${n}<div class="bar"><i style="width:${n?Math.round(d/n*100):0}%"></i></div></td>`).join('')}<td>${r.avg==null?'–':r.avg+'%'}</td><td>${r.rp}</td><td>${r.last?esc(new Date(r.last).toLocaleDateString(undefined,{month:'short',day:'numeric'})):'–'}</td></tr>`).join('')}</tbody></table></div>`}
 
