@@ -12,6 +12,7 @@ Built 12-13 Nov 2026 for Kev's Friday Power Hour. Each recruiter has their own p
 | Andrew | https://claude.ai/artifact/KxYG5DKTi7A3jZogUhTmxy |
 | Bridger | https://claude.ai/artifact/NSGBg83ckHnDyreWuu72xx |
 | Nick | https://claude.ai/artifact/HCRrLRwCbvqA43YAQQPzJi |
+| Evan M | https://claude.ai/artifact/SJT2qqTEq5n644tk3DpUmL |
 | Kev | https://claude.ai/artifact/XNqDbHUQ2DErWeRKVTUVuT |
 
 Sharing (Kev, Share menu): each page with its one person as **Contributor** (Nick's with Nick; Kev owns his). Nobody else. The whole company fills these in at the Friday Scorecard Power Hour, 10:00 PT / 11:00 MT.
@@ -46,3 +47,33 @@ Add the name to `build.py`, run `python3 build.py template.html out`, publish `o
 
 ## Past weeks (20 Nov 2026)
 Each desk has a "Past weeks" picker (weeks/* older than meta/week, newest first). A past week opens read-only with its prefill numbers; "Back to this week" returns to the live card. Candor shows in the past view on Kev's page only. Saves always target the live week (the flush reads the live objects, so a pending save cannot land on a past week). Rebuild with `python3 build.py template.html out`.
+
+## Desk hub (Kev, 17 Dec 2026): test before rollout
+Kev: "When they go to their individual artifacts, it should be a hub that has multiple folders we're tracking long-term." Built as `hub-template.html` (the scorecard code unchanged, plus a folder layer). The live desks stay on `template.html` until Kev says the test works.
+- Test page (Kev's own): https://claude.ai/artifact/SGdEQNYn2WqziqLDfSHtA3. meta/week seeded for the week of 14 Dec.
+- Folders: Home (tiles), Scorecard (the Friday flow), Goals & Plans (the 2027 10-5-3-1 workbook, parts 1 to 6 plus a one-page view), Continued Education (90-day, 101, 201, 301 from the arc's chapter codes; 401 is a placeholder. Kev, 17 Dec: 301 and 401 hidden from the team until fully baked; Kev and Nick (on his own desk) see them; a finished track puts a badge on the name, dashed until leadership signs off), Revenue & commission, PTO (6-week grid, requests, Kev approves).
+- Score & finish now asks two required questions: the 6-week PTO look-ahead (with "Add a PTO request" inline) and "Any new revenue to report?" (with "Report a closed deal" inline). Stored as `pto_check` and `rev_check` (none or added) in weeks/<weekOf>.
+- Data: goals/<year>; data/users/<uid>/g<year> (the "say no" answer: private even from Kev); edu/progress {items}; rev/<id> {kind closed|pipe, candidate, client, role, date, fee, share, comm, status, note}; pto/<id> {start, end, kind, note}; lead/edu, lead/rev, lead/pto (owner writes: sign-offs, confirmations, approvals).
+- Rules: as the desks, plus goals, edu, rev and pto read and write interact; lead read interact, write owner. Checked 17 Dec with as_level probes.
+- Dean never reads or reports rev, goals income answers or anything under data/users. Revenue and commission stay between the recruiter and Kev.
+- **Live 17 Dec 2026 ~8:40 AM PT (Kev: "lets take these live for all of the guys").** All six desks republished from hub-template.html with the new rules and runtime contract 0.2.110 (the version the test ran on). Rebuild: `python3 build.py hub-template.html hubout`. `template.html` is now the old scorecard-only page, kept for reference.
+- Evan M (evanm) has a new desk: https://claude.ai/artifact/SJT2qqTEq5n644tk3DpUmL. Kev shares it with him as Contributor. His scorecard is still on the Round Table this week (no meta/week seeded here), so his Scorecard folder reads "not open yet" until Kev moves him to the desk flow; the Thursday seed and Friday pull tasks don't include him yet.
+
+## Leader view: Nick and Kev (Kev's comments on Nick's desk, 17 Dec 2026)
+- `CRO` flag = slug nick or kev. Adds a **Command center** folder: offices this week (co/offices), revenue by office, team ramps and levels (team/levels: level 90-day to 401, office), curriculum modules (cur/modules), suggest an edit (sug/<id>). Adds a **Leadership review** folder: suggestions with Accepted, Parked or Declined.
+- Revenue folder becomes **Company revenue** (co/summary: every desk's deals, fees and shares only, never commission) with their own deals below. PTO folder opens on **Team time off** (co/pto).
+- The scorecard Numbers tab opens on the office view for leaders.
+- Extra rules on Nick's and Kev's desks only: team, sug, cur read and write interact.
+- Recruiter desks read cur/modules (merged into tracks, "Added by leadership") and lead/level (Level chip under the name).
+- Dean's sync (manual until Kev picks a schedule): every desk's rev → co/summary (strip comm), pto + lead/pto → co/pto, edu/progress → co/edu (with slug), Round Table scpre + stamps → co/offices, on both leader desks; Nick's cur/modules → every desk's cur/modules; team/levels → each desk's lead/level. Office default: Vancouver = evan, noah, andrew, bridger; Boise = kev, nick, evanm.
+
+## Numbers: 4-week trend (18 Dec 2026)
+
+Kev, on Juice's desk: "this should be 4 week trends instead of weekly". The Numbers tab reads `prefill/<weekOf>` for the viewed week and the three before it. It shows 4-week totals with the weekly average and this week against the prior three (±10% is steady), the 4-week ratios, and a week-by-week table with a 4-week average. Applied to `hub-template.html` and patched onto every live desk.
+
+Caution: the Bridger, Nick, Kev and Evan M live desks carry another session's edits (pipeline close %, clickable PTO calendar) that are not in `hub-template.html`. Patch the live HTML rather than republishing a template build, until the template catches up.
+
+
+## Evan M on his desk (18 Dec 2026)
+
+Kev: Evan M's scorecard opens Thursday evening through Sunday like the others. From 18 Dec his weekly scorecard runs on his desk, not the Round Table: every Thursday open writes `meta/week` and `prefill/<weekOf>` to all seven desks, Evan M's included, and his card compiles from his desk like the rest.

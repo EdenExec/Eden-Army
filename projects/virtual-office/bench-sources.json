@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-21",
   "by": "Q (first sync patrol 27 Oct; recruiter leaderboard 28 Oct)",
   "rule": "Counts and dates only; every tile names its source. A bench's asOf is the sync time while its source is inside sourceWindow, and the source's own age when it is not, so the page never says fresh over old data. Never write actions, never approve, never delete. Finance and revenue are Tally's: Q never writes a money figure there.",
   "refresh": "npm run office-prep -- run <dump> <versions> <dest> (the hourly ticket runner). The dump must include `benches` (Command Center) and `jobs` (Team Hub) or the bench writes are dropped. Code: workshop/core/benches.ts (pure), workshop/office/benches.ts (reads the sources), tests beside each.",
@@ -13,7 +13,7 @@
       "sourceWindow": "7 d (lead stage dates)",
       "compute": "active / on-hold / filled / killed JOs by status; new = opened in the last 7 days; no owner = active with an empty team; depth seat = active with depth[]; lead sheets landed / phones added = stage dates present in the index",
       "never": "client names (counts only)",
-      "status": "job tiles live; lead tiles show the index's last stage date (11 Nov as of 18 Nov), past the 7 d sourceWindow. Owner ticket t-202611091617-scli (Casey, blocked on phone-pass dates)"
+      "status": "job tiles live; lead tiles show the index's last stage date (17 Dec as of 21 Dec, inside the 7 d sourceWindow). Phones added still 0: owner ticket t-202611091617-scli (Casey, blocked on phone-pass dates)"
     },
     {
       "id": "recruiting",
@@ -53,7 +53,8 @@
       "window": "24 h",
       "sourceWindow": "24 h (shows the schedule file's own age until Pam records status)",
       "compute": "milestones due this week / slipped / done (done = every deliverable on it is Done); deliverables open / slipped / done",
-      "never": "figures from the plan doc"
+      "never": "figures from the plan doc",
+      "status": "live. 17 Dec: fileAsOf uses the file's mtime when it has uncommitted changes (the hourly runner syncs before it commits), so an owner's fresh edit no longer reads as the last commit's age (workshop/office/benches.ts, test beside it). Source itself stale since 15 Dec 12:49pm PT: Pam's ticket."
     },
     {
       "id": "family",
@@ -117,6 +118,14 @@
       "fields": "schema, source, asOf, dayLabel, weekLabel, priorLabel, dayKeys, people[{name, day{dials,conn}, week{...}, prior{...}, four{dials,conn} (the four Monday weeks before this one; dials per RP on the Recruiting bench), inbound{total,missed}, days[]}], notes[]",
       "never": "phone numbers, contacts, recordings, talk time. Counts and names only. There is no dials goal: the page shows the trend only",
       "page": "Read by the page with db.doc(\"meta/phones\"); people are matched to Crelate recruiters by first name. Hidden whole under Screen share (with the unsubscribe), and with the rest of the leaderboard on the Sabbath and in the Today view."
+    },
+    "meta/runway": {
+      "owner": "Hawk",
+      "writer": "Hawk's nightly run (employees/lookahead/skills/mid-range-schedule.md, section 4, step 3)",
+      "why": "The 12-week plan card in the Family wing reads this first. It sat frozen from 15 Nov to 21 Dec 2026 because nothing checked its age (t-202612220023-srdr).",
+      "source": "The Look Ahead page items, converted by projects/lookahead/runway-block/from-lookahead.mjs",
+      "window": "36 h, measured from generatedAt (asOf is a date only)",
+      "never": "Written by Q. If it is stale, ticket Radar to check Hawk's nightly run"
     },
     "tools/*": {
       "owner": "each tool's owner",

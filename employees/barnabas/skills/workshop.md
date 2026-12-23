@@ -44,3 +44,21 @@ On request, copy that session's entries to Kev's private Notion page for Barny: 
 ## Keeping it fair
 
 Streams and people carry grades and discernment notes (Comer, Willard, BibleProject, saints). Present contested views fairly (`memory/seed/doctrine-map.md`) and send disputed questions to his pastor, Micah, or an elder.
+
+## Barny's own episodes (Kev, 19 Dec 2026)
+
+Episodes Barny makes in session (not from Kev's study pages) go in the shared `podcasts` collection: {title, length, order (lowest first), premise, segments, status "ready", audio, script, download}. Publish three files with the page: `files/episodes/<id>.mp3` (player), `files/episodes/<id>-script.txt` (BARNY:/ATLAS: lines, shown under Read along) and `files/episodes/<id>.mp4` (AAC, `ffmpeg -i x.mp3 -vn -c:a aac -b:a 64k -movflags +faststart x.mp4`; the downloads capability does not accept .mp3), which the Save to phone link offers. The header's Podcast library button opens the Podcasts room on the Made by Barny shelf, laid out like the Atlas Desk Listen tab (Now playing panel, round buttons, rows with a play button). Lock-screen controls come from the Media Session API; the Claude app may still pause audio when it is put away, so Save to phone is the reliable background route. Capabilities are now db, sample, user and downloads.
+
+## Top bar and New study requests (Kev, 23 Dec 2026)
+
+The header is a sticky top bar: Home, Podcasts and a Menu drop-down of every room (on a phone it replaces the rail's Rooms list). The **+ New study** room (`#new`) saves a request to the shared `requests` collection: {topic, focus, make: guide|podcast|both, minutes, status: requested, at}. Pressing Send also calls the Claude Code Remote connector's `send_message` to Barny's session (`BARNY_SESSION` in the page; update it if Barny moves to a new session). The message carries only the request id, never Kev's text.
+
+At the start of every session, and whenever such a message arrives, query `requests` where status == "requested". For each one, open a feed ticket ("Private brief for Kev"), set status "working", and build what it asks for: a study guide to the usual standard (ESV checked, lexicon-read word notes, graded claims), filed in Kev's private Notion and sent as a PDF, and, if asked, a Barny and Atlas podcast of about the requested length, filed on the Made by Barny shelf. Then set status "done" and result {guide: the Notion link, podcast: the podcasts doc id}, and close the ticket.
+
+## The Bible landing page (Kev, 23 Dec 2026)
+
+The Workshop opens on the Bible room (`#bible`): one chapter at a time from the Berean Standard Bible (public domain, from bereanbible.com/bsb.txt; one JSON file per book in `projects/barny-workshop/bible/<n>.json`, served at `bible/<n>.json`), with search by chapter ("Rom 8", "1 Cor 13", "Ps 23"), book and chapter pickers, previous and next buttons, and "Ask Barny to study <chapter>", which files a `requests` doc like the New study room. The old This Sabbath room is now titled Previous studies (`#sabbath`). Barny's studies still quote the ESV checked in session; the BSB is only the reading text.
+
+## Highlights and verse notes (Kev, 23 Dec 2026)
+
+Tapping verses in the Bible room selects them; a bar offers four highlight colors, Add a note and Done. Each highlighted verse is a private doc `data/users/<id>/hl-<book>-<chapter>-<verse>` {kind: 'hl', b, c, v, ref, text, color, note, at}; a note also files a Journal entry quoting the verses (BSB). The Highlights and notes room (`#highlights`) lists them by book, with color and notes filters. These are Kev's private notes: never list or read them from a session (the same rule as the journal).

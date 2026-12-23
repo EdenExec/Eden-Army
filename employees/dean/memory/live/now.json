@@ -8,15 +8,15 @@
     "projects/workforce/hiring/riley-backend-support.md"
   ],
   "page": "https://claude.ai/artifact/4Nasro5TiVN8G5Wta6k2jT",
-  "updated": "2026-12-09T14:50:00Z",
-  "blockedOn": "Kev: Sadie/Rex/Presley hires, WIP & PIPE style, Drive read of Bran's guide, Riley week-2 rehearsal and track",
+  "updated": "2026-12-22T02:50:00Z",
+  "blockedOn": "Kev: Sadie/Rex/Presley hires, WIP & PIPE style, Drive read of Bran's guide, Riley week-2 rehearsal and track, holiday-week training dates and team days off",
   "on": "Recorded trainings plan done (Eden 101 + Eden U library); waiting on Kev for dates and Drive folder OK",
-  "updatedAt": "2026-12-09T14:50:00Z",
+  "updatedAt": "2026-12-22T02:50:00Z",
   "last": "Role playbooks v1 drafted under projects/workforce/playbooks/ (7 files + README)",
   "open": [
     "Eden 101 recording: dates (1 and 3 Dec proposed), Drive folder OK, room, GPS refresh"
   ],
-  "lastRun": "2026-12-09T14:50:00Z",
+  "lastRun": "2026-12-22T02:50:00Z",
   "note": "Sun 29 Nov check-in: live memory read. Due this week: Wed 2 Dec Headhunter Training page; Fri 4 Dec weekly scorecard (Crelate pull, 42-box cards) and Sunday 6 Dec lab review with 2-3 asks. Still waiting on Kev: Eden 101 recording dates (1 and 3 Dec proposed), Drive folder OK, Sadie/Rex/Presley hires. Nothing sent or committed.",
   "rosterNote_2026-12-09": {
     "source": "Radar 2.0 session, commit 99a3a7af (Kev, 9 Dec): Max and Kyle Cockell archived; Evan Mitsch added",
@@ -39,5 +39,30 @@
     "next": "Intern Tracks deck draft by Fri 11 Dec if Kev says yes (or silent)"
   },
   "scorecardPrep_2026-12-10": "Thu prep: all 6 active (evan, evanm, noah, andrew, bridger, nick) have folders, picker, CloudTalk seats; prefill from 4 Dec landed (evanm new, none expected). QC vs fresh pull 27 Nov-3 Dec: within tolerance except Nick RPs 38 shown vs 34 now (activities re-dated or removed after the pull; not wiring, not raised). Tickets to Q: t-202612110001-scbq (board/current stale since 2 Dec), t-202612110002-evmq (Evan Mitsch Crelate id). No starters within 14 days (Austin, Riley January TBD).",
-  "evanmAdminRPs_weekOf_2026-12-07": "Kev, 11 Dec: add Evan Mitsch's admin RPs to his total. Crelate Admin user 80465dda-9482-4f93-199b-195d4937dd08 logged 23 RPs on Tue 8 Dec (his first day, before his own login). scpre/evanm = 66 RPs, days_at_15 3. On the Friday 7:50 refresh and any re-pull for this week, add those 23 (only Admin RPs dated 8 Dec) to evanm; never add Admin's other activity."
+  "evanmAdminRPs_weekOf_2026-12-07": "Kev, 11 Dec: add Evan Mitsch's admin RPs to his total. Crelate Admin user 80465dda-9482-4f93-199b-195d4937dd08 logged 23 RPs on Tue 8 Dec (his first day, before his own login). scpre/evanm = 66 RPs, days_at_15 3. On the Friday 7:50 refresh and any re-pull for this week, add those 23 (only Admin RPs dated 8 Dec) to evanm; never add Admin's other activity.",
+  "deskHub_2026-12-17": {
+    "status": "live on all six desks + new Evan M desk",
+    "template": "projects/workforce/scorecard-desk/hub-template.html",
+    "evanmDesk": "https://claude.ai/artifact/SJT2qqTEq5n644tk3DpUmL",
+    "test": "https://claude.ai/artifact/SGdEQNYn2WqziqLDfSHtA3",
+    "rule": "Never read or report rev/, goals income answers or data/users. Score & finish now requires pto_check and rev_check.",
+    "open": [
+      "Kev shares Evan M desk as Contributor",
+      "Move Evan M scorecard from Round Table to desk? (needs trigger prompt edits, Kev's yes)",
+      "401 track content",
+      "Team-visible PTO feed?"
+    ]
+  },
+  "numbersTrend_2026-12-18": "Kev's Juice-desk comment: Numbers tab is now a 4-week trend (tiles, ratios, week table) on all 7 desks, patched onto each live page 18 Dec 19:15Z. Bridger/Nick/Kev/Evan M live pages carry another session's close % + PTO calendar edits not yet in hub-template.html: patch live pages, don't rebuild from template. Ticket t-202612181917-trwk done; thread resolved. 18 Dec 19:45Z: Kev said remove submittals from everyone's Numbers line (no longer relevant); done on all desks and template. Monday's counting change: add LVMs, referrals, screens, interviews, MPs only, NOT submittals.",
+  "coreValuesScale_2026-12-18": "Kev (Evan desk comment 19:49Z): core values columns become Set the Example / Did Fine / Fell Short / Failed. Desks: A.cvr (7 ratings 0-3) shown from week 2026-12-21 on; Next week stays cv[i*3+2]; older weeks keep Lived it/Fell short. compile.py copies cvr; card-pdf.ts renders it. TODO before Thu 24 Dec 5pm PT: Round Table (DTXbu7B6F3B2s8NEnmYdCE) card grid + embedded scorecard must show cvr (draft/round-table.html lines ~566 and ~1560). Thread left open.",
+  "evanmDesk_2026-12-18": "Kev (Evan M desk comment 20:49Z): Evan M's scorecard opens Thu evening to Sun like the others, on his desk. Seeded meta/week + prefill/2026-12-14 there 18 Dec. Thursday open now covers 7 desks (README table updated); compile his card from his desk.",
+  "truClosing_2026-12-18": "Kev 18 Dec: Recruiter U closing; Next Level Exchange access via TRU subscription. Built projects/eden-university/tru-coverage.md (20 modules mapped to arc; 6 new chapters proposed 2.8, 3.11-3.14, 4.12; fill-first gap list; legal cautions) and tru-library/ (20 module write-ups from Bridger's notes doc 1-IqVIx1XR1Q8jYe9FfohsB3GXtj0h3Bf2pcrf1Fjwng). Waiting on Kev: confirm modules in NLE login; yes to new chapters (then add to arc.md + desks' CE tracks); Docket review of module 20.",
+  "nleAcademy_2026-12-19": "Kev 19 Dec: rewrite the NLE learning library (Greg Doersching, credited) in Eden's language; be the training master; shareable team training artifact. Done: projects/eden-university/curriculum/ (42 lessons: Foundation 20, Enhanced 9, BD 7, Leadership 6; workbook 132 exercises; EDEN-STYLE.md, SCHEMA.md, DECISIONS.md) and Eden University https://claude.ai/artifact/HvndSDZzNnPVMg2TP5Q6WZ (private until Kev shares; db done/{self} progress, sample role-play coach + workbook grading, team board). Rebuild data: python3 -I projects/eden-university/app/build.py, republish with files. Not watching the artifact (trigger limit). Open: DECISIONS.md items; Psychology of Selling folder empty; module 20 has no NLE source. 21 Dec: Kev is reviewing the Academy before it's shared; watching it for his comments (unwatched the Hiring Punch List AHSp to free a slot). Final scorecard pull wk 14 Dec done 21 Dec 01:10Z: order Evan, Noah, Bridger, Juice; not stamped Evan M (partial, wins compiled) and Nick (blank).",
+  "euniKev_2026-12-21": "Kev comments on Eden University 21 Dec: (1) core lessons any industry, sector deep dives on top (Construction first; construction versions in git history, commit 999d9f7a); (2) RP floor moves 15 -> 20 a day, 100 a week, done in curriculum; asked Kev whether to move desks' days_at_15, Round Table, Core Values doc, ramps, study guide, JD/offer wording too; (3) gatekeepers: be creative, Greg's front-desk plays taught; hard lines: no impersonating real person/client/agency, no ruse for personal data, never mislead candidates/clients. All republished v3. Threads left open with questions.",
+  "holidayWeek_2026-12-21": {
+    "ticket": "t-202612220220-sdn1",
+    "state": "blocked on Kev",
+    "result": "No statement from Kev in the repo on holiday days off or skipped trainings. Wed 23 and 30 Dec recorded in skills/eden-university.md as assumed, pending Kev; next session 6 Jan 2027 (assumed). Team days off week of 21 Dec unknown; RP standard unchanged.",
+    "question": "Confirm no training 23 and 30 Dec, and name any team days off (recommend: skip both)."
+  }
 }

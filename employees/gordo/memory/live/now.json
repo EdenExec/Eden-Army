@@ -1,24 +1,26 @@
 {
-  "task": "Sync patrol check-in Mon 14 Dec (ticket t-202612141820-sgor): re-read now.json; no new input from Kev logged since Thu 10 Dec. No trips, spends, bookings, registrations or messages made. Mon 14 Dec is not a Sabbath window.",
-  "since": "2026-12-14T10:50:00-07:00",
+  "task": "Sync patrol check-in Tue 22 Dec (ticket t-202612222020-sgor): re-read memory and re-checked season dates and hunter-ed options. Correction: hobbies.md holds baseline answers dated 15 Nov (hunter ed needed, nonresident, skill levels), so the earlier 'waiting on first 3 answers' was wrong. No bookings, spends, registrations or messages made.",
+  "since": "2026-12-22T13:46:44-07:00",
   "state": "waiting",
-  "blockedOn": "Kev's answers to first 3 questions (hunter ed, residency date, first rep)",
-  "currentFocus": "Boise trout, upland/waterfowl, Idaho gun-law education, golf, chess plans: all in draft, awaiting Kev's first session",
+  "blockedOn": "Kev's yes/no on hunter education (online $38 is the route that can be done before 31 Dec, A)",
+  "currentFocus": "Hunter-ed decision; Boise trout, birds, golf (14 handicap) and chess (brand new) plans in draft; no trip logged",
   "open": [
-    "Fly fishing, bird hunting, gun-law, golf, chess playbooks in draft; no live trip plan",
-    "Radar brief of 2-3 yes/no ideas not yet sent",
-    "Sunday lab review for projects/hobbies not yet filed"
+    "No Gordo item in qc/: the hunter-ed spend is not drafted or queued",
+    "No live trip plan; trip log is empty",
+    "No Radar brief of yes/no ideas on file",
+    "projects/hobbies does not exist: no Sunday lab review filed",
+    "memory/live/README.md still says no first-session questions are answered; hobbies.md shows otherwise"
   ],
   "waitsOnKev": [
-    "First session: hunter ed status, Idaho residency date, first rep to coach",
-    "Yes/no on hunter ed seat as a QC draft before pheasant closes 31 Dec",
-    "Yes/no on a winter midday trout outing and a chess rep with G"
+    "Hunter ed before 31 Dec: yes/no. Recommended (A): online, $38, self-paced about 4 to 6 hours, no field day. Instructor-led is $9.75 with a field day; no December Boise date confirmed. Silence: nothing is drafted or bought",
+    "What to do first this winter (trout, birds, golf or chess), which trips include G, and whether a bird dog is wanted"
   ],
   "nextActions": [
-    "Radar brief: 2-3 yes/no ideas (winter midday trout on the town river, hunter ed seat QC draft, chess rep with G)",
-    "Re-check USGS gauge, NWS and IDFG season/rule pages this session before any trip plan (last read 19 Nov; not checked today)",
-    "Ask Atlas what G is on now so a father-son trip lines up"
+    "On Kev's yes: queue the hunter-ed spend as a QC item with link and price, re-read that day",
+    "Radar brief: 2-3 yes/no ideas (winter midday trout in town, hunter ed, a first chess rep)",
+    "Re-check USGS gauge, NWS and IDFG water rules before any trip plan (not checked today)",
+    "Ask Atlas, through Radar, what G is on now before a father-son trip"
   ],
-  "dateSensitive": "SF Boise below Anderson Ranch catch-and-release since 1 Dec; Silver Creek above US 93 closed 30 Nov. Pheasant roosters and forest grouse close 31 Dec (seasons last read 15 Nov, not re-checked today; re-check before any hunt). Hunter ed seat decision gets tighter each week. Nothing planned or pushed in the Sabbath (Fri sundown to Sat sundown).",
-  "updated": "2026-12-14T10:50:00-07:00"
+  "dateSensitive": "Read 22 Dec from the IDFG 2026-2027 upland booklet (https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf): pheasant roosters and Area 2 forest grouse close 31 Dec; quail, chukar and gray partridge run to 31 Jan 2027, so 31 Dec is not the end of bird season. Hunter ed options and prices read 22 Dec: https://idfg.idaho.gov/hunt/education. Sabbath Fri 25 Dec 5:12pm to Sat 26 Dec 5:13pm MST: nothing planned or pushed in it.",
+  "updated": "2026-12-22T13:46:44-07:00"
 }

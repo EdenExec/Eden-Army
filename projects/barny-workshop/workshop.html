@@ -18,15 +18,26 @@
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font:15px/1.6 var(--ui);margin:0}
 .wrap{max-width:1180px;margin:0 auto;padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;grid-template-columns:190px minmax(0,1fr);gap:28px}
-header.top{grid-column:1/-1;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}
-a.home{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 var(--ui);color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--page);border-radius:4px;padding:9px 14px}
+header.top{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:10px 16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:10px 0 12px;position:sticky;top:0;z-index:30;background:var(--bg)}
+/* Top bar (Kev, 23 Dec 2026: Home at the top, high visibility, with a hamburger menu of options) */
+.topnav{display:flex;gap:8px;align-items:center;position:relative;flex-wrap:wrap}
+button.home{cursor:pointer;line-height:1}
+.menu{position:absolute;right:0;top:calc(100% + 8px);min-width:240px;background:var(--page);border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:6px;display:flex;flex-direction:column;z-index:40}
+.menu[hidden]{display:none}
+.menu a{display:flex;justify-content:space-between;gap:8px;padding:11px 12px;border-radius:4px;color:var(--ink);text-decoration:none;font:500 15px/1.2 var(--ui)}
+.menu a:hover{background:var(--soft)} .menu a[aria-current="page"]{background:var(--soft);font-weight:600}
+.menu hr{border:0;border-top:1px solid var(--line);margin:4px 6px}
+header.top .sub{flex-basis:100%;margin-top:-4px}
+a.home,button.home{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 var(--ui);color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--page);border-radius:4px;padding:9px 14px}
 .top-right{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
-a.home:hover{background:var(--soft)} a.home:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a.home:hover,button.home:hover{background:var(--soft)} a.home:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top-r{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
 h1{font:600 26px/1.1 var(--display);letter-spacing:.08em;margin:0}
 .sub{color:var(--mute);font-size:13px}
 .eyebrow{font:600 11px/1.3 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.rail{display:flex;flex-direction:column;gap:16px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);align-self:start;min-width:0;max-height:calc(100vh - 32px);overflow:auto}
+.rail{display:flex;flex-direction:column;gap:16px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 112px);align-self:start;min-width:0;max-height:calc(100vh - 128px);overflow:auto}
 nav.rooms{display:flex;flex-direction:column;gap:2px}
+nav.rooms a.newstudy{border:1px solid var(--line);background:var(--page);font-weight:600;justify-content:center;margin:2px 0 6px}
 nav.rooms a.title{font:700 17px/1.3 var(--ui);letter-spacing:.01em}
 details.more>summary{list-style:none;cursor:pointer;padding:8px 10px;border-radius:4px;font:600 11px/1.3 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between}
 details.more>summary::-webkit-details-marker{display:none}
@@ -46,6 +57,13 @@ p{margin:0}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}
 .sheet{background:var(--page);border:1px solid var(--line);border-radius:4px;padding:20px 22px;display:flex;flex-direction:column;gap:14px;min-width:0}
 .reading{font:400 16px/1.7 var(--read);max-width:68ch}
+.bib p{margin:0 0 6px;padding:2px 6px;border-radius:3px;cursor:pointer;-webkit-tap-highlight-color:transparent} .bib sup{font:600 10px/1 var(--ui);color:var(--mute);margin-right:2px}
+/* Highlights (Kev, 23 Dec 2026) */
+.hl-yellow{background:rgba(250,204,21,.32)} .hl-green{background:rgba(74,222,128,.28)} .hl-blue{background:rgba(96,165,250,.30)} .hl-pink{background:rgba(244,114,182,.28)}
+.bib p.sel{outline:2px solid var(--ink);outline-offset:1px} .bib p .nt{font:600 10px/1 var(--ui);color:var(--mute);margin-left:6px;letter-spacing:.06em}
+.hlbar{position:fixed;left:50%;transform:translateX(-50%);bottom:max(12px,env(safe-area-inset-bottom,0px));width:min(560px,calc(100vw - 24px));background:var(--page);border:1px solid var(--ink);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:12px;display:flex;flex-direction:column;gap:10px;z-index:50}
+.swatch{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);cursor:pointer;padding:0} .swatch[aria-pressed="true"]{outline:2px solid var(--ink);outline-offset:2px}
+.hlitem{display:grid;grid-template-columns:6px minmax(0,1fr);gap:12px} .hlitem>i{border-radius:3px}
 .reading blockquote{margin:0;padding:4px 0 4px 16px;border-left:2px solid var(--ink);font-style:italic}
 .ref{align-self:flex-start;font:500 13px/1.3 var(--ui);color:var(--ink);text-decoration:none;border-bottom:1px solid currentColor}
 .passage{display:flex;flex-direction:column;gap:6px}
@@ -149,6 +167,9 @@ details.fold.sheet{padding:10px 18px} details.fold.sheet>summary{border-bottom:0
 @media (max-width:720px){
   .wrap{grid-template-columns:minmax(0,1fr);gap:16px}
   .rail{position:static;max-height:none;overflow:visible}
+  nav.rooms{display:none}   /* the Menu button carries the rooms on a phone */
+  h1{font-size:21px} header.top .eyebrow{font-size:10px}
+  .menu{left:0;right:auto;width:calc(100vw - 32px);min-width:0}
   .sheet{padding:16px}
 }
 footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;display:flex;justify-content:space-between;align-items:center;gap:12px;font:600 11px/1.3 var(--ui);letter-spacing:.14em;color:var(--mute)}
@@ -160,13 +181,36 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
 <div class="wrap">
   <header class="top">
     <div><span class="eyebrow">KDTW GROUP · Sabbath study</span><h1>BARNY'S WORKSHOP</h1></div>
+    <div class="topnav">
+      <a href="#bible" class="home" id="home" aria-label="Home: the Bible"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 7.5 8 2.5l6 5M3.5 6.5V13.5h3.5V9.5h2v4h3.5V6.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Home</span></a>
+      <a href="#podcasts" class="home" id="podlib" aria-label="Podcast library: every episode Barny has made"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 10V8a5.5 5.5 0 0 1 11 0v2M2.5 10h2v4h-2zM11.5 10h2v4h-2z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Podcasts</span></a>
+      <button type="button" class="home" id="menu-btn" aria-expanded="false" aria-controls="menu"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4h11M2.5 8h11M2.5 12h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Menu</span></button>
+      <nav class="menu" id="menu" aria-label="All rooms" hidden>
+        <a href="#bible" data-room="bible">Bible</a>
+        <a href="#highlights" data-room="highlights">Highlights and notes</a>
+        <a href="#sabbath" data-room="sabbath">Previous studies</a>
+        <a href="#podcasts" data-room="podcasts">Podcast library</a>
+        <a href="#new" data-room="new"><b>+ New study</b></a>
+        <hr>
+        <a href="#timeline" data-room="timeline">Biblical Timeline</a>
+        <a href="#journal" data-room="journal">Journal</a>
+        <a href="#prayer" data-room="prayer">Prayer list and answers</a>
+        <a href="#studies" data-room="studies">Studies</a>
+        <a href="#people" data-room="people">Saints and teachers</a>
+        <a href="#charts" data-room="charts">Charts and maps</a>
+        <a href="#ahead" data-room="ahead">Look ahead</a>
+      </nav>
+    </div>
     <div class="sub" id="state">Opening the workshop…</div>
   </header>
   <div class="rail">
   <nav class="rooms" aria-label="Rooms">
-    <a href="#sabbath" data-room="sabbath" class="title">This Sabbath</a>
+    <a href="#bible" data-room="bible" class="title">Bible</a>
+    <a href="#new" data-room="new" class="newstudy">+ New study</a>
     <details class="more" id="rooms-more">
       <summary>Rooms</summary>
+      <a href="#highlights" data-room="highlights">Highlights and notes</a>
+      <a href="#sabbath" data-room="sabbath">Previous studies</a>
       <a href="#timeline" data-room="timeline">Biblical Timeline</a>
       <a href="#journal" data-room="journal">Journal <small id="n-journal"></small></a>
       <a href="#prayer" data-room="prayer">Prayer list and answers <small id="n-prayer"></small></a>
@@ -185,9 +229,9 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
 
 <script>
 (function () {
-  var ROOMS = ['sabbath', 'timeline', 'journal', 'prayer', 'studies', 'people', 'charts', 'ahead', 'podcasts'];
+  var ROOMS = ['bible', 'highlights', 'sabbath', 'timeline', 'journal', 'prayer', 'studies', 'people', 'charts', 'ahead', 'podcasts', 'new'];
   var KINDS = [['learned', 'Learned this week'], ['study', 'Study note'], ['question', 'Question'], ['prayer', 'Prayer'], ['carry', 'To carry']];
-  var S = { db: null, uid: null, live: false, sabbath: [], framework: null, studies: [], people: [], next: [], podcasts: [], charts: [], journal: [], prayers: [], eps: [], voices: {}, pod: { busy: false, text: '', err: '' }, podForm: null, tl: null, tlErr: false, podNote: null, pwOpen: null, answering: null, progress: {}, rhythm: {}, pick: null, more: null, sabSel: null, sample: null, filter: 'all', peopleKind: 'all', draft: null, asking: false, answer: '' };
+  var S = { db: null, uid: null, live: false, sabbath: [], framework: null, studies: [], people: [], next: [], podcasts: [], charts: [], requests: [], rq: null, rqMsg: '', hl: [], bibSel: [], hlNote: null, hlFilter: 'all', journal: [], prayers: [], eps: [], voices: {}, pod: { busy: false, text: '', err: '' }, podForm: null, tl: null, tlErr: false, podNote: null, pwOpen: null, answering: null, progress: {}, rhythm: {}, pick: null, more: null, sabSel: null, sample: null, filter: 'all', peopleKind: 'all', draft: null, asking: false, answer: '' };
   var $ = function (s) { return document.querySelector(s); };
   function h(tag, attrs) {
     var el = document.createElement(tag), kids = Array.prototype.slice.call(arguments, 2);
@@ -200,7 +244,7 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
   function short(d) { var x = new Date(d); return isNaN(x) ? '' : x.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) + ', ' + x.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }); }
   function link(text, href, cls) { return href ? h('a', { class: cls || 'ref', href: href, target: '_blank', rel: 'noopener' }, text) : h('span', null, text); }
   function grade(g) { return g ? h('span', { class: 'grade ' + g, title: { TEXT: 'What the passage plainly says', CONSENSUS: 'Historic orthodox teaching', DISPUTED: 'Faithful Christians differ', SUGGESTION: 'Barny\'s suggestion, not binding' }[g] || '' , text: g }) : null; }
-  function room() { var r = (location.hash || '').slice(1); if (ROOMS.indexOf(r) < 0) r = store('bw-room'); return ROOMS.indexOf(r) >= 0 ? r : 'sabbath'; }   // opened from the Home Screen with no #, it returns to the last room
+  function room() { var r = (location.hash || '').slice(1); return ROOMS.indexOf(r) >= 0 ? r : 'bible'; }   // Kev, 23 Dec 2026: the landing page is the Bible
 
   /* ---------- data ---------- */
   function listen(path, key, sort) {
@@ -225,9 +269,10 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
         listen('next', 'next', function (a, b) { return (a.order || 0) - (b.order || 0); });
         listen('podcasts', 'podcasts', function (a, b) { return (a.order || 0) - (b.order || 0); });
         listen('charts', 'charts', function (a, b) { return (a.order || 0) - (b.order || 0); });
+        listen('requests', 'requests', function (a, b) { return String(b.at || '').localeCompare(String(a.at || '')); });
         db.doc('meta/framework').onSnapshot(function (s) { S.framework = s.exists ? s.data() : null; render(); }, function () {});
         db.collection('data/users/' + id).onSnapshot(function (snap) {
-          var j = [], pr = [], ep = [];
+          var j = [], pr = [], ep = [], hl = [];
           snap.docs.forEach(function (d) {
             var v = d.data() || {};
             if (d.id === 'progress') S.progress = v.studies || {};
@@ -236,11 +281,12 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
             else if (d.id.indexOf('j-') === 0) j.push(Object.assign({ id: d.id }, v));
             else if (d.id.indexOf('p-') === 0) pr.push(Object.assign({ id: d.id }, v));
             else if (d.id.indexOf('ep-') === 0) ep.push(Object.assign({ id: d.id }, v));
+            else if (d.id.indexOf('hl-') === 0) hl.push(Object.assign({ id: d.id }, v));
             else if (d.id === 'voices') S.voices = v;
           });
           pr.sort(function (a, b) { return String(b.started).localeCompare(String(a.started)); });
           ep.sort(function (a, b) { return String(b.at).localeCompare(String(a.at)); });
-          S.prayers = pr; S.eps = ep;
+          S.prayers = pr; S.eps = ep; S.hl = hl.sort(function (a, b) { return (a.b - b.b) || (a.c - b.c) || (a.v - b.v); });
           j.sort(function (a, b) { return String(b.at).localeCompare(String(a.at)); });
           S.journal = j; render();
         }, function () {});
@@ -263,7 +309,7 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
   /* ---------- rooms ---------- */
   function render() {
     var r = room(), m = $('#main');
-    document.querySelectorAll('nav.rooms a').forEach(function (a) { if (a.getAttribute('data-room') === r) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    document.querySelectorAll('nav.rooms a, #menu a').forEach(function (a) { if (a.getAttribute('data-room') === r) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     $('#n-journal').textContent = S.journal.length || '';
     $('#n-prayer').textContent = S.prayers.filter(function (x) { return !x.answered; }).length || '';
     $('#n-studies').textContent = S.studies.length || '';
@@ -271,14 +317,7 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
     var rail = $('#rail-prayer'), ae = document.activeElement, keep = ae && ae.id && (m.contains(ae) || rail.contains(ae)) ? { id: ae.id, s: ae.selectionStart, e: ae.selectionEnd } : null;
     if (keep && (/^(TEXTAREA|SELECT)$/.test(ae.tagName) || (ae.tagName === 'INPUT' && ae.type !== 'checkbox'))) return;   // never rebuild under someone typing (a ticked box may rebuild; focus comes back below)
     m.textContent = ''; rail.textContent = ''; rail.appendChild(prayerBox());
-    ({ sabbath: roomSabbath, journal: roomJournal, studies: roomStudies, people: roomPeople, charts: roomCharts, ahead: roomAhead, podcasts: roomPodcasts, prayer: roomPrayer, timeline: roomTimeline })[r](m);
-    var rh = m.querySelector('.room-h');   // Home sits under the date (or the room's label) on every room
-    if (rh) {
-      var right = rh.children.length > 1 ? rh.lastElementChild : null, col = h('div', { class: 'top-right' });
-      var hb = h('a', { href: '#sabbath', class: 'home', id: 'home', 'aria-label': 'Home: This Sabbath' }); hb.innerHTML = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 7.5 8 2.5l6 5M3.5 6.5V13.5h3.5V9.5h2v4h3.5V6.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Home</span>';
-      hb.addEventListener('click', function () { S.sabSel = null; if (location.hash === '#sabbath') { render(); window.scrollTo(0, 0); } });
-      if (right) col.appendChild(right); col.appendChild(hb); rh.appendChild(col);
-    }
+    ({ sabbath: roomSabbath, journal: roomJournal, studies: roomStudies, people: roomPeople, charts: roomCharts, ahead: roomAhead, podcasts: roomPodcasts, new: roomNew, bible: roomBible, highlights: roomHighlights, prayer: roomPrayer, timeline: roomTimeline })[r](m);
     if (keep) { var back = document.getElementById(keep.id); if (back && back !== document.activeElement) back.focus({ preventScroll: true }); }
   }
 
@@ -323,7 +362,7 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
 
   function roomSabbath(m) {
     var s = sabCurrent(), today = new Date().toISOString().slice(0, 10), when = s ? String(s.date || s.id) : '';
-    m.appendChild(h('div', { class: 'room-h' }, h('h2', { text: 'This Sabbath' }), h('span', { class: 'eyebrow', text: s ? (when.slice(0, 10) > today ? 'Planned for ' : '') + fmtDate(when) : '' })));
+    m.appendChild(h('div', { class: 'room-h' }, h('h2', { text: 'Previous studies' }), h('span', { class: 'eyebrow', text: s ? (when.slice(0, 10) > today ? 'Planned for ' : '') + fmtDate(when) : '' })));
     var series = s && s.study ? sabSeries(s.study) : [];
     if (series.length > 1) {
       var strip = h('div', { class: 'chips', role: 'group', 'aria-label': 'Studies in this series' });
@@ -685,12 +724,12 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
     var box = h('section', { class: 'sheet' }, h('div', { class: 'room-h' }, h('span', { class: 'eyebrow', text: 'Podcast' }), live ? h('span', { class: 'onair ' + live[1], role: 'status' }, h('i'), live[0]) : null));
     if (S.pod.busy) return box;   // the light in the header is enough (Kev, 14 Nov)
     if (ep && ep.audio) {
-      if (AUD.getAttribute('data-ep') !== ep.id) { AUD.src = ep.audio; AUD.setAttribute('data-ep', ep.id); }
+      if (AUD.getAttribute('data-ep') !== ep.id && AUD.paused) { AUD.src = ep.audio; AUD.setAttribute('data-ep', ep.id); }   // never cut off a Barny episode that is playing
       box.appendChild(h('p', { class: 'note', text: (ep.ref || '') + (ep.minutes ? ' · ' + ep.minutes + ' min' : '') }));
       var back = icbtn('back', 'Back 15 seconds', '', '15'), pp = icbtn(AUD.paused ? 'play' : 'pause', AUD.paused ? 'Play' : 'Pause', 'play'), fwd = icbtn('fwd', 'Forward 15 seconds', '', '15'); pp.id = 'pod-pp';
       back.addEventListener('click', function () { AUD.currentTime = Math.max(0, AUD.currentTime - 15); });
       fwd.addEventListener('click', function () { AUD.currentTime = Math.min(AUD.duration || 1e9, AUD.currentTime + 15); });
-      pp.addEventListener('click', function () { if (AUD.paused) { AUD.play().catch(function () {}); if (!ep.played) { var d = Object.assign({}, ep); delete d.id; d.played = new Date().toISOString(); saved(mine(ep.id).set(d)).catch(function () {}); } } else AUD.pause(); });
+      pp.addEventListener('click', function () { if (AUD.getAttribute('data-ep') !== ep.id) { AUD.src = ep.audio; AUD.setAttribute('data-ep', ep.id); } if (AUD.paused) { AUD.play().catch(function () {}); if (!ep.played) { var d = Object.assign({}, ep); delete d.id; d.played = new Date().toISOString(); saved(mine(ep.id).set(d)).catch(function () {}); } } else AUD.pause(); });
       box.appendChild(h('div', { class: 'pod-ctl' }, back, pp, fwd)); box.appendChild(h('span', { class: 'pod-time', id: 'pod-time' }));
       var bar = h('div', { class: 'pod-bar', role: 'presentation' }, h('i', { id: 'pod-bar-i' }));
       bar.addEventListener('click', function (e) { var r = bar.getBoundingClientRect(); if (isFinite(AUD.duration)) AUD.currentTime = AUD.duration * (e.clientX - r.left) / r.width; });
@@ -787,6 +826,212 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
     f3.appendChild(in3); m.appendChild(f3);
   }
 
+  /* New study (Kev, 23 Dec 2026: "option to create new study that launches a request to the Barny agent to spin up a report").
+     The request is saved in the shared `requests` collection; Barny reads it in his session, builds the study (and a podcast
+     if asked), files the guide in Kev's private Notion and sets status and links here. Pressing Send also tries to wake
+     Barny's session through the Claude Code Remote connector; if that is not available, Barny picks it up next session. */
+  var BARNY_SESSION = 'session_01Bb8T7ZJX5HwgGEhww9MN5P';
+  var RQ_MAKE = [['guide', 'Study guide'], ['podcast', 'Podcast'], ['both', 'Both']], RQ_MIN = [10, 20, 30];
+  function rqWake(id) {
+    if (!window.claude || !window.claude.use) return Promise.reject();
+    return window.claude.use('mcp').then(function (mcp) {
+      if (!mcp) throw new Error('no mcp');
+      return mcp.callTool('Claude Code Remote', 'send_message', { session_id: BARNY_SESSION, message: 'New study request ' + id + ' in Barny\'s Workshop. Read the requests collection (status "requested") and build it.' });
+    });
+  }
+  function rqSubmit(id, doc, say, onSaved) {
+    saved(S.db.collection('requests').doc(id).set(doc)).then(function () {
+      if (onSaved) onSaved(); say('Sent. Letting Barny know\u2026'); render();
+      return rqWake(id).then(function () { say('Sent. Barny has the request and will start on it.'); }, function () { say('Saved. Barny picks it up the next time you open his session.'); });
+    }, function () { say('Not sent. Check your connection and try again.'); }).then(function () { render(); });
+  }
+
+  /* The Bible (Kev, 23 Dec 2026: "the main landing page should just be a chapter of scripture... search by chapter... launch reports
+     to Barny from it"). Text: the Berean Standard Bible, dedicated to the public domain, one JSON file per book in bible/<n>.json. */
+  var BIB = [["Genesis",50],["Exodus",40],["Leviticus",27],["Numbers",36],["Deuteronomy",34],["Joshua",24],["Judges",21],["Ruth",4],["1 Samuel",31],["2 Samuel",24],["1 Kings",22],["2 Kings",25],["1 Chronicles",29],["2 Chronicles",36],["Ezra",10],["Nehemiah",13],["Esther",10],["Job",42],["Psalm",150],["Proverbs",31],["Ecclesiastes",12],["Song of Solomon",8],["Isaiah",66],["Jeremiah",52],["Lamentations",5],["Ezekiel",48],["Daniel",12],["Hosea",14],["Joel",3],["Amos",9],["Obadiah",1],["Jonah",4],["Micah",7],["Nahum",3],["Habakkuk",3],["Zephaniah",3],["Haggai",2],["Zechariah",14],["Malachi",4],["Matthew",28],["Mark",16],["Luke",24],["John",21],["Acts",28],["Romans",16],["1 Corinthians",16],["2 Corinthians",13],["Galatians",6],["Ephesians",6],["Philippians",4],["Colossians",4],["1 Thessalonians",5],["2 Thessalonians",3],["1 Timothy",6],["2 Timothy",4],["Titus",3],["Philemon",1],["Hebrews",13],["James",5],["1 Peter",5],["2 Peter",3],["1 John",5],["2 John",1],["3 John",1],["Jude",1],["Revelation",22]], BIB_CACHE = {};
+  var BIB_ALIAS = { ps: 'Psalm', psa: 'Psalm', psalms: 'Psalm', song: 'Song of Solomon', sos: 'Song of Solomon', songofsongs: 'Song of Solomon', jn: 'John', jhn: 'John', mt: 'Matthew', mk: 'Mark', lk: 'Luke', rev: 'Revelation', revelations: 'Revelation', phil: 'Philippians', php: 'Philippians', phlm: 'Philemon', philem: 'Philemon', jud: 'Judges', jdg: 'Judges', judg: 'Judges', jude: 'Jude', jas: 'James', ezk: 'Ezekiel', eze: 'Ezekiel' };
+  function bibNorm(x) { return String(x || '').toLowerCase().replace(/first/g, '1').replace(/second/g, '2').replace(/third/g, '3').replace(/[^a-z0-9]/g, ''); }
+  function bibFind(q) {
+    var m = String(q || '').trim().match(/^(.*?)[\s.]*(\d+)?(?::\d+.*)?$/); if (!m) return null;
+    var name = m[1], ch = m[2] ? +m[2] : 1, n = bibNorm(name);
+    if (!n && /^\d/.test(String(q).trim())) { var mm = String(q).trim().match(/^(\d)\s*([a-z].*?)\s*(\d+)?$/i); if (mm) { n = bibNorm(mm[1] + mm[2]); ch = mm[3] ? +mm[3] : 1; } }
+    if (!n) return null;
+    var full = BIB_ALIAS[n], i = -1;
+    BIB.forEach(function (b, k) { if (i < 0 && (full ? b[0] === full : bibNorm(b[0]) === n)) i = k; });
+    if (i < 0) BIB.forEach(function (b, k) { if (i < 0 && bibNorm(b[0]).indexOf(n) === 0) i = k; });
+    if (i < 0) return null;
+    return { b: i, c: Math.min(Math.max(1, ch), BIB[i][1]) };
+  }
+  function bibAt() { var v = store('bw-bible'); return v && BIB[v.b] ? v : { b: 42, c: 1 }; }   // John 1 until Kev picks one
+  function bibGo(b, c) { store('bw-bible', { b: b, c: c }); S.bibAsk = false; S.bibMsg = ''; S.bibSel = []; S.hlNote = null; render(); window.scrollTo(0, 0); }
+  function bibLoad(i) {
+    if (BIB_CACHE[i]) return;
+    BIB_CACHE[i] = 'loading';
+    fetch('bible/' + (i + 1) + '.json').then(function (r) { return r.ok ? r.json() : Promise.reject(); }).then(function (d) { BIB_CACHE[i] = d; render(); }, function () { BIB_CACHE[i] = 'error'; render(); });
+  }
+  function roomBible(m) {
+    var at = bibAt(), bk = BIB[at.b], ref = bk[0] + ' ' + at.c;
+    m.appendChild(h('div', { class: 'room-h' }, h('h2', { text: ref }), h('span', { class: 'eyebrow', text: 'Berean Standard Bible' })));
+    var q = h('input', { type: 'text', id: 'bib-q', placeholder: 'Go to a chapter: John 3, Rom 8, Ps 23', 'aria-label': 'Go to a chapter', autocomplete: 'off', enterkeyhint: 'go' });
+    var go = h('button', { class: 'primary', type: 'button', text: 'Go' }), note = h('span', { class: 'note', id: 'bib-note' });
+    function jump() { var f = bibFind(q.value); if (f) { q.value = ''; q.blur(); bibGo(f.b, f.c); } else note.textContent = 'No book matches "' + q.value + '". Try a name like Romans 8.'; }
+    q.addEventListener('keydown', function (e) { if (e.key === 'Enter') jump(); }); go.addEventListener('click', jump);
+    var bsel = h('select', { 'aria-label': 'Book' }); BIB.forEach(function (b, i) { var o = h('option', { value: String(i), text: b[0] }); if (i === at.b) o.selected = true; bsel.appendChild(o); });
+    var csel = h('select', { 'aria-label': 'Chapter' }); for (var c = 1; c <= bk[1]; c++) { var o = h('option', { value: String(c), text: 'Chapter ' + c }); if (c === at.c) o.selected = true; csel.appendChild(o); }
+    bsel.addEventListener('change', function () { bibGo(+bsel.value, 1); }); csel.addEventListener('change', function () { bibGo(at.b, +csel.value); });
+    m.appendChild(h('div', { class: 'sheet', style: 'display:flex;flex-direction:column;gap:10px' },
+      h('div', { style: 'display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px' }, q, go), note,
+      h('div', { style: 'display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:8px' }, bsel, csel)));
+    function nav() {
+      var prev = at.c > 1 ? [at.b, at.c - 1] : at.b > 0 ? [at.b - 1, BIB[at.b - 1][1]] : null, next = at.c < bk[1] ? [at.b, at.c + 1] : at.b < BIB.length - 1 ? [at.b + 1, 1] : null;
+      var row = h('div', { class: 'row', style: 'justify-content:space-between' });
+      if (prev) { var pb = h('button', { type: 'button', text: '\u2190 ' + BIB[prev[0]][0] + ' ' + prev[1] }); pb.addEventListener('click', function () { bibGo(prev[0], prev[1]); }); row.appendChild(pb); } else row.appendChild(h('span'));
+      if (next) { var nb = h('button', { type: 'button', text: BIB[next[0]][0] + ' ' + next[1] + ' \u2192' }); nb.addEventListener('click', function () { bibGo(next[0], next[1]); }); row.appendChild(nb); }
+      return row;
+    }
+    /* Ask Barny about this chapter: the same request as the New study room, with the chapter filled in. */
+    var ask = h('section', { class: 'sheet', style: 'display:flex;flex-direction:column;gap:10px' });
+    if (!S.bibAsk) {
+      var ab = h('button', { class: 'primary', type: 'button', text: 'Ask Barny to study ' + ref, style: 'align-self:flex-start' }); ab.disabled = !S.live;
+      ab.addEventListener('click', function () { S.bibAsk = { focus: '', make: 'both', minutes: 20 }; S.bibMsg = ''; render(); });
+      ask.appendChild(h('span', { class: 'eyebrow', text: 'Want to go deeper?' })); ask.appendChild(ab);
+      if (S.bibMsg) ask.appendChild(h('p', { class: 'note', text: S.bibMsg }));
+    } else {
+      var a = S.bibAsk, fx = h('textarea', { id: 'bib-focus', rows: '3', placeholder: 'What do you want to understand or apply in ' + ref + '? (optional)', 'aria-label': 'Focus' }); fx.value = a.focus;
+      fx.addEventListener('input', function () { a.focus = fx.value; });
+      var mk = h('div', { class: 'chips', role: 'group', 'aria-label': 'Make' }); RQ_MAKE.forEach(function (x) { var b = h('button', { class: 'chip', type: 'button', 'aria-pressed': String(x[0] === a.make), text: x[1] }); b.addEventListener('click', function () { a.make = x[0]; render(); }); mk.appendChild(b); });
+      ask.appendChild(h('span', { class: 'eyebrow', text: 'Ask Barny to study ' + ref })); ask.appendChild(fx); ask.appendChild(mk);
+      if (a.make !== 'guide') { var mn = h('div', { class: 'chips', role: 'group', 'aria-label': 'Podcast length' }); RQ_MIN.forEach(function (n) { var b = h('button', { class: 'chip', type: 'button', 'aria-pressed': String(n === a.minutes), text: 'About ' + n + ' min' }); b.addEventListener('click', function () { a.minutes = n; render(); }); mn.appendChild(b); }); ask.appendChild(mn); }
+      var sd = h('button', { class: 'primary', type: 'button', text: 'Send to Barny' }), cx = h('button', { class: 'link', type: 'button', text: 'Cancel' });
+      cx.addEventListener('click', function () { S.bibAsk = false; render(); });
+      sd.addEventListener('click', function () {
+        sd.disabled = true; var id = 'rq-' + Date.now().toString(36);
+        rqSubmit(id, { topic: ref, focus: (fx.value || '').trim(), make: a.make, minutes: a.make === 'guide' ? null : a.minutes, status: 'requested', at: new Date().toISOString() }, function (msg) { S.bibMsg = msg; }, function () { S.bibAsk = false; });
+      });
+      ask.appendChild(h('div', { class: 'row' }, sd, cx));
+    }
+    var d = BIB_CACHE[at.b];
+    if (!d || d === 'loading') { bibLoad(at.b); m.appendChild(h('div', { class: 'sheet' }, h('p', { class: 'note', text: 'Opening ' + ref + '\u2026' }))); }
+    else if (d === 'error') { var rt = h('button', { type: 'button', text: 'Try again' }); rt.addEventListener('click', function () { delete BIB_CACHE[at.b]; render(); }); m.appendChild(h('div', { class: 'sheet' }, h('p', { class: 'note', text: 'This book did not load.' }), rt)); }
+    else {
+      var text = h('div', { class: 'sheet reading bib' });
+      var marks = {}; S.hl.forEach(function (x) { if (x.b === at.b && x.c === at.c) marks[x.v] = x; });
+      (d.chapters[at.c - 1] || []).forEach(function (v, i) {
+        if (!v) return; var n = i + 1, mk = marks[n], sel = S.bibSel.indexOf(n) >= 0;
+        var pv = h('p', { id: 'v' + n, class: (mk ? 'hl-' + (mk.color || 'yellow') : '') + (sel ? ' sel' : ''), role: 'button', tabindex: '0', 'aria-pressed': String(sel), 'aria-label': bk[0] + ' ' + at.c + ':' + n + (mk ? ', highlighted' : '') }, h('sup', { text: String(n) }), ' ' + v, mk && mk.note ? h('span', { class: 'nt', text: 'NOTE' }) : null);
+        function tog() { var k = S.bibSel.indexOf(n); if (k >= 0) S.bibSel.splice(k, 1); else S.bibSel.push(n); S.bibSel.sort(function (a, b) { return a - b; }); S.hlNote = null; render(); }
+        pv.addEventListener('click', tog); pv.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tog(); } });
+        text.appendChild(pv);
+      });
+      m.appendChild(text);
+      if (S.bibSel.length) { m.appendChild(hlBar(at, d, marks)); m.appendChild(h('div', { style: 'height:200px', 'aria-hidden': 'true' })); }
+    }
+    m.appendChild(nav()); m.appendChild(ask);
+    m.appendChild(h('p', { class: 'note' }, 'Earlier Sabbath studies are under ', h('a', { href: '#sabbath', class: 'ref', text: 'Previous studies' }), '.'));
+    if (BIB[at.b + 1] && !BIB_CACHE[at.b + 1] && at.c === bk[1]) bibLoad(at.b + 1);
+  }
+
+  /* Highlights and notes (Kev, 23 Dec 2026: "a highlight feature and a note feature where I save verses to a journal or highlight
+     library"). Tap verses to select them; the bar offers four colors, Add a note and Done. A highlight is a private doc
+     data/users/<id>/hl-<book>-<chapter>-<verse> {kind:'hl', b, c, v, ref, text, color, note, at}. A note also files a journal
+     entry with the verses quoted, so it shows in the Journal too. */
+  var HL_COLORS = [['yellow', 'Yellow'], ['green', 'Green'], ['blue', 'Blue'], ['pink', 'Pink']];
+  function vRange(bk, c, vs) { var out = [], st = vs[0], pv = vs[0]; for (var i = 1; i <= vs.length; i++) { if (vs[i] === pv + 1) { pv = vs[i]; continue; } out.push(st === pv ? String(st) : st + '\u2013' + pv); st = pv = vs[i]; } return bk + ' ' + c + ':' + out.join(', '); }
+  function hlDoc(at, bk, lines, v, old, color, note) { return { kind: 'hl', b: at.b, c: at.c, v: v, ref: bk + ' ' + at.c + ':' + v, text: lines[v - 1] || '', color: color || old.color || 'yellow', note: note != null ? note : (old.note || ''), at: old.at || new Date().toISOString() }; }
+  function hlBar(at, d, marks) {
+    var bk = BIB[at.b][0], vs = S.bibSel.slice(), ref = vRange(bk, at.c, vs), lines = d.chapters[at.c - 1];
+    var bar = h('div', { class: 'hlbar', role: 'region', 'aria-label': 'Selected verses' });
+    var close = h('button', { class: 'link', type: 'button', text: 'Done' }); close.addEventListener('click', function () { S.bibSel = []; S.hlNote = null; render(); });
+    bar.appendChild(h('div', { class: 'row', style: 'justify-content:space-between' }, h('b', { text: ref }), close));
+    if (S.hlNote === null) {
+      var sw = h('div', { class: 'row', role: 'group', 'aria-label': 'Highlight color' });
+      HL_COLORS.forEach(function (c) {
+        var all = vs.every(function (v) { return marks[v] && marks[v].color === c[0]; });
+        var b = h('button', { type: 'button', class: 'swatch hl-' + c[0], 'aria-label': 'Highlight ' + c[1], 'aria-pressed': String(all), title: c[1] });
+        b.disabled = !S.live;
+        b.addEventListener('click', function () { vs.forEach(function (v) { saved(mine('hl-' + (at.b + 1) + '-' + at.c + '-' + v).set(hlDoc(at, bk, lines, v, marks[v] || {}, c[0]))).catch(function () {}); }); S.bibSel = []; render(); });
+        sw.appendChild(b);
+      });
+      var note = h('button', { class: 'primary', type: 'button', text: 'Add a note' }); note.disabled = !S.live;
+      note.addEventListener('click', function () { S.hlNote = ''; render(); setTimeout(function () { var t = document.getElementById('hl-note'); if (t) t.focus(); }, 0); });
+      bar.appendChild(h('div', { class: 'row', style: 'justify-content:space-between;align-items:center' }, sw, note));
+      if (vs.some(function (v) { return marks[v]; })) {
+        var rm = h('button', { class: 'link', type: 'button', text: 'Remove highlight', style: 'align-self:flex-start' });
+        rm.addEventListener('click', function () { vs.forEach(function (v) { if (marks[v]) saved(mine(marks[v].id).delete()).catch(function () {}); }); S.bibSel = []; render(); });
+        bar.appendChild(rm);
+      }
+    } else {
+      var ta = h('textarea', { id: 'hl-note', rows: '3', 'aria-label': 'Note on ' + ref, placeholder: 'What is God showing you in ' + ref + '?' }); ta.value = S.hlNote; ta.style.minHeight = '80px';
+      ta.addEventListener('input', function () { S.hlNote = ta.value; });
+      var sv = h('button', { class: 'primary', type: 'button', text: 'Save note' }), cx = h('button', { class: 'link', type: 'button', text: 'Cancel' });
+      cx.addEventListener('click', function () { S.hlNote = null; render(); });
+      sv.addEventListener('click', function () {
+        var t = (ta.value || '').trim(); if (!t) return; ta.blur();
+        vs.forEach(function (v) { saved(mine('hl-' + (at.b + 1) + '-' + at.c + '-' + v).set(hlDoc(at, bk, lines, v, marks[v] || {}, null, t))).catch(function () {}); });
+        var quote = vs.map(function (v) { return v + ' ' + (lines[v - 1] || ''); }).join(' ');
+        saveEntry({ kind: 'study', text: t + '\n\n\u201c' + quote + '\u201d (' + ref + ', BSB)', ref: ref }).catch(function () {});
+        S.hlNote = null; S.bibSel = []; render();
+      });
+      bar.appendChild(ta); bar.appendChild(h('p', { class: 'note', text: 'Saved on the verses and in your Journal.' })); bar.appendChild(h('div', { class: 'row' }, sv, cx));
+    }
+    return bar;
+  }
+  function roomHighlights(m) {
+    m.appendChild(h('div', { class: 'room-h' }, h('h2', { text: 'Highlights and notes' }), h('span', { class: 'eyebrow', text: S.hl.length + (S.hl.length === 1 ? ' verse' : ' verses') })));
+    if (!S.hl.length) { m.appendChild(h('div', { class: 'sheet' }, h('p', { class: 'empty', text: 'Nothing highlighted yet. In the Bible, tap a verse (or several), then pick a color or add a note.' }))); return; }
+    var fc = h('div', { class: 'chips', role: 'group', 'aria-label': 'Show' });
+    [['all', 'All'], ['notes', 'With notes']].concat(HL_COLORS).forEach(function (x) { var b = h('button', { class: 'chip', type: 'button', 'aria-pressed': String(S.hlFilter === x[0]), text: x[1] }); b.addEventListener('click', function () { S.hlFilter = x[0]; render(); }); fc.appendChild(b); });
+    m.appendChild(fc);
+    var list = S.hl.filter(function (x) { return S.hlFilter === 'all' || (S.hlFilter === 'notes' ? !!x.note : (x.color || 'yellow') === S.hlFilter); });
+    var cur = null, box = null;
+    list.forEach(function (x) {
+      var bn = (BIB[x.b] || [''])[0];
+      if (bn !== cur) { cur = bn; box = h('section', { class: 'sheet', style: 'display:flex;flex-direction:column;gap:12px' }, h('span', { class: 'eyebrow', text: bn })); m.appendChild(box); }
+      var go = h('a', { href: '#bible', class: 'ref', text: x.ref });
+      go.addEventListener('click', function () { store('bw-bible', { b: x.b, c: x.c }); S.bibSel = []; setTimeout(function () { var el = document.getElementById('v' + x.v); if (el) el.scrollIntoView({ block: 'center' }); }, 300); });
+      box.appendChild(h('div', { class: 'hlitem' }, h('i', { class: 'hl-' + (x.color || 'yellow') }), h('div', { style: 'min-width:0' }, go, h('p', { class: 'reading', style: 'margin:4px 0 0', text: x.text || '' }), x.note ? h('p', { class: 'note', style: 'margin:6px 0 0', text: 'Note: ' + x.note }) : null)));
+    });
+    if (!list.length) m.appendChild(h('div', { class: 'sheet' }, h('p', { class: 'empty', text: 'None match this filter.' })));
+  }
+
+  function roomNew(m) {
+    m.appendChild(h('div', { class: 'room-h' }, h('h2', { text: 'New study' }), h('span', { class: 'eyebrow', text: 'Ask Barny' })));
+    var f = S.rq || (S.rq = store('bw-rq') || { topic: '', focus: '', make: 'both', minutes: 20 });
+    function keep() { store('bw-rq', f); }
+    var topic = h('input', { type: 'text', id: 'rq-topic', placeholder: 'A passage, book, word or question, e.g. Psalm 23, or "What does Paul mean by the flesh?"', 'aria-label': 'Topic or passage' }); topic.value = f.topic;
+    topic.addEventListener('input', function () { f.topic = topic.value; keep(); });
+    var focus = h('textarea', { id: 'rq-focus', rows: '3', placeholder: 'What do you want to understand or apply? A book you are reading, a leadership question, who it is for (optional)', 'aria-label': 'Focus' }); focus.value = f.focus;
+    focus.addEventListener('input', function () { f.focus = focus.value; keep(); });
+    function chips(list, cur, set) { var c = h('div', { class: 'chips', role: 'group' }); list.forEach(function (x) { var b = h('button', { class: 'chip', type: 'button', 'aria-pressed': String(x[0] === cur), text: x[1] }); b.addEventListener('click', function () { set(x[0]); keep(); render(); }); c.appendChild(b); }); return c; }
+    var form = h('section', { class: 'sheet', style: 'display:flex;flex-direction:column;gap:12px' },
+      h('span', { class: 'eyebrow', text: 'What should Barny study with you?' }), topic, focus,
+      h('span', { class: 'eyebrow', text: 'Make' }), chips(RQ_MAKE, f.make, function (v) { f.make = v; }));
+    if (f.make !== 'guide') { form.appendChild(h('span', { class: 'eyebrow', text: 'Podcast length' })); form.appendChild(chips(RQ_MIN.map(function (n) { return [n, 'About ' + n + ' min']; }), f.minutes, function (v) { f.minutes = v; })); }
+    var send = h('button', { class: 'primary', type: 'button', text: 'Send to Barny' }); send.disabled = !S.live;
+    send.addEventListener('click', function () {
+      var t = (topic.value || '').trim(); if (!t) { S.rqMsg = 'Add a topic or passage first.'; render(); return; }
+      var id = 'rq-' + Date.now().toString(36), doc = { topic: t, focus: (focus.value || '').trim(), make: f.make, minutes: f.make === 'guide' ? null : +f.minutes, status: 'requested', at: new Date().toISOString() };
+      send.disabled = true;
+      rqSubmit(id, doc, function (m) { S.rqMsg = m; }, function () { S.rq = { topic: '', focus: '', make: f.make, minutes: f.minutes }; store('bw-rq', S.rq); });
+    });
+    form.appendChild(h('div', { class: 'row' }, send, S.rqMsg ? h('span', { class: 'note', text: S.rqMsg }) : null));
+    m.appendChild(form);
+    if (!S.requests.length) return;
+    m.appendChild(h('h3', { text: 'Your requests', style: 'margin-top:8px' }));
+    var ST = { requested: 'Waiting for Barny', working: 'Barny is working on it', done: 'Ready' };
+    S.requests.forEach(function (q) {
+      var res = q.result || {}, card = h('article', { class: 'card' },
+        h('span', { class: 'note', text: (ST[q.status] || q.status || '') + ' \u00b7 ' + (RQ_MAKE.filter(function (x) { return x[0] === q.make; })[0] || ['', ''])[1] + (q.minutes ? ', ' + q.minutes + ' min' : '') + ' \u00b7 ' + short(q.at) }),
+        h('h3', { text: q.topic }), q.focus ? h('p', { text: q.focus }) : null);
+      var links = h('div', { class: 'row' });
+      if (res.guide && /^https:\/\//.test(res.guide)) links.appendChild(link('Open the study guide', res.guide));
+      if (res.podcast) { var pl = h('a', { href: '#podcasts', class: 'ref', text: 'Play the podcast' }); links.appendChild(pl); }
+      if (links.children.length) card.appendChild(links);
+      if (q.status === 'requested') { var del = h('button', { class: 'link', type: 'button', text: 'Cancel request', style: 'align-self:flex-start' }); del.addEventListener('click', function () { saved(S.db.collection('requests').doc(q.id).delete()).catch(function () {}); }); card.appendChild(del); }
+      m.appendChild(card);
+    });
+  }
+
   /* The podcast library: episodes filed by study series, each holding Kev's notes, concepts and responses (journal entries tagged with the episode). */
   var POD_TAGS = [['note', 'Note'], ['concept', 'Concept'], ['response', 'Response']];
   function fold(key, summary, openByDefault) {
@@ -825,8 +1070,13 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
     d.appendChild(body); return d;
   }
   function roomPodcasts(m) {
-    m.appendChild(h('div', { class: 'room-h' }, h('h2', { text: 'Podcast library' }), h('span', { class: 'eyebrow', text: S.eps.length + (S.eps.length === 1 ? ' episode' : ' episodes') })));
-    if (!S.eps.length) { m.appendChild(h('div', { class: 'sheet' }, h('p', { class: 'empty', text: 'No episodes yet. On This Sabbath, tap Generate new podcast. Each episode files here by study, with your notes, concepts and responses kept under it.' }))); }
+    m.appendChild(h('div', { class: 'room-h' }, h('h2', { text: 'Podcast library' }), h('span', { class: 'eyebrow', text: (function (n) { return n + (n === 1 ? ' episode' : ' episodes'); })(S.eps.length + S.podcasts.filter(function (p) { return p.audio; }).length) })));
+    if (S.podcasts.length) {   // Barny's own episodes first (Kev, 19 Dec 2026: a button to see all the pods Barny has made)
+      var made = S.podcasts.filter(function (p) { return p.audio; }).length;
+      var fb = fold('series-barny', [h('span', { class: 'fold-t', text: 'Made by Barny' }), h('span', { class: 'fold-n', text: made + (made === 1 ? ' episode' : ' episodes') + (S.podcasts.length > made ? ' · ' + (S.podcasts.length - made) + ' planned' : '') })], true); fb.classList.add('sheet'); fb.id = 'barny-pods';
+      var wrapB = h('div', { class: 'fold-in' }); roomPodcastsShared(wrapB); fb.appendChild(wrapB); m.appendChild(fb);
+    }
+    if (!S.eps.length) { m.appendChild(h('div', { class: 'sheet' }, h('p', { class: 'empty', text: 'None of your own episodes yet. On This Sabbath, tap Generate new podcast. Each episode files here by study, with your notes, concepts and responses kept under it.' }))); }
     var groups = {}, order = [];
     S.eps.forEach(function (ep) {
       var sab = S.sabbath.filter(function (x) { return x.id === ep.sabbath; })[0] || {}, st = S.studies.filter(function (x) { return x.id === sab.study; })[0];
@@ -840,23 +1090,111 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
       var inner = h('div', { class: 'fold-in' }); g.eps.forEach(function (ep) { inner.appendChild(epCard(S.eps.filter(function (x) { return x.id === ep.id; })[0])); });
       f.appendChild(inner); f.classList.add('sheet'); m.appendChild(f);
     });
-    if (!S.podcasts.length) return;
-    var fb = fold('series-barny', [h('span', { class: 'fold-t', text: 'From Barny' }), h('span', { class: 'fold-n', text: String(S.podcasts.length) })], false); fb.classList.add('sheet');
-    var wrapB = h('div', { class: 'fold-in' }); roomPodcastsShared(wrapB); fb.appendChild(wrapB); m.appendChild(fb);
+  }
+  /* Barny's own episodes, laid out like the Atlas Desk's Listen tab (Kev, 19 Dec 2026): a Now playing panel with round
+     back 15 / play / forward 15 / speed buttons, then one row per episode with a round play button. Each episode
+     remembers where Kev stopped (this device). What's covered and Read along fold under each row. */
+  var POD_SCR = {}, POD_SPEEDS = [1, 1.25, 1.5, 0.75];
+  function bpKey(p) { return 'bp-' + p.id; }
+  function bpPos(p) { return +(store('bw-pos-' + p.id) || 0); }
+  function bpMine() { var k = AUD.getAttribute('data-ep') || ''; return k.indexOf('bp-') === 0 ? k.slice(3) : null; }
+  function bpSave(force) { var id = bpMine(); if (!id || !isFinite(AUD.currentTime)) return; var now = Date.now(); if (!force && now - (bpSave.t || 0) < 5000) return; bpSave.t = now; store('bw-pos-' + id, isFinite(AUD.duration) && AUD.currentTime >= AUD.duration - 20 ? 0 : Math.floor(AUD.currentTime)); }
+  AUD.addEventListener('timeupdate', function () { bpSave(false); });
+  ['play', 'pause', 'ended'].forEach(function (e) { AUD.addEventListener(e, function () { if (e !== 'play') bpSave(true); if (bpMine() && room() === 'podcasts') render(); }); });
+  function bpLoad(p, play) {
+    if (bpMine() !== p.id) {
+      if (bpMine()) bpSave(true);
+      AUD.src = p.audio; AUD.setAttribute('data-ep', bpKey(p)); AUD.playbackRate = AUD.defaultPlaybackRate = store('bw-speed') || 1;
+      var pos = bpPos(p); if (pos > 5) AUD.addEventListener('loadedmetadata', function f() { AUD.removeEventListener('loadedmetadata', f); try { AUD.currentTime = pos; } catch (e) {} });
+    }
+    bpSession(p);
+    if (play) AUD.play().catch(function () {}); else render();
+  }
+  /* Lock-screen and headphone controls (Kev, 19 Dec 2026: "play in the background even if app isn't up"). Browsers that keep
+     audio going with the screen locked (Safari, Chrome) show these; the Claude app may still pause pages it puts away,
+     so each episode can also be saved to the phone and played from there. */
+  function bpSession(p) {
+    try {
+      if (!('mediaSession' in navigator)) return;
+      navigator.mediaSession.metadata = new MediaMetadata({ title: p.title, artist: 'Barny and Atlas', album: "Barny's Workshop" });
+      navigator.mediaSession.setActionHandler('play', function () { AUD.play().catch(function () {}); });
+      navigator.mediaSession.setActionHandler('pause', function () { AUD.pause(); });
+      navigator.mediaSession.setActionHandler('seekbackward', function () { AUD.currentTime = Math.max(0, AUD.currentTime - 15); });
+      navigator.mediaSession.setActionHandler('seekforward', function () { AUD.currentTime = Math.min(AUD.duration || 1e9, AUD.currentTime + 15); });
+    } catch (e) {}
+  }
+  var DL = { api: undefined, busy: null, msg: {} };
+  if (window.claude && window.claude.use) window.claude.use('downloads').then(function (d) { DL.api = d || null; render(); }, function () { DL.api = null; });
+  function bpSaveFile(p) {
+    if (!DL.api || DL.busy) return; DL.busy = p.id; DL.msg[p.id] = 'Getting the file ready…'; render();
+    fetch(p.download).then(function (r) { return r.ok ? r.blob() : Promise.reject({ code: 'fetch' }); })
+      .then(function (b) { return DL.api.save({ filename: p.title + '.mp4', data: b }); })
+      .then(function () { DL.msg[p.id] = 'Saved. Play it from Files or your music app.'; }, function (e) { var c = e && e.code; DL.msg[p.id] = c === 'declined' ? '' : c === 'rate_limited' ? 'One moment, then try again.' : 'Saving is not available here.'; })
+      .then(function () { DL.busy = null; render(); });
   }
   function roomPodcastsShared(m) {
-    var g = h('div', { class: 'grid' });
-    S.podcasts.forEach(function (p) {
-      var card = h('article', { class: 'card' }, h('span', { class: 'kind', text: [p.stream, p.length].filter(Boolean).join(' · ') }), h('h3', { text: p.title }), h('p', { text: p.premise || '' }));
-      if ((p.segments || []).length) { var ul = h('ul', { class: 'q' }); p.segments.forEach(function (s) { ul.appendChild(h('li', { text: s })); }); card.appendChild(ul); }
-      if (p.audio) { var a = h('audio', { controls: true, preload: 'none', src: p.audio }); a.style.width = '100%'; card.appendChild(a); }
-      card.appendChild(h('div', { class: 'row' }, h('span', { class: 'status ' + (p.status === 'ready' ? 'now' : ''), text: p.status === 'ready' ? 'Ready' : p.status === 'script' ? 'Script ready' : 'Idea' }), p.script ? link('Read the script', p.script) : null));
-      g.appendChild(card);
+    function byOrder(a, b) { return (a.order || 0) - (b.order || 0); }
+    var ready = S.podcasts.filter(function (p) { return p.audio; }).sort(byOrder), planned = S.podcasts.filter(function (p) { return !p.audio; }).sort(byOrder);
+    var curId = bpMine(), cur = ready.filter(function (p) { return p.id === curId; })[0], loaded = !!cur, playing = loaded && !AUD.paused;
+    cur = cur || ready[0];
+    if (cur) {
+      var back = icbtn('back', 'Back 15 seconds', '', '15'), pp = icbtn(playing ? 'pause' : 'play', playing ? 'Pause' : 'Play', 'play'), fwd = icbtn('fwd', 'Forward 15 seconds', '', '15');
+      var sp = h('button', { type: 'button', class: 'cbtn', 'aria-label': 'Playback speed', title: 'Playback speed', text: (store('bw-speed') || 1) + 'x' }); sp.style.font = '600 12px/1 var(--ui)';
+      if (loaded) pp.id = 'pod-pp';
+      back.addEventListener('click', function () { if (loaded) AUD.currentTime = Math.max(0, AUD.currentTime - 15); });
+      fwd.addEventListener('click', function () { if (loaded) AUD.currentTime = Math.min(AUD.duration || 1e9, AUD.currentTime + 15); });
+      pp.addEventListener('click', function () { if (!loaded) bpLoad(cur, true); else if (AUD.paused) AUD.play().catch(function () {}); else AUD.pause(); });
+      sp.addEventListener('click', function () { var i = (POD_SPEEDS.indexOf(store('bw-speed') || 1) + 1) % POD_SPEEDS.length; store('bw-speed', POD_SPEEDS[i]); if (loaded) AUD.playbackRate = AUD.defaultPlaybackRate = POD_SPEEDS[i]; sp.textContent = POD_SPEEDS[i] + 'x'; });
+      var bar = h('div', { class: 'pod-bar', role: 'presentation' }, h('i', { id: loaded ? 'pod-bar-i' : null }));
+      bar.addEventListener('click', function (e) { var r = bar.getBoundingClientRect(); if (loaded && isFinite(AUD.duration)) AUD.currentTime = AUD.duration * (e.clientX - r.left) / r.width; });
+      var tm = h('span', { class: 'pod-time', id: loaded ? 'pod-time' : null, text: loaded ? '' : (bpPos(cur) > 5 ? 'Pick up at ' + mmss(bpPos(cur)) : 'Ready to play') });
+      m.appendChild(h('section', { class: 'card', 'aria-label': 'Now playing' }, h('span', { class: 'eyebrow', text: 'Now playing' }), h('h3', { text: cur.title }), h('p', { class: 'note', text: [cur.length, 'Barny and Atlas'].filter(Boolean).join(' \u00b7 ') }), bar, tm, h('div', { class: 'pod-ctl' }, back, pp, fwd, sp)));
+      if (loaded) setTimeout(podTick, 0);
+    }
+    ready.forEach(function (p) {
+      var on = p.id === curId, onPlay = on && !AUD.paused, pos = bpPos(p);
+      var pb = icbtn(onPlay ? 'pause' : 'play', (onPlay ? 'Pause ' : 'Play ') + p.title, 'play sm');
+      pb.addEventListener('click', function () { if (on && !AUD.paused) AUD.pause(); else bpLoad(p, true); });
+      var info = h('div', { style: 'min-width:0;display:flex;flex-direction:column;gap:6px' },
+        h('span', { class: 'note', text: [p.length, onPlay ? 'Playing' : pos > 5 ? mmss(pos) + ' in' : 'New'].filter(Boolean).join(' \u00b7 ') }),
+        h('h3', { text: p.title }), p.premise ? h('p', { text: p.premise }) : null);
+      if (p.download && DL.api) {
+        var sv = h('button', { class: 'link', type: 'button', text: DL.busy === p.id ? 'Saving…' : 'Save to phone' }); sv.disabled = !!DL.busy;
+        sv.addEventListener('click', function () { bpSaveFile(p); });
+        info.appendChild(h('div', { class: 'row' }, sv, DL.msg[p.id] ? h('span', { class: 'note', text: DL.msg[p.id] }) : null));
+      }
+      if ((p.segments || []).length) {
+        var f = fold('bp-' + p.id + '-in', [h('span', { class: 'fold-t', text: "What's covered" }), h('span', { class: 'fold-n', text: p.segments.length + ' parts' })], false), ol = h('ol', { class: 'q' });
+        p.segments.forEach(function (x) { ol.appendChild(h('li', { text: x })); }); f.appendChild(h('div', { class: 'fold-in' }, ol)); info.appendChild(f);
+      }
+      if (p.script) {
+        var sf = fold('bp-' + p.id + '-script', [h('span', { class: 'fold-t', text: 'Read along' }), h('span', { class: 'fold-n', text: 'Script' })], false), si = h('div', { class: 'fold-in' });
+        var fill = function () { si.textContent = ''; si.appendChild(POD_SCR[p.id] ? scriptView({ id: 'bp-' + p.id, script: POD_SCR[p.id] }) : h('p', { class: 'note', text: 'Loading the script\u2026' })); };
+        var load = function () { if (!sf.open || POD_SCR[p.id]) return; fetch(p.script).then(function (r) { return r.ok ? r.text() : Promise.reject(r.status); }).then(function (t) { POD_SCR[p.id] = t; fill(); }).catch(function () { si.textContent = ''; si.appendChild(link('Open the script', p.script)); }); };
+        fill(); sf.addEventListener('toggle', load); sf.appendChild(si); info.appendChild(sf); setTimeout(load, 0);
+      }
+      var row = h('article', { class: 'card', style: 'display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start' + (on ? ';border-color:var(--ink)' : '') }, pb, info);
+      m.appendChild(row);
     });
-    m.appendChild(g);
+    if (planned.length) {
+      var pf = fold('bp-planned', [h('span', { class: 'fold-t', text: 'Coming up' }), h('span', { class: 'fold-n', text: planned.length + ' planned' })], false), pi = h('div', { class: 'fold-in' });
+      planned.forEach(function (p) { pi.appendChild(h('div', { class: 'entry' }, h('p', { class: 'body' }, h('b', { text: p.title })), p.premise ? h('p', { class: 'note', text: p.premise }) : null)); });
+      pf.appendChild(pi); m.appendChild(pf);
+    }
   }
 
-  (function () { var d = document.getElementById('rooms-more'); if (!d) return; if (store('bw-menu') || (location.hash && ['#sabbath', ''].indexOf(location.hash) < 0)) d.open = true; d.addEventListener('toggle', function () { store('bw-menu', d.open); }); })();
+  (function () {   // the top bar: Home and the Menu of rooms
+    var hb = document.getElementById('home'), mb = document.getElementById('menu-btn'), mn = document.getElementById('menu');
+    if (hb) hb.addEventListener('click', function () { S.sabSel = null; if (location.hash === '#bible' || !location.hash) { render(); window.scrollTo(0, 0); } });
+    if (!mb || !mn) return;
+    function shut() { mn.hidden = true; mb.setAttribute('aria-expanded', 'false'); }
+    mb.addEventListener('click', function (e) { e.stopPropagation(); var open = mn.hidden; mn.hidden = !open; mb.setAttribute('aria-expanded', String(open)); if (open) { var f = mn.querySelector('a'); if (f) f.focus(); } });
+    mn.addEventListener('click', function (e) { if (e.target.closest('a')) shut(); });
+    document.addEventListener('click', function (e) { if (!mn.hidden && !mn.contains(e.target) && e.target !== mb) shut(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !mn.hidden) { shut(); mb.focus(); } });
+  })();
+  (function () { var b = document.getElementById('podlib'); if (!b) return; b.addEventListener('click', function () { store('bw-fold-series-barny', true); if (location.hash === '#podcasts') render(); setTimeout(function () { var f = document.getElementById('barny-pods'); if (f) { f.open = true; f.scrollIntoView({ block: 'start' }); } }, 150); }); })();
+  (function () { var d = document.getElementById('rooms-more'); if (!d) return; if (store('bw-menu') || (location.hash && ['#bible', ''].indexOf(location.hash) < 0)) d.open = true; d.addEventListener('toggle', function () { store('bw-menu', d.open); }); })();
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && S.podForm) { store('bw-podform', S.podForm); S.podForm = null; render(); } });
   window.addEventListener('hashchange', function () { store('bw-room', room()); render(); window.scrollTo(0, 0); });
   /* Keep Kev's place when Barny republishes: the viewer hands this state to the new version (window.claude.hot). */
