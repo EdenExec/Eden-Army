@@ -167,17 +167,32 @@ body.dk-presenting{overflow:hidden}
 .dk-dots button{width:22px;height:6px;border:0;border-radius:3px;background:var(--line);padding:0;cursor:pointer}
 .dk-dots button[aria-current=true]{background:var(--ink)}
 .lf-h{margin:26px 0 10px;padding-top:18px;border-top:3px solid var(--ink)}
+.burger{width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:4px;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer;padding:0;flex:none}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);border-radius:1px}
+.scrim{position:fixed;inset:0;background:rgba(20,20,19,.35);z-index:50}
+.drawer{position:fixed;top:0;left:0;bottom:0;width:min(340px,88vw);background:var(--bg);border-right:3px solid var(--ink);z-index:51;overflow-y:auto;padding:16px 18px calc(24px + env(safe-area-inset-bottom,0px));box-shadow:4px 0 24px rgba(0,0,0,.12)}
+.drawer .dh{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.drawer .dh b{font-size:16px}
+.drawer .x{width:40px;height:40px;border:1px solid var(--line);background:var(--card);border-radius:4px;font-size:20px;cursor:pointer}
+.drawer h3{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin:18px 0 6px}
+.drawer a.mi,.drawer summary{display:flex;justify-content:space-between;gap:8px;padding:10px 8px;border-radius:4px;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;cursor:pointer;min-height:24px}
+.drawer a.mi:hover,.drawer summary:hover{background:var(--chip)}
+.drawer a.mi[aria-current=true]{background:var(--chip)}
+.drawer details a.mi{font-weight:500;font-size:13px;padding:7px 8px 7px 16px}
+.drawer .ok{color:var(--acc);font-weight:700}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 
 <div class="top band" style="padding-block:10px">
  <div class="wrap">
+  <button class="burger" type="button" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   <a class="brand" href="#">Eden University<small>Eden Partner Group</small></a>
   <input id="q" type="search" placeholder="Search lessons" aria-label="Search lessons">
   <nav class="nav" aria-label="Views"><a class="btn ghost sm" id="nav-home" href="#">Path</a><a class="btn ghost sm" id="nav-team" href="#team">Team</a></nav>
  </div>
 </div>
+<div class="scrim" id="scrim" hidden></div><aside class="drawer" id="menu" aria-label="Menu" hidden></aside>
 <main id="app"><div class="band"><div class="wrap"><h1>Eden University</h1><p class="mut">Loading the lessons…</p></div></div></main>
 <footer class="band foot"><div class="wrap">Built on Next Level Exchange training by Greg Doersching, adapted for Eden Partner Group: Eden's language, examples and standards, his frameworks. For Eden's team only.</div></footer>
 
@@ -369,6 +384,16 @@ async function team(){$('#app').innerHTML=`<div class="band"><div class="wrap"><
  $('#tb').innerHTML=`<div class="scroll"><table class="stack"><thead><tr><th>Person</th>${TRACKS.map(t=>`<th>${esc(t.n.split(':')[0])}</th>`).join('')}<th>Quiz avg</th><th>Role-plays</th><th>Last active</th></tr></thead><tbody>${rows.map(r=>`<tr><td><b>${esc(NAMES[r.i]||'Someone')}${r.i===uid?' (you)':''}</b></td>${r.per.map(([d,n])=>`<td>${d} of ${n}<div class="bar"><i style="width:${n?Math.round(d/n*100):0}%"></i></div></td>`).join('')}<td>${r.avg==null?'–':r.avg+'%'}</td><td>${r.rp}</td><td>${r.last?esc(new Date(r.last).toLocaleDateString(undefined,{month:'short',day:'numeric'})):'–'}</td></tr>`).join('')}</tbody></table></div>`}
 
 /* ---------- routing ---------- */
+function menuHTML(){const h=location.hash.slice(1),m=/^l-([a-z]\d\d)(?:-(\w+))?$/.exec(h),cid=m&&m[1],ct=m&&(m[2]||'learn');
+ const next=L.find(x=>status(x.id)==='started')||L.find(x=>!status(x.id));const c=cid&&byId(cid);
+ const parts=c?[['learn','Slides and lesson'],['quiz','Quiz'],['cards','Flashcards'],['role','Role-play'],['wb','Workbook'],['drill','Desk drill']].filter(([k])=>(k!=='wb'||(WB[cid]||[]).length)&&(k!=='role'||c.roleplay)):[];
+ return `<div class="dh"><b>Eden University</b><button class="x" type="button" id="menu-x" aria-label="Close menu">×</button></div>
+ <a class="mi" href="#" aria-current="${!h}">Home</a>${next?`<a class="mi" href="#l-${esc(next.id)}">Continue: ${esc(next.eden_title||next.title)}</a>`:''}<a class="mi" href="#team" aria-current="${h==='team'}">Team board</a>
+ ${c?`<h3>This lesson</h3>${parts.map(([k,n])=>`<a class="mi" href="#l-${esc(cid)}-${k}" aria-current="${k===ct}">${esc(n)}</a>`).join('')}`:''}
+ <h3>Tracks</h3>${TRACKS.map(t=>{const ls=L.filter(x=>x.track===t.k).sort((a,b)=>a.order-b.order);return `<details${c&&c.track===t.k?' open':''}><summary>${esc(t.n.split(':')[0])}<span class="mut small">${countDone(ls)}/${ls.length}</span></summary>${ls.map(x=>`<a class="mi" href="#l-${esc(x.id)}" aria-current="${x.id===cid}">${esc(x.eden_title||x.title)}${status(x.id)==='done'?'<span class="ok">✓</span>':''}</a>`).join('')}</details>`}).join('')}`}
+function menuOpen(o){const d=$('#menu'),sc=$('#scrim'),b=$('#menu-btn');if(o){d.innerHTML=menuHTML();$('#menu-x').onclick=()=>menuOpen(false);d.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menuOpen(false)))}d.hidden=!o;sc.hidden=!o;b.setAttribute('aria-expanded',String(o));if(o)$('#menu-x').focus();else b.focus({preventScroll:true})}
+$('#menu-btn').onclick=()=>menuOpen($('#menu').hidden);$('#scrim').onclick=()=>menuOpen(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#menu').hidden)menuOpen(false)});
 function route(){const h=location.hash.slice(1);$('#nav-home').setAttribute('aria-current',String(!h));$('#nav-team').setAttribute('aria-current',String(h==='team'));
  if(h==='team')return team();const m=/^l-([a-z]\d\d)(?:-(learn|quiz|cards|role|wb|drill))?$/.exec(h);if(m)return lesson(m[1],m[2]||'learn');home()}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){location.hash='l-'+b.dataset.go}});
