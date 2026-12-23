@@ -1,8 +1,8 @@
 {
-  "task": "Mine past searches, Carmel VP Construction NY (t-202612221650-cmps): done",
-  "since": "2026-12-22T08:49:00-08:00",
+  "task": "Client bench lead tiles (t-202612232020-scli): newer lead sheets exist in Drive but do not meet the landing format; index unchanged, tiles stay at 17 Dec",
+  "since": "2026-12-23T12:46:01-08:00",
   "state": "idle",
   "blockedOn": "Kev: (1) name a lead or close: 6 active JOs have none (triton-miami-4pm, triton-procurement, triton-pm-south-beach, xl-apm-bay-area, hoffman-csa-pe-texas, hoffman-mep-gc-supers); (2) confirm hoffman-csa-pe-texas live or on hold and close pb-south-project-coordinator-miami if not real; (3) yes on the JO master wiring (sheet = master, Casey syncs to Hub); (4) review the 28-JO sheet; (5) CONFIRM lines on JO board notes; (6) Keep/Close on Behind the scenes; (7) VMG invite to Vannessa",
-  "status": "22 Dec: 5 New York past-search names added to the Hub row carmel-vp-fund-mgmt-nyc (v4); ask to Noah a-202612220848-noah-cvp5 (ticket t-202612220848-cvp5), due 23 Dec. JO Master sheet not updated. Earlier check-in findings and blockers stand.",
-  "updated": "2026-12-22T08:49:00-08:00"
+  "status": "23 Dec: no phones added to any indexed sheet after 17 Dec (none was modified in Drive). Three newer sheets are in Drive but not in the index: two Domo Modular sheets (Purchasing Manager 689, Production Manager 512, landed 22 Dec PT) that lack City, State, Time Zone and LinkedIn, and Noah's EL-508 (19 leads, 18 Dec), not format-checked. Drive was checked by the ticket runner. Phone dates stay on t-202611091617-scli. Earlier 22 Dec work and blockers stand.",
+  "updated": "2026-12-23T12:46:01-08:00"
 }
