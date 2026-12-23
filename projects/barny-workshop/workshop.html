@@ -57,7 +57,13 @@ p{margin:0}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}
 .sheet{background:var(--page);border:1px solid var(--line);border-radius:4px;padding:20px 22px;display:flex;flex-direction:column;gap:14px;min-width:0}
 .reading{font:400 16px/1.7 var(--read);max-width:68ch}
-.bib p{margin:0 0 8px} .bib sup{font:600 10px/1 var(--ui);color:var(--mute);margin-right:2px}
+.bib p{margin:0 0 6px;padding:2px 6px;border-radius:3px;cursor:pointer;-webkit-tap-highlight-color:transparent} .bib sup{font:600 10px/1 var(--ui);color:var(--mute);margin-right:2px}
+/* Highlights (Kev, 23 Dec 2026) */
+.hl-yellow{background:rgba(250,204,21,.32)} .hl-green{background:rgba(74,222,128,.28)} .hl-blue{background:rgba(96,165,250,.30)} .hl-pink{background:rgba(244,114,182,.28)}
+.bib p.sel{outline:2px solid var(--ink);outline-offset:1px} .bib p .nt{font:600 10px/1 var(--ui);color:var(--mute);margin-left:6px;letter-spacing:.06em}
+.hlbar{position:fixed;left:50%;transform:translateX(-50%);bottom:max(12px,env(safe-area-inset-bottom,0px));width:min(560px,calc(100vw - 24px));background:var(--page);border:1px solid var(--ink);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:12px;display:flex;flex-direction:column;gap:10px;z-index:50}
+.swatch{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);cursor:pointer;padding:0} .swatch[aria-pressed="true"]{outline:2px solid var(--ink);outline-offset:2px}
+.hlitem{display:grid;grid-template-columns:6px minmax(0,1fr);gap:12px} .hlitem>i{border-radius:3px}
 .reading blockquote{margin:0;padding:4px 0 4px 16px;border-left:2px solid var(--ink);font-style:italic}
 .ref{align-self:flex-start;font:500 13px/1.3 var(--ui);color:var(--ink);text-decoration:none;border-bottom:1px solid currentColor}
 .passage{display:flex;flex-direction:column;gap:6px}
@@ -181,6 +187,7 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
       <button type="button" class="home" id="menu-btn" aria-expanded="false" aria-controls="menu"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4h11M2.5 8h11M2.5 12h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Menu</span></button>
       <nav class="menu" id="menu" aria-label="All rooms" hidden>
         <a href="#bible" data-room="bible">Bible</a>
+        <a href="#highlights" data-room="highlights">Highlights and notes</a>
         <a href="#sabbath" data-room="sabbath">Previous studies</a>
         <a href="#podcasts" data-room="podcasts">Podcast library</a>
         <a href="#new" data-room="new"><b>+ New study</b></a>
@@ -202,6 +209,7 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
     <a href="#new" data-room="new" class="newstudy">+ New study</a>
     <details class="more" id="rooms-more">
       <summary>Rooms</summary>
+      <a href="#highlights" data-room="highlights">Highlights and notes</a>
       <a href="#sabbath" data-room="sabbath">Previous studies</a>
       <a href="#timeline" data-room="timeline">Biblical Timeline</a>
       <a href="#journal" data-room="journal">Journal <small id="n-journal"></small></a>
@@ -221,9 +229,9 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
 
 <script>
 (function () {
-  var ROOMS = ['bible', 'sabbath', 'timeline', 'journal', 'prayer', 'studies', 'people', 'charts', 'ahead', 'podcasts', 'new'];
+  var ROOMS = ['bible', 'highlights', 'sabbath', 'timeline', 'journal', 'prayer', 'studies', 'people', 'charts', 'ahead', 'podcasts', 'new'];
   var KINDS = [['learned', 'Learned this week'], ['study', 'Study note'], ['question', 'Question'], ['prayer', 'Prayer'], ['carry', 'To carry']];
-  var S = { db: null, uid: null, live: false, sabbath: [], framework: null, studies: [], people: [], next: [], podcasts: [], charts: [], requests: [], rq: null, rqMsg: '', journal: [], prayers: [], eps: [], voices: {}, pod: { busy: false, text: '', err: '' }, podForm: null, tl: null, tlErr: false, podNote: null, pwOpen: null, answering: null, progress: {}, rhythm: {}, pick: null, more: null, sabSel: null, sample: null, filter: 'all', peopleKind: 'all', draft: null, asking: false, answer: '' };
+  var S = { db: null, uid: null, live: false, sabbath: [], framework: null, studies: [], people: [], next: [], podcasts: [], charts: [], requests: [], rq: null, rqMsg: '', hl: [], bibSel: [], hlNote: null, hlFilter: 'all', journal: [], prayers: [], eps: [], voices: {}, pod: { busy: false, text: '', err: '' }, podForm: null, tl: null, tlErr: false, podNote: null, pwOpen: null, answering: null, progress: {}, rhythm: {}, pick: null, more: null, sabSel: null, sample: null, filter: 'all', peopleKind: 'all', draft: null, asking: false, answer: '' };
   var $ = function (s) { return document.querySelector(s); };
   function h(tag, attrs) {
     var el = document.createElement(tag), kids = Array.prototype.slice.call(arguments, 2);
@@ -264,7 +272,7 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
         listen('requests', 'requests', function (a, b) { return String(b.at || '').localeCompare(String(a.at || '')); });
         db.doc('meta/framework').onSnapshot(function (s) { S.framework = s.exists ? s.data() : null; render(); }, function () {});
         db.collection('data/users/' + id).onSnapshot(function (snap) {
-          var j = [], pr = [], ep = [];
+          var j = [], pr = [], ep = [], hl = [];
           snap.docs.forEach(function (d) {
             var v = d.data() || {};
             if (d.id === 'progress') S.progress = v.studies || {};
@@ -273,11 +281,12 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
             else if (d.id.indexOf('j-') === 0) j.push(Object.assign({ id: d.id }, v));
             else if (d.id.indexOf('p-') === 0) pr.push(Object.assign({ id: d.id }, v));
             else if (d.id.indexOf('ep-') === 0) ep.push(Object.assign({ id: d.id }, v));
+            else if (d.id.indexOf('hl-') === 0) hl.push(Object.assign({ id: d.id }, v));
             else if (d.id === 'voices') S.voices = v;
           });
           pr.sort(function (a, b) { return String(b.started).localeCompare(String(a.started)); });
           ep.sort(function (a, b) { return String(b.at).localeCompare(String(a.at)); });
-          S.prayers = pr; S.eps = ep;
+          S.prayers = pr; S.eps = ep; S.hl = hl.sort(function (a, b) { return (a.b - b.b) || (a.c - b.c) || (a.v - b.v); });
           j.sort(function (a, b) { return String(b.at).localeCompare(String(a.at)); });
           S.journal = j; render();
         }, function () {});
@@ -308,7 +317,7 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
     var rail = $('#rail-prayer'), ae = document.activeElement, keep = ae && ae.id && (m.contains(ae) || rail.contains(ae)) ? { id: ae.id, s: ae.selectionStart, e: ae.selectionEnd } : null;
     if (keep && (/^(TEXTAREA|SELECT)$/.test(ae.tagName) || (ae.tagName === 'INPUT' && ae.type !== 'checkbox'))) return;   // never rebuild under someone typing (a ticked box may rebuild; focus comes back below)
     m.textContent = ''; rail.textContent = ''; rail.appendChild(prayerBox());
-    ({ sabbath: roomSabbath, journal: roomJournal, studies: roomStudies, people: roomPeople, charts: roomCharts, ahead: roomAhead, podcasts: roomPodcasts, new: roomNew, bible: roomBible, prayer: roomPrayer, timeline: roomTimeline })[r](m);
+    ({ sabbath: roomSabbath, journal: roomJournal, studies: roomStudies, people: roomPeople, charts: roomCharts, ahead: roomAhead, podcasts: roomPodcasts, new: roomNew, bible: roomBible, highlights: roomHighlights, prayer: roomPrayer, timeline: roomTimeline })[r](m);
     if (keep) { var back = document.getElementById(keep.id); if (back && back !== document.activeElement) back.focus({ preventScroll: true }); }
   }
 
@@ -854,7 +863,7 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
     return { b: i, c: Math.min(Math.max(1, ch), BIB[i][1]) };
   }
   function bibAt() { var v = store('bw-bible'); return v && BIB[v.b] ? v : { b: 42, c: 1 }; }   // John 1 until Kev picks one
-  function bibGo(b, c) { store('bw-bible', { b: b, c: c }); S.bibAsk = false; S.bibMsg = ''; render(); window.scrollTo(0, 0); }
+  function bibGo(b, c) { store('bw-bible', { b: b, c: c }); S.bibAsk = false; S.bibMsg = ''; S.bibSel = []; S.hlNote = null; render(); window.scrollTo(0, 0); }
   function bibLoad(i) {
     if (BIB_CACHE[i]) return;
     BIB_CACHE[i] = 'loading';
@@ -906,12 +915,83 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
     else if (d === 'error') { var rt = h('button', { type: 'button', text: 'Try again' }); rt.addEventListener('click', function () { delete BIB_CACHE[at.b]; render(); }); m.appendChild(h('div', { class: 'sheet' }, h('p', { class: 'note', text: 'This book did not load.' }), rt)); }
     else {
       var text = h('div', { class: 'sheet reading bib' });
-      (d.chapters[at.c - 1] || []).forEach(function (v, i) { if (v) text.appendChild(h('p', { id: 'v' + (i + 1) }, h('sup', { text: String(i + 1) }), ' ' + v)); });
+      var marks = {}; S.hl.forEach(function (x) { if (x.b === at.b && x.c === at.c) marks[x.v] = x; });
+      (d.chapters[at.c - 1] || []).forEach(function (v, i) {
+        if (!v) return; var n = i + 1, mk = marks[n], sel = S.bibSel.indexOf(n) >= 0;
+        var pv = h('p', { id: 'v' + n, class: (mk ? 'hl-' + (mk.color || 'yellow') : '') + (sel ? ' sel' : ''), role: 'button', tabindex: '0', 'aria-pressed': String(sel), 'aria-label': bk[0] + ' ' + at.c + ':' + n + (mk ? ', highlighted' : '') }, h('sup', { text: String(n) }), ' ' + v, mk && mk.note ? h('span', { class: 'nt', text: 'NOTE' }) : null);
+        function tog() { var k = S.bibSel.indexOf(n); if (k >= 0) S.bibSel.splice(k, 1); else S.bibSel.push(n); S.bibSel.sort(function (a, b) { return a - b; }); S.hlNote = null; render(); }
+        pv.addEventListener('click', tog); pv.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tog(); } });
+        text.appendChild(pv);
+      });
       m.appendChild(text);
+      if (S.bibSel.length) { m.appendChild(hlBar(at, d, marks)); m.appendChild(h('div', { style: 'height:200px', 'aria-hidden': 'true' })); }
     }
     m.appendChild(nav()); m.appendChild(ask);
     m.appendChild(h('p', { class: 'note' }, 'Earlier Sabbath studies are under ', h('a', { href: '#sabbath', class: 'ref', text: 'Previous studies' }), '.'));
     if (BIB[at.b + 1] && !BIB_CACHE[at.b + 1] && at.c === bk[1]) bibLoad(at.b + 1);
+  }
+
+  /* Highlights and notes (Kev, 23 Dec 2026: "a highlight feature and a note feature where I save verses to a journal or highlight
+     library"). Tap verses to select them; the bar offers four colors, Add a note and Done. A highlight is a private doc
+     data/users/<id>/hl-<book>-<chapter>-<verse> {kind:'hl', b, c, v, ref, text, color, note, at}. A note also files a journal
+     entry with the verses quoted, so it shows in the Journal too. */
+  var HL_COLORS = [['yellow', 'Yellow'], ['green', 'Green'], ['blue', 'Blue'], ['pink', 'Pink']];
+  function vRange(bk, c, vs) { var out = [], st = vs[0], pv = vs[0]; for (var i = 1; i <= vs.length; i++) { if (vs[i] === pv + 1) { pv = vs[i]; continue; } out.push(st === pv ? String(st) : st + '\u2013' + pv); st = pv = vs[i]; } return bk + ' ' + c + ':' + out.join(', '); }
+  function hlDoc(at, bk, lines, v, old, color, note) { return { kind: 'hl', b: at.b, c: at.c, v: v, ref: bk + ' ' + at.c + ':' + v, text: lines[v - 1] || '', color: color || old.color || 'yellow', note: note != null ? note : (old.note || ''), at: old.at || new Date().toISOString() }; }
+  function hlBar(at, d, marks) {
+    var bk = BIB[at.b][0], vs = S.bibSel.slice(), ref = vRange(bk, at.c, vs), lines = d.chapters[at.c - 1];
+    var bar = h('div', { class: 'hlbar', role: 'region', 'aria-label': 'Selected verses' });
+    var close = h('button', { class: 'link', type: 'button', text: 'Done' }); close.addEventListener('click', function () { S.bibSel = []; S.hlNote = null; render(); });
+    bar.appendChild(h('div', { class: 'row', style: 'justify-content:space-between' }, h('b', { text: ref }), close));
+    if (S.hlNote === null) {
+      var sw = h('div', { class: 'row', role: 'group', 'aria-label': 'Highlight color' });
+      HL_COLORS.forEach(function (c) {
+        var all = vs.every(function (v) { return marks[v] && marks[v].color === c[0]; });
+        var b = h('button', { type: 'button', class: 'swatch hl-' + c[0], 'aria-label': 'Highlight ' + c[1], 'aria-pressed': String(all), title: c[1] });
+        b.disabled = !S.live;
+        b.addEventListener('click', function () { vs.forEach(function (v) { saved(mine('hl-' + (at.b + 1) + '-' + at.c + '-' + v).set(hlDoc(at, bk, lines, v, marks[v] || {}, c[0]))).catch(function () {}); }); S.bibSel = []; render(); });
+        sw.appendChild(b);
+      });
+      var note = h('button', { class: 'primary', type: 'button', text: 'Add a note' }); note.disabled = !S.live;
+      note.addEventListener('click', function () { S.hlNote = ''; render(); setTimeout(function () { var t = document.getElementById('hl-note'); if (t) t.focus(); }, 0); });
+      bar.appendChild(h('div', { class: 'row', style: 'justify-content:space-between;align-items:center' }, sw, note));
+      if (vs.some(function (v) { return marks[v]; })) {
+        var rm = h('button', { class: 'link', type: 'button', text: 'Remove highlight', style: 'align-self:flex-start' });
+        rm.addEventListener('click', function () { vs.forEach(function (v) { if (marks[v]) saved(mine(marks[v].id).delete()).catch(function () {}); }); S.bibSel = []; render(); });
+        bar.appendChild(rm);
+      }
+    } else {
+      var ta = h('textarea', { id: 'hl-note', rows: '3', 'aria-label': 'Note on ' + ref, placeholder: 'What is God showing you in ' + ref + '?' }); ta.value = S.hlNote; ta.style.minHeight = '80px';
+      ta.addEventListener('input', function () { S.hlNote = ta.value; });
+      var sv = h('button', { class: 'primary', type: 'button', text: 'Save note' }), cx = h('button', { class: 'link', type: 'button', text: 'Cancel' });
+      cx.addEventListener('click', function () { S.hlNote = null; render(); });
+      sv.addEventListener('click', function () {
+        var t = (ta.value || '').trim(); if (!t) return; ta.blur();
+        vs.forEach(function (v) { saved(mine('hl-' + (at.b + 1) + '-' + at.c + '-' + v).set(hlDoc(at, bk, lines, v, marks[v] || {}, null, t))).catch(function () {}); });
+        var quote = vs.map(function (v) { return v + ' ' + (lines[v - 1] || ''); }).join(' ');
+        saveEntry({ kind: 'study', text: t + '\n\n\u201c' + quote + '\u201d (' + ref + ', BSB)', ref: ref }).catch(function () {});
+        S.hlNote = null; S.bibSel = []; render();
+      });
+      bar.appendChild(ta); bar.appendChild(h('p', { class: 'note', text: 'Saved on the verses and in your Journal.' })); bar.appendChild(h('div', { class: 'row' }, sv, cx));
+    }
+    return bar;
+  }
+  function roomHighlights(m) {
+    m.appendChild(h('div', { class: 'room-h' }, h('h2', { text: 'Highlights and notes' }), h('span', { class: 'eyebrow', text: S.hl.length + (S.hl.length === 1 ? ' verse' : ' verses') })));
+    if (!S.hl.length) { m.appendChild(h('div', { class: 'sheet' }, h('p', { class: 'empty', text: 'Nothing highlighted yet. In the Bible, tap a verse (or several), then pick a color or add a note.' }))); return; }
+    var fc = h('div', { class: 'chips', role: 'group', 'aria-label': 'Show' });
+    [['all', 'All'], ['notes', 'With notes']].concat(HL_COLORS).forEach(function (x) { var b = h('button', { class: 'chip', type: 'button', 'aria-pressed': String(S.hlFilter === x[0]), text: x[1] }); b.addEventListener('click', function () { S.hlFilter = x[0]; render(); }); fc.appendChild(b); });
+    m.appendChild(fc);
+    var list = S.hl.filter(function (x) { return S.hlFilter === 'all' || (S.hlFilter === 'notes' ? !!x.note : (x.color || 'yellow') === S.hlFilter); });
+    var cur = null, box = null;
+    list.forEach(function (x) {
+      var bn = (BIB[x.b] || [''])[0];
+      if (bn !== cur) { cur = bn; box = h('section', { class: 'sheet', style: 'display:flex;flex-direction:column;gap:12px' }, h('span', { class: 'eyebrow', text: bn })); m.appendChild(box); }
+      var go = h('a', { href: '#bible', class: 'ref', text: x.ref });
+      go.addEventListener('click', function () { store('bw-bible', { b: x.b, c: x.c }); S.bibSel = []; setTimeout(function () { var el = document.getElementById('v' + x.v); if (el) el.scrollIntoView({ block: 'center' }); }, 300); });
+      box.appendChild(h('div', { class: 'hlitem' }, h('i', { class: 'hl-' + (x.color || 'yellow') }), h('div', { style: 'min-width:0' }, go, h('p', { class: 'reading', style: 'margin:4px 0 0', text: x.text || '' }), x.note ? h('p', { class: 'note', style: 'margin:6px 0 0', text: 'Note: ' + x.note }) : null)));
+    });
+    if (!list.length) m.appendChild(h('div', { class: 'sheet' }, h('p', { class: 'empty', text: 'None match this filter.' })));
   }
 
   function roomNew(m) {

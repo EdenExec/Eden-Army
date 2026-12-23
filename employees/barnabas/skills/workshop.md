@@ -58,3 +58,7 @@ At the start of every session, and whenever such a message arrives, query `reque
 ## The Bible landing page (Kev, 23 Dec 2026)
 
 The Workshop opens on the Bible room (`#bible`): one chapter at a time from the Berean Standard Bible (public domain, from bereanbible.com/bsb.txt; one JSON file per book in `projects/barny-workshop/bible/<n>.json`, served at `bible/<n>.json`), with search by chapter ("Rom 8", "1 Cor 13", "Ps 23"), book and chapter pickers, previous and next buttons, and "Ask Barny to study <chapter>", which files a `requests` doc like the New study room. The old This Sabbath room is now titled Previous studies (`#sabbath`). Barny's studies still quote the ESV checked in session; the BSB is only the reading text.
+
+## Highlights and verse notes (Kev, 23 Dec 2026)
+
+Tapping verses in the Bible room selects them; a bar offers four highlight colors, Add a note and Done. Each highlighted verse is a private doc `data/users/<id>/hl-<book>-<chapter>-<verse>` {kind: 'hl', b, c, v, ref, text, color, note, at}; a note also files a Journal entry quoting the verses (BSB). The Highlights and notes room (`#highlights`) lists them by book, with color and notes filters. These are Kev's private notes: never list or read them from a session (the same rule as the journal).
