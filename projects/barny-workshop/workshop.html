@@ -37,6 +37,7 @@ h1{font:600 26px/1.1 var(--display);letter-spacing:.08em;margin:0}
 .eyebrow{font:600 11px/1.3 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
 .rail{display:flex;flex-direction:column;gap:16px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 112px);align-self:start;min-width:0;max-height:calc(100vh - 128px);overflow:auto}
 nav.rooms{display:flex;flex-direction:column;gap:2px}
+nav.rooms a.newstudy{border:1px solid var(--line);background:var(--page);font-weight:600;justify-content:center;margin:2px 0 6px}
 nav.rooms a.title{font:700 17px/1.3 var(--ui);letter-spacing:.01em}
 details.more>summary{list-style:none;cursor:pointer;padding:8px 10px;border-radius:4px;font:600 11px/1.3 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between}
 details.more>summary::-webkit-details-marker{display:none}
@@ -180,6 +181,7 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
       <nav class="menu" id="menu" aria-label="All rooms" hidden>
         <a href="#sabbath" data-room="sabbath">This Sabbath</a>
         <a href="#podcasts" data-room="podcasts">Podcast library</a>
+        <a href="#new" data-room="new"><b>+ New study</b></a>
         <hr>
         <a href="#timeline" data-room="timeline">Biblical Timeline</a>
         <a href="#journal" data-room="journal">Journal</a>
@@ -195,6 +197,7 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
   <div class="rail">
   <nav class="rooms" aria-label="Rooms">
     <a href="#sabbath" data-room="sabbath" class="title">This Sabbath</a>
+    <a href="#new" data-room="new" class="newstudy">+ New study</a>
     <details class="more" id="rooms-more">
       <summary>Rooms</summary>
       <a href="#timeline" data-room="timeline">Biblical Timeline</a>
@@ -215,9 +218,9 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
 
 <script>
 (function () {
-  var ROOMS = ['sabbath', 'timeline', 'journal', 'prayer', 'studies', 'people', 'charts', 'ahead', 'podcasts'];
+  var ROOMS = ['sabbath', 'timeline', 'journal', 'prayer', 'studies', 'people', 'charts', 'ahead', 'podcasts', 'new'];
   var KINDS = [['learned', 'Learned this week'], ['study', 'Study note'], ['question', 'Question'], ['prayer', 'Prayer'], ['carry', 'To carry']];
-  var S = { db: null, uid: null, live: false, sabbath: [], framework: null, studies: [], people: [], next: [], podcasts: [], charts: [], journal: [], prayers: [], eps: [], voices: {}, pod: { busy: false, text: '', err: '' }, podForm: null, tl: null, tlErr: false, podNote: null, pwOpen: null, answering: null, progress: {}, rhythm: {}, pick: null, more: null, sabSel: null, sample: null, filter: 'all', peopleKind: 'all', draft: null, asking: false, answer: '' };
+  var S = { db: null, uid: null, live: false, sabbath: [], framework: null, studies: [], people: [], next: [], podcasts: [], charts: [], requests: [], rq: null, rqMsg: '', journal: [], prayers: [], eps: [], voices: {}, pod: { busy: false, text: '', err: '' }, podForm: null, tl: null, tlErr: false, podNote: null, pwOpen: null, answering: null, progress: {}, rhythm: {}, pick: null, more: null, sabSel: null, sample: null, filter: 'all', peopleKind: 'all', draft: null, asking: false, answer: '' };
   var $ = function (s) { return document.querySelector(s); };
   function h(tag, attrs) {
     var el = document.createElement(tag), kids = Array.prototype.slice.call(arguments, 2);
@@ -255,6 +258,7 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
         listen('next', 'next', function (a, b) { return (a.order || 0) - (b.order || 0); });
         listen('podcasts', 'podcasts', function (a, b) { return (a.order || 0) - (b.order || 0); });
         listen('charts', 'charts', function (a, b) { return (a.order || 0) - (b.order || 0); });
+        listen('requests', 'requests', function (a, b) { return String(b.at || '').localeCompare(String(a.at || '')); });
         db.doc('meta/framework').onSnapshot(function (s) { S.framework = s.exists ? s.data() : null; render(); }, function () {});
         db.collection('data/users/' + id).onSnapshot(function (snap) {
           var j = [], pr = [], ep = [];
@@ -301,7 +305,7 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
     var rail = $('#rail-prayer'), ae = document.activeElement, keep = ae && ae.id && (m.contains(ae) || rail.contains(ae)) ? { id: ae.id, s: ae.selectionStart, e: ae.selectionEnd } : null;
     if (keep && (/^(TEXTAREA|SELECT)$/.test(ae.tagName) || (ae.tagName === 'INPUT' && ae.type !== 'checkbox'))) return;   // never rebuild under someone typing (a ticked box may rebuild; focus comes back below)
     m.textContent = ''; rail.textContent = ''; rail.appendChild(prayerBox());
-    ({ sabbath: roomSabbath, journal: roomJournal, studies: roomStudies, people: roomPeople, charts: roomCharts, ahead: roomAhead, podcasts: roomPodcasts, prayer: roomPrayer, timeline: roomTimeline })[r](m);
+    ({ sabbath: roomSabbath, journal: roomJournal, studies: roomStudies, people: roomPeople, charts: roomCharts, ahead: roomAhead, podcasts: roomPodcasts, new: roomNew, prayer: roomPrayer, timeline: roomTimeline })[r](m);
     if (keep) { var back = document.getElementById(keep.id); if (back && back !== document.activeElement) back.focus({ preventScroll: true }); }
   }
 
@@ -808,6 +812,60 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
       in3.appendChild(gf);
     });
     f3.appendChild(in3); m.appendChild(f3);
+  }
+
+  /* New study (Kev, 23 Dec 2026: "option to create new study that launches a request to the Barny agent to spin up a report").
+     The request is saved in the shared `requests` collection; Barny reads it in his session, builds the study (and a podcast
+     if asked), files the guide in Kev's private Notion and sets status and links here. Pressing Send also tries to wake
+     Barny's session through the Claude Code Remote connector; if that is not available, Barny picks it up next session. */
+  var BARNY_SESSION = 'session_01Bb8T7ZJX5HwgGEhww9MN5P';
+  var RQ_MAKE = [['guide', 'Study guide'], ['podcast', 'Podcast'], ['both', 'Both']], RQ_MIN = [10, 20, 30];
+  function rqWake(id) {
+    if (!window.claude || !window.claude.use) return Promise.reject();
+    return window.claude.use('mcp').then(function (mcp) {
+      if (!mcp) throw new Error('no mcp');
+      return mcp.callTool('Claude Code Remote', 'send_message', { session_id: BARNY_SESSION, message: 'New study request ' + id + ' in Barny\'s Workshop. Read the requests collection (status "requested") and build it.' });
+    });
+  }
+  function roomNew(m) {
+    m.appendChild(h('div', { class: 'room-h' }, h('h2', { text: 'New study' }), h('span', { class: 'eyebrow', text: 'Ask Barny' })));
+    var f = S.rq || (S.rq = store('bw-rq') || { topic: '', focus: '', make: 'both', minutes: 20 });
+    function keep() { store('bw-rq', f); }
+    var topic = h('input', { type: 'text', id: 'rq-topic', placeholder: 'A passage, book, word or question, e.g. Psalm 23, or "What does Paul mean by the flesh?"', 'aria-label': 'Topic or passage' }); topic.value = f.topic;
+    topic.addEventListener('input', function () { f.topic = topic.value; keep(); });
+    var focus = h('textarea', { id: 'rq-focus', rows: '3', placeholder: 'What do you want to understand or apply? A book you are reading, a leadership question, who it is for (optional)', 'aria-label': 'Focus' }); focus.value = f.focus;
+    focus.addEventListener('input', function () { f.focus = focus.value; keep(); });
+    function chips(list, cur, set) { var c = h('div', { class: 'chips', role: 'group' }); list.forEach(function (x) { var b = h('button', { class: 'chip', type: 'button', 'aria-pressed': String(x[0] === cur), text: x[1] }); b.addEventListener('click', function () { set(x[0]); keep(); render(); }); c.appendChild(b); }); return c; }
+    var form = h('section', { class: 'sheet', style: 'display:flex;flex-direction:column;gap:12px' },
+      h('span', { class: 'eyebrow', text: 'What should Barny study with you?' }), topic, focus,
+      h('span', { class: 'eyebrow', text: 'Make' }), chips(RQ_MAKE, f.make, function (v) { f.make = v; }));
+    if (f.make !== 'guide') { form.appendChild(h('span', { class: 'eyebrow', text: 'Podcast length' })); form.appendChild(chips(RQ_MIN.map(function (n) { return [n, 'About ' + n + ' min']; }), f.minutes, function (v) { f.minutes = v; })); }
+    var send = h('button', { class: 'primary', type: 'button', text: 'Send to Barny' }); send.disabled = !S.live;
+    send.addEventListener('click', function () {
+      var t = (topic.value || '').trim(); if (!t) { S.rqMsg = 'Add a topic or passage first.'; render(); return; }
+      var id = 'rq-' + Date.now().toString(36), doc = { topic: t, focus: (focus.value || '').trim(), make: f.make, minutes: f.make === 'guide' ? null : +f.minutes, status: 'requested', at: new Date().toISOString() };
+      send.disabled = true;
+      saved(S.db.collection('requests').doc(id).set(doc)).then(function () {
+        S.rq = { topic: '', focus: '', make: f.make, minutes: f.minutes }; store('bw-rq', S.rq); S.rqMsg = 'Sent. Letting Barny know\u2026'; render();
+        return rqWake(id).then(function () { S.rqMsg = 'Sent. Barny has the request and will start on it.'; }, function () { S.rqMsg = 'Saved. Barny picks it up the next time you open his session.'; });
+      }, function () { S.rqMsg = 'Not sent. Check your connection and try again.'; }).then(function () { render(); });
+    });
+    form.appendChild(h('div', { class: 'row' }, send, S.rqMsg ? h('span', { class: 'note', text: S.rqMsg }) : null));
+    m.appendChild(form);
+    if (!S.requests.length) return;
+    m.appendChild(h('h3', { text: 'Your requests', style: 'margin-top:8px' }));
+    var ST = { requested: 'Waiting for Barny', working: 'Barny is working on it', done: 'Ready' };
+    S.requests.forEach(function (q) {
+      var res = q.result || {}, card = h('article', { class: 'card' },
+        h('span', { class: 'note', text: (ST[q.status] || q.status || '') + ' \u00b7 ' + (RQ_MAKE.filter(function (x) { return x[0] === q.make; })[0] || ['', ''])[1] + (q.minutes ? ', ' + q.minutes + ' min' : '') + ' \u00b7 ' + short(q.at) }),
+        h('h3', { text: q.topic }), q.focus ? h('p', { text: q.focus }) : null);
+      var links = h('div', { class: 'row' });
+      if (res.guide && /^https:\/\//.test(res.guide)) links.appendChild(link('Open the study guide', res.guide));
+      if (res.podcast) { var pl = h('a', { href: '#podcasts', class: 'ref', text: 'Play the podcast' }); links.appendChild(pl); }
+      if (links.children.length) card.appendChild(links);
+      if (q.status === 'requested') { var del = h('button', { class: 'link', type: 'button', text: 'Cancel request', style: 'align-self:flex-start' }); del.addEventListener('click', function () { saved(S.db.collection('requests').doc(q.id).delete()).catch(function () {}); }); card.appendChild(del); }
+      m.appendChild(card);
+    });
   }
 
   /* The podcast library: episodes filed by study series, each holding Kev's notes, concepts and responses (journal entries tagged with the episode). */
