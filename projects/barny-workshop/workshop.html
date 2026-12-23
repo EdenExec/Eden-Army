@@ -18,15 +18,24 @@
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font:15px/1.6 var(--ui);margin:0}
 .wrap{max-width:1180px;margin:0 auto;padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;grid-template-columns:190px minmax(0,1fr);gap:28px}
-header.top{grid-column:1/-1;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}
-a.home{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 var(--ui);color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--page);border-radius:4px;padding:9px 14px}
+header.top{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:10px 16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:10px 0 12px;position:sticky;top:0;z-index:30;background:var(--bg)}
+/* Top bar (Kev, 23 Dec 2026: Home at the top, high visibility, with a hamburger menu of options) */
+.topnav{display:flex;gap:8px;align-items:center;position:relative;flex-wrap:wrap}
+button.home{cursor:pointer;line-height:1}
+.menu{position:absolute;right:0;top:calc(100% + 8px);min-width:240px;background:var(--page);border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:6px;display:flex;flex-direction:column;z-index:40}
+.menu[hidden]{display:none}
+.menu a{display:flex;justify-content:space-between;gap:8px;padding:11px 12px;border-radius:4px;color:var(--ink);text-decoration:none;font:500 15px/1.2 var(--ui)}
+.menu a:hover{background:var(--soft)} .menu a[aria-current="page"]{background:var(--soft);font-weight:600}
+.menu hr{border:0;border-top:1px solid var(--line);margin:4px 6px}
+header.top .sub{flex-basis:100%;margin-top:-4px}
+a.home,button.home{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 var(--ui);color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--page);border-radius:4px;padding:9px 14px}
 .top-right{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
-a.home:hover{background:var(--soft)} a.home:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a.home:hover,button.home:hover{background:var(--soft)} a.home:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .top-r{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
 h1{font:600 26px/1.1 var(--display);letter-spacing:.08em;margin:0}
 .sub{color:var(--mute);font-size:13px}
 .eyebrow{font:600 11px/1.3 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.rail{display:flex;flex-direction:column;gap:16px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);align-self:start;min-width:0;max-height:calc(100vh - 32px);overflow:auto}
+.rail{display:flex;flex-direction:column;gap:16px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 112px);align-self:start;min-width:0;max-height:calc(100vh - 128px);overflow:auto}
 nav.rooms{display:flex;flex-direction:column;gap:2px}
 nav.rooms a.title{font:700 17px/1.3 var(--ui);letter-spacing:.01em}
 details.more>summary{list-style:none;cursor:pointer;padding:8px 10px;border-radius:4px;font:600 11px/1.3 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between}
@@ -150,6 +159,9 @@ details.fold.sheet{padding:10px 18px} details.fold.sheet>summary{border-bottom:0
 @media (max-width:720px){
   .wrap{grid-template-columns:minmax(0,1fr);gap:16px}
   .rail{position:static;max-height:none;overflow:visible}
+  nav.rooms{display:none}   /* the Menu button carries the rooms on a phone */
+  h1{font-size:21px} header.top .eyebrow{font-size:10px}
+  .menu{left:0;right:auto;width:calc(100vw - 32px);min-width:0}
   .sheet{padding:16px}
 }
 footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;display:flex;justify-content:space-between;align-items:center;gap:12px;font:600 11px/1.3 var(--ui);letter-spacing:.14em;color:var(--mute)}
@@ -161,10 +173,24 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
 <div class="wrap">
   <header class="top">
     <div><span class="eyebrow">KDTW GROUP · Sabbath study</span><h1>BARNY'S WORKSHOP</h1></div>
-    <div class="top-r">
-      <a href="#podcasts" class="home" id="podlib" aria-label="Podcast library: every episode Barny has made"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 10V8a5.5 5.5 0 0 1 11 0v2M2.5 10h2v4h-2zM11.5 10h2v4h-2z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Podcast library</span></a>
-      <div class="sub" id="state">Opening the workshop…</div>
+    <div class="topnav">
+      <a href="#sabbath" class="home" id="home" aria-label="Home: This Sabbath"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 7.5 8 2.5l6 5M3.5 6.5V13.5h3.5V9.5h2v4h3.5V6.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Home</span></a>
+      <a href="#podcasts" class="home" id="podlib" aria-label="Podcast library: every episode Barny has made"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 10V8a5.5 5.5 0 0 1 11 0v2M2.5 10h2v4h-2zM11.5 10h2v4h-2z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Podcasts</span></a>
+      <button type="button" class="home" id="menu-btn" aria-expanded="false" aria-controls="menu"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4h11M2.5 8h11M2.5 12h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Menu</span></button>
+      <nav class="menu" id="menu" aria-label="All rooms" hidden>
+        <a href="#sabbath" data-room="sabbath">This Sabbath</a>
+        <a href="#podcasts" data-room="podcasts">Podcast library</a>
+        <hr>
+        <a href="#timeline" data-room="timeline">Biblical Timeline</a>
+        <a href="#journal" data-room="journal">Journal</a>
+        <a href="#prayer" data-room="prayer">Prayer list and answers</a>
+        <a href="#studies" data-room="studies">Studies</a>
+        <a href="#people" data-room="people">Saints and teachers</a>
+        <a href="#charts" data-room="charts">Charts and maps</a>
+        <a href="#ahead" data-room="ahead">Look ahead</a>
+      </nav>
     </div>
+    <div class="sub" id="state">Opening the workshop…</div>
   </header>
   <div class="rail">
   <nav class="rooms" aria-label="Rooms">
@@ -267,7 +293,7 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
   /* ---------- rooms ---------- */
   function render() {
     var r = room(), m = $('#main');
-    document.querySelectorAll('nav.rooms a').forEach(function (a) { if (a.getAttribute('data-room') === r) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    document.querySelectorAll('nav.rooms a, #menu a').forEach(function (a) { if (a.getAttribute('data-room') === r) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     $('#n-journal').textContent = S.journal.length || '';
     $('#n-prayer').textContent = S.prayers.filter(function (x) { return !x.answered; }).length || '';
     $('#n-studies').textContent = S.studies.length || '';
@@ -276,13 +302,6 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
     if (keep && (/^(TEXTAREA|SELECT)$/.test(ae.tagName) || (ae.tagName === 'INPUT' && ae.type !== 'checkbox'))) return;   // never rebuild under someone typing (a ticked box may rebuild; focus comes back below)
     m.textContent = ''; rail.textContent = ''; rail.appendChild(prayerBox());
     ({ sabbath: roomSabbath, journal: roomJournal, studies: roomStudies, people: roomPeople, charts: roomCharts, ahead: roomAhead, podcasts: roomPodcasts, prayer: roomPrayer, timeline: roomTimeline })[r](m);
-    var rh = m.querySelector('.room-h');   // Home sits under the date (or the room's label) on every room
-    if (rh) {
-      var right = rh.children.length > 1 ? rh.lastElementChild : null, col = h('div', { class: 'top-right' });
-      var hb = h('a', { href: '#sabbath', class: 'home', id: 'home', 'aria-label': 'Home: This Sabbath' }); hb.innerHTML = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 7.5 8 2.5l6 5M3.5 6.5V13.5h3.5V9.5h2v4h3.5V6.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Home</span>';
-      hb.addEventListener('click', function () { S.sabSel = null; if (location.hash === '#sabbath') { render(); window.scrollTo(0, 0); } });
-      if (right) col.appendChild(right); col.appendChild(hb); rh.appendChild(col);
-    }
     if (keep) { var back = document.getElementById(keep.id); if (back && back !== document.activeElement) back.focus({ preventScroll: true }); }
   }
 
@@ -942,6 +961,16 @@ footer.kd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;dis
     }
   }
 
+  (function () {   // the top bar: Home and the Menu of rooms
+    var hb = document.getElementById('home'), mb = document.getElementById('menu-btn'), mn = document.getElementById('menu');
+    if (hb) hb.addEventListener('click', function () { S.sabSel = null; if (location.hash === '#sabbath') { render(); window.scrollTo(0, 0); } });
+    if (!mb || !mn) return;
+    function shut() { mn.hidden = true; mb.setAttribute('aria-expanded', 'false'); }
+    mb.addEventListener('click', function (e) { e.stopPropagation(); var open = mn.hidden; mn.hidden = !open; mb.setAttribute('aria-expanded', String(open)); if (open) { var f = mn.querySelector('a'); if (f) f.focus(); } });
+    mn.addEventListener('click', function (e) { if (e.target.closest('a')) shut(); });
+    document.addEventListener('click', function (e) { if (!mn.hidden && !mn.contains(e.target) && e.target !== mb) shut(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !mn.hidden) { shut(); mb.focus(); } });
+  })();
   (function () { var b = document.getElementById('podlib'); if (!b) return; b.addEventListener('click', function () { store('bw-fold-series-barny', true); if (location.hash === '#podcasts') render(); setTimeout(function () { var f = document.getElementById('barny-pods'); if (f) { f.open = true; f.scrollIntoView({ block: 'start' }); } }, 150); }); })();
   (function () { var d = document.getElementById('rooms-more'); if (!d) return; if (store('bw-menu') || (location.hash && ['#sabbath', ''].indexOf(location.hash) < 0)) d.open = true; d.addEventListener('toggle', function () { store('bw-menu', d.open); }); })();
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && S.podForm) { store('bw-podform', S.podForm); S.podForm = null; render(); } });
