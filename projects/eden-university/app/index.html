@@ -180,6 +180,17 @@ body.dk-presenting{overflow:hidden}
 .drawer a.mi[aria-current=true]{background:var(--chip)}
 .drawer details a.mi{font-weight:500;font-size:13px;padding:7px 8px 7px 16px}
 .drawer .ok{color:var(--acc);font-weight:700}
+.nav #req-btn{margin-left:4px}
+#req{border:1px solid var(--line);border-top:3px solid var(--ink);border-radius:6px;background:var(--bg);color:var(--ink);width:min(520px,92vw);padding:18px 20px}
+#req::backdrop{background:rgba(20,20,19,.4)}
+#req .dh{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}#req .dh b{font-size:17px}
+#req .x{width:40px;height:40px;border:1px solid var(--line);background:var(--card);border-radius:4px;font-size:20px;cursor:pointer;color:var(--ink)}
+#req label{display:block;margin:12px 0 4px}
+#req input,#req textarea,#req select{width:100%;box-sizing:border-box;min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:4px;padding:9px 10px;font:inherit;font-size:16px}
+#req textarea{min-height:110px;resize:vertical}
+#req-mine ul{margin:6px 0 0;padding-left:18px;font-size:13px}
+.rq td{vertical-align:top}
+@media(max-width:700px){.nav{flex-wrap:wrap}.nav #req-btn{flex:1 0 100%;margin:2px 0 0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -189,10 +200,18 @@ body.dk-presenting{overflow:hidden}
   <button class="burger" type="button" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   <a class="brand" href="#">Eden University<small>Eden Partner Group</small></a>
   <input id="q" type="search" placeholder="Search lessons" aria-label="Search lessons">
-  <nav class="nav" aria-label="Views"><a class="btn ghost sm" id="nav-home" href="#">Path</a><a class="btn ghost sm" id="nav-team" href="#team">Team</a></nav>
+  <nav class="nav" aria-label="Views"><a class="btn ghost sm" id="nav-home" href="#">Path</a><a class="btn ghost sm" id="nav-team" href="#team">Team</a><button class="btn sm" type="button" id="req-btn">Request training</button></nav>
  </div>
 </div>
 <div class="scrim" id="scrim" hidden></div><aside class="drawer" id="menu" aria-label="Menu" hidden></aside>
+<dialog id="req" aria-labelledby="req-h"><form method="dialog" id="req-f">
+ <div class="dh"><b id="req-h">Request training</b><button class="x" type="button" id="req-x" aria-label="Close">×</button></div>
+ <p class="mut small">Want to go deeper on something? Tell us the topic. Requests are pooled for Kev and the leaders to review.</p>
+ <label for="req-t" class="small"><b>Topic</b></label><input id="req-t" maxlength="140" required placeholder="For example: handling counteroffers on senior roles">
+ <label for="req-d" class="small"><b>What would help</b> <span class="mut">(optional)</span></label><textarea id="req-d" maxlength="1200" placeholder="What's hard about it today, a situation you ran into, or the format you'd like (slides, role-play, a live session). Work facts only: no candidate or client names, pay or personal details."></textarea>
+ <label for="req-l" class="small"><b>Related lesson</b> <span class="mut">(optional)</span></label><select id="req-l"></select>
+ <div class="row" style="margin-top:12px"><button class="btn" type="submit" id="req-s">Send request</button><span class="note" id="req-m" role="status"></span></div>
+ <div id="req-mine"></div></form></dialog>
 <main id="app"><div class="band"><div class="wrap"><h1>Eden University</h1><p class="mut">Loading the lessons…</p></div></div></main>
 <footer class="band foot"><div class="wrap">Built on Next Level Exchange training by Greg Doersching, adapted for Eden Partner Group: Eden's language, examples and standards, his frameworks. For Eden's team only.</div></footer>
 
@@ -388,14 +407,37 @@ function menuHTML(){const h=location.hash.slice(1),m=/^l-([a-z]\d\d)(?:-(\w+))?$
  const next=L.find(x=>status(x.id)==='started')||L.find(x=>!status(x.id));const c=cid&&byId(cid);
  const parts=c?[['learn','Slides and lesson'],['quiz','Quiz'],['cards','Flashcards'],['role','Role-play'],['wb','Workbook'],['drill','Desk drill']].filter(([k])=>(k!=='wb'||(WB[cid]||[]).length)&&(k!=='role'||c.roleplay)):[];
  return `<div class="dh"><b>Eden University</b><button class="x" type="button" id="menu-x" aria-label="Close menu">×</button></div>
- <a class="mi" href="#" aria-current="${!h}">Home</a>${next?`<a class="mi" href="#l-${esc(next.id)}">Continue: ${esc(next.eden_title||next.title)}</a>`:''}<a class="mi" href="#team" aria-current="${h==='team'}">Team board</a>
+ <a class="mi" href="#" aria-current="${!h}">Home</a>${next?`<a class="mi" href="#l-${esc(next.id)}">Continue: ${esc(next.eden_title||next.title)}</a>`:''}<a class="mi" href="#team" aria-current="${h==='team'}">Team board</a><a class="mi" href="#" data-req="1">Request training</a><a class="mi" href="#requests" aria-current="${h==='requests'}">Training requests (leaders)</a>
  ${c?`<h3>This lesson</h3>${parts.map(([k,n])=>`<a class="mi" href="#l-${esc(cid)}-${k}" aria-current="${k===ct}">${esc(n)}</a>`).join('')}`:''}
  <h3>Tracks</h3>${TRACKS.map(t=>{const ls=L.filter(x=>x.track===t.k).sort((a,b)=>a.order-b.order);return `<details${c&&c.track===t.k?' open':''}><summary>${esc(t.n.split(':')[0])}<span class="mut small">${countDone(ls)}/${ls.length}</span></summary>${ls.map(x=>`<a class="mi" href="#l-${esc(x.id)}" aria-current="${x.id===cid}">${esc(x.eden_title||x.title)}${status(x.id)==='done'?'<span class="ok">✓</span>':''}</a>`).join('')}</details>`}).join('')}`}
-function menuOpen(o){const d=$('#menu'),sc=$('#scrim'),b=$('#menu-btn');if(o){d.innerHTML=menuHTML();$('#menu-x').onclick=()=>menuOpen(false);d.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menuOpen(false)))}d.hidden=!o;sc.hidden=!o;b.setAttribute('aria-expanded',String(o));if(o)$('#menu-x').focus();else b.focus({preventScroll:true})}
+function menuOpen(o){const d=$('#menu'),sc=$('#scrim'),b=$('#menu-btn');if(o){d.innerHTML=menuHTML();$('#menu-x').onclick=()=>menuOpen(false);d.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{if(a.dataset.req){e.preventDefault();menuOpen(false);reqOpen();return}menuOpen(false)}))}d.hidden=!o;sc.hidden=!o;b.setAttribute('aria-expanded',String(o));if(o)$('#menu-x').focus();else b.focus({preventScroll:true})}
 $('#menu-btn').onclick=()=>menuOpen($('#menu').hidden);$('#scrim').onclick=()=>menuOpen(false);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#menu').hidden)menuOpen(false)});
+async function myReqs(){if(!db||!uid)return [];try{const sn=await db.doc('requests/'+uid).get();return sn.exists?((sn.data().items)||[]).slice():[]}catch(e){return null}}
+function reqMineHTML(a){return a&&a.length?`<p class="small" style="margin:14px 0 0"><b>Your requests</b></p><ul>${a.slice().reverse().map(r=>`<li>${esc(r.t)} <span class="mut">· ${esc(new Date(r.at).toLocaleDateString(undefined,{month:'short',day:'numeric'}))}</span></li>`).join('')}</ul>`:''}
+async function reqOpen(){const dlg=$('#req');const m=/^l-([a-z]\d\d)/.exec(location.hash.slice(1));
+ $('#req-l').innerHTML='<option value="">None</option>'+TRACKS.map(t=>`<optgroup label="${esc(t.n.split(':')[0])}">${L.filter(x=>x.track===t.k).sort((a,b)=>a.order-b.order).map(x=>`<option value="${esc(x.id)}"${m&&m[1]===x.id?' selected':''}>${esc(x.eden_title||x.title)}</option>`).join('')}</optgroup>`).join('');
+ $('#req-m').textContent=(!db||!uid)?'Sign in to Claude to send a request.':'';$('#req-s').disabled=!db||!uid;$('#req-mine').innerHTML='';
+ if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');$('#req-t').focus();
+ const a=await myReqs();$('#req-mine').innerHTML=reqMineHTML(a)}
+$('#req-btn').onclick=reqOpen;$('#req-x').onclick=()=>$('#req').close();
+$('#req-f').addEventListener('submit',async e=>{e.preventDefault();const t=$('#req-t').value.trim(),d=$('#req-d').value.trim(),l=$('#req-l').value;if(!t){$('#req-m').textContent='Add a topic first.';return}
+ if(!db||!uid){$('#req-m').textContent='Sign in to Claude to send a request.';return}
+ $('#req-s').disabled=true;$('#req-m').textContent='Sending…';
+ try{const sn=await db.doc('requests/'+uid).get();const items=sn.exists?((sn.data().items)||[]).slice():[];items.push({t:t.slice(0,140),d:d.slice(0,1200),l,at:new Date().toISOString()});
+  await db.doc('requests/'+uid).set({items:items.slice(-50),updated:new Date().toISOString()});
+  $('#req-t').value='';$('#req-d').value='';$('#req-m').textContent='Sent. Thanks, it’s in the pool for review.';$('#req-mine').innerHTML=reqMineHTML(items)}
+ catch(err){$('#req-m').textContent='Couldn’t send it. Try again in a minute.'}
+ $('#req-s').disabled=false});
+async function requests(){$('#app').innerHTML=`<div class="band"><div class="wrap"><h1>Training requests</h1><p class="mut">Topics the team has asked to go deeper on, newest first. Only Kev and editors can see this list.</p><div id="rq" class="panel"><p class="mut">Loading…</p></div></div></div>`;
+ if(!db){$('#rq').innerHTML='<p class="empty">Sign in to Claude to see requests.</p>';return}
+ let rows=[];try{const sn=await db.collection('requests').get();sn.docs.forEach(d=>{((d.data().items)||[]).forEach(r=>rows.push(Object.assign({who:d.id},r)))})}catch(e){$('#rq').innerHTML='<p class="empty">Only Kev and editors can see the pooled requests. Use Request training to add yours.</p>';return}
+ if(!rows.length){$('#rq').innerHTML='<p class="empty">No requests yet.</p>';return}
+ const ids=[...new Set(rows.map(r=>r.who))];try{if(user&&user.profiles){const ps=await user.profiles(ids);ids.forEach((i,k)=>{if(!NAMES[i])NAMES[i]=(ps[k]&&ps[k].name)||(ps[i]&&ps[i].name)||''})}}catch(e){}
+ rows.sort((a,b)=>String(b.at).localeCompare(String(a.at)));
+ $('#rq').innerHTML=`<div class="scroll"><table class="stack rq"><thead><tr><th>Topic</th><th>What would help</th><th>Lesson</th><th>From</th><th>Date</th></tr></thead><tbody>${rows.map(r=>{const x=r.l&&byId(r.l);return `<tr><td><b>${esc(r.t)}</b></td><td>${esc(r.d||'')}</td><td>${x?`<a href="#l-${esc(x.id)}">${esc(x.eden_title||x.title)}</a>`:''}</td><td>${esc(NAMES[r.who]||'Someone')}</td><td>${esc(new Date(r.at).toLocaleDateString(undefined,{month:'short',day:'numeric'}))}</td></tr>`}).join('')}</tbody></table></div>`}
 function route(){const h=location.hash.slice(1);$('#nav-home').setAttribute('aria-current',String(!h));$('#nav-team').setAttribute('aria-current',String(h==='team'));
- if(h==='team')return team();const m=/^l-([a-z]\d\d)(?:-(learn|quiz|cards|role|wb|drill))?$/.exec(h);if(m)return lesson(m[1],m[2]||'learn');home()}
+ if(h==='team')return team();if(h==='requests')return requests();const m=/^l-([a-z]\d\d)(?:-(learn|quiz|cards|role|wb|drill))?$/.exec(h);if(m)return lesson(m[1],m[2]||'learn');home()}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){location.hash='l-'+b.dataset.go}});
 $('#q').addEventListener('input',()=>{if(location.hash){location.hash=''}else home()});
 window.addEventListener('hashchange',route);
