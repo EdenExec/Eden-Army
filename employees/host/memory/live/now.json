@@ -1,16 +1,18 @@
 {
-  "updated": "2026-12-20T21:30:00Z",
-  "on": "Sun 20 Dec 2026 sync patrol (t-202612200620-shst): no inbox sweep this run (no Superhuman access); status recorded only. Nothing moved since 14 Dec. Nothing sent, booked, spent or published. Not committed.",
+  "updated": "2026-12-24T14:46:00Z",
+  "on": "Thu 24 Dec 2026 sync patrol (t-202612241420-shst): status from repo files only; inbox, Superhuman, Gmail and calendar not checked. No new Jenny draft found since 20 Dec. Nothing sent, booked, spent or published. Not committed.",
   "doc": "employees/host/drafts/2026-12-14-noah-carmel-lead-sheets.md",
-  "ticket": "t-202612200620-shst",
+  "ticket": "t-202612241420-shst",
   "waitingOnKev": [
-    "Noah email: paste into his email and send Mon 14 Dec (confirm Noah is back from Hawaii)",
+    "Noah email (drafted for Mon 14 Dec): no send recorded in this file; confirm sent or drop",
     "Brian Skenandore reply: pick seat-fit option (A/B/C) and data center option (1/2), then paste into Superhuman Drafts",
     "Newsletter: OK to name people on Eden University sign-offs (Dean's pick: yes, name and module only)",
     "Newsletter: team totals or direction only (Dean's pick: totals)",
     "Approve and send the Nick email (attach the .docx first)",
     "Pay ranges, hours, start date, links (Nick fills)",
-    "Sales Intern commission terms (TBD)"
+    "Sales Intern commission terms (TBD)",
+    "Clear or reject in QC the date-passed pending items: 2026-10-23-52fd95, 2026-12-08-260797, 2026-12-08-cdc74b, 2026-12-08-e72063",
+    "Four LinkedIn drafts from 27 Oct still pending in QC (listed under qc): approve, or drop as stale (Jenny's pick: drop and redraft for January)"
   ],
   "next": "Marlowe design check on the newsletter block once Dean's first real dean.md lands; then next live session: inbox sweep; move projects/comms/drafts/2026-10-31-una-post3.md into Superhuman Drafts; render una.png; Marlowe check",
   "docket": [
@@ -37,18 +39,19 @@
     "json": "projects/lookahead/runway-block/weekly/2026-12-20.json",
     "received": "Runway 20 Dec to 13 Feb read. No changes; dropped 15 Dec C12 Forum (past). Comms prep: holiday out-of-office wording only if Kev asks; personal-date notes are Kev's own, nothing drafted. Break travel (15 to 31 Dec) still unset: research only on Kev's say via Radar. Open decisions: none. Nothing sent, booked or published. Not committed."
   },
-  "status": "20 Dec: desk check-in only, no new work. Open items unchanged (see waitingOnKev, due). Next live session: inbox sweep, drafts into Superhuman only.",
+  "status": "24 Dec: desk check-in only, no new work. Older asks still open in this file; some are past their dates (see waitingOnKev).",
   "due": [
-    "Mon 30 Nov items have passed: week LinkedIn drafts for the Boise State intern (comms-arm; each post a QC publish item) and the Family decision (30 Nov): confirm with Radar whether either moved; Christmas-break travel research (15 to 31 Dec) only on Kev's say via Radar",
+    "30 Nov items (week LinkedIn drafts for the Boise State intern; the Family decision): no update found in this check; confirm with Radar",
+    "Christmas-break travel research (15 to 31 Dec): window is mostly past and nothing is recorded as set; only on Kev's say via Radar",
     "Next live session: inbox sweep, drafts into Superhuman only"
   ],
-  "updatedAt": "2026-12-20T21:30:00Z",
+  "updatedAt": "2026-12-24T14:46:00Z",
   "recent": [
+    "24 Dec: sync patrol check-in, status only (t-202612241420-shst)",
     "20 Dec: read Hawk's weekly runway, no action (t-202612202120-hwrw)",
     "20 Dec: sync patrol check-in, status only (t-202612200620-shst)",
     "14 Dec: drafted Kev's email to Noah Fields with the 3 Carmel lead sheets (t-202612140621-noah)",
     "11 Dec: BD Associate offer letter put on Eden letterhead (Google Doc, Offer Letters & Partner Agreements); handed to Radar; Docket review suggested (t-202612111600-ofrl)",
-    "11 Dec: packaged Michael's 4 Carmel screens (zip, draft scorecards, cover notes) for Kev to send from his Carmel email (t-202612111600-crsc). Open: Michael's partial scorecard for the NY FP&A candidate was missing from his email",
-    "9 Dec: ledger cleanup, 4 of 6 stale rows closed, 3 yes/no for Kev (t-202612091500-eyc3)"
+    "11 Dec: packaged Michael's 4 Carmel screens (zip, draft scorecards, cover notes) for Kev to send from his Carmel email (t-202612111600-crsc). Open: Michael's partial scorecard for the NY FP&A candidate was missing from his email"
   ]
 }
