@@ -10,7 +10,7 @@ Dean reads this every Thursday (`employees/dean/skills/scorecard-prep.md`). One 
 |---|---|---|---|---|---|---|
 | Austin Miller | austin | Recruiter (A, Kev to confirm) | January 2027, date TBD (ask Nick) | First Friday after start | Recruiter | Folder done (23 Dec, Kev's comment). Still: picker, Crelate id, CloudTalk seat |
 | Riley Hilgart | riley | Recruiting coordinator (back-end support) | January 2027, date TBD (ask Nick) | First Friday after start | Coordinator (fields below; Kev to confirm) | Folder done (23 Dec). Still: Kev's yes on the fields; then the coordinator card on the page (Q) |
-| Henry Demsky | henry | Recruiter / BD with Noah (A) | 1 Jan 2027 (offer signed 11 Dec) | First Friday after start | Recruiter | Folder done (Dean, 16 Dec: `people/henry`, group incoming). Still: picker + `SC_ROSTER` (publish, queue before his first Friday), Crelate id and CloudTalk seat (ticket to Q) |
+| Henry Demsky | henry | Recruiter / BD with Noah (A) | 1 Jan 2027 (offer signed 11 Dec) | First Friday after start | Recruiter | Folder done (Dean, 16 Dec: `people/henry`, group incoming). Still: picker + `SC_ROSTER` (publish, after the Sun 27 Dec lock, with Kev's yes), Crelate id on the board (ticket t-202612242358-hnry to Q, 24 Dec), CloudTalk seat (Nick) |
 | Sadie Kienzle | sadie | Operations / executive assistant (intern) | Started; scorecard from her first full week | Next Friday | Operations (draft in projects/workforce/2026-12-11/scorecard-review-actions.md; Kev and Nick to confirm) | Folder done (23 Dec). Still: Kev's yes on fields; then the operations card on the page (Q); picker |
 | Harrison (last name TBD) | harrison | Role TBD | TBD (ask Nick) | TBD | TBD | Folder done (23 Dec). Still: last name, role, start |
 | Duane Hogge | duane | Senior Recruiter / Rainmaker (A) | TBD (ask Nick) | TBD | Recruiter (A) | Folder done (23 Dec, Kev listed him to add). Still: role, start, picker, Crelate id, CloudTalk seat |
@@ -27,7 +27,7 @@ Dean reads this every Thursday (`employees/dean/skills/scorecard-prep.md`). One 
 
 | Person | Slug | Role | Start | Set up on | Gaps |
 |---|---|---|---|---|---|
-| Evan Mitsch | evanm | Headhunter | 8 Dec 2026 | 9 Dec 2026 (folder, picker, board roster) | Crelate user id not on the board yet (Q); CloudTalk ext 1007 |
+| Evan Mitsch | evanm | Headhunter | 8 Dec 2026 | 9 Dec 2026 (folder, picker, board roster) | None (Crelate user id on the board since 10 Dec; CloudTalk ext 1007; checked 24 Dec) |
 
 ## Riley's coordinator scorecard (proposed, Kev to confirm)
 
