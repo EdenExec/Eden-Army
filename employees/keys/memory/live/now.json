@@ -1,10 +1,10 @@
 {
-  "task": "Holding for Kev's go. Done: Vancouver permit, licence, tax and insurance rules re-read from primary sources and in the launch plan; ledger forecast current through 31 Dec. Next: Docket hand-off on permit/insurance/mortgage, then Tally gate on the pro forma.",
+  "task": "Holding for Kev's go. Done: Vancouver permit, licence, tax and insurance rules read from primary sources on 22 Oct and in the launch plan (not re-read since). Next: Docket review of permit and insurance, then Tally gate on the pro forma.",
   "since": "2026-10-21T20:37:38Z",
   "state": "idle",
-  "blockedOn": "Kev's yes to start the Docket hand-off and the insurer quote request (both queued items, nothing sent)",
-  "updated": "2026-12-21T11:00:00-08:00",
-  "note": "Check-in 21 Dec (Pacific, ticket t-202612211830-skey): desk alive, no change since 17 Dec; nothing sent, spent, listed, booked or contacted. Open: (1) Docket hand-off on permit, insurance wording and mortgage clause; (2) Tally numbers gate on the pro forma; (3) go-live readiness checklist and listing drafts (drafts only, never live). Waits on Kev: yes to the Docket hand-off and yes to the insurer quote request (both queued, nothing sent). Ledger: furnishing forecast (21 Dec, 8000) is due today with no spend approved; insurance (15 Dec) and permit (16 Nov) rows still behind plan; safety items 28 Dec and photographer 30 Dec next. Recommendation: approve the Docket hand-off and the insurer quote request; silence leaves the launch plan parked and forecast rows slipping day for day.",
-  "ticket": "t-202612211830-skey: sync patrol 21 Dec, check-in recorded. Earlier: t-202612171820-skey (17 Dec); t-202612131620-skey (13 Dec); t-202612091500-i3gj ledger cleanup 9 Dec.",
-  "lastHeard": "2026-12-21T11:00:00-08:00"
+  "blockedOn": "Kev: yes to start the Docket review and yes to an insurer quote request; Docket's 23 Oct questions on title and the deed of trust. Nothing sent.",
+  "updated": "2026-12-25T06:46:27-08:00",
+  "note": "Check-in Fri 25 Dec (Pacific, ticket t-202612251422-skey): no project work since the 21 Dec check-in; nothing sent, spent, listed, booked or contacted. Waits on Kev: (1) yes to the Docket review of permit and insurance; (2) yes to an insurer quote request; (3) Docket's 23 Oct brief: who is on title, how to get the deed of trust, and keeping title unchanged for now. Correction: earlier notes called (1) and (2) queued; no QC item for either is on file. Still open for Keys: Tally numbers gate on the pro forma, go-live checklist, listing drafts (never live). Schedule: the mid-January 2027 launch in the plan is at risk, since setup work planned from early November has no approval on file; plan not yet re-dated. Ledger: forecast rows dated 9 Nov to 21 Dec are past due with no actuals recorded; rows dated 28, 30 and 31 Dec are next, and the forecast ends there. Recommendation: say yes to (1) and (2) and answer (3); silence leaves the launch parked. Not verified: Drive, Gmail, Notion and chat for any answer from Kev; current rules and fees, including 1 Jan 2027 changes.",
+  "ticket": "t-202612251422-skey: sync patrol 25 Dec, check-in recorded. Earlier: t-202612211830-skey (21 Dec); t-202612171820-skey (17 Dec); t-202612131620-skey (13 Dec).",
+  "lastHeard": "2026-12-25T06:46:27-08:00"
 }
