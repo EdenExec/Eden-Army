@@ -2,9 +2,14 @@ import { test, describe } from "node:test";
 import assert from "node:assert/strict";
 import {
   ptMidnightUtc, weekWindows, countActivities, buildBoard, parseRevCsv, revenueByRecruiter, makeClient, runBoard, slugsOf, money,
-  ROSTER, VERBS, ACTIVE_COLUMNS, FILLED_COLUMN, GOALS, type ActivityRow, type JobRow, type StageRow,
+  scorecardRoster, ROSTER, VERBS, ACTIVE_COLUMNS, FILLED_COLUMN, GOALS, type ActivityRow, type JobRow, type StageRow,
 } from "./recruiting-board.ts";
 import type { Fetcher } from "../lib/http.ts";
+import { execFileSync } from "node:child_process";
+import { mkdtempSync, readFileSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 
 const NOW = Date.parse("2026-10-23T03:44:00Z");           // Thu 22 Oct 2026, 8:44 PM Pacific
 const W = weekWindows(NOW);
@@ -362,5 +367,34 @@ describe("RPs by day over two Monday weeks (the Team pulse, 30 Oct 2026)", () =>
   });
   test("Kunji stays off the board", () => {
     assert.ok(ROSTER.find((p) => p.slug === "kunji")!.hidden);
+  });
+});
+
+describe("a new starter (Henry Demsky, 1 Jan 2027)", () => {
+  const boardAt = (iso: string) => buildBoard({ nowMs: Date.parse(iso), counts: countActivities([], jobs, [], weekWindows(Date.parse(iso))), jobsRead: 0, stageJobsRead: 0, fetchedActivities: 0 });
+  const henry = (iso: string) => boardAt(iso).recruiters.find((p) => p.slug === "henry")!;
+  test("before 1 Jan he shows as starting, outside the goal", () => {
+    const h = henry("2026-12-31T20:00:00Z");
+    assert.equal(h.status, "starts");
+    assert.equal(h.start, "2027-01-01");
+    assert.equal(h.in_goal, false);
+  });
+  test("from 1 Jan, with no Crelate user yet, he is named as such and still not in the goal", () => {
+    const h = henry("2027-01-07T20:00:00Z");
+    assert.equal(h.status, "no Crelate user");
+    assert.equal(h.in_goal, false);
+  });
+  test("once he has a Crelate id, the prefill takes him from the week ending 7 Jan and not before", () => {
+    const withId = ROSTER.map((p) => (p.slug === "henry" ? { ...p, ids: ["test-id"] } : p));
+    const slugs = (weekEnd: string) => scorecardRoster(weekEnd, withId).map((p) => p.slug);
+    assert.ok(!slugs("2026-12-31").includes("henry"));
+    assert.ok(slugs("2027-01-07").includes("henry"));
+    assert.ok(!scorecardRoster("2027-01-07").some((p) => p.slug === "henry"));   // no id today: skipped
+  });
+  test("scorecard-rows writes no row of zeros for someone not started or without a Crelate user", () => {
+    const dir = mkdtempSync(join(tmpdir(), "rows-")), board = join(dir, "board.json"), out = join(dir, "rows.json");
+    writeFileSync(board, JSON.stringify({ recruiters: [{ slug: "evan", status: "active" }, { slug: "henry", status: "starts" }, { slug: "x", status: "no Crelate user" }], leadership: [{ slug: "nick", status: "active" }] }));
+    execFileSync(process.execPath, [fileURLToPath(new URL("./scorecard-rows.ts", import.meta.url)), "--week", "2026-12-28", "--board", board, "--out", out], { stdio: "ignore" });
+    assert.deepEqual(JSON.parse(readFileSync(out, "utf8")).map((w: { collection: string }) => w.collection), ["people/evan/scorecards", "people/nick/scorecards"]);
   });
 });

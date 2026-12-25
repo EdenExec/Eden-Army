@@ -1,8 +1,8 @@
 {
-  "task": "t-202612090826-qsum: closed. Stand Up Tomorrow (trig_016GSTsKArqZBPRZc2ZzFaTj) model switch to claude-opus-5-5 confirmed by Kev's Done tap 14 Dec 2026 4:54pm PT. Live routine config not readable from here, so not independently verified. employees/radar/routines.yaml already lists claude-opus-5-5; no repo note listed the switch as pending.",
-  "since": "2026-12-15T00:00:00Z",
-  "state": "done",
-  "blockedOn": null,
-  "next": "Uncommitted in repo. Regenerate the board before the scorecard opens Thu 17 Dec 5pm PT (t-202612112025-inqt). 3 unrelated npm test failures (office tools.json eden-daily link, barnabas compiled subagent stale).",
-  "updated": "2026-12-15T00:00:00Z"
+  "task": "t-202612242358-hnry: Henry Demsky added to the board roster (start 2027-01-01, no Crelate id yet). Prefill and scorecard-rows skip people not yet started or counted. Workforce tests 61/61; npm test 504/525, same 21 failures as before the change.",
+  "since": "2026-12-25T00:45:00Z",
+  "state": "blocked",
+  "blockedOn": "Nick (or Kev): create Henry Demsky's Crelate login, before Fri 1 Jan if possible and no later than Mon 4 Jan.",
+  "next": "Once the login exists, add its user id to Henry's ids in workshop/workforce/recruiting-board.ts (needed before the Thu 7 Jan prefill). Change is uncommitted. Round Table picker (ROSTER, SC_ROSTER) is Dean's publish item.",
+  "updated": "2026-12-25T00:55:00Z"
 }

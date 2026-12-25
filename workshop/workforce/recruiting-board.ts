@@ -64,15 +64,22 @@ export const ROSTER: Person[] = [
   { slug: "bridger", name: "Bridger", full: "Bridger Stainbrook", role: "Headhunter, remote", group: "recruiter", ids: ["83f31e94-56a1-435a-8974-bbde0802ba1a"] },
   { slug: "kunji", name: "Kunji", full: "Kunji Elder", role: "Trainee", group: "recruiter", ids: ["8efc5cf2-d953-408f-8eb9-a4de08032ef2"], inGoal: false, hidden: true }, // Kev, 29 Oct 2026: "remove Kunj for the time being"; off the board until Kev says
   { slug: "evanm", name: "Evan M.", full: "Evan Mitsch", role: "Headhunter", group: "recruiter", ids: ["91cd96f0-87b1-414c-a0fc-b51b006df544"], start: "2026-12-08" }, // started 8 Dec 2026 (CloudTalk ext 1007); Crelate user id added 10 Dec 2026 (evanM@edenexec.com)
+  // Henry Demsky starts 1 Jan 2027 (starters.md; Dean's ticket t-202612242358-hnry). No Crelate user yet (checked 24 Dec 2026): once Nick creates it, put the id in ids.
+  { slug: "henry", name: "Henry", full: "Henry Demsky", role: "Recruiter / BD with Noah", group: "recruiter", ids: [], start: "2027-01-01" },
   { slug: "kyle", name: "Kyle", full: "Kyle Cockell", role: "Incoming, Boise", group: "recruiter", ids: [], start: "tbd", hidden: true }, // Kev, 9 Dec 2026: archived with Max (former team); off the board
   { slug: "nick", name: "Nick", full: "Nick Leckwold", role: "Operations", group: "leadership", ids: ["6964a256-20dd-4756-abfc-dedd08004293", "f3559cdc-f847-486d-2c61-cba1d7f2dc08"] },
   { slug: "kev", name: "Kev", full: "Kevin Williams", role: "Founder", group: "leadership", ids: ["b3f4a630-5dd1-44a0-cc82-08f8b9f2dc08"] },
 ];
 
+/** Who gets a scorecard prefill row for the scored week ending `weekEnd` (the Thursday): visible recruiters with a Crelate user who had started by then. "tbd" never has. */
+export function scorecardRoster(weekEnd: string, roster: Person[] = ROSTER): Person[] {
+  return roster.filter((p) => p.group === "recruiter" && !p.hidden && p.ids.length && (!p.start || (/^\d{4}-\d{2}-\d{2}$/.test(p.start) && p.start <= weekEnd)));
+}
+
 /** Names the Rev Report uses in its Rec. column. */
 const REV_ALIASES: Record<string, string> = {
   max: "max", evan: "evan", "evan mac": "evan", "evan mitsch": "evanm", "evan m": "evanm", noah: "noah", andrew: "andrew", juice: "andrew", juicy: "andrew",
-  bridger: "bridger", kunji: "kunji", kyle: "kyle", nick: "nick", kev: "kev", kevin: "kev",
+  bridger: "bridger", henry: "henry", kunji: "kunji", kyle: "kyle", nick: "nick", kev: "kev", kevin: "kev",
 };
 
 /* ---------------------------------------------------------------- Pacific time */

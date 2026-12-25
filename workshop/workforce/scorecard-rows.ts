@@ -6,8 +6,9 @@ import { readFileSync, writeFileSync } from "node:fs";
 const a = process.argv.slice(2), arg = (k: string) => { const i = a.indexOf(`--${k}`); return i >= 0 ? a[i + 1] : undefined; };
 const week = arg("week"), board = JSON.parse(readFileSync(arg("board") ?? "projects/workforce/board/current.json", "utf8")), out = arg("out") ?? "scorecard-rows.json";
 if (!week) { console.error("Usage: npm run scorecard-rows -- --week <Monday YYYY-MM-DD> [--board file] [--out file]"); process.exit(1); }
-type Row = { slug: string; this?: Record<string, number>; rp_days_at_15?: number; rp_by_day?: Record<string, number> };
-const writes = [...(board.recruiters ?? []), ...(board.leadership ?? [])].map((r: Row) => {
+type Row = { slug: string; status?: string; this?: Record<string, number>; rp_days_at_15?: number; rp_by_day?: Record<string, number> };
+// Only people who are working and counted: someone not started yet, or with no Crelate user, gets no row (a row of zeros would read as behind).
+const writes = [...(board.recruiters ?? []), ...(board.leadership ?? [])].filter((r: Row) => !r.status || r.status === "active").map((r: Row) => {
   const t = r.this ?? {};
   const days = [1, 2, 3, 4, 5].map((dow) => Object.entries(r.rp_by_day ?? {}).find(([d]) => new Date(`${d}T12:00:00Z`).getUTCDay() === dow)?.[1] ?? 0);
   return { op: "set", collection: `people/${r.slug}/scorecards`, doc_id: week, data: {
