@@ -1,9 +1,9 @@
 {
-  "task": "Docket review running (Kev's yes, 27 Dec). Florida corrected to Idaho part time plus Vancouver crash pad across Keys files. Next: insurance quote request to American Family (Jason Vombaur) as a QC item once Docket's question list lands; re-run pro forma with blocked family nights.",
+  "task": "Docket review done (FIX FIRST). Insurance quote request to Jason Vombaur queued as QC 2026-12-27-e983de. Next: re-run pro forma with blocked family nights for Tally gate; listing drafts.",
   "since": "2026-12-27T18:15:00Z",
-  "state": "working",
-  "blockedOn": "Kev: approve the insurer quote request (QC, coming); Docket's 23 Oct title and deed-of-trust questions; who Haley West is (same agency as Jason?).",
-  "updated": "2026-12-27T18:35:00Z",
+  "state": "blocked",
+  "blockedOn": "Kev: yes on QC 2026-12-27-e983de (quote request), who Haley West is; yes to ask the City on cap headroom and platform proof; recorded deed of trust, title names, family nights per year, channels, HOA (Docket's list).",
+  "updated": "2026-12-27T19:05:00Z",
   "note": "27 Dec session: Kev corrected the plan, not moving to Florida; family in Idaho part time, house is its Washington crash pad and an STR between stays. Kev said yes to the Docket review (ticket t-202612271815-dkts). Kev suggested asking Jason Vombaur (American Family, the family's personal and homeowner insurer) and possibly Haley West about STR cover. Radar and Tally told by ticket. Nothing sent, spent, listed, booked or contacted.",
   "ticket": "t-202612271815-kfix (Florida correction), t-202612271815-kins (insurance), t-202612271815-dkts (Docket review). Earlier: t-202612271800-kprm (permit steps, done).",
   "lastHeard": "2026-12-27T18:15:00Z"
