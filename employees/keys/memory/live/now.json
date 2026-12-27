@@ -1,10 +1,10 @@
 {
-  "task": "Kev answered title (Allison and Kevin Williams), Vrbo only, no HOA. Insurance quote request re-queued Vrbo only as QC 2026-12-27-f30760 (e983de is superseded). Next: re-run pro forma for Vrbo fees and blocked family nights.",
+  "task": "Jason quote request queued as QC 2026-12-27-1500be (Vrbo plus direct; supersedes e983de and f30760). Hayley draft written, held. Tally checking the primary-residence tax question. Next: pro forma with Vrbo fees, direct bookings and blocked family nights.",
   "since": "2026-12-27T18:15:00Z",
   "state": "blocked",
-  "blockedOn": "Kev: yes on QC 2026-12-27-f30760 and reject the old e983de; who Haley West is; recorded deed of trust; bought while married?; family nights per year. City permit question on hold (Kev, voice, 27 Dec).",
-  "updated": "2026-12-27T19:35:00Z",
+  "blockedOn": "Kev: yes on QC 2026-12-27-1500be and reject e983de and f30760; who Hayley West is and her address; note and deed of trust to Docket; family nights per year.",
+  "updated": "2026-12-27T20:10:00Z",
   "note": "27 Dec session: Kev corrected the plan, not moving to Florida; family in Idaho part time, house is its Washington crash pad and an STR between stays. Kev said yes to the Docket review (ticket t-202612271815-dkts). Kev suggested asking Jason Vombaur (American Family, the family's personal and homeowner insurer) and possibly Haley West about STR cover. Radar and Tally told by ticket. Nothing sent, spent, listed, booked or contacted.",
   "ticket": "t-202612271815-kfix (Florida correction), t-202612271815-kins (insurance), t-202612271815-dkts (Docket review). Earlier: t-202612271800-kprm (permit steps, done).",
-  "lastHeard": "2026-12-27T19:30:00Z"
+  "lastHeard": "2026-12-27T20:00:00Z"
 }

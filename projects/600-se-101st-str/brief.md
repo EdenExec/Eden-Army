@@ -84,6 +84,6 @@ cover: false
 ## Kev's answers, 27 Dec 2026
 
 - Family lives in Idaho part time; this house is its Washington crash pad and an STR between stays (not Florida).
-- Title: Allison Williams and Kevin Williams.
-- Channel: Vrbo only, no Airbnb.
+- Title: Allyson Williams and Kevin Williams, bought while married (community property).
+- Channel: Vrbo plus word-of-mouth direct bookings; Airbnb only as a fallback if booking goals are missed.
 - No HOA; inside the City of Vancouver.
