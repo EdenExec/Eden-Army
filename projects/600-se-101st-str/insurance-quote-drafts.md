@@ -30,7 +30,7 @@ Subject: 600 SE 101st Ave, cover for family use plus short-term rental
 > 8. Does our umbrella still apply to the house once it is rented?
 > 9. Premium, deductible, and confirmation our mortgage lender stays named as mortgagee.
 >
-> Also, is Hayley West someone on your team who handles this kind of cover? Happy to loop her in.
+
 >
 > Thanks, Kev
 
@@ -38,7 +38,7 @@ Subject: 600 SE 101st Ave, cover for family use plus short-term rental
 
 Subject: Quote request: short-term rental plus family use, Vancouver WA
 
-> Hi Hayley, Jason Vombaur [or: a friend] mentioned you might help with short-term rental cover. We own a house at 600 SE 101st Ave, Vancouver WA, that we use ourselves when we are in Washington (we live part time in Boise) and plan to rent to guests for under 30 nights at a time, through Vrbo and direct bookings, from early 2027, with a local co-host. Could you quote one policy that covers both family stays and guest stays, including:
+> Hi Hayley, I am looking for a second quote on short-term rental cover. We own a house at 600 SE 101st Ave, Vancouver WA, that we use ourselves when we are in Washington (we live part time in Boise) and plan to rent to guests for under 30 nights at a time, through Vrbo and direct bookings, from early 2027, with a local co-host. Could you quote one policy that covers both family stays and guest stays, including:
 > 1. $1,000,000 primary liability, aggregate not less than $1,000,000, on the policy itself, for every stay however booked (required by RCW 64.37.050 and the City of Vancouver permit, which needs a copy of the policy).
 > 2. Dwelling, guest damage, theft by guests and lost rental income.
 > 3. Our own belongings and personal liability during family stays, and a locked owner's closet during guest stays.
@@ -53,6 +53,6 @@ Subject: Quote request: short-term rental plus family use, Vancouver WA
 
 | Item | Who |
 |---|---|
-| Who Hayley is (Jason's office, another agency, a referral) and her email; Draft 2's first line changes with the answer | Kev |
+| Hayley is at a different company (Kev, 27 Dec): need her company and email | Kev |
 | Jason's address: copy from Kev's own Gmail thread with him at send time | Kev or Radar |
 | Old QC items 2026-12-27-e983de and 2026-12-27-f30760 are superseded by the items for these drafts; reject them | Kev |
