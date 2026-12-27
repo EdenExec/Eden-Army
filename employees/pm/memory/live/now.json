@@ -1,7 +1,7 @@
 {
-  "task": "Eden Staffing schedule status 25 Dec 06:46 PT (ticket t-202612251422-spm1): no row changed status (4 of 28 Done, 23 Slipped, 1 open); ES-17 and AB-06 passed 24 Dec (A), proposed Mon 28 Dec (A); M1, M6, M7, M9 proposed Mon 28 Dec (A); nothing sent",
+  "task": "Eden Staffing schedule status 27 Dec 06:47 PT (ticket t-202612271420-spm1): no row changed (4 of 28 Done, 23 Slipped, 1 open); ES-17, AB-06, M1, M6, M7, M9 proposed Mon 28 Dec (A); nothing sent",
   "since": "2026-10-22T06:15:50Z",
   "state": "blocked",
-  "blockedOn": "Kev: before sundown today, else Mon 28 Dec: upload the Luis Plaud recording (ES-17) and pick name and mark (AB-06); yes or no on luis-call-note-draft.md (M9, ES-18); send Nick the trades-list note (nick-chase-draft.md); confirm owners and recovery dates incl. BL-08 and BL-09 (ES-01); answer the three open questions (ES-02); decide Docket's issues memo (AB-02); approve any attorney or broker spend (AB-03, ES-09)",
-  "updated": "2026-12-25T14:46:40Z"
+  "blockedOn": "Kev: Mon 28 Dec (A): upload the Luis Plaud recording (ES-17) and pick name and mark (AB-06); yes or no on luis-call-note-draft.md (M9, ES-18); send Nick the trades-list note (nick-chase-draft.md); confirm owners and recovery dates incl. BL-08 and BL-09 (ES-01); answer the three open questions (ES-02); decide Docket's issues memo (AB-02); approve any attorney or broker spend (AB-03, ES-09)",
+  "updated": "2026-12-27T14:47:33Z"
 }

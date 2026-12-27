@@ -1,8 +1,8 @@
 ---
 title: Eden Staffing · launch schedule
-subtitle: Next 30 days, admin and brand, before launch, before investors · 25 December 2026
+subtitle: Next 30 days, admin and brand, before launch, before investors · 27 December 2026
 author: Pam
-date: 2026-12-25
+date: 2026-12-27
 toc: false
 cover: false
 ---
@@ -11,7 +11,8 @@ cover: false
 
 ## Result
 
-- **Status as of Fri 25 Dec, 06:46 PT (sync-patrol ticket t-202612251422-spm1): NO ROW CHANGED STATUS. 4 of 28 rows Done (AB-01, AB-04, AB-05, ES-16), 23 Slipped, 1 open (ES-11, waiting on).** ES-17 (Luis Plaud upload) and AB-06 (name and mark pick) passed Thu 24 Dec (A) with nothing on file: proposed recovery Mon 28 Dec (A). Chases dated Thu 24 Dec are not on file as sent and move to Mon 28 Dec. No Thu 24 Dec Friday status is on file in the repo. Checked: git log since the 24 Dec status and the QC folders (nothing on this project). Not checked: email, texts, calendar, Drive, Notion, Plaud, the Office database. Nothing sent.
+- **Status as of Sun 27 Dec, 06:47 PT (sync-patrol ticket t-202612271420-spm1): NO ROW CHANGED. 4 of 28 rows Done (AB-01, AB-04, AB-05, ES-16), 23 Slipped, 1 open (ES-11, waiting on).** No project commit or QC item since the 25 Dec status. ES-17 and AB-06 stay proposed for tomorrow, Mon 28 Dec (A), with the M1, M6, M7 and M9 recoveries and the moved chases. Nothing sent.
+- Previous: **Status as of Fri 25 Dec, 06:46 PT (sync-patrol ticket t-202612251422-spm1): NO ROW CHANGED STATUS. 4 of 28 rows Done (AB-01, AB-04, AB-05, ES-16), 23 Slipped, 1 open (ES-11, waiting on).** ES-17 (Luis Plaud upload) and AB-06 (name and mark pick) passed Thu 24 Dec (A) with nothing on file: proposed recovery Mon 28 Dec (A). Chases dated Thu 24 Dec are not on file as sent and move to Mon 28 Dec. No Thu 24 Dec Friday status is on file in the repo. Checked: git log since the 24 Dec status and the QC folders (nothing on this project). Not checked: email, texts, calendar, Drive, Notion, Plaud, the Office database. Nothing sent.
 - Previous: **Status as of Thu 24 Dec, 06:46 PT (sync-patrol ticket t-202612241420-spm1): NO ROW MOVED. 4 of 28 rows Done (AB-01, AB-04, AB-05, ES-16), 23 Slipped, 1 open (ES-11, waiting on).** Due today (A), not yet missed: ES-17 (Luis Plaud upload), AB-06 (name and mark pick). Recovery dates are unchanged and none is confirmed. Checked: git log and QC folders since the 23 Dec status (nothing on this project). Not checked: email, texts, calendar, Drive, Notion. Nothing sent.
 - Previous: **Status as of Wed 23 Dec, 06:47 PT (Wednesday chase pass, sync-patrol ticket t-202612231420-spm1): NO ROW MOVED; THE TUE 22 DEC DATES WERE MISSED. 4 of 28 rows Done (AB-01, AB-04, AB-05, ES-16), 23 Slipped, 1 open (ES-11, waiting on).** M1 to M8 are missed; M9 (Mon 28 Dec (A)) is at risk with no yes on the Luis note. Proposed recoveries, none confirmed: M1, M6, M7 Mon 28 Dec (A); M3 Fri 8 Jan (A); M2, M4 Fri 15 Jan (A); M5, M8 Fri 22 Jan (A). Newly Slipped: BL-01 to BL-07, BI-01, BI-02. BL-08 and BL-09 cannot hold (Fri 8 and Fri 15 Jan, ahead of the quotes): proposed Fri 12 Feb and Fri 19 Feb 2027 (A). Checked: git log since 22 Dec 08:49 PT (nothing on this project) and the QC folders (no Eden Staffing item). Not checked, no connector in this session: Gmail, Superhuman, Calendar, Kev's plan doc, Drive, Notion, Plaud; nor the Office database. Nothing sent.
 - Previous: **Status as of Tue 22 Dec, 08:47 PT (sync-patrol ticket t-202612221620-spm1): NO ROW MOVED. 4 of 28 rows Done (AB-01, AB-04, AB-05, ES-16), 23 Slipped, 1 open (ES-11, waiting on).** Due today (A): M1, M3, M5, M6, M7, M8. M9 (Luis intake call) is not due today: no Luis-note yes on file, proposed Mon 28 Dec (A). Recovery if today is not met: M1, M6, M7 Mon 28 Dec (A); M3 Fri 8 Jan 2027 (A); M5 and M8 Fri 22 Jan 2027 (A). M2 (quotes) cannot hold Mon 28 Dec, no request has gone out on file: proposed Fri 15 Jan 2027 (A). M4 had no recovery date: proposed Fri 15 Jan 2027 (A). BL-08 (Fri 8 Jan) and BL-09 (Fri 15 Jan) are at risk behind M2. Evidence checked: repo and QC folders only, nothing on this project since the 21 Dec refresh. Not checked: Gmail, Calendar, Kev's plan doc, Drive, Notion, Plaud, the Office database. The Luis and Nick drafts had past dates and were refreshed; neither is sent.
@@ -58,6 +59,8 @@ cover: false
 - **Source:** Kev's doc "Eden Staffing - Initial" (Google Doc `1e1KMIudOcvCG2baYmYGe-fIOMKoi43NkFLxPmR1gq7I`), read 22 Oct 2026. The doc's figures are planning estimates and stay in the doc.
 
 ## This week (week of 21 Dec)
+
+**Status as of Sun 27 Dec, 06:47 PT:** Sunday sync-patrol status. No row changed (4 of 28 Done, 23 Slipped, 1 open) and no date moved. Mon 28 Dec (A) is the Monday milestone set: ES-17, AB-06 and the chases moved to that day fall due then. Nothing sent.
 
 **Status as of Fri 25 Dec, 06:46 PT:** Christmas Day sync-patrol status. No row changed status (4 of 28 Done, 23 Slipped, 1 open). ES-17 and AB-06 passed Thu 24 Dec (A), proposed Mon 28 Dec (A). Nothing is chased today; open chases move to Mon 28 Dec. Sabbath from sunset today; nothing due Saturday.
 
@@ -296,3 +299,4 @@ Kev, 23 Oct: "We need to get prepared on the admin side. We need agreements, sta
 - 2026-12-23: Wednesday chase pass and sync-patrol status (ticket t-202612231420-spm1), 06:47 PT. Git log and QC folders checked; no new evidence, no row advanced. Slips: Tue 22 Dec (A) dates on M1 to M8 and their open rows, and BL-01 to BL-07; BI-01 and BI-02 (wait on ES-14); BL-08 (was Fri 8 Jan) and BL-09 (was Fri 15 Jan). Proposed recoveries (A) are on each row and back-scheduled from the milestone recoveries. Counts: 4 Done, 23 Slipped, 1 open (28 rows). Nick and Luis drafts unchanged. Nothing sent.
 - 2026-12-24: Sync-patrol status (ticket t-202612241420-spm1), 06:46 PT. Git log and QC folders checked; no new evidence, no row advanced, no date moved. Email, texts, calendar, Drive and Notion not checked. Counts: 4 Done, 23 Slipped, 1 open (28 rows); Before launch and Before investors rows unchanged. Nothing sent.
 - 2026-12-25: Sync-patrol status (ticket t-202612251422-spm1), 06:46 PT. Git log and QC folders checked; no new evidence, no row changed status. ES-17 and AB-06 passed Thu 24 Dec (A), proposed recovery Mon 28 Dec (A). Chases on ES-01, ES-02, ES-03, ES-06, ES-17, ES-18 and AB-02 moved to Mon 28 Dec. Email, texts, calendar, Drive, Notion and Plaud not checked. Counts: 4 Done, 23 Slipped, 1 open (28 rows); Before launch and Before investors statuses unchanged. Nothing sent.
+- 2026-12-27: Sync-patrol status (ticket t-202612271420-spm1), 06:47 PT. Git log since 25 Dec and QC folders checked: no commit to this project and no QC item naming it; no row changed, no date moved. Email, texts, calendar, Drive, Notion and Plaud not checked. Counts: 4 Done, 23 Slipped, 1 open (28 rows). Nothing sent.
