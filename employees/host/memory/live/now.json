@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-24T14:46:00Z",
-  "on": "Thu 24 Dec 2026 sync patrol (t-202612241420-shst): status from repo files only; inbox, Superhuman, Gmail and calendar not checked. No new Jenny draft found since 20 Dec. Nothing sent, booked, spent or published. Not committed.",
+  "updated": "2026-12-27T22:46:36Z",
+  "on": "Sun 27 Dec 2026: read Hawk's weekly runway only (t-202612272120-hwrw); inbox, Superhuman, Gmail and calendar not checked. Nothing sent, booked, spent or published. Not committed.",
   "doc": "employees/host/drafts/2026-12-14-noah-carmel-lead-sheets.md",
-  "ticket": "t-202612241420-shst",
+  "ticket": "t-202612272120-hwrw",
   "waitingOnKev": [
     "Noah email (drafted for Mon 14 Dec): no send recorded in this file; confirm sent or drop",
     "Brian Skenandore reply: pick seat-fit option (A/B/C) and data center option (1/2), then paste into Superhuman Drafts",
@@ -34,10 +34,10 @@
     "2026-10-27-ea8985"
   ],
   "runway": {
-    "ticket": "t-202612202120-hwrw",
-    "png": "projects/lookahead/runway-block/weekly/2026-12-20.png",
-    "json": "projects/lookahead/runway-block/weekly/2026-12-20.json",
-    "received": "Runway 20 Dec to 13 Feb read. No changes; dropped 15 Dec C12 Forum (past). Comms prep: holiday out-of-office wording only if Kev asks; personal-date notes are Kev's own, nothing drafted. Break travel (15 to 31 Dec) still unset: research only on Kev's say via Radar. Open decisions: none. Nothing sent, booked or published. Not committed."
+    "ticket": "t-202612272120-hwrw",
+    "png": "projects/lookahead/runway-block/weekly/2026-12-27.png",
+    "json": "projects/lookahead/runway-block/weekly/2026-12-27.json",
+    "received": "Runway 27 Dec to 20 Feb read. No changes; dropped 20 Dec Family and 25 Dec Christmas (past). 7 dates, 1 tentative (7 Jan Family). Comms prep: Luis' birthday today (27 Dec) and Chris Catalano's (7 Jan) are personal notes for Kev to send himself, nothing drafted; holiday out-of-office wording only if Kev asks; C12 Forum 19 Jan prep pack is Jethro's. Travel: none implied beyond the unset break research (ends 31 Dec), only on Kev's say via Radar. Open decisions: none. Nothing sent, booked or published. Not committed."
   },
   "status": "24 Dec: desk check-in only, no new work. Older asks still open in this file; some are past their dates (see waitingOnKev).",
   "due": [
@@ -45,8 +45,9 @@
     "Christmas-break travel research (15 to 31 Dec): window is mostly past and nothing is recorded as set; only on Kev's say via Radar",
     "Next live session: inbox sweep, drafts into Superhuman only"
   ],
-  "updatedAt": "2026-12-24T14:46:00Z",
+  "updatedAt": "2026-12-27T22:46:36Z",
   "recent": [
+    "27 Dec: read Hawk's weekly runway, no action (t-202612272120-hwrw)",
     "24 Dec: sync patrol check-in, status only (t-202612241420-shst)",
     "20 Dec: read Hawk's weekly runway, no action (t-202612202120-hwrw)",
     "20 Dec: sync patrol check-in, status only (t-202612200620-shst)",
