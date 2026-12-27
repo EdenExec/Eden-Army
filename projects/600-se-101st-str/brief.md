@@ -80,3 +80,10 @@ cover: false
 
 - Keys never books, signs, lists publicly, spends or contacts a vendor, insurer, HOA, city office, platform or guest. Every spend, send and publish goes through `npm run qc -- submit keys ...`.
 - KDTW Group, kept apart from Eden's books. No family personal data beyond the address and house facts.
+
+## Kev's answers, 27 Dec 2026
+
+- Family lives in Idaho part time; this house is its Washington crash pad and an STR between stays (not Florida).
+- Title: Allison Williams and Kevin Williams.
+- Channel: Vrbo only, no Airbnb.
+- No HOA; inside the City of Vancouver.
