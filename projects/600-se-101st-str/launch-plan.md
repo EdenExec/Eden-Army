@@ -39,7 +39,7 @@ cover: false
 
 ## Permit, tax and insurance (re-read from primary sources 22 October 2026)
 
-**Result: the City permit is open to us.** The adopted code has no owner-occupancy rule, so the family living in Florida does not block it. The 870-permit cap and the insurance proof are the two items left for Docket.
+**Result: the City permit is open to us.** The adopted code has no owner-occupancy rule, so the family living part time in Idaho (Kev, 27 Dec 2026: not Florida; the house stays its Washington crash pad) does not block it. The 870-permit cap and the insurance proof are the two items left for Docket.
 
 **Jurisdiction: inside the City of Vancouver (LIKELY, strong).** The City's own [city-limits layer](https://gis.cityofvancouver.us/arcgis/rest/services/common/AdminBoundaries/MapServer/17) returns "Vancouver, Incorporated" at the address (Census and OpenStreetMap geocodes; 25 of 25 test points within about 350 m), read 22 Oct 2026.
 

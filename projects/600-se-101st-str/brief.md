@@ -12,7 +12,7 @@ cover: false
 
 ## Executive summary
 
-- **Goal:** 600 SE 101st Ave, Vancouver, WA 98664 is legal, insured, furnished and listed as a short-term rental, earning more than it costs, with a local team running it while the family lives in Florida.
+- **Goal:** 600 SE 101st Ave, Vancouver, WA 98664 is legal, insured, furnished and listed as a short-term rental, earning more than it costs, with a local team running it while the family lives part time in Idaho; the family keeps it as its crash pad whenever it is back in Washington (Kev, 27 Dec 2026).
 - **Owner:** Keys does the research, expense tracking and back-end work; Kev decides, signs and approves every spend, send and publish.
 - **First gate:** confirm the jurisdiction and whether Vancouver lets a whole home be rented when the owner lives elsewhere. Nothing is bought until that answer is SETTLED and Docket has reviewed it.
 

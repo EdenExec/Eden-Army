@@ -1,10 +1,10 @@
 {
-  "task": "Holding for Kev's go. Done: Vancouver permit, licence, tax and insurance rules read from primary sources on 22 Oct and in the launch plan (not re-read since). Next: Docket review of permit and insurance, then Tally gate on the pro forma.",
-  "since": "2026-10-21T20:37:38Z",
-  "state": "idle",
-  "blockedOn": "Kev: yes to start the Docket review and yes to an insurer quote request; Docket's 23 Oct questions on title and the deed of trust. Nothing sent.",
-  "updated": "2026-12-25T06:46:27-08:00",
-  "note": "Check-in Fri 25 Dec (Pacific, ticket t-202612251422-skey): no project work since the 21 Dec check-in; nothing sent, spent, listed, booked or contacted. Waits on Kev: (1) yes to the Docket review of permit and insurance; (2) yes to an insurer quote request; (3) Docket's 23 Oct brief: who is on title, how to get the deed of trust, and keeping title unchanged for now. Correction: earlier notes called (1) and (2) queued; no QC item for either is on file. Still open for Keys: Tally numbers gate on the pro forma, go-live checklist, listing drafts (never live). Schedule: the mid-January 2027 launch in the plan is at risk, since setup work planned from early November has no approval on file; plan not yet re-dated. Ledger: forecast rows dated 9 Nov to 21 Dec are past due with no actuals recorded; rows dated 28, 30 and 31 Dec are next, and the forecast ends there. Recommendation: say yes to (1) and (2) and answer (3); silence leaves the launch parked. Not verified: Drive, Gmail, Notion and chat for any answer from Kev; current rules and fees, including 1 Jan 2027 changes.",
-  "ticket": "t-202612251422-skey: sync patrol 25 Dec, check-in recorded. Earlier: t-202612211830-skey (21 Dec); t-202612171820-skey (17 Dec); t-202612131620-skey (13 Dec).",
-  "lastHeard": "2026-12-25T06:46:27-08:00"
+  "task": "Docket review running (Kev's yes, 27 Dec). Florida corrected to Idaho part time plus Vancouver crash pad across Keys files. Next: insurance quote request to American Family (Jason Vombaur) as a QC item once Docket's question list lands; re-run pro forma with blocked family nights.",
+  "since": "2026-12-27T18:15:00Z",
+  "state": "working",
+  "blockedOn": "Kev: approve the insurer quote request (QC, coming); Docket's 23 Oct title and deed-of-trust questions; who Haley West is (same agency as Jason?).",
+  "updated": "2026-12-27T18:35:00Z",
+  "note": "27 Dec session: Kev corrected the plan, not moving to Florida; family in Idaho part time, house is its Washington crash pad and an STR between stays. Kev said yes to the Docket review (ticket t-202612271815-dkts). Kev suggested asking Jason Vombaur (American Family, the family's personal and homeowner insurer) and possibly Haley West about STR cover. Radar and Tally told by ticket. Nothing sent, spent, listed, booked or contacted.",
+  "ticket": "t-202612271815-kfix (Florida correction), t-202612271815-kins (insurance), t-202612271815-dkts (Docket review). Earlier: t-202612271800-kprm (permit steps, done).",
+  "lastHeard": "2026-12-27T18:15:00Z"
 }
