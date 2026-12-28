@@ -8,7 +8,7 @@ The question this answers: is the house covered and allowed to be rented by the 
 2. **The state minimum.** RCW 64.37.050: primary liability cover of at least $1,000,000 for the dwelling, or every stay booked through a platform that provides equal or greater primary liability cover. Platform host protections (Airbnb AirCover, VRBO's liability programme) are not the same as a policy; record what each says and when it applies.
 3. **Options to compare.** A landlord or short-term rental policy (dwelling, contents, liability, loss of rental income), an endorsement on the current policy, or a specialist STR insurer. For each: what it covers, limits, deductible, exclusions (damage by guests, pets, hot tubs, pools), annual premium, and whether it is primary.
 4. **The mortgage.** Lenders usually require the right insurance and may restrict a change of use. The deed of trust clause goes to Docket.
-5. **Vacancy and absence.** With the family in Florida, check vacancy clauses, winterisation requirements and the local contact the insurer expects.
+5. **Vacancy and absence.** With the family in Idaho between crash-pad stays, check owner personal-use wording, vacancy clauses, winterisation requirements and the local contact the insurer expects.
 
 Getting a quote means contacting an agent or insurer: that is a `send_message` QC item with the exact request text. You never bind, buy or cancel a policy.
 

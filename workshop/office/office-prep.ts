@@ -96,6 +96,13 @@ function syncFlags(dump: string): string[] {
   return flags;
 }
 
+/** True when a bench or meta/crelate write carries an older asOf than the document already live, so pushing it would move the page back in time. */
+export function olderThanLive(w: { op: string; collection: string; doc_id: string; data?: unknown }, live: unknown): boolean {
+  if (w.op !== "set" || !(w.collection === "benches" || (w.collection === "meta" && w.doc_id === "crelate"))) return false;
+  const at = (d: unknown) => Date.parse(String((d as { asOf?: unknown } | undefined)?.asOf ?? ""));
+  return at(w.data) < at(live);                                              // NaN on either side compares false: write as before
+}
+
 function prepOut(outbox: string, dump: string, dest: string): void {
   const keep = new Set(collections(dump).filter((c) => !READ_ONLY[c]));
   const existing = existsSync(join(dump, "existing.json")) ? readJson<Record<string, unknown>>(join(dump, "existing.json")) : {};
@@ -113,8 +120,11 @@ function prepOut(outbox: string, dump: string, dest: string): void {
     return held.includes("sync-inbox-") && w.op === "set" && w.collection === "agents" && w.doc_id === "host" && prior && w.data
       ? { ...w, data: { ...(w.data as object), light: prior.light, counts: prior.counts } } : w;
   };
+  // A failed Crelate pull falls back to the repo's board file, which can be days old: never write that over a newer document (Q, 27 Dec 2026).
+  const behind = all.filter((w) => olderThanLive(w, (existing as Record<string, { data?: unknown }>)[`${w.collection}/${w.doc_id}`]?.data));
+  if (behind.length) console.warn(`Kept the live copy of ${behind.map((w) => `${w.collection}/${w.doc_id}`).join(", ")}: this run's source is older.`);
   // A set on a document we hold no version for is safe only if the document is new; skip existing-but-unversioned ones.
-  const writes = all.filter((w) => keep.has(w.collection) && !untouched(w) && (w.if_version !== undefined || !existsSync(join(dump, w.collection, `${w.doc_id}.json`)))).map(keepLight);
+  const writes = all.filter((w) => keep.has(w.collection) && !untouched(w) && !behind.includes(w) && (w.if_version !== undefined || !existsSync(join(dump, w.collection, `${w.doc_id}.json`)))).map(keepLight);
   mkdirSync(join(dest, "docs"), { recursive: true });
   const out = writes.map((w) => {
     if (w.op === "delete") return { op: w.op, collection: w.collection, doc_id: w.doc_id, if_version: w.if_version };

@@ -1,0 +1,1 @@
+- 2026-12-27: 2026-12-27: Kev said yes to the Docket review of permit and insurance (ticket t-202612271815-dkts).
