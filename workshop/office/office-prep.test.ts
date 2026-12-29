@@ -154,6 +154,12 @@ describe("a failed pull never moves a bench back in time", () => {
     assert.equal(olderThanLive(w("benches", "recruiting"), live), false);
     assert.equal(olderThanLive(w("agents", "dean", old), live), false);
   });
+  test("a source that aged past its window still goes through; an older source is held", () => {
+    const src = "2026-12-28T14:49:30.000Z", shown = { asOf: "2026-12-29T14:49:17.608Z", sourceAsOf: src };
+    const aged = (sourceAsOf: string) => ({ op: "set", collection: "benches", doc_id: "projects", data: { asOf: sourceAsOf, sourceAsOf } });
+    assert.equal(olderThanLive(aged(src), shown), false);
+    assert.equal(olderThanLive(aged(old), shown), true);
+  });
   test("run through `out`: the older bench is dropped and the newer one is kept", () => {
     const d = dump(), outbox = mkdtempSync(join(tmpdir(), "outbox-")), dest = mkdtempSync(join(tmpdir(), "dest-"));
     mkdirSync(join(d, "benches"));
