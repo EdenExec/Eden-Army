@@ -27,7 +27,7 @@ Greg calls the full job the 360 Degree Recruiting Desk and splits it into six pi
 - Client process management (customer service like a great rental car counter). Keeping the hiring authority informed and never going dark. At Eden: weekly updates, the review pack, scheduling FTIs, debriefs.
 - Candidate process management (the psychologist). Reading motivation and managing a candidate from screen to start. At Eden: CLAMPS, the screen, interview prep, the lockdown call, resignation to day 90.
 - Recruiting (the storyteller, Morgan Freeman's narrator). Telling the client's story well on the phone. At Eden: the RP.
-- Research (a PhD in everything). Building lists and knowing the market. At Eden: depth charts, the Name Game, Scout's lists, the news sweep.
+- Research (a PhD in everything). Building lists and knowing the market. At Eden: depth charts, the Name Game, the research team's lists, the news sweep.
 - Admin details (the robot secretary). Packets, postings, data entry. At Eden: submittal packets, Crelate hygiene, job descriptions.
 
 Greg's point: the odds of finding one person who is truly excellent at all six are somewhere between one in a hundred and one in a thousand. Plan your pod as if you will never find that person, and be glad when you do.
@@ -67,7 +67,7 @@ Greg builds the team in stages, starting with a highly successful full-desk pers
 
 Two things to notice. First, the leader never stops doing new client development. Second, people can leapfrog roles: a strong Project Coordinator may become a Senior Recruiter, and a strong SDR may grow into an Account Manager.
 
-Eden's version: the pod leader is the full-desk person. Research is shared through Scout's lists, the Lead Log and intern-ops; first-year recruiters in Levels 2 and 3 are Greg's Project Coordinators; lead-generation operations (5.4) are the SDR function; Level 4 recruiters are the Senior Recruiters and Account Managers. Kev decides when a pod adds a seat, and Nick owns the operating standard.
+Eden's version: the pod leader is the full-desk person. Research is shared through the research team's lists, the Lead Log and intern-ops; first-year recruiters in Levels 2 and 3 are Greg's Project Coordinators; lead-generation operations (5.4) are the SDR function; Level 4 recruiters are the Senior Recruiters and Account Managers. Leadership decides when a pod adds a seat, and leadership owns the operating standard.
 
 ## The bridge between sales and recruiting
 
@@ -85,7 +85,7 @@ Then close the loop on the must-dos. Greg reads back the top six things he heard
 2. Client process management: service the hiring authority (Eden: weekly updates, review pack, never go dark).
 3. Candidate process management: manage motivation from screen to start (Eden: CLAMPS, lockdown call).
 4. Recruiting: tell the client's story on the phone (Eden: the RP).
-5. Research: lists and market knowledge (Eden: depth chart, Name Game, Scout's lists, news sweep).
+5. Research: lists and market knowledge (Eden: depth chart, Name Game, the research team's lists, news sweep).
 6. Admin details: packets, postings, data (Eden: submittal packet, Crelate hygiene).
 
 ### NLE's five recruiting personalities
@@ -130,11 +130,11 @@ Then close the loop on the must-dos. Greg reads back the top six things he heard
 ## The Eden take
 
 - Greg's top six becomes Eden's 7 to 10 must-dos, and the read-back becomes the cover page on every submittal packet.
-- The full-desk person who needs help is the pod leader. They keep a Level 4 desk while leading, the same way a new operations lead keeps their desk while seasoning in under Nick.
-- Research and admin at Eden are shared services first: Scout's lists, the Lead Log, intern-ops and Claude workflows (4.7). Hire a person only when those are full.
+- The full-desk person who needs help is the pod leader. They keep a Level 4 desk while leading, the same way a new operations lead keeps their desk while seasoning in under leadership.
+- Research and admin at Eden are shared services first: the research team's lists, the Lead Log, intern-ops and Claude workflows (4.7). Hire a person only when those are full.
 - Use 20 RPs a day, on track by noon, as the test of whether a caller is being kept on the phone. Greg's two hours of research per hour of calls is NLE's benchmark.
 - Seven Pillars tie-in: Winning means clarity and strategy. You cannot win a pod you have not mapped.
-- Kev decides when a pod adds a seat; Nick owns the standard for how the work is split.
+- Leadership decides when a pod adds a seat; leadership owns the standard for how the work is split.
 
 ## Pitfalls
 
@@ -147,14 +147,14 @@ Then close the loop on the must-dos. Greg reads back the top six things he heard
 
 ## Drill: Map your pod on the 360 desk
 
-1. List every person in your pod, including yourself, and the shared services you use (Scout, interns, Claude workflows).
+1. List every person in your pod, including yourself, and the shared services you use (the research team, interns, Claude workflows).
 2. For each of the six pieces of the 360 desk, write who does it today and roughly how many hours a week it takes.
 3. Label each person with the NLE personality that fits best. Be honest about yourself.
 4. Circle the piece with the most hours and the least fit. That is your first hand-off.
-5. Write one sentence on how you would hand it off this quarter: a shared service, a process change, or a case to Kev for a seat.
+5. Write one sentence on how you would hand it off this quarter: a shared service, a process change, or a case to leadership for a seat.
 6. Run the pitch-back bridge on your next new JO and note what the hiring authority changed.
 
-**Proof:** A one-page pod map (six pieces, names, hours, personalities) plus the hiring authority's edits from one pitch-back, reviewed with Nick.
+**Proof:** A one-page pod map (six pieces, names, hours, personalities) plus the hiring authority's edits from one pitch-back, reviewed with leadership.
 
 ## Practice conversation
 
@@ -164,15 +164,15 @@ Then close the loop on the must-dos. Greg reads back the top six things he heard
 
 **Who Claude plays:** Jordan (made up), Level 4 recruiter in a Vancouver pod, three years in, excellent on the phone, a Story-Teller who hates list-building and formatting packets. Frustrated, a little defensive. Hidden: she spends about three hours a day on research and admin, and she would stay if she felt someone saw the problem. She will mention the competitor's calls but will not bring up pay unless pushed.
 
-**Your goal:** Use the 360 desk to find where her hours go, agree one hand-off this week, and agree how she gets back on track for 20 RPs by noon and an on-time scorecard, without promising anything about pay or a new hire that only Kev can decide.
+**Your goal:** Use the 360 desk to find where her hours go, agree one hand-off this week, and agree how she gets back on track for 20 RPs by noon and an on-time scorecard, without promising anything about pay or a new hire that only leadership can decide.
 
 **You are scored on:**
 
 - Asks questions before offering a fix, and listens for where the hours really go
 - Names the pieces of the 360 desk she is doing that are not recruiting
-- Agrees one concrete hand-off (Scout's lists, intern-ops, a Claude workflow) with a date
+- Agrees one concrete hand-off (the research team's lists, intern-ops, a Claude workflow) with a date
 - Addresses the missed scorecard directly and kindly, with radical candor
-- Does not discuss or promise compensation; routes any pay question to Kev
+- Does not discuss or promise compensation; routes any pay question to leadership
 - Does not ask about her personal life, health or family
 - Ends with a written next step and a check-in time
 
@@ -226,13 +226,13 @@ Then close the loop on the must-dos. Greg reads back the top six things he heard
 - Run this as the opening session of the leadership series. Draw the 360 desk on a whiteboard and have each pod leader put names on it live.
 - Ask the room which personality they are. Most pod leaders will say Persuader or Story-Teller. Ask who in their pod is the Inquisitor and the Data Miner; the silence is the lesson.
 - Demonstrate the pitch-back yourself: take a real (anonymised) JO from this month and pitch it to a pod leader playing the VP of Ops.
-- Tie to the operations lead's seasoning path in the arc: they keep a Level 4 desk while shadowing Nick, which is exactly Greg's full-desk person who needs help.
-- Keep money out of the room. If someone asks what a seat costs or what anyone earns, say that is Kev's conversation.
+- Tie to the operations lead's seasoning path in the arc: they keep a Level 4 desk while shadowing leadership, which is exactly Greg's full-desk person who needs help.
+- Keep money out of the room. If someone asks what a seat costs or what anyone earns, say that is leadership's conversation.
 - Time: 10 minutes on the 360 desk and personalities, 10 on the math and growth stages, 10 on the pitch-back demo, 5 to start the drill.
 
-## Flags for Kev, Nick, Docket and counsel
+## Flags for leadership, legal review and counsel
 
-- Kev decision: how Greg's roles (Researcher, Project Coordinator, SDR, Account Manager) map onto Eden titles and pods. This lesson proposes a mapping; Kev and Nick confirm it.
+- Leadership decision: how Greg's roles (Researcher, Project Coordinator, SDR, Account Manager) map onto Eden titles and pods. This lesson proposes a mapping; leadership confirms it.
 - Greg's handout shows revenue totals for each team stage. They are left out on purpose; Eden does not teach team revenue or anyone's pay in training.
 - Greg's research-to-calls ratio and call loads are 2021 NLE benchmarks, not Eden standards. Eden's standard is 20 RPs a day, 100 a week.
-- Shared services named here (Scout, intern-ops, the Lead Log) should be checked against what each pod can actually use today.
+- Shared services named here (the research team, intern-ops, the Lead Log) should be checked against what each pod can actually use today.

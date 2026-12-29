@@ -28,7 +28,7 @@ Greg breaks recruiting into three separate steps.
 - Reasons other than money that motivate them to pursue the opportunity.
 - They would accept an offer in the heart of the company's stated salary range.
 
-**Eden take:** the first control point becomes Eden's must-dos. Every must-do is matched with evidence or flagged to the owner recruiter and Kev, never stretched. The second is the CLAMPS read. The third is the candidate's stated expectation for this role, confirmed on the screen. Since you can't control step 2, give the person everything they need to decide well: facts, details and something they can show at home.
+**Eden take:** the first control point becomes Eden's must-dos. Every must-do is matched with evidence or flagged to the owner recruiter and your pod leader, never stretched. The second is the CLAMPS read. The third is the candidate's stated expectation for this role, confirmed on the screen. Since you can't control step 2, give the person everything they need to decide well: facts, details and something they can show at home.
 
 ## 2. What attracts a candidate: Greg's prime motivators, mapped to CLAMPS
 
@@ -195,7 +195,7 @@ Greg's line for what good recruiters are: the client's "professional friends-of-
 
 ## Eden take
 
-- Greg's 85% skills match becomes Eden's must-dos: each one matched with evidence or flagged to the owner recruiter and Kev, never stretched.
+- Greg's 85% skills match becomes Eden's must-dos: each one matched with evidence or flagged to the owner recruiter and your pod leader, never stretched.
 - Greg's five motivators fit inside CLAMPS. Score it on the screen and reflect the top two back on every call.
 - The background profile in the attraction-based description is the must-dos, in the client's order.
 - No compensation hype. Give a real range where the client allows it, and follow state pay-transparency law on any published posting.
@@ -265,7 +265,7 @@ Greg's line for what good recruiters are: the client's "professional friends-of-
    - *Answer: A. If you can't role-play it, at least confirm the must-dos and range in writing before you dial.*
 7. Greg's Power Close states a mission of five of six must-haves. What is Eden's bar?
    - A. Five of six is fine
-   - B. Every must-do matched with evidence or flagged to the owner recruiter and Kev
+   - B. Every must-do matched with evidence or flagged to the owner recruiter and your pod leader
    - C. Half of the must-dos
    - D. Whatever the client accepts
    - *Answer: B. Eden never stretches a must-do. A gap is flagged, not hidden.*
@@ -280,7 +280,7 @@ Greg's line for what good recruiters are: the client's "professional friends-of-
 
 - **Greg's real recruiting cycle:** Attraction, establish interest (12 to 72 hours, zero control), qualify.
 - **The three critical control points:** 85% skills match; motivated by more than money; would accept an offer in the heart of the range.
-- **Eden's version of the 85% match:** Every must-do matched with evidence or flagged to the owner recruiter and Kev, never stretched.
+- **Eden's version of the 85% match:** Every must-do matched with evidence or flagged to the owner recruiter and your pod leader, never stretched.
 - **Greg's five prime motivators:** Quality of life, ego and responsibility, advancement, location, money.
 - **CLAMPS:** Location, Advancement, Money, People, Security, each scored 0 to 5.
 - **Why keep reinforcing the non-money motivators?:** At offer, money is the only one they can measure, so it takes over unless the others stay in front of them.
@@ -324,7 +324,7 @@ Greg's line for what good recruiters are: the client's "professional friends-of-
 ## Flags
 
 - Family assumptions: Greg's handout says most candidates are 25 to 50, married with children, and builds the community pitch around "how will this affect my kids". Eden doesn't assume or ask. This lesson teaches offering community facts to everyone and Eden's two household questions.
-- Pay transparency: Greg's "exceptional compensation" lines would not meet pay-range disclosure rules for published postings in some states (Washington, for one). Check with Docket and counsel which rules apply in each state Eden posts in, and when an RP description counts as a posting.
+- Pay transparency: Greg's "exceptional compensation" lines would not meet pay-range disclosure rules for published postings in some states (Washington, for one). Check with legal review and counsel which rules apply in each state Eden posts in, and when an RP description counts as a posting.
 - Five of six must-haves (NLE's Power Close) versus Eden's every must-do matched or flagged. Taught as NLE's benchmark only.
 - Client names: naming the client in the RP depends on the JO's confidentiality. Discreet searches stay unnamed until the screen.
-- Kev or Nick decision: whether the pitch-back becomes a standard step after every new JO, and who on the pod delivers it when the owner recruiter isn't leading the search.
+- Leadership decision: whether the pitch-back becomes a standard step after every new JO, and who on the pod delivers it when the owner recruiter isn't leading the search.

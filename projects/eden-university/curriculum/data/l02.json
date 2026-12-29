@@ -15,7 +15,7 @@
   ],
   "minutes": 35,
   "summary": "You will know the five traits Greg looks for in a recruiter hire, the three soft skills to test, and a staged interview process that lets weak fits opt out before you invest in them. You will be able to run your part of an Eden hiring class interview loop lawfully and consistently, and avoid the classic mis-hire.",
-  "why": "Eden hires in classes: two to five people starting the same Monday, no more than one class every six to eight weeks. Every seat in a class is weeks of Kev's and Nick's time, and the operations lead's, through Levels 0 to 2. A mis-hire costs that time, the class's momentum and real money. Greg's method makes the interview do the filtering, so the people who arrive on Monday already know what the job is and chose it anyway.",
+  "why": "Eden hires in classes: two to five people starting the same Monday, no more than one class every six to eight weeks. Every seat in a class is weeks of leadership's time and the operations lead's, through Levels 0 to 2. A mis-hire costs that time, the class's momentum and real money. Greg's method makes the interview do the filtering, so the people who arrive on Monday already know what the job is and chose it anyway.",
   "sections": [
     {
       "h": "Five traits to look for",
@@ -31,7 +31,7 @@
     },
     {
       "h": "Prepare your team to interview",
-      "body": "When your pod members meet a candidate, they are selling Eden whether they mean to or not. Greg's advice is to coach them beforehand. Ask them to talk specifically about the leadership they get, the small unexpected ways the firm recognises people, and above all whether they feel appreciated. If your team cannot say those things honestly, that is a pod problem to fix before the class arrives.\n\nAt Eden, a team member who meets a class candidate should be able to explain the arc in a sentence (GPS, 10-5-3-1, Level 2 with Nick and the operations lead, then Wednesday Headhunter Training), describe a normal day with Power Hours, and say what the Friday scorecard is and why it helps. Give them a short, consistent set of questions so every candidate is assessed on the same things."
+      "body": "When your pod members meet a candidate, they are selling Eden whether they mean to or not. Greg's advice is to coach them beforehand. Ask them to talk specifically about the leadership they get, the small unexpected ways the firm recognises people, and above all whether they feel appreciated. If your team cannot say those things honestly, that is a pod problem to fix before the class arrives.\n\nAt Eden, a team member who meets a class candidate should be able to explain the arc in a sentence (GPS, 10-5-3-1, Level 2 with the trainer and the operations lead, then Wednesday Headhunter Training), describe a normal day with Power Hours, and say what the Friday scorecard is and why it helps. Give them a short, consistent set of questions so every candidate is assessed on the same things."
     },
     {
       "h": "Setting honest expectations",
@@ -84,14 +84,14 @@
     },
     {
       "situation": "A candidate asks what they will earn",
-      "line": "I'll walk you through how the role is paid and how commission works as a process, and Kev will go through the offer itself. What I can tell you is that year one is about building skill and inventory, and the people who do the activity build from there."
+      "line": "I'll walk you through how the role is paid and how commission works as a process, and someone from leadership will go through the offer itself. What I can tell you is that year one is about building skill and inventory, and the people who do the activity build from there."
     }
   ],
   "eden_take": [
     "Hire in classes. Run the interview loop for the whole class together so every candidate faces the same questions and exercises.",
     "Add an industry background to Greg's favourite profiles. Someone who has done the work earns a candidate's trust fast.",
     "Make the Name Gathering exercise match the desk: ten companies in its niche, find the people in one role.",
-    "Week 0 is with Kev. The pod leader's job in hiring is the phone screen, the team meeting and the exercise, not the offer.",
+    "Week 0 is with the trainer. The pod leader's job in hiring is the phone screen, the team meeting and the exercise, not the offer.",
     "We never ask about household income, partners, children, age, health or religion, and we never record them.",
     "Seven Pillars tie-in: Righteousness and Transparency. Tell candidates the truth about the job so the right ones choose it."
   ],
@@ -110,9 +110,9 @@
       "Write one question for each of the Big 3 soft skills and one each for emotional intelligence and motivation.",
       "Build a Name Gathering exercise: ten real companies in your desk's niche in your market and the role to find. Time yourself doing it first.",
       "Write a three-line brief for pod members who meet candidates: leadership, recognition, appreciation, the arc in one sentence.",
-      "Send the kit to Nick, and to Docket for a legal check on the questions and any assessment."
+      "Send the kit to leadership, and to legal review for a legal check on the questions and any assessment."
     ],
-    "proof": "The interview kit (job description script, six questions, the timed exercise with your own time, and the team brief), with Nick's sign-off and Docket's note."
+    "proof": "The interview kit (job description script, six questions, the timed exercise with your own time, and the team brief), with leadership's sign-off and the note from legal review."
   },
   "quiz": [
     {
@@ -174,7 +174,7 @@
       "q": "A candidate asks what the top producer at Eden makes. What do you do?",
       "options": [
         "Give a rough figure to excite them",
-        "Explain how pay and commission work as a process and leave the offer to Kev",
+        "Explain how pay and commission work as a process and leave the offer to leadership",
         "Tell them to ask the top producer",
         "Show them last year's commission report"
       ],
@@ -259,11 +259,11 @@
     ]
   },
   "flags": [
-    "Legal (Docket and counsel): the interview question set, any written assessment test (validity and disparate-impact risk), and any use of school transcripts must be checked before use.",
+    "Legal review and counsel: the interview question set, any written assessment test (validity and disparate-impact risk), and any use of school transcripts must be checked before use.",
     "Removed from Greg's handout: noting whether a hire is the primary household earner. Eden does not ask or record this.",
-    "Recruitment ads: Greg's sample ads target bartenders and college athletes and quote first-year earnings. Any Eden ad must be checked by counsel for non-discriminatory wording and for pay-range posting rules (Washington requires a range in postings for Vancouver roles; Idaho rules differ). Kev decides any earnings language.",
+    "Recruitment ads: Greg's sample ads target bartenders and college athletes and quote first-year earnings. Any Eden ad must be checked by counsel for non-discriminatory wording and for pay-range posting rules (Washington requires a range in postings for Vancouver roles; Idaho rules differ). Leadership decides any earnings language.",
     "Mis-hire cost and national billing averages are NLE's 2021 illustrations, not Eden data.",
-    "Kev decision: whether Eden adopts a formal assessment test for hiring classes, and which one.",
-    "Offers, pay and start terms are Kev's. Pod leaders do not discuss figures with applicants."
+    "Leadership decision: whether Eden adopts a formal assessment test for hiring classes, and which one.",
+    "Offers, pay and start terms are leadership's. Pod leaders do not discuss figures with applicants."
   ]
 }

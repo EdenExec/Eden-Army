@@ -33,7 +33,7 @@ Use these, and translate NLE's words into them.
 
 ### The numbers and the desk
 
-- **RP, the recruiting presentation:** a call to a candidate about an opportunity, logged in Crelate. The standard is 20 a day and 100 a week, on track by noon (Kev, 21 Dec 2026: the floor moved from 15 to 20).
+- **RP, the recruiting presentation:** a call to a candidate about an opportunity, logged in Crelate. The standard is 20 a day and 100 a week, on track by noon (Eden rule: the floor moved from 15 to 20).
 - **MP, the marketing presentation:** a call to a hiring authority about a candidate. NLE's "marketing call" and "MPC presentation" are MPs.
 - **MPC:** most placeable candidate, the same as NLE.
 - **Flip marketing:**
@@ -136,7 +136,8 @@ Proposed new chapters:
 
 ## How to adapt a lesson
 
-- **Core lessons are for any industry (Kev, 21 Dec 2026).** Eden University teaches search that works in every sector. Sector knowledge lives in separate **sector deep dives** (construction first), not in the core tracks.
+- **Leader-agnostic: never name an Eden person in teaching material.** Use the trainer, your pod leader, leadership, legal review (Kev, 29 Dec 2026).
+- **Core lessons are for any industry (Eden rule).** Eden University teaches search that works in every sector. Sector knowledge lives in separate **sector deep dives** (construction first), not in the core tracks.
   - Rotate examples across industries so no one sector dominates. Use a mix like:
     - a plant manager at a food manufacturer
     - a controller at a regional bank
@@ -153,7 +154,7 @@ Proposed new chapters:
 - **Use matching language for closing.** We match, we don't push. Closing means removing surprises and confirming fit, not pressure.
 - **Fees and terms.**
   - Teach the reasoning: contingent, retained, the rolling retainer, guarantees, payment terms.
-  - Say "Eden's standard terms; Kev and Nick set exceptions".
+  - Say "Eden's standard terms; leadership sets exceptions".
   - Don't print client-specific deals or anyone's pay.
 
 ### Ethics and law: Eden's lines
@@ -164,9 +165,9 @@ Proposed new chapters:
   - age, religion, health or pregnancy
   - salary history where state law bars it
 - **Ask instead:** "Is there anyone else involved in this decision?" and "What would need to be true at home for a move to work?"
-- **Background checks need written disclosure and authorisation (FCRA).** Anything legal is "check with Docket and counsel".
+- **Background checks need written disclosure and authorisation (FCRA).** Anything legal is "check with legal review and counsel".
 - **Recording a call:** check the state's consent rules first.
-- **Gatekeepers and getting names: be creative (Kev, 21 Dec 2026).** Don't be stuffy. Greg's front-desk plays (playing it curious or a little confused, "I need to get something to him", "his office asked me to call back", calling another department, the pattern interrupt) are fair game. Teach them with confidence and a light touch. Three hard lines still hold:
+- **Gatekeepers and getting names: be creative (Eden rule).** Don't be stuffy. Greg's front-desk plays (playing it curious or a little confused, "I need to get something to him", "his office asked me to call back", calling another department, the pattern interrupt) are fair game. Teach them with confidence and a light touch. Three hard lines still hold:
   - Never pretend to be a specific real person, a client or a government agency.
   - Never use a ruse to get personal or protected data: home addresses, pay records, health, IDs.
   - Never mislead a candidate or a client about the job, the client or a placement. Creativity is for getting through the front desk, not for the match.

@@ -217,10 +217,10 @@ Explain why it's in the client's interest to leave pay for later, rather than ju
 
 ## Flags
 
-- **NLE candidate script "I am currently receiving ($) annual salary"** coaches the candidate to volunteer pay history. Eden doesn't teach it; salary-history laws may apply to the client and to us. Docket and counsel to confirm.
+- **NLE candidate script "I am currently receiving ($) annual salary"** coaches the candidate to volunteer pay history. Eden doesn't teach it; salary-history laws may apply to the client and to us. Legal review and counsel to confirm.
 - **NLE client money script "You have a copy of his current compensation package"** conflicts with Eden's submittal (expectation only). Replaced.
 - **NLE attire checklist** is office-only and gendered ("Ladies, avoid open-toed shoes", nail polish, purses). Replaced with gender-neutral, setting-based guidance, including safety gear for plant, hospital or site tours.
-- **Greg's "passive candidates need to be SOLD as much as SCREENED"** is selling language; Eden teaches the same point as "show him why the role fits". Kev to confirm the wording.
+- **Greg's "passive candidates need to be SOLD as much as SCREENED"** is selling language; Eden teaches the same point as "show him why the role fits". Leadership to confirm the wording.
 - **Common ground:** keep it professional and job-related; don't use protected traits (religion, national origin, age) as rapport points.
 - **Personal situation in "has anything changed?":** ask about timing and anything affecting a move; don't probe family.
 - **Interviewer's direct contact details** in the confirmation email only with the client's agreement.

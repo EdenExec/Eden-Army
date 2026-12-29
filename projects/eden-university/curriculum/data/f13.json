@@ -29,7 +29,7 @@
     },
     {
       "h": "The Candidate Presentation Form: clear the air",
-      "body": "Answer in writing before the MP:\n- Which top three qualifications (must-dos) does the candidate match, with the fact behind each?\n- Why are they unsatisfied where they are?\n- How does this client solve that?\n- What is at least one reason you're unsure this is a perfect match?\n- How does their expectation fit the range?\n- Anything stopping a move within the timeframe?\n- What one achievement stands out that most candidates lack?\n\nThe risk question matters most. If you can't name one, you haven't looked. At Eden an unmet must-do is flagged to the owner recruiter and Kev, never stretched."
+      "body": "Answer in writing before the MP:\n- Which top three qualifications (must-dos) does the candidate match, with the fact behind each?\n- Why are they unsatisfied where they are?\n- How does this client solve that?\n- What is at least one reason you're unsure this is a perfect match?\n- How does their expectation fit the range?\n- Anything stopping a move within the timeframe?\n- What one achievement stands out that most candidates lack?\n\nThe risk question matters most. If you can't name one, you haven't looked. At Eden an unmet must-do is flagged to the owner recruiter and your pod leader, never stretched."
     },
     {
       "h": "Staying objective: Greg's three traps",
@@ -37,7 +37,7 @@
     },
     {
       "h": "Before the call: resume, packet, candidate review",
-      "body": "Step 1. Review the resume with the candidate. Clean format and spelling; matches the screen (dates, titles, scope and numbers); buzzwords removed or replaced with facts (\"strong leadership\" becomes \"led 3 shift supervisors and 85 operators across two packaging lines\"); statements of the obvious like \"references on request\" removed. The candidate approves every change.\n\nStep 2. Build the profile. NLE's Candidate Opportunity Profile puts your recommendation on page one. At Eden that is the submittal packet on the SUB-01 template: subject Name | Title | Location; one fact per must-do in the client's order; full history with every move under 3 to 4 years explained; expectation only, no current or past pay, no other client, no fee; Kev reviews before it goes.\n\nStep 3. Walk the candidate through it first. It shows your value, tests their interest, and lets them correct and supplement it. At Eden it is also their permission to present to this client."
+      "body": "Step 1. Review the resume with the candidate. Clean format and spelling; matches the screen (dates, titles, scope and numbers); buzzwords removed or replaced with facts (\"strong leadership\" becomes \"led 3 shift supervisors and 85 operators across two packaging lines\"); statements of the obvious like \"references on request\" removed. The candidate approves every change.\n\nStep 2. Build the profile. NLE's Candidate Opportunity Profile puts your recommendation on page one. At Eden that is the submittal packet on the SUB-01 template: subject Name | Title | Location; one fact per must-do in the client's order; full history with every move under 3 to 4 years explained; expectation only, no current or past pay, no other client, no fee; your pod leader reviews before it goes.\n\nStep 3. Walk the candidate through it first. It shows your value, tests their interest, and lets them correct and supplement it. At Eden it is also their permission to present to this client."
     },
     {
       "h": "Step 4: present by phone (the MP)",
@@ -132,7 +132,7 @@
     "The cover page is the matrix made visible: every must-do gets a fact or a flag. Nothing is stretched.",
     "Expectation, never history: no current or past pay on a submittal or comparison grid.",
     "Permission before presenting, every client, every time.",
-    "Kev reviews every submittal before it goes; the recruiter sends it and makes the MP call.",
+    "Your pod leader reviews every submittal before it goes; the recruiter sends it and makes the MP call.",
     "The matrix also tells you which MPC to flip-market to a new client's competitors the same week.",
     "Pillars: Transparency (pros and cons on the table) and Execution."
   ],
@@ -157,7 +157,7 @@
       "Walk the candidate through it; record corrections and permission.",
       "Role-play the MP with a pod-mate who raises one new requirement."
     ],
-    "proof": "The matrix, presentation form and packet (contact details removed) with Kev's review noted, plus a one-line note on how the role-play ended: FTI times offered, or the list of what had to be answered."
+    "proof": "The matrix, presentation form and packet (contact details removed) with your pod leader's review noted, plus a one-line note on how the role-play ended: FTI times offered, or the list of what had to be answered."
   },
   "quiz": [
     {
@@ -300,12 +300,12 @@
     },
     {
       "q": "SUB-01's five-point check",
-      "a": "Subject line format; every must-do matched or flagged; full history with short moves explained; no other client, pay or fee; Kev reviews before it goes."
+      "a": "Subject line format; every must-do matched or flagged; full history with short moves explained; no other client, pay or fee; your pod leader reviews before it goes."
     }
   ],
   "roleplay": {
     "role": "client",
-    "setup": "You emailed a Kev-reviewed submittal for a plant manager to a regional food manufacturer's VP of operations ten minutes ago. Now you call to present (the MP). The candidate matches six of seven must-dos; the seventh (running a 400-person plant) is flagged on the cover page.",
+    "setup": "You emailed a pod-leader-reviewed submittal for a plant manager to a regional food manufacturer's VP of operations ten minutes ago. Now you call to present (the MP). The candidate matches six of seven must-dos; the seventh (running a 400-person plant) is flagged on the cover page.",
     "persona": "Dale Hutchins (made up), VP of operations at a regional food manufacturer with four plants. Busy, blunt, burned by agencies that send resumes without screening. Hidden concerns: he's started to care about FDA audit experience because of a new contract with a national brand, which he never mentioned at intake; he's also comparing your candidate to an internal operations manager he likes. He will book an FTI if the recruiter is honest about the gap, uncovers the new requirement, and asks what else he needs answered.",
     "goal": "Present the candidate against the must-dos, handle the new FDA audit question with Greg's two moves, surface every open question, and close for FTI times or a firm callback.",
     "success": [
@@ -320,10 +320,10 @@
   },
   "flags": [
     "NLE's matrix, Candidate Opportunity Profile and Comparison Matrix record current compensation. Eden uses expectation only and never current or past pay; salary-history laws may apply. Do not teach the current-pay fields.",
-    "Reference check before presenting: consent required, never a current employer without permission; background checks need FCRA disclosure and authorisation. Docket and counsel.",
+    "Reference check before presenting: consent required, never a current employer without permission; background checks need FCRA disclosure and authorisation. Legal review and counsel.",
     "Greg's \"next superstar\" close and \"absolutely believe\" language are selling words; the Eden version cites must-do facts.",
     "Rule of 3 for candidates requires their permission for each client.",
-    "Presenting by phone is compatible with Eden only if Kev's review happens before the packet or the call.",
+    "Presenting by phone is compatible with Eden only if your pod leader's review happens before the packet or the call.",
     "The opening script's search numbers must be real figures from your own search."
   ]
 }

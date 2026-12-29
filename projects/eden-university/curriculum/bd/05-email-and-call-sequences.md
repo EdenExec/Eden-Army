@@ -237,7 +237,7 @@ That middle line is powerful because it is true: the candidate approved this com
 - Write the tier on the Crelate record and log every touch.
 - Weigh rarity, not only pay, when grading; in many fields (senior engineers, nurse leaders, plant managers) plenty of people clear NLE's $150K line.
 - A "yes" turns into intake: get the 7 to 10 must-dos. A "no" turns into the pivot: what will you need?
-- Numbers in emails only when approved under Eden's standard terms; Kev and Nick set exceptions.
+- Numbers in emails only when approved under Eden's standard terms; leadership sets exceptions.
 
 ## Pitfalls
 
@@ -350,7 +350,7 @@ That middle line is powerful because it is true: the candidate approved this com
 
 ## Flags
 
-- Group and bulk emails must meet commercial email rules (real sender, Eden's address, opt-out). Docket and counsel to confirm.
-- Any service charge in writing must be approved under Eden's standard terms (Kev and Nick set exceptions), and only Eden's own agreement may be attached.
-- Kev and Nick to confirm whether Eden keeps NLE's $150K Gold line or sets its own tier rules for each desk.
+- Group and bulk emails must meet commercial email rules (real sender, Eden's address, opt-out). Legal review and counsel to confirm.
+- Any service charge in writing must be approved under Eden's standard terms (leadership sets exceptions), and only Eden's own agreement may be attached.
+- Leadership to confirm whether Eden keeps NLE's $150K Gold line or sets its own tier rules for each desk.
 - Statements like "from one of your competitors" and "they picked your company" must be true for each call; pod leaders to spot-check in QC.

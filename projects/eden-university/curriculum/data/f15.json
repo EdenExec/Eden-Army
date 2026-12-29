@@ -66,7 +66,7 @@
     "Same-day debriefs, both sides, booked before the FTI.",
     "Alignment runs on the must-dos, so the submittal, FTI and debrief all measure the same thing.",
     "The continued sell is a two-sided check: honest about the candidate's interest, no invented competing offers, no pressure.",
-    "Feedback stays lawful: if a client's reason touches a protected trait, don't relay or act on it; tell Kev the same day.",
+    "Feedback stays lawful: if a client's reason touches a protected trait, don't relay or act on it; tell your pod leader the same day.",
     "Crelate after every debrief: notes, CLAMPS, stage moved and next step dated. The recap becomes the next candidate's prep.",
     "Releasing well is BD: today's released candidate is tomorrow's MPC, referral or hiring authority.",
     "Pillars: Transparency and Execution."
@@ -100,7 +100,7 @@
     {"q": "\"How does he compare with the others you're seeing?\" belongs in which client section?", "options": ["Alignment", "Continued sell", "Feedback", "Next steps"], "answer": 0, "why": "Greg's quiz answer."},
     {"q": "The client wants to wait. What's Greg's advice on timing?", "options": ["Tell the candidate it'll be tomorrow", "Over-extend the timeframe you give the candidate", "Say nothing until you know", "Tell the candidate another firm is about to make an offer"], "answer": 1, "why": "Early news is a pleasant surprise; late news erodes trust."},
     {"q": "The client passes. How do you tell the candidate?", "options": ["Email so it's documented", "Leave a voicemail", "Call promptly with specific feedback the client agreed to share", "Don't tell them; they'll figure it out"], "answer": 2, "why": "Greg: timely, by phone, specific and constructive, only what the client is comfortable sharing."},
-    {"q": "The VP says a candidate is \"probably too old to keep up with our pace.\" What do you do?", "options": ["Pass it on as feedback", "Coach the candidate to look younger", "Don't relay or act on it; record it and tell Kev the same day", "Ignore it"], "answer": 2, "why": "Age is a protected trait. Eden's line: don't relay or act on it; escalate."},
+    {"q": "The VP says a candidate is \"probably too old to keep up with our pace.\" What do you do?", "options": ["Pass it on as feedback", "Coach the candidate to look younger", "Don't relay or act on it; record it and tell your pod leader the same day", "Ignore it"], "answer": 2, "why": "Age is a protected trait. Eden's line: don't relay or act on it; escalate."},
     {"q": "What's the purpose of Greg's continued sell, in Eden's terms?", "options": ["Create urgency with a made-up competing offer", "Remind the client honestly that the candidate is deciding too, and learn how they'd show him the fit", "Push the client to raise the fee", "Close the candidate"], "answer": 1, "why": "The two-sided check: honest, no false scarcity."}
   ],
   "cards": [
@@ -132,7 +132,7 @@
       "Used an honest two-sided check, with no invented competing offer",
       "Shared the candidate's audit-prep and commute concerns and surfaced the hybrid option",
       "Agreed a plan of action for the board-presentation concern",
-      "Did not engage with or relay the age comment, and noted it for Kev",
+      "Did not engage with or relay the age comment, and noted it for the pod leader",
       "Left with the client's timeframe and what else must happen to decide"
     ]
   },
@@ -140,9 +140,9 @@
     "NLE candidate next-steps question \"Who else needs to get involved with this decision? Spouse?\" replaced with \"Is there anyone else involved in this decision?\"",
     "NLE quiz distractor \"invite the candidate and spouse to dinner\" must not appear in Eden material.",
     "\"Anything personally that could present a problem\" taught as timing only; don't probe family or health.",
-    "Greg's \"continued sell\" (\"people want what they can't have\") is selling language; Eden teaches it as the two-sided check with no implied competing offers. Kev to confirm name and framing.",
-    "Client feedback touching protected traits: never relay or act on it; record and tell Kev same day; Docket and counsel as needed.",
+    "Greg's \"continued sell\" (\"people want what they can't have\") is selling language; Eden teaches it as the two-sided check with no implied competing offers. Leadership to confirm name and framing.",
+    "Client feedback touching protected traits: never relay or act on it; record and tell your pod leader same day; legal review and counsel as needed.",
     "\"Educate the candidate why more time is needed\": stay truthful; never invent a reason for a delay.",
-    "If a client asked for current or past pay in a state that bars it, note it and tell Kev."
+    "If a client asked for current or past pay in a state that bars it, note it and tell your pod leader."
   ]
 }

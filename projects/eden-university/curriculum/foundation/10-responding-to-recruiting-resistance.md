@@ -260,7 +260,7 @@ Answer: B. Greg's quiz answer is false. CLAMPS has five drivers, and money is on
 - C. Ask what they make now, so you can compare
 - D. Make up a higher number to keep them interested
 
-Answer: B. Be honest where the range is public, and ask about expectations, not history. Check pay-transparency rules with Docket.
+Answer: B. Be honest where the range is public, and ask about expectations, not history. Check pay-transparency rules with legal review.
 
 **8. A plant manager says he can't move until his new production line is commissioned in five months. What's the best Eden response?**
 
@@ -326,7 +326,7 @@ One of Greg's routes in the recruiter's own words: agree and learn, risk and rew
 
 **5. In search, should you ever disclose the salary of the position?**
 
-Default to icing, not cake, but disclose honestly where the law or the client's posting makes the range public, or when a clearly qualified candidate needs it to decide whether to take a meeting. Never quote a number the client hasn't confirmed. Docket sets the pay-transparency rule.
+Default to icing, not cake, but disclose honestly where the law or the client's posting makes the range public, or when a clearly qualified candidate needs it to decide whether to take a meeting. Never quote a number the client hasn't confirmed. Legal review sets the pay-transparency rule.
 
 **6. What challenges might you face recruiting for a client (reputation, location, size, turnover), and how will you handle them?**
 
@@ -349,9 +349,9 @@ Acknowledge that finishing matters. Clarify whether they're open at completion, 
 - Ethics: NLE's "Where did you get my name?" examples include a referral from a named partner and a referral from a candidate in process. Use only a true source. Never invent a referrer or a prior contact. If the honest answer is "I found your profile", pair it with the market-knowledge line.
 - Ethics: NLE's "can't move until" script argues there's never a good time and the company won't close if you leave. Eden doesn't coax anyone off a job. Teach matching the timing to the milestone instead.
 - Ethics: feel, felt, found and any "share a story" step must use real, anonymised stories only.
-- Legal: one NLE pay script says the client will look at the candidate's current compensation, and Greg's list includes "Why do you need to know what I make?" Salary-history questions are barred in some states, and Washington (the Vancouver office) restricts them. Teach expectations, not history, and check with Docket and counsel.
-- Legal: NLE's default of never quoting pay may conflict with state pay-transparency laws (for example Washington) that require employers to disclose ranges. Docket should set Eden's rule for when recruiters must share a range.
+- Legal: one NLE pay script says the client will look at the candidate's current compensation, and Greg's list includes "Why do you need to know what I make?" Salary-history questions are barred in some states, and Washington (the Vancouver office) restricts them. Teach expectations, not history, and check with legal review and counsel.
+- Legal: NLE's default of never quoting pay may conflict with state pay-transparency laws (for example Washington) that require employers to disclose ranges. Legal review should set Eden's rule for when recruiters must share a range.
 - The "happy as in the yacht" humour line is optional and style-dependent. Trainers should model it carefully or skip it.
 - "Can you speak confidentially from your office?" Candidates on company phones or email should be steered to personal channels. That's good confidentiality practice, not a legal ruling.
-- Bridger's notes captured three of the five objections. "Where did you get my name?" and "I can't move until..." come from the NLE guides, as do the four timing options, the extra "happy" routes, the pay-clarify and offer-building scripts, the "never work there" callback, and the 13 further objections.
+- The earlier notes captured three of the five objections. "Where did you get my name?" and "I can't move until..." come from the NLE guides, as do the four timing options, the extra "happy" routes, the pay-clarify and offer-building scripts, the "never work there" callback, and the 13 further objections.
 - Greg's guide references a video clip ("Hypnosis Prognosis") that isn't in the workbook. If the platform is still live, a trainer should watch it and add notes.

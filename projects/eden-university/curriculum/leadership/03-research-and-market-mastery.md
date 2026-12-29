@@ -7,7 +7,7 @@
 
 ## Summary
 
-You will be able to set up research for a pod so that callers spend their hours on RPs and MPs: what a researcher does, how to build competitor-ladder lists, how to organise Crelate into verified market lists, and how to write an attraction-based posting. You will also know how to direct research support, whether it is a person, an intern or Scout.
+You will be able to set up research for a pod so that callers spend their hours on RPs and MPs: what a researcher does, how to build competitor-ladder lists, how to organise Crelate into verified market lists, and how to write an attraction-based posting. You will also know how to direct research support, whether it is a person, an intern or the research team.
 
 ## Why it matters at Eden
 
@@ -26,7 +26,7 @@ His job description for the role has six goals:
 - Coordinate all online search efforts for the office.
 - Keep the people who are supposed to be on the phone off the computer and on the phone.
 
-At Eden, research is a shared service before it is a seat: Scout builds lists and market maps, intern-ops helps with data and the Lead Log, and Claude workflows (4.7) save time on packets and postings. The pod leader directs it.
+At Eden, research is a shared service before it is a seat: the research team builds lists and market maps, intern-ops helps with data and the Lead Log, and Claude workflows (4.7) save time on packets and postings. The pod leader directs it.
 
 ## The immersion project and the market map
 
@@ -92,7 +92,7 @@ His closing rules for anyone directing research:
 - Give them structure and guidance, then let them do the work.
 - Do not second-guess the work. If a name is on the list, make the call.
 
-At Eden, the last rule matters most. When Scout or an intern builds a list against the competitor ladder, the recruiter calls it. Arguing with the list is how a pod ends up back on LinkedIn at 9am.
+At Eden, the last rule matters most. When the research team or an intern builds a list against the competitor ladder, the recruiter calls it. Arguing with the list is how a pod ends up back on LinkedIn at 9am.
 
 ## Frameworks
 
@@ -139,9 +139,9 @@ At Eden, the last rule matters most. When Scout or an intern builds a list again
 
 ## The Eden take
 
-- Research at Eden is a shared service first: Scout, intern-ops, the Lead Log and Claude workflows. A dedicated seat is Kev's call.
+- Research at Eden is a shared service first: the research team, intern-ops, the Lead Log and Claude workflows. A dedicated seat is leadership's call.
 - The competitor ladder is the depth chart. No RPs on a new JO until the ladder is in Crelate.
-- Verified and Diamond lists map to Crelate Buckets and tags. Nick sets the naming standard so every pod uses the same lists.
+- Verified and Diamond lists map to Crelate Buckets and tags. Leadership sets the naming standard so every pod uses the same lists.
 - Greg's tracking of companies and placed candidates on the move is the news sweep, and it feeds flip marketing.
 - Postings lead with appreciation and leadership, and use a Background Profile written from the must-dos.
 - Seven Pillars tie-in: Execution means prepared and organised. Research is how a pod is prepared before 8am.
@@ -183,7 +183,7 @@ At Eden, the last rule matters most. When Scout or an intern builds a list again
 - Holds Greg's line: if they are on the list, make the call
 - Agrees a specific RP target from the list for today, on track by noon
 - Gets the unlogged calls into Crelate
-- Sets up a way for list feedback to go to research (Scout or intern-ops)
+- Sets up a way for list feedback to go to research (the research team or intern-ops)
 - Stays on work: no personal questions
 
 ## Check yourself
@@ -235,16 +235,16 @@ At Eden, the last rule matters most. When Scout or an intern builds a list again
 
 - Open by asking each pod leader what time their recruiters made their first RP yesterday. Then ask where the morning went.
 - Build a competitor ladder live on screen for a real JO (anonymised), with the pod leaders calling out competitors. Count the names at the end.
-- Show a Crelate Bucket structure for verified and Diamond lists. If Nick has not set the naming standard yet, use this session to draft it.
+- Show a Crelate Bucket structure for verified and Diamond lists. If leadership has not set the naming standard yet, use this session to draft it.
 - Rewrite one real posting together using the opening sentence rule and the Background Profile.
 - Name the legal flags out loud, especially texting and pay-range rules for Vancouver roles.
-- Old tools in Greg's handout (browser page-change plug-ins) are dated; Eden's equivalent is the news sweep and Scout's alerts.
+- Old tools in Greg's handout (browser page-change plug-ins) are dated; Eden's equivalent is the news sweep and the research team's alerts.
 - Time: 10 minutes on the researcher role, 15 on the ladder and lists, 10 on postings, 5 on directing the work.
 
-## Flags for Kev, Nick, Docket and counsel
+## Flags for leadership, legal review and counsel
 
-- Legal (Docket and counsel): Greg's mass-texting of Diamond candidates. Texting needs a consent check under the TCPA and state rules before Eden does it.
+- Legal review and counsel: Greg's mass-texting of Diamond candidates. Texting needs a consent check under the TCPA and state rules before Eden does it.
 - Legal: job postings for Washington roles must carry a pay range under Washington law; check Idaho and Oregon rules too. Counsel confirms posting templates.
-- Data: any offshore support or intern access to Crelate needs a data-access decision (what they can see, candidate privacy, discreet clients). Kev and Nick decide; ties to chapter 2.6.
+- Data: any offshore support or intern access to Crelate needs a data-access decision (what they can see, candidate privacy, discreet clients). Leadership decides; ties to chapter 2.6.
 - Interns from high school work-study programmes (in Greg's handout) raise youth-employment rules; check with counsel before Eden uses them.
-- Kev and Nick decision: the Crelate naming standard for verified and Diamond lists across pods.
+- Leadership decision: the Crelate naming standard for verified and Diamond lists across pods.

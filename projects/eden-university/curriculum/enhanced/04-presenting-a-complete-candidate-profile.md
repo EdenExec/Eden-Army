@@ -9,7 +9,7 @@
 
 ## Summary
 
-After this lesson you can take everything Greg puts in a Complete Candidate Profile and place each piece where Eden's submittal standard puts it. The must-dos match goes in the Job Match bullets. The candidate's stated expectation goes on the salary line. Availability gives specific times. Motivation and the candidate's own answers are carried as facts, never as a sales pitch. The packet you build passes Eden's five-point check and Kev's review.
+After this lesson you can take everything Greg puts in a Complete Candidate Profile and place each piece where Eden's submittal standard puts it. The must-dos match goes in the Job Match bullets. The candidate's stated expectation goes on the salary line. Availability gives specific times. Motivation and the candidate's own answers are carried as facts, never as a sales pitch. The packet you build passes Eden's five-point check and your pod leader's review.
 
 ## Why this matters on an Eden desk
 
@@ -37,9 +37,9 @@ Eden's submittal packet is the candidate summary plus the cover page against the
 - **Expected Compensation Outline** (base, vacation, relocation, other) becomes **Salary Expectations**: the candidate's stated expectation for this role, confirmed on the screen. Nothing about current or past pay, and no Eden fee.
 - **Motivation for this opportunity** is not a section on Eden's template. The facts behind it are confirmed on the screen, scored in CLAMPS, logged in Crelate, and carried on the MP (section 4).
 - **Availability to Interview** becomes **Interview Availability**: specific days and times, with the time zone.
-- **Interview Highlights** (the Hot Button answers) are not on Eden's template either. Use them as the evidence behind each Job Match bullet. Whether Eden adds them as a section is Kev's call (see Flags).
+- **Interview Highlights** (the Hot Button answers) are not on Eden's template either. Use them as the evidence behind each Job Match bullet. Whether Eden adds them as a section is leadership's call (see Flags).
 - **References** are not in the packet. They are gathered at the references stage of the Crelate funnel, with the candidate's written authorisation (3.13).
-- **Formatting and branding**: Eden's template already sets the subject line (Name | Title | Location), the order and the layout. Kev reviews every packet before it goes.
+- **Formatting and branding**: Eden's template already sets the subject line (Name | Title | Location), the order and the layout. Your pod leader reviews every packet before it goes.
 
 ## 3. The matching grid done Eden's way
 
@@ -75,7 +75,7 @@ Greg's Interview Highlights reprint the candidate's answers to the Hot Button qu
 
 In his sample, a plant leader answers three questions: multi-site management, the budget process, and developing managers. Each answer gives scope, a process and a result.
 
-**Eden take:** the Hot Buttons are the must-dos as open questions, so the answers are your best raw material for the Job Match bullets. Pull the facts out (scope, size, role, years, result) and write them as evidence. If the candidate's answer reveals a must-do they don't meet, don't stretch it. Flag it to the owner recruiter and Kev. This is the most common place a submittal starts selling, so read each bullet twice.
+**Eden take:** the Hot Buttons are the must-dos as open questions, so the answers are your best raw material for the Job Match bullets. Pull the facts out (scope, size, role, years, result) and write them as evidence. If the candidate's answer reveals a must-do they don't meet, don't stretch it. Flag it to the owner recruiter and your pod leader. This is the most common place a submittal starts selling, so read each bullet twice.
 
 ## 6. References: early, authorised, and kept out of the packet
 
@@ -93,8 +93,8 @@ It ends with a 1-to-5 scale on traits such as honesty, teamwork, leadership and 
 
 **Eden take:**
 - References are a stage in Eden's Crelate funnel, after interviewing.
-- They need the candidate's written authorisation. Whether any of Eden's reference practice falls under FCRA disclosure rules is a question for Docket and counsel.
-- Eden's packet template has no reference section. Don't attach reference forms to a submittal unless Kev changes the template.
+- They need the candidate's written authorisation. Whether any of Eden's reference practice falls under FCRA disclosure rules is a question for legal review and counsel.
+- Eden's packet template has no reference section. Don't attach reference forms to a submittal unless leadership changes the template.
 - What you can do early is ask the candidate who their references would be. Their answer (a former CFO, a long-time customer) often tells you a lot about how they see their own work.
 
 ## 7. Why the packet must look professional: who reads it
@@ -114,7 +114,7 @@ Each of them may read your packet. That's why he says:
 
 More decision makers seeing who did the work means more relationships.
 
-**Eden take:** every reader of a packet is a name for the depth chart and a possible hiring authority (the Name Game). A clean, factual packet seen by a VP of operations, a department head and a GM is how a competitive client starts to treat you as collaborative. Eden's template handles the format. Your job is accuracy, and Kev's review before anything goes.
+**Eden take:** every reader of a packet is a name for the depth chart and a possible hiring authority (the Name Game). A clean, factual packet seen by a VP of operations, a department head and a GM is how a competitive client starts to treat you as collaborative. Eden's template handles the format. Your job is accuracy, and your pod leader's review before anything goes.
 
 ## Frameworks at a glance
 
@@ -132,15 +132,15 @@ More decision makers seeing who did the work means more relationships.
 4. Availability to Interview: Interview Availability, specific times and time zone.
 5. Interview Highlights: the evidence behind the Job Match bullets.
 6. References: the references stage, with written authorisation.
-7. Branding and format: Eden's template, then Kev's review.
+7. Branding and format: Eden's template, then your pod leader's review.
 
 ### Eden's five-point check (SUB-01)
 
 1. Subject line is exactly Name | Title | Location.
-2. Every must-do is matched by a bullet or flagged to the owner recruiter and Kev.
+2. Every must-do is matched by a bullet or flagged to the owner recruiter and your pod leader.
 3. Career history is complete; every move under 3 to 4 years is explained.
 4. No other client named; no current or past pay; no fee.
-5. Kev reviews before it is submitted.
+5. Your pod leader reviews before it is submitted.
 
 ## Scripts
 
@@ -156,7 +156,7 @@ More decision makers seeing who did the work means more relationships.
 
 > You mentioned a bonus in July. I won't share the amount, but I'll note your start date is after that payout so the client plans around it. Does that work?
 
-**Flagging a gap to the owner recruiter and Kev**
+**Flagging a gap to the owner recruiter and your pod leader**
 
 > Heads up on the plant manager: he matches six of seven must-dos. The seventh is union-plant experience; every plant he's run was non-union. I've marked it as not met in the draft rather than stretch it. Do we present with the gap stated, or hold?
 
@@ -176,7 +176,7 @@ More decision makers seeing who did the work means more relationships.
 - Motivation is reported as checkable fact and carried on the MP, not written as a compelling argument.
 - Hot Button answers feed the Job Match evidence. A must-do they don't meet is flagged, never stretched.
 - References come later, at the references stage, with written authorisation. They are not attached to the packet.
-- Kev reviews every packet before it goes. The recruiter sends.
+- Your pod leader reviews every packet before it goes. The recruiter sends.
 
 ## Pitfalls
 
@@ -196,7 +196,7 @@ More decision makers seeing who did the work means more relationships.
 3. Rewrite each row as an Eden Job Match bullet: scope, size, role, years. Remove every adjective.
 4. Write the Salary Expectations line as a placeholder for the stated expectation. Put any bonus or vesting timing under Start Availability with no amount.
 5. Write two fact sentences for motivation: why looking, and why this role. Save them for the MP, not the packet.
-6. Mark any must-do not met as "FLAG: not met, owner recruiter and Kev told" in your draft.
+6. Mark any must-do not met as "FLAG: not met, owner recruiter and your pod leader told" in your draft.
 7. Run Eden's five-point check.
 
 **Proof:** Your draft packet and your MP motivation lines in 04 Autopsies and notes, names and contact details removed, reviewed by your pod leader. Zero selling adjectives. Note the date in your Proof Sheet.
@@ -222,7 +222,7 @@ More decision makers seeing who did the work means more relationships.
    - D. Leaves motivation out of the process
    - *Answer: A. Match, don't sell. Motivation is real and useful, but reported as fact.*
 4. The candidate's Hot Button answer implies union-plant experience, but every plant they've run was non-union. What do you do?
-   - A. Flag the must-do as not met to the owner recruiter and Kev
+   - A. Flag the must-do as not met to the owner recruiter and your pod leader
    - B. Reword it so it sounds closer
    - C. Drop that must-do from the packet
    - D. Paste the answer as written; it's their words
@@ -253,16 +253,16 @@ More decision makers seeing who did the work means more relationships.
 - **Expected Compensation Outline at Eden:** Salary Expectations: the candidate's stated number for this role. No current or past pay, no fee.
 - **A pending bonus in the packet:** Timing under Start Availability, no amount.
 - **Motivation at Eden:** Two facts (why looking, why this role), logged in Crelate and carried on the MP.
-- **Interview Highlights at Eden:** The raw evidence behind the Job Match bullets. Adding them as a section is Kev's call.
+- **Interview Highlights at Eden:** The raw evidence behind the Job Match bullets. Adding them as a section is leadership's call.
 - **The adjective test:** Could the client check this sentence against the resume? If not, cut it or replace it with the fact.
-- **A must-do the candidate doesn't meet:** Flag it to the owner recruiter and Kev. Never stretch it.
+- **A must-do the candidate doesn't meet:** Flag it to the owner recruiter and your pod leader. Never stretch it.
 - **References and the packet:** Not attached. Gathered at the references stage with written authorisation.
 - **Eden's subject line:** Name | Title | Location.
-- **Who reviews a packet before it goes?:** Kev. The recruiter sends.
+- **Who reviews a packet before it goes?:** Your pod leader. The recruiter sends.
 
 ## Role-play: client
 
-**Setup:** You sent a Plant Manager packet this morning after Kev's review. The VP of operations calls with questions before deciding on an FTI.
+**Setup:** You sent a Plant Manager packet this morning after your pod leader's review. The VP of operations calls with questions before deciding on an FTI.
 
 **Who the coach plays:** Riley Okafor (made up), VP of Operations at a regional food manufacturer with four plants. Busy and blunt. Wants to know what the candidate makes now ("so I know the jump"), why he's leaving, and whether he's "any good". Hidden: will book the FTI if the answers are specific and honest about the one flagged gap. Gets wary if the recruiter oversells.
 
@@ -291,8 +291,8 @@ More decision makers seeing who did the work means more relationships.
 
 ## Flags
 
-- Compensation: Greg's profile shows base, vacation, relocation and a pending bonus amount. Eden's rule is no current or past pay; the salary line is the stated expectation for this role. This lesson teaches bonus timing (no amount) under Start Availability. Kev to confirm that wording.
-- Motivation and Interview Highlights sections: Greg includes both; Eden's template has neither. This lesson keeps them off the packet (facts in Crelate and on the MP; Hot Buttons as evidence). Kev to decide whether either becomes a template line.
-- References in the submittal: Greg attaches email reference forms to the profile. Eden doesn't. Reference practice and any FCRA disclosure and authorisation requirement to be confirmed with Docket and counsel (proposed chapter 3.13).
+- Compensation: Greg's profile shows base, vacation, relocation and a pending bonus amount. Eden's rule is no current or past pay; the salary line is the stated expectation for this role. This lesson teaches bonus timing (no amount) under Start Availability. Leadership to confirm that wording.
+- Motivation and Interview Highlights sections: Greg includes both; Eden's template has neither. This lesson keeps them off the packet (facts in Crelate and on the MP; Hot Buttons as evidence). Leadership to decide whether either becomes a template line.
+- References in the submittal: Greg attaches email reference forms to the profile. Eden doesn't. Reference practice and any FCRA disclosure and authorisation requirement to be confirmed with legal review and counsel (proposed chapter 3.13).
 - "Compelling argument" language in Greg's guide conflicts with match-not-sell. Taught as facts only.
 - Greg's sample uses named real-looking companies and people. None are reproduced; all Eden examples are invented.

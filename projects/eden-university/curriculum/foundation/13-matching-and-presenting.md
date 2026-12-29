@@ -14,7 +14,7 @@ After this lesson you can test a candidate against a JO objectively with Greg's 
 
 ## Why this matters on an Eden desk
 
-Kev's standing rule is that we no longer sell, we only match. Greg's module is the same idea from a different angle: new recruiters get so excited to have someone in process that they try to fit a square peg in a round hole. Every weak submittal costs the client's trust in the next one. A high ratio of PTCs to FTIs is the proof that you screen well, and it's what moves a client up the pyramid from competitive to collaborative to consultative.
+Eden's standing rule is that we no longer sell, we only match. Greg's module is the same idea from a different angle: new recruiters get so excited to have someone in process that they try to fit a square peg in a round hole. Every weak submittal costs the client's trust in the next one. A high ratio of PTCs to FTIs is the proof that you screen well, and it's what moves a client up the pyramid from competitive to collaborative to consultative.
 
 ## 1. Two sides, equally important
 
@@ -31,7 +31,7 @@ One grid per candidate, with your open JOs across the top (Company A, B, C). For
 - The compensation range against their **expectation**
 - The client's short list of screening questions against their answers
 
-At Eden the "must have" rows are the hiring authority's **7 to 10 must-dos** from intake. Pull them from the JO in Crelate or Casey's board in the client's order. If the matrix shows a blank you can't fill, the gap is in your intake, not the candidate: call the client back and ask (Greg's trainer question: what information is missing from the client to make a full match?).
+At Eden the "must have" rows are the hiring authority's **7 to 10 must-dos** from intake. Pull them from the JO in Crelate or client care's board in the client's order. If the matrix shows a blank you can't fill, the gap is in your intake, not the candidate: call the client back and ask (Greg's trainer question: what information is missing from the client to make a full match?).
 
 **Eden line on pay:** NLE's matrix compares the candidate's **current** base and bonus. Eden compares the client's range to the candidate's **stated expectation** for this role. See Flags.
 
@@ -46,7 +46,7 @@ Answer these in writing for every candidate before the MP:
 6. Is anything stopping them moving within the timeframe (a bonus vesting, a project or launch they won't leave before it finishes, relocation)?
 7. What **one achievement** stands out that most candidates don't have?
 
-Question 4 is the most important one on the form. If you can't name a single risk, you haven't looked hard enough. At Eden that risk goes on the table: an unmet must-do is flagged to the owner recruiter and Kev, never stretched.
+Question 4 is the most important one on the form. If you can't name a single risk, you haven't looked hard enough. At Eden that risk goes on the table: an unmet must-do is flagged to the owner recruiter and your pod leader, never stretched.
 
 ## 4. Staying objective: Greg's three traps
 
@@ -74,7 +74,7 @@ At Eden this is the **submittal packet: the candidate summary plus the cover pag
 - Full chronological history; every move under 3 to 4 years explained in one plain sentence
 - Salary expectation only; no current or past pay; no other client named; no fee
 - Start availability, whether they're actively interviewing, and interview availability
-- Kev reviews every submittal before it goes
+- Your pod leader reviews every submittal before it goes
 
 Greg also suggests a brief reference check before presenting, because a peer's recommendation is powerful. At Eden, only with the candidate's consent and never at their current employer without permission (Module 17).
 
@@ -126,7 +126,7 @@ At Eden, a new must-see becomes a new must-do on the JO in Crelate the same day,
 - **The cover page is the matrix made visible.** Every must-do gets a fact or a flag. Nothing is stretched.
 - **Expectation, never history.** No current or past pay on a submittal or a comparison grid.
 - **Permission before presenting, every client, every time.** The Rule of 3 for candidates means three opportunities they've each approved.
-- **Kev reviews every submittal before it goes; the recruiter sends and makes the MP call.**
+- **Your pod leader reviews every submittal before it goes; the recruiter sends and makes the MP call.**
 - **Flip marketing:** when you take a JO, the matrix also tells you which MPC to market to that client's competitors the same week.
 - **Pillars:** Transparency (pros and cons on the table) and Execution (prepared, organised, follow through).
 
@@ -151,7 +151,7 @@ At Eden, a new must-see becomes a new must-do on the JO in Crelate the same day,
 5. Walk the candidate through it; record their corrections and their permission.
 6. Role-play the MP call with a pod-mate playing a skeptical hiring authority who raises one new requirement.
 
-**Proof:** the matrix, the presentation form, the packet (contact details removed) with Kev's review noted, and a one-line note of how the role-play ended (FTI times offered, or the list of what had to be answered).
+**Proof:** the matrix, the presentation form, the packet (contact details removed) with your pod leader's review noted, and a one-line note of how the role-play ended (FTI times offered, or the list of what had to be answered).
 
 ## Trainer notes
 
@@ -176,8 +176,8 @@ At Eden, a new must-see becomes a new must-do on the JO in Crelate the same day,
 ## Flags
 
 - **NLE compares and records current compensation** (matching matrix, Candidate Opportunity Profile "current compensation outline", Candidate Comparison Matrix). Eden's submittal carries expectation only and never current or past pay; salary-history laws may also apply. Do not teach the current-pay fields.
-- **Reference check before presenting:** consent required; never contact a current employer without permission; background checks need FCRA written disclosure and authorisation. Check with Docket and counsel.
+- **Reference check before presenting:** consent required; never contact a current employer without permission; background checks need FCRA written disclosure and authorisation. Check with legal review and counsel.
 - **Greg's "next superstar" close and "absolutely believe" language:** selling words; the Eden version uses must-do facts.
 - **Rule of 3 "every candidate in front of three opportunities":** requires the candidate's permission for each client.
-- **NLE says present by phone, not email:** compatible with Eden (packet by email after Kev's review, MP by phone), but the call must not get ahead of Kev's review.
+- **NLE says present by phone, not email:** compatible with Eden (packet by email after your pod leader's review, MP by phone), but the call must not get ahead of your pod leader's review.
 - **Opening script's search numbers** ("I reached all of them and spoke with most"): quote only real figures from your own search.
