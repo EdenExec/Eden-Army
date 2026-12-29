@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Eden University</title>
 <meta name="claude:search" content="Eden University, Eden's interactive recruiter training. Work through executive search lessons for any industry adapted from Next Level Exchange training by Greg Doersching: read the lesson, take the quiz, flip flashcards, role-play a client or candidate call with Claude as the other side, answer workbook exercises, and log a desk drill. A team board shows everyone's progress. Black and cream layout with track rows and lesson chips, like a course catalog or learning management system.">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -64,6 +65,10 @@ p{margin:0 0 12px}
 .pill.warn{background:var(--warns);color:var(--warn)}
 .lhead{display:grid;gap:6px;margin-bottom:6px}
 .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0;border-bottom:1px solid var(--line);padding-bottom:10px}
+#fin{margin-left:auto}
+#fin.isdone{background:var(--accs);color:var(--acc);border-color:var(--acc);opacity:1}
+.fin-msg{color:var(--ink);border-color:var(--line);background:var(--card);margin:0 0 16px}.fin-msg ul{margin:6px 0 0;padding-left:18px}
+@media(max-width:700px){#fin{margin-left:0;width:100%;min-height:44px}}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:clamp(16px,3vw,28px)}
 .prose{max-width:72ch}
 .prose ul{padding-left:20px;margin:0 0 12px}
@@ -101,17 +106,113 @@ th{font-size:12px;color:var(--mut);font-weight:700}
 .foot{border-top:1px solid var(--line);font-size:12px;color:var(--mut)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.msg{max-width:95%}}
 @media(max-width:700px){.top{position:static}body::before{display:none}#q{order:3;width:100%}.brand{margin-right:auto}}
+@font-face{font-family:Norwester;src:url(norwester.woff2) format("woff2");font-display:swap}
+.dk{margin:0 0 22px}
+.dk-stage{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#161615;border-radius:6px;cursor:pointer;outline-offset:3px}
+.dk-stage:fullscreen{border-radius:0;background:#000;display:flex;align-items:center;justify-content:center;aspect-ratio:auto}
+.dk-stage.dk-pres{position:fixed;inset:0;z-index:9999;width:100vw;height:100vh;height:100dvh;aspect-ratio:auto;border-radius:0;background:#000;outline:none}
+body.dk-presenting{overflow:hidden}
+.dk-x{position:fixed;top:14px;right:14px;z-index:10000;width:44px;height:44px;border-radius:22px;border:1px solid rgba(255,255,255,.35);background:rgba(20,20,19,.75);color:#fff;font:600 22px/1 Montserrat,Arial,sans-serif;cursor:pointer;opacity:.55}.dk-x:hover,.dk-x:focus-visible{opacity:1}
+.dk-s{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;--cream:#F6F4EF;--paper:#FBFBF8;--k-ink:#141413;--k-body:#4A4740;--k-mut:#7A766D;--rule:#DEDAD1;--ox:#823030;background:var(--cream);color:var(--k-ink);font-family:Montserrat,Arial,sans-serif;padding:128px 128px 160px;box-sizing:border-box;display:flex;flex-direction:column;animation:dkin .35s ease-out}
+@keyframes dkin{from{opacity:.0}to{opacity:1}}
+.dk-s.dark{background:#161615;color:#F2EFE8}
+.dk-s *{box-sizing:border-box}
+.dk-s p{font-size:32px;line-height:1.4;color:var(--k-body);margin:0}
+.dk-s.dark p{color:#C9C4B8}
+.dk-s .ey{font-family:Norwester,Montserrat,Arial,sans-serif;font-size:32px;letter-spacing:.08em;color:var(--ox);margin:0 0 24px;text-transform:uppercase;font-weight:400}
+.dk-s.dark .ey{color:#C99A8E}
+.dk-s h1{font-family:Norwester,Montserrat,Arial,sans-serif;font-weight:400;font-size:150px;line-height:1;margin:0;letter-spacing:.02em;text-transform:uppercase}
+.dk-s h2{font-size:64px;font-weight:700;line-height:1.1;margin:0 0 56px;color:inherit}
+.dk-s h3{font-size:40px;font-weight:700;line-height:1.15;margin:0 0 16px;color:inherit}
+.dk-s .lede{font-size:40px;line-height:1.35;color:var(--k-ink);font-weight:500}
+.dk-s.dark .lede{color:#F2EFE8}
+.dk-s .sm{font-size:24px;line-height:1.4;color:var(--k-mut)}
+.dk-s .ft{position:absolute;left:128px;bottom:64px;width:1664px;margin:0;font-size:24px;letter-spacing:.12em;color:var(--k-mut);display:flex;justify-content:space-between;white-space:nowrap;text-transform:uppercase}
+.dk-s.dark .ft{color:#8C877C}
+.dk-s .row{display:flex;gap:32px;flex-wrap:nowrap}
+.dk-s .cd{flex:1;background:var(--paper);border:2px solid var(--rule);padding:48px;min-width:0}
+.dk-s.dark .cd{background:#1F1F1D;border-color:#34332F}
+.dk-s .cd .k{font-family:Norwester,Montserrat,Arial,sans-serif;font-size:32px;color:var(--ox);letter-spacing:.08em;margin:0 0 16px;text-transform:uppercase}
+.dk-s.dark .cd .k{color:#C99A8E}
+.dk-s .cd h3+p{margin-top:0}
+.dk-s .g2{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.dk-s .q{font-size:44px;line-height:1.35;font-weight:600;font-style:italic;color:var(--k-ink);margin:0}
+.dk-s.dark .q{color:#F2EFE8}
+.dk-s .sc{background:var(--paper);border-left:8px solid var(--ox);padding:44px 56px}
+.dk-s .sc p{font-size:34px;line-height:1.45;color:var(--k-ink)}
+.dk-s .sc .who{font-size:24px;letter-spacing:.12em;color:var(--ox);font-weight:700;margin:0 0 14px;text-transform:uppercase}
+.dk-s .tag{font-size:24px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ox);margin:0 0 20px}
+.dk-s .lt{display:flex;border-top:2px solid var(--k-ink)}
+.dk-s .lt>div{flex:1;padding:40px 32px 0 0}
+.dk-s .lt .big{font-family:Norwester,Montserrat,Arial,sans-serif;font-size:150px;line-height:1;color:var(--k-ink);margin:0 0 24px}
+.dk-s .lt .big.hl{color:var(--ox)}
+.dk-s .lt h3{font-size:36px}
+.dk-s .lt p{font-size:28px}
+.dk-s table{border-collapse:collapse;width:100%;font-size:30px}
+.dk-s th{font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:var(--k-mut);text-align:left;padding:0 24px 20px 0;border-bottom:2px solid var(--k-ink);font-weight:700}
+.dk-s td{font-size:30px;line-height:1.35;color:var(--k-body);padding:22px 24px 22px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.dk-s td:first-child{color:var(--k-ink);font-weight:700}
+.dk-s.dark th{color:#8C877C;border-color:#F2EFE8}.dk-s.dark td{color:#C9C4B8;border-color:#34332F}.dk-s.dark td:first-child{color:#F2EFE8}
+.dk-s .arw{flex:0 0 56px;display:flex;align-items:center;justify-content:center;font-size:56px;color:var(--ox);font-weight:700}
+.dk-s .rl{display:flex;gap:48px;padding:52px 0;border-bottom:1px solid #34332F}
+.dk-s .rl:first-child{border-top:1px solid #34332F}
+.dk-s .rl .ey{width:120px;margin:0}
+.dk-s .ans{font-size:28px;color:var(--ox);font-weight:700;margin-top:16px;transition:opacity .3s}
+.dk-s .ans.hide{opacity:0}
+.dk-s .wm{position:absolute;right:128px;top:112px;width:96px;height:96px;filter:invert(1);opacity:.85}
+.dk-bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.dk-bar .ct{font-size:13px;color:var(--mut);min-width:64px;text-align:center}
+.dk-notes{margin-top:10px;border:1px solid var(--line);border-left:4px solid var(--ink);border-radius:4px;padding:12px 16px;background:var(--bg);font-size:14px}
+.dk-notes p{margin:0 0 8px}.dk-notes ul{margin:0 0 8px;padding-left:18px}
+.dk-dots{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.dk-dots button{width:22px;height:6px;border:0;border-radius:3px;background:var(--line);padding:0;cursor:pointer}
+.dk-dots button[aria-current=true]{background:var(--ink)}
+.lf-h{margin:26px 0 10px;padding-top:18px;border-top:3px solid var(--ink)}
+.burger{width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:4px;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer;padding:0;flex:none}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);border-radius:1px}
+.scrim{position:fixed;inset:0;background:rgba(20,20,19,.35);z-index:50}
+.drawer{position:fixed;top:0;left:0;bottom:0;width:min(340px,88vw);background:var(--bg);border-right:3px solid var(--ink);z-index:51;overflow-y:auto;padding:16px 18px calc(24px + env(safe-area-inset-bottom,0px));box-shadow:4px 0 24px rgba(0,0,0,.12)}
+.drawer .dh{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.drawer .dh b{font-size:16px}
+.drawer .x{width:40px;height:40px;border:1px solid var(--line);background:var(--card);border-radius:4px;font-size:20px;cursor:pointer}
+.drawer h3{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin:18px 0 6px}
+.drawer a.mi,.drawer summary{display:flex;justify-content:space-between;gap:8px;padding:10px 8px;border-radius:4px;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;cursor:pointer;min-height:24px}
+.drawer a.mi:hover,.drawer summary:hover{background:var(--chip)}
+.drawer a.mi[aria-current=true]{background:var(--chip)}
+.drawer details a.mi{font-weight:500;font-size:13px;padding:7px 8px 7px 16px}
+.drawer .ok{color:var(--acc);font-weight:700}
+.nav #req-btn{margin-left:4px}
+#req{border:1px solid var(--line);border-top:3px solid var(--ink);border-radius:6px;background:var(--bg);color:var(--ink);width:min(520px,92vw);padding:18px 20px}
+#req::backdrop{background:rgba(20,20,19,.4)}
+#req .dh{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}#req .dh b{font-size:17px}
+#req .x{width:40px;height:40px;border:1px solid var(--line);background:var(--card);border-radius:4px;font-size:20px;cursor:pointer;color:var(--ink)}
+#req label{display:block;margin:12px 0 4px}
+#req input,#req textarea,#req select{width:100%;box-sizing:border-box;min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:4px;padding:9px 10px;font:inherit;font-size:16px}
+#req textarea{min-height:110px;resize:vertical}
+#req-mine ul{margin:6px 0 0;padding-left:18px;font-size:13px}
+.rq td{vertical-align:top}
+@media(max-width:700px){.nav{flex-wrap:wrap}.nav #req-btn{flex:1 0 100%;margin:2px 0 0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 
 <div class="top band" style="padding-block:10px">
  <div class="wrap">
+  <button class="burger" type="button" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   <a class="brand" href="#">Eden University<small>Eden Partner Group</small></a>
   <input id="q" type="search" placeholder="Search lessons" aria-label="Search lessons">
-  <nav class="nav" aria-label="Views"><a class="btn ghost sm" id="nav-home" href="#">Path</a><a class="btn ghost sm" id="nav-team" href="#team">Team</a></nav>
+  <nav class="nav" aria-label="Views"><a class="btn ghost sm" id="nav-home" href="#">Path</a><a class="btn ghost sm" id="nav-team" href="#team">Team</a><button class="btn sm" type="button" id="req-btn">Request training</button></nav>
  </div>
 </div>
+<div class="scrim" id="scrim" hidden></div><aside class="drawer" id="menu" aria-label="Menu" hidden></aside>
+<dialog id="req" aria-labelledby="req-h"><form method="dialog" id="req-f">
+ <div class="dh"><b id="req-h">Request training</b><button class="x" type="button" id="req-x" aria-label="Close">×</button></div>
+ <p class="mut small">Want to go deeper on something? Tell us the topic. Requests are pooled for Kev and the leaders to review.</p>
+ <label for="req-t" class="small"><b>Topic</b></label><input id="req-t" maxlength="140" required placeholder="For example: handling counteroffers on senior roles">
+ <label for="req-d" class="small"><b>What would help</b> <span class="mut">(optional)</span></label><textarea id="req-d" maxlength="1200" placeholder="What's hard about it today, a situation you ran into, or the format you'd like (slides, role-play, a live session). Work facts only: no candidate or client names, pay or personal details."></textarea>
+ <label for="req-l" class="small"><b>Related lesson</b> <span class="mut">(optional)</span></label><select id="req-l"></select>
+ <div class="row" style="margin-top:12px"><button class="btn" type="submit" id="req-s">Send request</button><span class="note" id="req-m" role="status"></span></div>
+ <div id="req-mine"></div></form></dialog>
 <main id="app"><div class="band"><div class="wrap"><h1>Eden University</h1><p class="mut">Loading the lessons…</p></div></div></main>
 <footer class="band foot"><div class="wrap">Built on Next Level Exchange training by Greg Doersching, adapted for Eden Partner Group: Eden's language, examples and standards, his frameworks. For Eden's team only.</div></footer>
 
@@ -132,7 +233,15 @@ let L=[],WB={},db=null,user=null,uid=null,sample=null,ME={L:{}},TEAM={},NAMES={}
 const byId=id=>L.find(x=>x.id===id);
 function st(id){return (ME.L&&ME.L[id])||{}}
 function status(id){const s=st(id);const parts=[s.r,s.q>=80,s.d,(s.rp||0)>=7].filter(Boolean).length;return s.q>=80&&s.d?'done':parts?'started':''}
-function setSt(id,patch){ME.L=ME.L||{};ME.L[id]=Object.assign({},ME.L[id],patch);ME.updated=new Date().toISOString();save()}
+function setSt(id,patch){ME.L=ME.L||{};ME.L[id]=Object.assign({},ME.L[id],patch);ME.updated=new Date().toISOString();save();if(cur&&cur.id===id)finish()}
+/* the Complete button: reads the same rule as status(), so the button, the path and the team board always agree */
+function finish(open){const b=$('#fin'),m=$('#fin-msg');if(!b||!cur)return;const s=st(cur.id),ok=status(cur.id)==='done',left=[];
+ if(!(s.q>=80))left.push(`<a href="#l-${esc(cur.id)}-quiz">Pass the quiz at 80% or more</a>`+(s.q!=null?` (your best is ${esc(s.q)}%)`:''));
+ if(!s.d)left.push(`<a href="#l-${esc(cur.id)}-drill">Log the desk drill</a>`);
+ b.textContent=ok?'✓ Lesson complete':'Complete lesson';b.classList.toggle('isdone',ok);b.disabled=ok;
+ if(ok||!left.length){m.hidden=true;return}
+ if(open)m.hidden=false;
+ m.innerHTML=`<b>${left.length===1?'One thing left':'Two things left'} to complete this lesson</b><ul>${left.map(x=>`<li>${x}</li>`).join('')}</ul>`}
 function save(){try{localStorage.setItem('eta-me',JSON.stringify(ME))}catch(e){}
  if(!db||!uid||!loaded)return;clearTimeout(saveT);saveT=setTimeout(()=>{db.doc('done/'+uid).set(JSON.parse(JSON.stringify(ME))).catch(()=>{})},800)}
 function countDone(list){return list.filter(x=>status(x.id)==='done').length}
@@ -146,7 +255,7 @@ function home(){
  const next=L.find(x=>status(x.id)==='started')||L.find(x=>!status(x.id));
  const ladder=LEVELS.map(([lv,nm])=>{const ls=L.filter(x=>x.level===lv);if(!ls.length)return '';const d=countDone(ls);return `<div class="rung"><span class="lv">Level ${lv}</span><div><div class="nm">${esc(nm)}</div><div class="bar"><i style="width:${Math.round(d/ls.length*100)}%"></i></div></div><span class="ct">${d} of ${ls.length}</span></div>`}).join('');
  const tracks=TRACKS.map(t=>{const ls=shown.filter(x=>x.track===t.k).sort((a,b)=>a.order-b.order);if(!ls.length)return '';
-  return `<section class="track"><header><h2>${esc(t.n)}</h2><span class="mut small">${esc(t.d)}</span><span class="pill">${countDone(ls)} of ${ls.length} done</span></header><div class="chips">${ls.map(x=>{const s=status(x.id);return `<button type="button" class="lc ${s}" data-go="${esc(x.id)}"><b>${esc(x.eden_title||x.title)}</b><span>${esc(x.title)} · Level ${esc(x.level)} · ${esc(x.minutes||20)} min${s==='done'?' · done':''}</span></button>`}).join('')}</div></section>`}).join('');
+  return `<section class="track"><header><h2>${esc(t.n)}</h2><span class="mut small">${esc(t.d)}</span><span class="pill">${countDone(ls)} of ${ls.length} done</span></header><div class="chips">${ls.map(x=>{const s=status(x.id);return `<button type="button" class="lc ${s}" data-go="${esc(x.id)}"><b>${esc(x.eden_title||x.title)}</b><span>${esc(x.title)} · Level ${esc(x.level)} · ${esc(x.minutes||20)} min${s==='done'?' · ✓ complete':''}</span></button>`}).join('')}</div></section>`}).join('');
  $('#app').innerHTML=`<div class="band"><div class="wrap hero"><div>
   <h1>Become the best desk in search</h1>
   <p>${L.length} lessons for search in any industry, from your first recruiting presentation to leading a pod. Sector deep dives come on top. Learn it, prove it on a quiz, practise the call with Claude playing the other side, then do it on your desk.</p>
@@ -157,6 +266,51 @@ function home(){
  </div><div class="ladder" aria-label="Progress by Eden University level">${ladder||'<span>Levels fill in as lessons load.</span>'}</div></div></div>
  <div class="band" style="padding-top:0"><div class="wrap">${tracks||'<p class="empty">No lessons match that search.</p>'}${q?'':`<section class="track"><header><h2>Sector deep dives</h2><span class="mut small">The core tracks work in any industry. Deep dives teach one sector's roles, language, hiring authorities and market.</span></header><div class="chips">${SECTORS.map(x=>`<div class="lc" aria-disabled="true"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div></section>`}</div></div>`;
 }
+
+/* ---------- slide deck ---------- */
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
+const notesHTML=s=>{const out=[];let ul=null;String(s||'').split('\n').forEach(l=>{const t=l.trim();if(/^- /.test(t)){if(!ul){ul=[];out.push(ul)}ul.push(t.slice(2))}else{ul=null;if(t)out.push(t)}});return out.map(x=>Array.isArray(x)?'<ul>'+x.map(i=>'<li>'+md(i)+'</li>').join('')+'</ul>':'<p>'+md(x)+'</p>').join('')};
+const cardH=c=>`<div class="cd">${c.k?`<p class="k">${md(c.k)}</p>`:''}${c.h?`<h3>${md(c.h)}</h3>`:''}${c.b?`<p>${md(c.b)}</p>`:''}${c.q?`<p class="q" style="font-size:40px">${md(c.q)}</p>`:''}</div>`;
+function slideHTML(x,s,i,n,rev){
+ const code=(x.chapters||[])[0]||'';const dark=s.dark||['cover','rules','quote'].includes(s.t)&&s.dark!==false;
+ const ey=s.ey?`<p class="ey">${md(s.ey)}</p>`:'';const h2=s.h?`<h2>${md(s.h)}</h2>`:'';
+ const ft=s.t==='cover'?'':`<p class="ft"><span>Eden Partner Group · Eden University ${esc(code)}${s.ft?' · '+esc(s.ft):''}</span><span>${String(i+1).padStart(2,'0')}</span></p>`;
+ let b='';
+ switch(s.t){
+  case 'cover': b=`<img class="wm" src="eden-globe.png" alt=""><p class="ey" style="margin:0">${md(s.ey||('Eden University · Level '+x.level+(code?' · Chapter '+code:'')))}</p>
+   <div style="margin-top:auto"><h1 style="${s.size?'font-size:'+s.size+'px':''}">${md(s.h||x.eden_title).replace(/\n/g,'<br>')}</h1>${s.sub?`<p class="lede" style="margin-top:40px;max-width:1400px">${md(s.sub)}</p>`:''}</div>
+   <div style="display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid #34332F;padding-top:32px;margin-top:72px;gap:48px"><p class="sm" style="color:#8C877C">${md(x.credit||'Adapted from Next Level Exchange training by Greg Doersching')} (${md(x.title)}). Eden’s language and standards; his framework.</p><p class="sm" style="color:#8C877C;white-space:nowrap">${esc(s.min||x.minutes||30)} MIN</p></div>`;break;
+  case 'cards': {const cs=s.cards||[];b=ey+h2+`<div class="${s.grid?'g2':'row'}" style="${s.fill===false?'':'flex:1;'}align-items:stretch">${cs.map(cardH).join('')}</div>${s.lede?`<p class="lede" style="margin-top:44px">${md(s.lede)}</p>`:''}`;break}
+  case 'model': b=ey+h2+`<div class="lt" style="flex:1">${(s.steps||[]).map((st,j)=>`<div><p class="big${j===s.hl?' hl':''}">${md(st.l)}</p><h3>${md(st.h)}</h3><p>${md(st.b||'')}</p></div>`).join('')}</div>`;break;
+  case 'table': b=ey+h2+`<table>${s.head?`<tr>${s.head.map(c=>`<th>${md(c)}</th>`).join('')}</tr>`:''}${(s.rows||[]).map(r=>`<tr>${r.map(c=>`<td>${md(c)}</td>`).join('')}</tr>`).join('')}</table>${s.lede?`<p class="lede" style="margin-top:40px">${md(s.lede)}</p>`:''}`;break;
+  case 'script': b=ey+h2+`<div style="display:flex;flex-direction:column;gap:32px">${(s.lines||[]).map(l=>`<div class="sc"><p class="who">${md(l.who)}</p><p>${md(l.text)}</p></div>`).join('')}</div>`;break;
+  case 'flow': {const st=s.steps||[];b=ey+h2+`<div style="display:flex;gap:16px;align-items:stretch${s.fill===false?'':';flex:1'}">${st.map((c,j)=>(j?'<div class="arw">→</div>':'')+cardH(c)).join('')}</div>${s.lede?`<p class="lede" style="margin-top:44px">${md(s.lede)}</p>`:''}`;break}
+  case 'split': b=ey+h2+`<div class="row" style="flex:1"><div style="flex:1.1;display:flex;flex-direction:column;gap:24px">${s.label?`<p class="tag">${md(s.label)}</p>`:''}${(s.quotes||[]).map(q=>`<p class="q">${md(q)}</p>`).join('')}${(s.items||[]).map(q=>`<p>${md(q)}</p>`).join('')}</div><div style="flex:1;align-self:flex-start;display:flex;flex-direction:column;gap:24px">${(s.side||[]).map(cardH).join('')}</div></div>`;break;
+  case 'rules': b=ey+h2+`<div style="display:flex;flex-direction:column">${(s.items||[]).map((r,j)=>`<div class="rl"><p class="ey">${String(j+1).padStart(2,'0')}</p><p class="lede" style="flex:1">${md(r)}</p></div>`).join('')}</div>`;break;
+  case 'check': b=`<p class="ey">${md(s.ey||'Check yourself')}</p><h2>${md(s.h||'Three questions before you leave')}</h2><div class="row" style="flex:1">${(s.qs||[]).map((q,j)=>`<div class="cd"><h3>${j+1}</h3><p style="color:#141413">${md(q.q)}</p><p class="ans${rev?'':' hide'}">${md(q.a)}</p></div>`).join('')}</div>`;break;
+  case 'quote': b=`<div style="margin:auto 0">${ey}<p class="q" style="font-size:${s.size||72}px;line-height:1.2;max-width:1500px">${md(s.q)}</p>${s.sub?`<p class="sm" style="margin-top:48px">${md(s.sub)}</p>`:''}</div>`;break;
+  default: b=ey+h2+(s.body?`<p class="lede">${md(s.body)}</p>`:'');
+ }
+ return `<div class="dk-s${dark?' dark':''}" role="img" aria-label="Slide ${i+1} of ${n}: ${esc((s.h||s.q||x.eden_title||'').replace(/\*/g,''))}">${b}${ft}</div>`}
+let DK={id:null,i:0,rev:false,notes:false};
+function deck(x){const S=x.slides||[];if(!S.length)return '';if(DK.id!==x.id)DK={id:x.id,i:0,rev:false,notes:DK.notes};
+ return `<section class="dk" aria-label="Slide deck"><div class="dk-stage" id="dk-stage" tabindex="0" aria-roledescription="slide deck" title="Click or use the arrow keys">${slideHTML(x,S[DK.i],DK.i,S.length,DK.rev)}</div>
+ <div class="dk-bar"><button class="btn ghost sm" type="button" id="dk-prev" aria-label="Previous slide">←</button><span class="ct" id="dk-ct">${DK.i+1} / ${S.length}</span><button class="btn ghost sm" type="button" id="dk-next" aria-label="Next slide">→</button><button class="btn ghost sm" type="button" id="dk-nt" aria-pressed="${DK.notes}">Trainer notes</button><button class="btn ghost sm" type="button" id="dk-fs">Present</button><div class="dk-dots">${S.map((_,j)=>`<button type="button" data-dk="${j}" aria-label="Slide ${j+1}" aria-current="${j===DK.i}"></button>`).join('')}</div></div>
+ <div class="dk-notes" id="dk-notes" ${DK.notes?'':'hidden'}>${notesHTML(S[DK.i].notes)||'<p class="mut">No notes for this slide.</p>'}</div></section>`}
+function deckWire(x){document.body.classList.remove('dk-presenting');document.querySelectorAll('.dk-x').forEach(b=>b.remove());const S=x.slides||[];const st=$('#dk-stage');if(!st)return;
+ const fit=()=>{const s=st.querySelector('.dk-s');if(!s)return;const w=st.clientWidth,h=st.clientHeight,k=Math.min(w/1920,h/1080);s.style.transform=`scale(${k})`;s.style.left=((w-1920*k)/2)+'px';s.style.top=((h-1080*k)/2)+'px'};
+ const draw=()=>{st.innerHTML=slideHTML(x,S[DK.i],DK.i,S.length,DK.rev);$('#dk-ct').textContent=`${DK.i+1} / ${S.length}`;document.querySelectorAll('[data-dk]').forEach(b=>b.setAttribute('aria-current',String(+b.dataset.dk===DK.i)));$('#dk-notes').innerHTML=notesHTML(S[DK.i].notes)||'<p class="mut">No notes for this slide.</p>';shrink();fit()};
+ const shrink=()=>{const s=st.querySelector('.dk-s');if(!s)return;const ft=s.querySelector('.ft');const kids=[...s.children].filter(c=>c!==ft&&!c.classList.contains('wm'));kids.forEach(c=>c.style.zoom='');const sr=()=>s.getBoundingClientRect();const k=()=>sr().height/1080||1;const lim=(ft?(ft.getBoundingClientRect().top-sr().top)/k():1080-128)-24;const over=()=>Math.max(...kids.map(c=>(c.getBoundingClientRect().bottom-sr().top)/k()))>lim;let z=1;while(over()&&z>.62){z-=.04;kids.forEach(c=>c.style.zoom=z)}};
+ const go=d=>{const s=S[DK.i];if(d>0&&s.t==='check'&&!DK.rev){DK.rev=true;return draw()}const j=Math.max(0,Math.min(S.length-1,DK.i+d));if(j===DK.i)return;DK.i=j;DK.rev=false;draw()};
+ $('#dk-prev').onclick=()=>go(-1);$('#dk-next').onclick=()=>go(1);
+ st.onclick=e=>{const r=st.getBoundingClientRect();go(e.clientX-r.left<r.width/3?-1:1)};
+ st.onkeydown=e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(1)}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(-1)}};
+ document.querySelectorAll('[data-dk]').forEach(b=>b.onclick=()=>{DK.i=+b.dataset.dk;DK.rev=false;draw()});
+ $('#dk-nt').onclick=e=>{DK.notes=!DK.notes;e.currentTarget.setAttribute('aria-pressed',String(DK.notes));$('#dk-notes').hidden=!DK.notes};
+ const exitP=()=>{st.classList.remove('dk-pres');document.body.classList.remove('dk-presenting');const x=document.querySelector('.dk-x');if(x)x.remove();document.removeEventListener('keydown',pk);if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen().catch(()=>{});fit();st.focus()};
+ const pk=e=>{if(e.key==='Escape'){e.preventDefault();exitP()}else if(document.activeElement!==st){if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(1)}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(-1)}}};
+ $('#dk-fs').onclick=()=>{if(st.classList.contains('dk-pres'))return exitP();st.classList.add('dk-pres');document.body.classList.add('dk-presenting');const x=document.createElement('button');x.type='button';x.className='dk-x';x.setAttribute('aria-label','Exit presentation');x.textContent='×';x.onclick=e=>{e.stopPropagation();exitP()};document.body.appendChild(x);document.addEventListener('keydown',pk);const el=document.documentElement;if(el.requestFullscreen)el.requestFullscreen().catch(()=>{});fit();st.focus()};
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{shrink();fit()});if(window.ResizeObserver)new ResizeObserver(fit).observe(st);document.addEventListener('fullscreenchange',fit);fit()}
 
 /* ---------- lesson ---------- */
 let tab='learn',cur=null;
@@ -170,15 +324,16 @@ function lesson(id,t){cur=byId(id);if(!cur){location.hash='';return}tab=t||tab||
   <div class="lhead"><span class="mut small">${esc(tr?tr.n:'')} · Level ${esc(x.level)} ${(x.chapters||[]).length?'· Chapters '+esc(x.chapters.join(', ')):''} · ${esc(x.minutes||20)} min</span>
   <h1 style="margin:0">${esc(x.eden_title||x.title)}</h1>
   <span class="mut small">${esc(x.title)}. ${esc(x.credit||'Adapted from Next Level Exchange training by Greg Doersching')}.</span></div>
-  <nav class="tabs" aria-label="Lesson parts">${tabs.map(([k,n])=>`<a class="btn ghost sm" href="#l-${esc(id)}-${k}" aria-current="${k===tab}">${esc(n)}</a>`).join('')}</nav>
+  <nav class="tabs" aria-label="Lesson parts">${tabs.map(([k,n])=>`<a class="btn ghost sm" href="#l-${esc(id)}-${k}" aria-current="${k===tab}">${esc(n)}</a>`).join('')}<button class="btn sm" type="button" id="fin"></button></nav>
+  <div class="flag fin-msg" id="fin-msg" role="status" hidden></div>
   <div class="panel" id="pane"></div>
   <div class="row" style="margin-top:14px">${nav(id)}</div>
  </div></div>`;
- ({learn,quiz,cards,role,wb:wbook,drill}[tab])(x);window.scrollTo(0,0)}
+ ({learn,quiz,cards,role,wb:wbook,drill}[tab])(x);finish();$('#fin').onclick=()=>finish(true);window.scrollTo(0,0)}
 function nav(id){const same=L.filter(x=>x.track===byId(id).track).sort((a,b)=>a.order-b.order),i=same.findIndex(x=>x.id===id);
  return (i>0?`<a class="btn ghost" href="#l-${esc(same[i-1].id)}">← ${esc(same[i-1].eden_title||same[i-1].title)}</a>`:'')+(i<same.length-1?`<a class="btn ghost" href="#l-${esc(same[i+1].id)}">${esc(same[i+1].eden_title||same[i+1].title)} →</a>`:'')}
 function learn(x){
- $('#pane').innerHTML=`<div class="prose">
+ $('#pane').innerHTML=deck(x)+`${(x.slides||[]).length?'<h2 class="lf-h">The full lesson</h2><p class="mut small">The long form, to read and digest after the deck.</p>':''}<div class="prose">
   <p style="font-size:17px;font-weight:500">${esc(x.summary)}</p>${x.why?`<h3>Why it matters at Eden</h3>${para(x.why)}`:''}
   ${(x.sections||[]).map(s=>`<h3>${esc(s.h)}</h3>${para(s.body)}`).join('')}
   ${(x.frameworks||[]).length?`<h3>Frameworks</h3>${x.frameworks.map(f=>`<div class="fw"><b>${esc(f.name)}</b><ol>${(f.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>`).join('')}`:''}
@@ -186,7 +341,7 @@ function learn(x){
   ${(x.eden_take||[]).length?`<h3>The Eden take</h3><ul>${x.eden_take.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}
   ${(x.pitfalls||[]).length?`<h3>Pitfalls</h3><ul>${x.pitfalls.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}
   ${(x.flags||[]).length?`<div class="flag"><b>Trainer check before teaching</b><ul style="margin:6px 0 0;padding-left:18px">${x.flags.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:''}
-  <div class="row" style="margin-top:18px"><a class="btn" href="#l-${esc(x.id)}-quiz">Take the quiz</a>${x.roleplay?`<a class="btn ghost" href="#l-${esc(x.id)}-role">Practise the call</a>`:''}</div></div>`}
+  <div class="row" style="margin-top:18px"><a class="btn" href="#l-${esc(x.id)}-quiz">Take the quiz</a>${x.roleplay?`<a class="btn ghost" href="#l-${esc(x.id)}-role">Practise the call</a>`:''}</div></div>`;deckWire(x)}
 function quiz(x){const qs=x.quiz||[];let ans={};
  const draw=()=>{const n=Object.keys(ans).length,right=qs.filter((q,i)=>ans[i]===q.answer).length;
   $('#pane').innerHTML=`<p class="mut">${qs.length} questions. Pick the best answer; you'll see why straight away. 80% passes.</p>`+qs.map((q,i)=>`<div class="qz"><b>${i+1}. ${esc(q.q)}</b>${(q.options||[]).map((o,j)=>{const a=ans[i];const cls=a==null?'':j===q.answer?'right':j===a?'wrong':'';return `<button type="button" class="opt ${cls}" data-q="${i}" data-o="${j}" ${a!=null?'disabled':''}>${esc(o)}</button>`}).join('')}${ans[i]!=null?`<div class="why">${ans[i]===q.answer?'Right. ':'Not quite. '}${esc(q.why||'')}</div>`:''}</div>`).join('')+
@@ -249,8 +404,41 @@ async function team(){$('#app').innerHTML=`<div class="band"><div class="wrap"><
  $('#tb').innerHTML=`<div class="scroll"><table class="stack"><thead><tr><th>Person</th>${TRACKS.map(t=>`<th>${esc(t.n.split(':')[0])}</th>`).join('')}<th>Quiz avg</th><th>Role-plays</th><th>Last active</th></tr></thead><tbody>${rows.map(r=>`<tr><td><b>${esc(NAMES[r.i]||'Someone')}${r.i===uid?' (you)':''}</b></td>${r.per.map(([d,n])=>`<td>${d} of ${n}<div class="bar"><i style="width:${n?Math.round(d/n*100):0}%"></i></div></td>`).join('')}<td>${r.avg==null?'–':r.avg+'%'}</td><td>${r.rp}</td><td>${r.last?esc(new Date(r.last).toLocaleDateString(undefined,{month:'short',day:'numeric'})):'–'}</td></tr>`).join('')}</tbody></table></div>`}
 
 /* ---------- routing ---------- */
+function menuHTML(){const h=location.hash.slice(1),m=/^l-([a-z]\d\d)(?:-(\w+))?$/.exec(h),cid=m&&m[1],ct=m&&(m[2]||'learn');
+ const next=L.find(x=>status(x.id)==='started')||L.find(x=>!status(x.id));const c=cid&&byId(cid);
+ const parts=c?[['learn','Slides and lesson'],['quiz','Quiz'],['cards','Flashcards'],['role','Role-play'],['wb','Workbook'],['drill','Desk drill']].filter(([k])=>(k!=='wb'||(WB[cid]||[]).length)&&(k!=='role'||c.roleplay)):[];
+ return `<div class="dh"><b>Eden University</b><button class="x" type="button" id="menu-x" aria-label="Close menu">×</button></div>
+ <a class="mi" href="#" aria-current="${!h}">Home</a>${next?`<a class="mi" href="#l-${esc(next.id)}">Continue: ${esc(next.eden_title||next.title)}</a>`:''}<a class="mi" href="#team" aria-current="${h==='team'}">Team board</a><a class="mi" href="#" data-req="1">Request training</a><a class="mi" href="#requests" aria-current="${h==='requests'}">Training requests (leaders)</a>
+ ${c?`<h3>This lesson</h3>${parts.map(([k,n])=>`<a class="mi" href="#l-${esc(cid)}-${k}" aria-current="${k===ct}">${esc(n)}</a>`).join('')}`:''}
+ <h3>Tracks</h3>${TRACKS.map(t=>{const ls=L.filter(x=>x.track===t.k).sort((a,b)=>a.order-b.order);return `<details${c&&c.track===t.k?' open':''}><summary>${esc(t.n.split(':')[0])}<span class="mut small">${countDone(ls)}/${ls.length}</span></summary>${ls.map(x=>`<a class="mi" href="#l-${esc(x.id)}" aria-current="${x.id===cid}">${esc(x.eden_title||x.title)}${status(x.id)==='done'?'<span class="ok">✓</span>':''}</a>`).join('')}</details>`}).join('')}`}
+function menuOpen(o){const d=$('#menu'),sc=$('#scrim'),b=$('#menu-btn');if(o){d.innerHTML=menuHTML();$('#menu-x').onclick=()=>menuOpen(false);d.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{if(a.dataset.req){e.preventDefault();menuOpen(false);reqOpen();return}menuOpen(false)}))}d.hidden=!o;sc.hidden=!o;b.setAttribute('aria-expanded',String(o));if(o)$('#menu-x').focus();else b.focus({preventScroll:true})}
+$('#menu-btn').onclick=()=>menuOpen($('#menu').hidden);$('#scrim').onclick=()=>menuOpen(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#menu').hidden)menuOpen(false)});
+async function myReqs(){if(!db||!uid)return [];try{const sn=await db.doc('requests/'+uid).get();return sn.exists?((sn.data().items)||[]).slice():[]}catch(e){return null}}
+function reqMineHTML(a){return a&&a.length?`<p class="small" style="margin:14px 0 0"><b>Your requests</b></p><ul>${a.slice().reverse().map(r=>`<li>${esc(r.t)} <span class="mut">· ${esc(new Date(r.at).toLocaleDateString(undefined,{month:'short',day:'numeric'}))}</span></li>`).join('')}</ul>`:''}
+async function reqOpen(){const dlg=$('#req');const m=/^l-([a-z]\d\d)/.exec(location.hash.slice(1));
+ $('#req-l').innerHTML='<option value="">None</option>'+TRACKS.map(t=>`<optgroup label="${esc(t.n.split(':')[0])}">${L.filter(x=>x.track===t.k).sort((a,b)=>a.order-b.order).map(x=>`<option value="${esc(x.id)}"${m&&m[1]===x.id?' selected':''}>${esc(x.eden_title||x.title)}</option>`).join('')}</optgroup>`).join('');
+ $('#req-m').textContent=(!db||!uid)?'Sign in to Claude to send a request.':'';$('#req-s').disabled=!db||!uid;$('#req-mine').innerHTML='';
+ if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');$('#req-t').focus();
+ const a=await myReqs();$('#req-mine').innerHTML=reqMineHTML(a)}
+$('#req-btn').onclick=reqOpen;$('#req-x').onclick=()=>$('#req').close();
+$('#req-f').addEventListener('submit',async e=>{e.preventDefault();const t=$('#req-t').value.trim(),d=$('#req-d').value.trim(),l=$('#req-l').value;if(!t){$('#req-m').textContent='Add a topic first.';return}
+ if(!db||!uid){$('#req-m').textContent='Sign in to Claude to send a request.';return}
+ $('#req-s').disabled=true;$('#req-m').textContent='Sending…';
+ try{const sn=await db.doc('requests/'+uid).get();const items=sn.exists?((sn.data().items)||[]).slice():[];items.push({t:t.slice(0,140),d:d.slice(0,1200),l,at:new Date().toISOString()});
+  await db.doc('requests/'+uid).set({items:items.slice(-50),updated:new Date().toISOString()});
+  $('#req-t').value='';$('#req-d').value='';$('#req-m').textContent='Sent. Thanks, it’s in the pool for review.';$('#req-mine').innerHTML=reqMineHTML(items)}
+ catch(err){$('#req-m').textContent='Couldn’t send it. Try again in a minute.'}
+ $('#req-s').disabled=false});
+async function requests(){$('#app').innerHTML=`<div class="band"><div class="wrap"><h1>Training requests</h1><p class="mut">Topics the team has asked to go deeper on, newest first. Only Kev and editors can see this list.</p><div id="rq" class="panel"><p class="mut">Loading…</p></div></div></div>`;
+ if(!db){$('#rq').innerHTML='<p class="empty">Sign in to Claude to see requests.</p>';return}
+ let rows=[];try{const sn=await db.collection('requests').get();sn.docs.forEach(d=>{((d.data().items)||[]).forEach(r=>rows.push(Object.assign({who:d.id},r)))})}catch(e){$('#rq').innerHTML='<p class="empty">Only Kev and editors can see the pooled requests. Use Request training to add yours.</p>';return}
+ if(!rows.length){$('#rq').innerHTML='<p class="empty">No requests yet.</p>';return}
+ const ids=[...new Set(rows.map(r=>r.who))];try{if(user&&user.profiles){const ps=await user.profiles(ids);ids.forEach((i,k)=>{if(!NAMES[i])NAMES[i]=(ps[k]&&ps[k].name)||(ps[i]&&ps[i].name)||''})}}catch(e){}
+ rows.sort((a,b)=>String(b.at).localeCompare(String(a.at)));
+ $('#rq').innerHTML=`<div class="scroll"><table class="stack rq"><thead><tr><th>Topic</th><th>What would help</th><th>Lesson</th><th>From</th><th>Date</th></tr></thead><tbody>${rows.map(r=>{const x=r.l&&byId(r.l);return `<tr><td><b>${esc(r.t)}</b></td><td>${esc(r.d||'')}</td><td>${x?`<a href="#l-${esc(x.id)}">${esc(x.eden_title||x.title)}</a>`:''}</td><td>${esc(NAMES[r.who]||'Someone')}</td><td>${esc(new Date(r.at).toLocaleDateString(undefined,{month:'short',day:'numeric'}))}</td></tr>`}).join('')}</tbody></table></div>`}
 function route(){const h=location.hash.slice(1);$('#nav-home').setAttribute('aria-current',String(!h));$('#nav-team').setAttribute('aria-current',String(h==='team'));
- if(h==='team')return team();const m=/^l-([a-z]\d\d)(?:-(learn|quiz|cards|role|wb|drill))?$/.exec(h);if(m)return lesson(m[1],m[2]||'learn');home()}
+ if(h==='team')return team();if(h==='requests')return requests();const m=/^l-([a-z]\d\d)(?:-(learn|quiz|cards|role|wb|drill))?$/.exec(h);if(m)return lesson(m[1],m[2]||'learn');home()}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){location.hash='l-'+b.dataset.go}});
 $('#q').addEventListener('input',()=>{if(location.hash){location.hash=''}else home()});
 window.addEventListener('hashchange',route);
@@ -270,3 +458,4 @@ async function boot(){
 boot();
 }
 </script>
+</body></html>

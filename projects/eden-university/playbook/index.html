@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eden University playbook</title>
+<meta name="claude:search" content="The trainer's playbook for Eden University: a binder of plays, one per lesson, for anyone teaching recruiter training. Each play page has the objective, personnel, setup, a timed series, coaching keys, the drill, audibles and the slide-by-slide call sheet. Styled like a football program and coach's binder with tabbed sections, a dark field cover and an X's and O's play diagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Norwester;src:url(norwester.woff2) format("woff2");font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#f4f2ec,#121211);--card:light-dark(#fff,#1c1c1a);--ink:light-dark(#151514,#ecebe6);--mut:light-dark(#5d5952,#a6a39b);--line:light-dark(#dcd8ce,#33322e);--field:#1d3a2b;--field2:#244734;--chalk:#f3f1e8;--ox:light-dark(#8a2f2f,#d98f8f);--oxs:light-dark(#f4e4e1,#2c1b19);--gold:#d9b45a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.disp{font-family:Norwester,"Oswald","Arial Narrow",Impact,sans-serif;font-weight:400;letter-spacing:.02em;text-transform:uppercase;line-height:1.02;margin:0}
+h1{font-size:clamp(40px,7vw,76px)}
+h2{font-size:clamp(28px,4vw,40px)}
+h3{font-size:17px;font-weight:800;margin:0 0 8px}
+p{margin:0 0 12px}
+.mut{color:var(--mut)}.small{font-size:14px}
+/* cover */
+.cover{background:var(--field);color:var(--chalk);position:relative;overflow:hidden}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;align-items:center}
+@media(max-width:820px){.cover .wrap{grid-template-columns:minmax(0,1fr)}}
+.cover .kick{font-weight:700;font-size:14px;color:var(--gold);margin-bottom:10px}
+.cover p{color:#dfe6dc;max-width:56ch}
+.credit{font-size:14px;color:#c7d3c6;border-left:3px solid var(--gold);padding-left:10px;margin-top:14px}
+.chalk{width:100%;height:auto;display:block}
+.next{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--field2);border-radius:6px;padding:14px 16px;margin-top:18px}
+.next b{font-family:Norwester,Impact,sans-serif;font-weight:400;font-size:22px;letter-spacing:.03em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:4px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:700 14px Montserrat,sans-serif;text-decoration:none;cursor:pointer}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#1a1a17}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+/* binder tabs */
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:3px solid var(--ink)}
+.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px}
+.tab{flex:none;border:1px solid var(--line);border-bottom:0;border-radius:8px 8px 0 0;padding:10px 14px;background:var(--card);font-weight:700;font-size:14px;text-decoration:none;min-height:44px;display:flex;align-items:center;gap:8px}
+.tab i{font-style:normal;font-family:Norwester,Impact,sans-serif;font-size:13px;background:var(--chip,var(--line));padding:1px 7px;border-radius:9px}
+.tab[aria-current=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media(max-width:700px){.tabs{position:static}}
+/* index */
+.sec{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:20px;padding-block:22px;border-top:1px solid var(--line)}
+.sec:first-child{border-top:0}
+@media(max-width:760px){.sec{grid-template-columns:minmax(0,1fr)}}
+.plays{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.pc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px}
+.pc:hover{border-color:var(--ink)}
+.num{font-family:Norwester,Impact,sans-serif;font-size:34px;line-height:.9;color:var(--ox);min-width:2.2ch}
+.pc b{display:block;font-size:15px;line-height:1.25}
+.pc span{display:block;font-size:13px;color:var(--mut);margin-top:3px}
+.pc.tbd b{color:var(--mut)}
+/* play page */
+.ph{background:var(--field);color:var(--chalk)}
+.ph .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:end}
+.jersey{font-family:Norwester,Impact,sans-serif;font-size:clamp(84px,14vw,150px);line-height:.8;color:var(--gold)}
+.ph .meta{font-size:14px;color:#c7d3c6}
+.ph h1{font-size:clamp(30px,6vw,64px)}
+@media(max-width:600px){.ph .wrap{grid-template-columns:minmax(0,1fr);gap:6px}.jersey{font-size:64px}}
+.sec h2{font-size:clamp(24px,2.6vw,34px)}
+.ph .obj{font-size:18px;color:#eef2ea;max-width:62ch;margin:10px 0 0}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font-size:14px;color:#dfe6dc}
+.facts b{color:var(--chalk)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:clamp(16px,2.5vw,24px)}
+.series{display:flex;gap:3px;margin:6px 0 14px;height:46px}
+.series div{background:var(--field);color:var(--chalk);border-radius:3px;display:flex;align-items:center;justify-content:center;font:700 13px Montserrat,sans-serif;overflow:hidden;white-space:nowrap}
+.series div:nth-child(even){background:var(--field2)}
+.slist{list-style:none;margin:0;padding:0}
+.slist li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.slist li:first-child{border-top:0}
+.slist .m{font-family:Norwester,Impact,sans-serif;font-size:20px;color:var(--ox)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 30px;position:relative;border-top:1px solid var(--line)}
+ul.ck li:first-child{border-top:0}
+ul.ck li::before{content:"";position:absolute;left:2px;top:10px;width:16px;height:16px;border:2px solid var(--ink);border-radius:3px}
+ol.keys{margin:0;padding-left:22px}ol.keys li{margin-bottom:8px}
+.drill{background:var(--oxs);border-left:4px solid var(--ox);border-radius:0 6px 6px 0;padding:14px 16px}
+.drill .good{margin-top:8px;font-size:15px}
+.aud{display:grid;gap:8px}
+.aud div{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.aud div:first-child{border-top:0}
+.aud b{font-size:14px}
+@media(max-width:560px){.aud div{grid-template-columns:minmax(0,1fr);gap:2px}}
+.fs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:600px){.fs{grid-template-columns:minmax(0,1fr)}}
+.call{counter-reset:s}
+.call details{border-top:1px solid var(--line);padding:10px 0}
+.call summary{cursor:pointer;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:baseline;font-weight:700;min-height:32px}
+.call summary .sn{font-family:Norwester,Impact,sans-serif;font-size:20px;color:var(--ox);font-weight:400}
+.call summary .ty{font-size:12px;color:var(--mut);font-weight:600}
+.call .nt{padding:8px 0 4px 54px;font-size:15px}
+.call .nt ul{margin:4px 0 8px;padding-left:18px}
+.call .nt p{margin:0 0 8px}
+@media(max-width:560px){.call .nt{padding-left:0}}
+.pnav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:22px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.how div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px}
+.how .disp{font-size:22px;color:var(--ox);margin-bottom:6px}
+.empty{padding:40px 16px;text-align:center;color:var(--mut)}
+.foot{border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<nav class="tabs" aria-label="Binder sections"><div class="wrap" id="tabs"></div></nav>
+<main id="app"><div class="band"><div class="wrap"><h1>Eden University playbook</h1><p class="mut">Loading the plays…</p></div></div></main>
+<footer class="band foot"><div class="wrap">The trainer's binder for Eden University. Frameworks by Greg Doersching (Next Level Exchange), adapted for Eden Partner Group: Eden's language, standards and plays. For Eden trainers only. Decks live in Eden University; this binder is how to run them.</div></footer>
+<script>
+{
+const DECKS='https://claude.ai/artifact/HvndSDZzNnPVMg2TP5Q6WZ';
+const TRACKS=[['foundation','Foundation','The full search cycle. Every new hire runs these.'],['enhanced','Enhanced recruiter','Deeper passes on the calls, the profile, sourcing and closing.'],['bd','Marketing and BD','MPC marketing, farming, discovery, fees and sequences.'],['leadership','Leadership','For pod leaders and those becoming one.']];
+const PRE={foundation:'F',enhanced:'E',bd:'B',leadership:'L'};
+const NEXT={id:'e07',when:'Wed 6 Jan, 9:00 Boise'};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
+const notes=s=>{const out=[];let ul=null;String(s||'').split('\n').forEach(l=>{const t=l.trim();if(/^- /.test(t)){if(!ul){ul=[];out.push(ul)}ul.push(t.slice(2))}else{ul=null;if(t)out.push(t)}});return out.map(x=>Array.isArray(x)?'<ul>'+x.map(i=>'<li>'+md(i)+'</li>').join('')+'</ul>':'<p>'+md(x)+'</p>').join('')};
+const TYPE={cover:'Kickoff',cards:'Cards',model:'Model',table:'Table',script:'Script',flow:'Flow',split:'Split',rules:'Rules',check:'Check',quote:'Quote'};
+let P=[];
+const code=x=>PRE[x.track]+String(x.order).padStart(2,'0');
+const byId=id=>P.find(x=>x.id===id);
+const title=x=>x.eden_title||x.title;
+const pname=x=>(x.play&&x.play.name)||title(x);
+
+function chalk(){return `<svg class="chalk" viewBox="0 0 560 360" role="img" aria-label="A chalk play diagram: five O's on the line, X's in coverage, and a gold route arrow to the end zone">
+<rect x="0" y="0" width="560" height="360" rx="8" fill="#244734"/>
+${[70,140,210,280,350,420,490].map(x=>`<line x1="${x}" y1="18" x2="${x}" y2="342" stroke="#f3f1e8" stroke-opacity=".16" stroke-width="2"/>`).join('')}
+<rect x="490" y="18" width="52" height="324" fill="#f3f1e8" fill-opacity=".07"/>
+<text x="516" y="186" fill="#f3f1e8" fill-opacity=".35" font-family="Norwester,Impact,sans-serif" font-size="22" text-anchor="middle" transform="rotate(90 516 186)">PLACEMENT</text>
+<line x1="210" y1="40" x2="210" y2="320" stroke="#d9b45a" stroke-width="3" stroke-dasharray="8 8"/>
+${[110,150,190,230,270].map((y,i)=>`<circle cx="186" cy="${y}" r="13" fill="none" stroke="#f3f1e8" stroke-width="3.5"/><text x="150" y="${y+5}" fill="#f3f1e8" font-family="Montserrat,sans-serif" font-size="12" font-weight="700" text-anchor="middle">${['RP','MP','YOU','PTC','FTI'][i]}</text>`).join('')}
+${[[262,96],[300,176],[262,250],[372,130],[380,240]].map(([x,y])=>`<g stroke="#f3f1e8" stroke-opacity=".75" stroke-width="3.5" stroke-linecap="round"><line x1="${x-10}" y1="${y-10}" x2="${x+10}" y2="${y+10}"/><line x1="${x+10}" y1="${y-10}" x2="${x-10}" y2="${y+10}"/></g>`).join('')}
+<path d="M186 230 C 230 300, 320 310, 360 280 S 450 200, 500 172" fill="none" stroke="#d9b45a" stroke-width="5" stroke-linecap="round"/>
+<path d="M494 160 L 510 170 L 494 184" fill="none" stroke="#d9b45a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M186 150 C 230 120, 250 60, 330 56" fill="none" stroke="#f3f1e8" stroke-opacity=".55" stroke-width="3" stroke-dasharray="6 7"/>
+<text x="40" y="44" fill="#d9b45a" font-family="Norwester,Impact,sans-serif" font-size="22">EDEN 20</text>
+<text x="40" y="66" fill="#f3f1e8" fill-opacity=".7" font-family="Montserrat,sans-serif" font-size="12" font-weight="600">20 RPs a day · on track by noon</text>
+</svg>`}
+
+function tabs(cur){$('#tabs').innerHTML=[['','Cover',P.length],...TRACKS.map(t=>[t[0],t[1],P.filter(x=>x.track===t[0]).length]),['how','How to run a play','']].map(([k,n,c])=>`<a class="tab" href="#${k}" aria-current="${k===cur}">${esc(n)}${c!==''?` <i>${c}</i>`:''}</a>`).join('')}
+
+function card(x){const has=!!x.play;return `<a class="pc${has?'':' tbd'}" href="#play-${esc(x.id)}"><span class="num">${esc(code(x))}</span><span><b>${esc(pname(x))}</b><span>${esc(title(x))} · ${esc(x.minutes||30)} min · Level ${esc(x.level)}</span></span></a>`}
+
+function home(){tabs('');const nx=byId(NEXT.id);
+ $('#app').innerHTML=`<section class="band cover"><div class="wrap"><div>
+  <div class="kick">Eden University · trainer's binder</div>
+  <h1>The playbook</h1>
+  <p style="margin-top:14px">${P.length} plays, one per lesson. Each page is everything a trainer needs to run the session cold: the objective, who's in the room, what to set up, the series by the minute, what you must land, the drill, your audibles and the call sheet for every slide.</p>
+  <p class="credit">Frameworks by Greg Doersching (Next Level Exchange), adapted for Eden. Eden's standard is 20 RPs a day.</p>
+  ${nx?`<div class="next"><div><div class="small" style="color:#c7d3c6">Next on the schedule · ${esc(NEXT.when)}</div><b>${esc(code(nx))} · ${esc(pname(nx))}</b></div><a class="btn gold" href="#play-${esc(nx.id)}">Open the play</a></div>`:''}
+ </div>${chalk()}</div></section>
+ <section class="band"><div class="wrap">${TRACKS.map(t=>{const ls=P.filter(x=>x.track===t[0]);return `<div class="sec"><div><h2>${esc(t[1])}</h2><p class="mut small" style="margin-top:6px">${esc(t[2])}</p><a class="small" href="#${t[0]}">Open the tab</a></div><div class="plays">${ls.map(card).join('')}</div></div>`}).join('')}</div></section>`}
+
+function track(k){tabs(k);const t=TRACKS.find(x=>x[0]===k),ls=P.filter(x=>x.track===k);
+ $('#app').innerHTML=`<section class="band ph"><div class="wrap" style="grid-template-columns:minmax(0,1fr)"><div><div class="meta">Tab · ${ls.length} plays</div><h1>${esc(t[1])}</h1><p class="obj">${esc(t[2])}</p></div></div></section>
+ <section class="band"><div class="wrap"><div class="plays">${ls.map(card).join('')}</div></div></section>`}
+
+function how(){tabs('how');
+ const steps=[['Pick the play','Check the arc and the session log. New, or untouched for 8 weeks. Say if it is a deeper pass or a refresher.'],['Read the page','Ten minutes the day before: objective, keys, drill. Read the call sheet for any slide you have not taught.'],['Set up','Run the setup list. Name a note taker. Open the deck in Eden University and press Present.'],['Run the series','Keep to the minutes. When time runs short, call an audible from the page, never cut the drill.'],['Watch the film','After the session, do the film review on the page. Log the session in the arc.'],['Check the scoreboard','Next week, check the scoreboard line before you teach anything new.']];
+ $('#app').innerHTML=`<section class="band ph"><div class="wrap" style="grid-template-columns:minmax(0,1fr)"><div><div class="meta">For Nick and every Eden trainer</div><h1>How to run a play</h1><p class="obj">The same six steps every time, whoever is teaching.</p></div></div></section>
+ <section class="band"><div class="wrap"><div class="how">${steps.map((s,i)=>`<div><div class="disp">Step ${i+1}</div><h3>${esc(s[0])}</h3><p class="mut" style="margin:0">${esc(s[1])}</p></div>`).join('')}</div>
+ <div class="panel" style="margin-top:20px"><h3>House rules for every play</h3><ul style="margin:0;padding-left:20px"><li>Any industry first. A construction line is a sector example, and is labelled that way.</li><li>Eden's standard is 20 RPs a day, 100 a week, on track by noon. Greg's 14 to 15 is NLE's benchmark.</li><li>Be creative with gatekeepers. Never impersonate a real person, a client or an agency, never use a ruse for personal or protected data, and never mislead anyone about the job, the client or a placement.</li><li>Use your own real stories, first names only. Never invent one.</li><li>No candidate or client names on screen, and no one's pay, health, family or age.</li></ul></div></div></section>`}
+
+function play(id){const x=byId(id);if(!x){home();return}tabs(x.track);const p=x.play||{},S=x.slides||[];
+ const tot=(p.series||[]).reduce((a,b)=>a+(+b.min||0),0)||1;
+ const same=P.filter(y=>y.track===x.track),i=same.indexOf(x),pv=same[i-1],nx=same[i+1];
+ const noPlay=!x.play?`<div class="panel"><p class="mut" style="margin:0">The play sheet for this lesson is still being written. The call sheet below has the trainer notes so far.</p></div>`:'';
+ $('#app').innerHTML=`<section class="band ph"><div class="wrap"><div class="jersey">${esc(code(x))}</div><div>
+  <div class="meta">${esc(TRACKS.find(t=>t[0]===x.track)[1])} · Level ${esc(x.level)}${(x.chapters||[]).length?' · Chapters '+esc(x.chapters.join(', ')):''}</div>
+  <h1>${esc(pname(x))}</h1>
+  <p class="obj">${md(p.objective||x.summary)}</p>
+  <div class="facts"><span><b>Lesson</b> ${esc(title(x))}</span><span><b>Time</b> ${esc(p.minutes||x.minutes||30)} min</span>${p.personnel?`<span><b>Personnel</b> ${md(p.personnel)}</span>`:''}</div>
+  <div class="row" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><a class="btn gold" href="${DECKS}#l-${esc(x.id)}-learn">Open the deck</a><a class="btn ghost" style="color:#f3f1e8;border-color:#5d7a68" href="${DECKS}#l-${esc(x.id)}-quiz">Quiz</a><a class="btn ghost" style="color:#f3f1e8;border-color:#5d7a68" href="${DECKS}#l-${esc(x.id)}-drill">Desk drill</a></div>
+ </div></div></section>
+ <section class="band"><div class="wrap" style="display:grid;gap:20px">${noPlay}
+ ${x.play?`<div class="grid2"><div class="panel"><h3>The series</h3>
+  <div class="series" role="img" aria-label="Session blocks by minutes">${p.series.map(s=>`<div style="flex:${+s.min||1}" title="${esc(s.block)}">${esc(s.min)}′</div>`).join('')}</div>
+  <ol class="slist">${p.series.map(s=>`<li><span class="m">${esc(s.min)}′</span><span><b>${esc(s.block)}</b><br><span class="mut small">${md(s.what)}</span></span></li>`).join('')}</ol></div>
+  <div style="display:grid;gap:20px;align-content:start"><div class="panel"><h3>Setup</h3><ul class="ck">${(p.setup||[]).map(s=>`<li>${md(s)}</li>`).join('')}</ul></div>
+  <div class="panel"><h3>What you must land</h3><ol class="keys">${(p.keys||[]).map(s=>`<li>${md(s)}</li>`).join('')}</ol></div></div></div>
+ ${p.drill?`<div class="drill"><h3>The drill: ${esc(p.drill.name)}</h3><p style="margin:0">${md(p.drill.how)}</p><p class="good"><b>Good sounds like:</b> ${md(p.drill.good)}</p></div>`:''}
+ <div class="grid2"><div class="panel"><h3>Audibles</h3><div class="aud">${(p.audibles||[]).map(a=>`<div><b>${esc(a.if)}</b><span>${md(a.then)}</span></div>`).join('')}</div></div>
+ <div class="panel fs"><div><h3>Film</h3><p style="margin:0">${md(p.film)}</p></div><div><h3>Scoreboard</h3><p style="margin:0">${md(p.scoreboard)}</p></div></div></div>`:''}
+ <div class="panel call"><h3>Call sheet · slide by slide</h3><p class="mut small">The trainer notes behind each slide of the deck. Tap a slide to open its notes.</p>
+ ${S.map((s,j)=>`<details${j===0?' open':''}><summary><span class="sn">${String(j+1).padStart(2,'0')}</span><span>${md(String(s.h||s.q||title(x)).replace(/\n/g,' '))}</span><span class="ty">${esc(TYPE[s.t]||'Slide')}</span></summary><div class="nt">${s.notes?notes(s.notes):'<p class="mut">No notes yet for this slide.</p>'}</div></details>`).join('')}</div>
+ <div class="pnav">${pv?`<a class="btn ghost" href="#play-${esc(pv.id)}">← ${esc(code(pv))} ${esc(pname(pv))}</a>`:'<span></span>'}${nx?`<a class="btn ghost" href="#play-${esc(nx.id)}">${esc(code(nx))} ${esc(pname(nx))} →</a>`:''}</div>
+ </div></section>`;window.scrollTo(0,0)}
+
+function route(){const h=location.hash.slice(1);if(h.startsWith('play-'))return play(h.slice(5));if(TRACKS.some(t=>t[0]===h))return track(h);if(h==='how')return how();home()}
+window.addEventListener('hashchange',route);
+fetch('playbook.json').then(r=>r.json()).then(d=>{P=d.sort((a,b)=>TRACKS.findIndex(t=>t[0]===a.track)-TRACKS.findIndex(t=>t[0]===b.track)||a.order-b.order);route()}).catch(()=>{$('#app').innerHTML='<div class="band"><div class="wrap"><p class="empty">The plays didn\'t load. Reload the page.</p></div></div>'});
+}
+</script>
+</body></html>
