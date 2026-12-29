@@ -2,195 +2,208 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Eden University playbook</title>
-<meta name="claude:search" content="The trainer's playbook for Eden University: a binder of plays, one per lesson, for anyone teaching recruiter training. Each play page has the objective, personnel, setup, a timed series, coaching keys, the drill, audibles and the slide-by-slide call sheet. Styled like a football program and coach's binder with tabbed sections, a dark field cover and an X's and O's play diagram.">
+<meta name="claude:search" content="The trainer's playbook for Eden University: one page per lesson for anyone teaching recruiter training. Each page has the objective, who is in the room, setup, a timed run of show, what to land, the drill, adjustments, follow-up and the slide-by-slide notes. A refined black and cream reference binder with fine rules, an index of four tracks and the Eden globe mark, like a well-made briefing dossier or field manual.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 @font-face{font-family:Norwester;src:url(norwester.woff2) format("woff2");font-display:swap}
-:root{color-scheme:light dark;--bg:light-dark(#f4f2ec,#121211);--card:light-dark(#fff,#1c1c1a);--ink:light-dark(#151514,#ecebe6);--mut:light-dark(#5d5952,#a6a39b);--line:light-dark(#dcd8ce,#33322e);--field:#1d3a2b;--field2:#244734;--chalk:#f3f1e8;--ox:light-dark(#8a2f2f,#d98f8f);--oxs:light-dark(#f4e4e1,#2c1b19);--gold:#d9b45a}
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#121211);--paper:light-dark(#fbfbf8,#1a1a18);--ink:light-dark(#141413,#ecebe6);--body:light-dark(#4a4740,#c9c4b8);--mut:light-dark(#7a766d,#8c877c);--rule:light-dark(#dedad1,#302f2c);--ox:light-dark(#823030,#c99a8e);--night:#161615;--cream:#f2efe8}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1180px;margin:0 auto}
-h1,h2,.disp{font-family:Norwester,"Oswald","Arial Narrow",Impact,sans-serif;font-weight:400;letter-spacing:.02em;text-transform:uppercase;line-height:1.02;margin:0}
-h1{font-size:clamp(40px,7vw,76px)}
-h2{font-size:clamp(28px,4vw,40px)}
-h3{font-size:17px;font-weight:800;margin:0 0 8px}
+:focus-visible{outline:2px solid var(--ox);outline-offset:3px}
+.band{padding-block:clamp(28px,4.5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1160px;margin:0 auto}
+h1{font-family:Norwester,"Arial Narrow",Impact,sans-serif;font-weight:400;letter-spacing:.03em;text-transform:uppercase;font-size:clamp(42px,6.5vw,84px);line-height:.98;margin:0}
+h2{font-size:clamp(24px,3vw,32px);font-weight:700;line-height:1.15;margin:0}
+h3{font-size:13px;font-weight:700;color:var(--ox);margin:0 0 12px}
 p{margin:0 0 12px}
 .mut{color:var(--mut)}.small{font-size:14px}
-/* cover */
-.cover{background:var(--field);color:var(--chalk);position:relative;overflow:hidden}
-.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;align-items:center}
-@media(max-width:820px){.cover .wrap{grid-template-columns:minmax(0,1fr)}}
-.cover .kick{font-weight:700;font-size:14px;color:var(--gold);margin-bottom:10px}
-.cover p{color:#dfe6dc;max-width:56ch}
-.credit{font-size:14px;color:#c7d3c6;border-left:3px solid var(--gold);padding-left:10px;margin-top:14px}
-.chalk{width:100%;height:auto;display:block}
-.next{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--field2);border-radius:6px;padding:14px 16px;margin-top:18px}
-.next b{font-family:Norwester,Impact,sans-serif;font-weight:400;font-size:22px;letter-spacing:.03em}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border-radius:4px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:700 14px Montserrat,sans-serif;text-decoration:none;cursor:pointer}
-.btn.gold{background:var(--gold);border-color:var(--gold);color:#1a1a17}
-.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
-/* binder tabs */
-.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:3px solid var(--ink)}
-.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px}
-.tab{flex:none;border:1px solid var(--line);border-bottom:0;border-radius:8px 8px 0 0;padding:10px 14px;background:var(--card);font-weight:700;font-size:14px;text-decoration:none;min-height:44px;display:flex;align-items:center;gap:8px}
-.tab i{font-style:normal;font-family:Norwester,Impact,sans-serif;font-size:13px;background:var(--chip,var(--line));padding:1px 7px;border-radius:9px}
-.tab[aria-current=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-@media(max-width:700px){.tabs{position:static}}
-/* index */
-.sec{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:20px;padding-block:22px;border-top:1px solid var(--line)}
-.sec:first-child{border-top:0}
-@media(max-width:760px){.sec{grid-template-columns:minmax(0,1fr)}}
-.plays{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
-.pc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px}
-.pc:hover{border-color:var(--ink)}
-.num{font-family:Norwester,Impact,sans-serif;font-size:34px;line-height:.9;color:var(--ox);min-width:2.2ch}
-.pc b{display:block;font-size:15px;line-height:1.25}
-.pc span{display:block;font-size:13px;color:var(--mut);margin-top:3px}
-.pc.tbd b{color:var(--mut)}
-/* play page */
-.ph{background:var(--field);color:var(--chalk)}
-.ph .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:end}
-.jersey{font-family:Norwester,Impact,sans-serif;font-size:clamp(84px,14vw,150px);line-height:.8;color:var(--gold)}
-.ph .meta{font-size:14px;color:#c7d3c6}
-.ph h1{font-size:clamp(30px,6vw,64px)}
-@media(max-width:600px){.ph .wrap{grid-template-columns:minmax(0,1fr);gap:6px}.jersey{font-size:64px}}
-.sec h2{font-size:clamp(24px,2.6vw,34px)}
-.ph .obj{font-size:18px;color:#eef2ea;max-width:62ch;margin:10px 0 0}
-.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font-size:14px;color:#dfe6dc}
-.facts b{color:var(--chalk)}
-.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px}
-@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:clamp(16px,2.5vw,24px)}
-.series{display:flex;gap:3px;margin:6px 0 14px;height:46px}
-.series div{background:var(--field);color:var(--chalk);border-radius:3px;display:flex;align-items:center;justify-content:center;font:700 13px Montserrat,sans-serif;overflow:hidden;white-space:nowrap}
-.series div:nth-child(even){background:var(--field2)}
-.slist{list-style:none;margin:0;padding:0}
-.slist li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line)}
-.slist li:first-child{border-top:0}
-.slist .m{font-family:Norwester,Impact,sans-serif;font-size:20px;color:var(--ox)}
-ul.ck{list-style:none;padding:0;margin:0}
-ul.ck li{padding:6px 0 6px 30px;position:relative;border-top:1px solid var(--line)}
-ul.ck li:first-child{border-top:0}
-ul.ck li::before{content:"";position:absolute;left:2px;top:10px;width:16px;height:16px;border:2px solid var(--ink);border-radius:3px}
-ol.keys{margin:0;padding-left:22px}ol.keys li{margin-bottom:8px}
-.drill{background:var(--oxs);border-left:4px solid var(--ox);border-radius:0 6px 6px 0;padding:14px 16px}
-.drill .good{margin-top:8px;font-size:15px}
-.aud{display:grid;gap:8px}
-.aud div{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}
-.aud div:first-child{border-top:0}
-.aud b{font-size:14px}
-@media(max-width:560px){.aud div{grid-template-columns:minmax(0,1fr);gap:2px}}
-.fs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-@media(max-width:600px){.fs{grid-template-columns:minmax(0,1fr)}}
-.call{counter-reset:s}
-.call details{border-top:1px solid var(--line);padding:10px 0}
-.call summary{cursor:pointer;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:baseline;font-weight:700;min-height:32px}
-.call summary .sn{font-family:Norwester,Impact,sans-serif;font-size:20px;color:var(--ox);font-weight:400}
-.call summary .ty{font-size:12px;color:var(--mut);font-weight:600}
-.call .nt{padding:8px 0 4px 54px;font-size:15px}
-.call .nt ul{margin:4px 0 8px;padding-left:18px}
-.call .nt p{margin:0 0 8px}
-@media(max-width:560px){.call .nt{padding-left:0}}
-.pnav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:22px}
-.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
-.how div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px}
-.how .disp{font-size:22px;color:var(--ox);margin-bottom:6px}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:58px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:14px;margin-right:auto;white-space:nowrap}
+.brand img{width:26px;height:26px;border-radius:50%}
+:root[data-theme=dark] .brand img{filter:invert(1)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .brand img{filter:invert(1)}}
+nav.ix{display:flex;gap:4px;overflow-x:auto}
+nav.ix a{flex:none;text-decoration:none;font-size:13px;font-weight:600;color:var(--mut);padding:18px 10px 16px;border-bottom:2px solid transparent;min-height:44px}
+nav.ix a:hover{color:var(--ink)}
+nav.ix a[aria-current=true]{color:var(--ink);border-bottom-color:var(--ox)}
+@media(max-width:760px){.top{position:static}.top .wrap{flex-wrap:wrap;gap:0}.brand{padding-top:12px;width:100%}}
+.cover{background:var(--night);color:var(--cream)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:860px){.cover .wrap{grid-template-columns:minmax(0,1fr)}}
+.kick{font-size:13px;font-weight:600;color:#c99a8e;margin-bottom:22px}
+.cover .lede{font-size:clamp(17px,1.6vw,19px);color:#d9d4c8;max-width:52ch;margin-top:26px}
+.credit{font-size:13px;color:#8c877c;margin-top:18px;max-width:52ch}
+.dial{position:relative;aspect-ratio:1;max-width:420px;width:100%;justify-self:center}
+.dial svg{position:absolute;inset:0;width:100%;height:100%}
+.dial img{position:absolute;inset:23%;width:54%;height:54%;filter:invert(1);opacity:.92}
+.next{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;margin-top:30px;padding:18px 0;border-top:1px solid #34332f;border-bottom:1px solid #34332f;max-width:560px}
+.next .k{font-size:12px;color:#8c877c;font-weight:600}
+.next b{display:block;font-size:18px;font-weight:700;margin-top:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border-radius:2px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:600 14px Montserrat,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn.light{background:var(--cream);border-color:var(--cream);color:var(--night)}
+.btn.line{background:transparent;color:inherit;border-color:currentColor;opacity:.85}
+.track{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding-block:36px;border-top:1px solid var(--rule)}
+.track:first-child{border-top:0;padding-top:0}
+@media(max-width:780px){.track{grid-template-columns:minmax(0,1fr)}}
+.track .n{font-family:Norwester,Impact,sans-serif;font-size:13px;letter-spacing:.08em;color:var(--ox)}
+.track h2{margin:6px 0 10px}
+.list{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.row:hover .t{color:var(--ox)}
+.row .c{font-family:Norwester,Impact,sans-serif;font-size:15px;letter-spacing:.06em;color:var(--mut)}
+.row .t{font-weight:700;font-size:16px;line-height:1.3;transition:color .15s}
+.row .s{display:block;font-weight:400;font-size:14px;color:var(--mut);margin-top:2px}
+.row .m{font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:520px){.row{grid-template-columns:48px minmax(0,1fr)}.row .m{grid-column:2}}
+.ph{background:var(--night);color:var(--cream)}
+.ph .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:end}
+@media(max-width:760px){.ph .wrap{grid-template-columns:minmax(0,1fr)}}
+.ph .code{font-family:Norwester,Impact,sans-serif;letter-spacing:.08em;color:#c99a8e;font-size:15px;margin-bottom:14px}
+.ph h1{font-size:clamp(34px,5.5vw,68px)}
+.ph .obj{font-size:clamp(17px,1.7vw,20px);color:#d9d4c8;max-width:58ch;margin:18px 0 0}
+.spec{display:grid;grid-template-columns:auto auto;gap:6px 18px;font-size:14px;color:#d9d4c8;border-left:1px solid #34332f;padding-left:22px;min-width:220px;margin:0}
+.spec dt{color:#8c877c}.spec dd{margin:0;font-weight:600;color:var(--cream)}
+@media(max-width:760px){.spec{border-left:0;padding-left:0;border-top:1px solid #34332f;padding-top:16px}}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.sheet{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+@media(max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.blk{padding-top:18px;border-top:1px solid var(--ink)}
+.blk+.blk{margin-top:36px}
+.tl{display:flex;height:6px;gap:2px;margin:4px 0 18px}
+.tl i{background:var(--ink);opacity:.85}
+.tl i:nth-child(even){background:var(--ox);opacity:1}
+.ros{list-style:none;margin:0;padding:0}
+.ros li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.ros .mn{font-variant-numeric:tabular-nums;font-weight:700;font-size:15px}
+.ros .mn small{font-weight:500;color:var(--mut)}
+.ros b{display:block;font-size:15px}
+.ros span{color:var(--body);font-size:15px}
+.ck{list-style:none;margin:0;padding:0}
+.ck li{padding:10px 0 10px 26px;border-bottom:1px solid var(--rule);position:relative;color:var(--body)}
+.ck li::before{content:"";position:absolute;left:0;top:17px;width:12px;height:12px;border:1px solid var(--ink)}
+ol.keys{margin:0;padding:0;list-style:none;counter-reset:k}
+ol.keys li{counter-increment:k;display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;padding:10px 0;border-bottom:1px solid var(--rule);color:var(--body)}
+ol.keys li::before{content:counter(k);font-family:Norwester,Impact,sans-serif;color:var(--ox);font-size:17px}
+.drill{background:var(--paper);border:1px solid var(--rule);padding:clamp(18px,2.5vw,28px)}
+.drill h2{font-size:22px;margin-bottom:10px}
+.drill .good{margin:14px 0 0;padding-top:14px;border-top:1px solid var(--rule);color:var(--body)}
+.adj div{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.adj b{font-size:14px}
+.adj span{color:var(--body);font-size:15px}
+@media(max-width:560px){.adj div{grid-template-columns:minmax(0,1fr);gap:2px}}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+@media(max-width:600px){.pair{grid-template-columns:minmax(0,1fr)}}
+.pair p{color:var(--body);margin:0}
+.notes details{border-bottom:1px solid var(--rule)}
+.notes summary{cursor:pointer;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:14px 0;list-style:none;min-height:44px}
+.notes summary::-webkit-details-marker{display:none}
+.notes summary .sn{font-variant-numeric:tabular-nums;font-weight:700;color:var(--mut);font-size:14px}
+.notes summary .h{font-weight:600}
+.notes summary .ty{font-size:12px;color:var(--mut)}
+.notes details[open] summary .h{color:var(--ox)}
+.notes .nt{padding:0 0 16px 56px;color:var(--body);font-size:15px;max-width:76ch}
+.notes .nt ul{margin:4px 0 10px;padding-left:18px}
+.notes .nt p{margin:0 0 8px}
+.notes .nt b{color:var(--ink)}
+@media(max-width:560px){.notes .nt{padding-left:0}}
+.pnav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:40px;padding-top:20px;border-top:1px solid var(--ink)}
+.pnav a{text-decoration:none;font-size:14px;font-weight:600;max-width:48%}
+.pnav a span{display:block;font-size:12px;color:var(--mut);font-weight:500}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0 32px;border-top:1px solid var(--ink)}
+.how div{padding:20px 0;border-bottom:1px solid var(--rule)}
+.how .n{font-family:Norwester,Impact,sans-serif;color:var(--ox);letter-spacing:.06em;font-size:14px}
+.how b{display:block;margin:6px 0 4px;font-size:17px}
+.how p{color:var(--body);margin:0;font-size:15px}
+.rules{margin-top:44px}
+.rules li{color:var(--body);margin-bottom:8px}
 .empty{padding:40px 16px;text-align:center;color:var(--mut)}
-.foot{border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+.foot{border-top:1px solid var(--rule);font-size:13px;color:var(--mut)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
-<nav class="tabs" aria-label="Binder sections"><div class="wrap" id="tabs"></div></nav>
-<main id="app"><div class="band"><div class="wrap"><h1>Eden University playbook</h1><p class="mut">Loading the plays…</p></div></div></main>
-<footer class="band foot"><div class="wrap">The trainer's binder for Eden University. Frameworks by Greg Doersching (Next Level Exchange), adapted for Eden Partner Group: Eden's language, standards and plays. For Eden trainers only. Decks live in Eden University; this binder is how to run them.</div></footer>
+<header class="top"><div class="wrap"><a class="brand" href="#"><img src="eden-globe.png" alt="">Eden University · Playbook</a><nav class="ix" id="ix" aria-label="Playbook sections"></nav></div></header>
+<main id="app"><div class="band"><div class="wrap"><h1>Playbook</h1><p class="mut">Loading…</p></div></div></main>
+<footer class="band foot"><div class="wrap">The trainer's companion to Eden University. Frameworks by Greg Doersching (Next Level Exchange), adapted for Eden Partner Group: Eden's language, standards and method. For Eden trainers only.</div></footer>
 <script>
 {
 const DECKS='https://claude.ai/artifact/HvndSDZzNnPVMg2TP5Q6WZ';
-const TRACKS=[['foundation','Foundation','The full search cycle. Every new hire runs these.'],['enhanced','Enhanced recruiter','Deeper passes on the calls, the profile, sourcing and closing.'],['bd','Marketing and BD','MPC marketing, farming, discovery, fees and sequences.'],['leadership','Leadership','For pod leaders and those becoming one.']];
+const TRACKS=[['foundation','Foundation','The full search cycle, from market to placement. Every new recruiter runs these.'],['enhanced','Enhanced recruiter','Deeper passes on the calls, the candidate profile, sourcing and closing.'],['bd','Business development','MPC marketing, farming the database, discovery, fees and sequences.'],['leadership','Leadership','For pod leaders, and for those becoming one.']];
+const ROMAN=['I','II','III','IV'];
 const PRE={foundation:'F',enhanced:'E',bd:'B',leadership:'L'};
-const NEXT={id:'e07',when:'Wed 6 Jan, 9:00 Boise'};
+const NEXT={id:'e07',when:'Next Headhunter Training'};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
 const notes=s=>{const out=[];let ul=null;String(s||'').split('\n').forEach(l=>{const t=l.trim();if(/^- /.test(t)){if(!ul){ul=[];out.push(ul)}ul.push(t.slice(2))}else{ul=null;if(t)out.push(t)}});return out.map(x=>Array.isArray(x)?'<ul>'+x.map(i=>'<li>'+md(i)+'</li>').join('')+'</ul>':'<p>'+md(x)+'</p>').join('')};
-const TYPE={cover:'Kickoff',cards:'Cards',model:'Model',table:'Table',script:'Script',flow:'Flow',split:'Split',rules:'Rules',check:'Check',quote:'Quote'};
+const TYPE={cover:'Opening',cards:'Cards',model:'Model',table:'Table',script:'Script',flow:'Sequence',split:'Contrast',rules:'Rules',check:'Check',quote:'Quote'};
 let P=[];
 const code=x=>PRE[x.track]+String(x.order).padStart(2,'0');
 const byId=id=>P.find(x=>x.id===id);
 const title=x=>x.eden_title||x.title;
 const pname=x=>(x.play&&x.play.name)||title(x);
 
-function chalk(){return `<svg class="chalk" viewBox="0 0 560 360" role="img" aria-label="A chalk play diagram: five O's on the line, X's in coverage, and a gold route arrow to the end zone">
-<rect x="0" y="0" width="560" height="360" rx="8" fill="#244734"/>
-${[70,140,210,280,350,420,490].map(x=>`<line x1="${x}" y1="18" x2="${x}" y2="342" stroke="#f3f1e8" stroke-opacity=".16" stroke-width="2"/>`).join('')}
-<rect x="490" y="18" width="52" height="324" fill="#f3f1e8" fill-opacity=".07"/>
-<text x="516" y="186" fill="#f3f1e8" fill-opacity=".35" font-family="Norwester,Impact,sans-serif" font-size="22" text-anchor="middle" transform="rotate(90 516 186)">PLACEMENT</text>
-<line x1="210" y1="40" x2="210" y2="320" stroke="#d9b45a" stroke-width="3" stroke-dasharray="8 8"/>
-${[110,150,190,230,270].map((y,i)=>`<circle cx="186" cy="${y}" r="13" fill="none" stroke="#f3f1e8" stroke-width="3.5"/><text x="150" y="${y+5}" fill="#f3f1e8" font-family="Montserrat,sans-serif" font-size="12" font-weight="700" text-anchor="middle">${['RP','MP','YOU','PTC','FTI'][i]}</text>`).join('')}
-${[[262,96],[300,176],[262,250],[372,130],[380,240]].map(([x,y])=>`<g stroke="#f3f1e8" stroke-opacity=".75" stroke-width="3.5" stroke-linecap="round"><line x1="${x-10}" y1="${y-10}" x2="${x+10}" y2="${y+10}"/><line x1="${x+10}" y1="${y-10}" x2="${x-10}" y2="${y+10}"/></g>`).join('')}
-<path d="M186 230 C 230 300, 320 310, 360 280 S 450 200, 500 172" fill="none" stroke="#d9b45a" stroke-width="5" stroke-linecap="round"/>
-<path d="M494 160 L 510 170 L 494 184" fill="none" stroke="#d9b45a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M186 150 C 230 120, 250 60, 330 56" fill="none" stroke="#f3f1e8" stroke-opacity=".55" stroke-width="3" stroke-dasharray="6 7"/>
-<text x="40" y="44" fill="#d9b45a" font-family="Norwester,Impact,sans-serif" font-size="22">EDEN 20</text>
-<text x="40" y="66" fill="#f3f1e8" fill-opacity=".7" font-family="Montserrat,sans-serif" font-size="12" font-weight="600">20 RPs a day · on track by noon</text>
-</svg>`}
+function dial(){const ticks=Array.from({length:60},(_,i)=>{const a=i*6*Math.PI/180,r1=i%5?46.6:44.6,r2=48;return `<line x1="${(50+r1*Math.sin(a)).toFixed(2)}" y1="${(50-r1*Math.cos(a)).toFixed(2)}" x2="${(50+r2*Math.sin(a)).toFixed(2)}" y2="${(50-r2*Math.cos(a)).toFixed(2)}" stroke="#f2efe8" stroke-opacity="${i%5?.35:.8}" stroke-width="${i%5?.25:.6}"/>`}).join('');
+ const segs=TRACKS.map((t,i)=>[P.filter(x=>x.track===t[0]).length,i%2?'#c99a8e':'#f2efe8']);const tot=P.length||1,R=40,C=2*Math.PI*R;let s=0;
+ const arcs=segs.map(([n,c])=>{const len=Math.max(0,n/tot*C-1.2),o=-s/tot*C;s+=n;return `<circle cx="50" cy="50" r="${R}" fill="none" stroke="${c}" stroke-opacity="${i2(c)}" stroke-width=".9" stroke-dasharray="${len.toFixed(2)} ${C.toFixed(2)}" stroke-dashoffset="${o.toFixed(2)}" transform="rotate(-90 50 50)"/>`}).join('');
+ return `<div class="dial" role="img" aria-label="The Eden globe inside a fine dial; four arcs mark the four sections by number of sessions"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="49.4" fill="none" stroke="#f2efe8" stroke-opacity=".25" stroke-width=".3"/>${ticks}${arcs}<circle cx="50" cy="50" r="36" fill="none" stroke="#f2efe8" stroke-opacity=".18" stroke-width=".25"/></svg><img src="eden-globe.png" alt=""></div>`}
+function i2(c){return c==='#f2efe8'?.55:.9}
 
-function tabs(cur){$('#tabs').innerHTML=[['','Cover',P.length],...TRACKS.map(t=>[t[0],t[1],P.filter(x=>x.track===t[0]).length]),['how','How to run a play','']].map(([k,n,c])=>`<a class="tab" href="#${k}" aria-current="${k===cur}">${esc(n)}${c!==''?` <i>${c}</i>`:''}</a>`).join('')}
+function ix(cur){$('#ix').innerHTML=[['','Index'],...TRACKS.map(t=>[t[0],t[1]]),['how','Method']].map(([k,n])=>`<a href="#${k}" aria-current="${k===cur}">${esc(n)}</a>`).join('')}
 
-function card(x){const has=!!x.play;return `<a class="pc${has?'':' tbd'}" href="#play-${esc(x.id)}"><span class="num">${esc(code(x))}</span><span><b>${esc(pname(x))}</b><span>${esc(title(x))} · ${esc(x.minutes||30)} min · Level ${esc(x.level)}</span></span></a>`}
+function row(x){return `<a class="row" href="#play-${esc(x.id)}"><span class="c">${esc(code(x))}</span><span><span class="t">${esc(pname(x))}</span><span class="s">${esc(title(x))}</span></span><span class="m">${esc(x.minutes||30)} min · L${esc(x.level)}</span></a>`}
 
-function home(){tabs('');const nx=byId(NEXT.id);
+function home(){ix('');const nx=byId(NEXT.id);
  $('#app').innerHTML=`<section class="band cover"><div class="wrap"><div>
-  <div class="kick">Eden University · trainer's binder</div>
-  <h1>The playbook</h1>
-  <p style="margin-top:14px">${P.length} plays, one per lesson. Each page is everything a trainer needs to run the session cold: the objective, who's in the room, what to set up, the series by the minute, what you must land, the drill, your audibles and the call sheet for every slide.</p>
-  <p class="credit">Frameworks by Greg Doersching (Next Level Exchange), adapted for Eden. Eden's standard is 20 RPs a day.</p>
-  ${nx?`<div class="next"><div><div class="small" style="color:#c7d3c6">Next on the schedule · ${esc(NEXT.when)}</div><b>${esc(code(nx))} · ${esc(pname(nx))}</b></div><a class="btn gold" href="#play-${esc(nx.id)}">Open the play</a></div>`:''}
- </div>${chalk()}</div></section>
- <section class="band"><div class="wrap">${TRACKS.map(t=>{const ls=P.filter(x=>x.track===t[0]);return `<div class="sec"><div><h2>${esc(t[1])}</h2><p class="mut small" style="margin-top:6px">${esc(t[2])}</p><a class="small" href="#${t[0]}">Open the tab</a></div><div class="plays">${ls.map(card).join('')}</div></div>`}).join('')}</div></section>`}
+  <div class="kick">Eden University · For trainers</div>
+  <h1>The<br>playbook</h1>
+  <p class="lede">${P.length} sessions, each written so that any trainer can walk in and run it to Eden's standard: the objective, the room, the run of show by the minute, what to land, the drill, how to adjust, and the notes behind every slide.</p>
+  ${nx?`<div class="next"><div><span class="k">${esc(NEXT.when)}</span><b>${esc(code(nx))} · ${esc(pname(nx))}</b></div><a class="btn light" href="#play-${esc(nx.id)}">Open</a></div>`:''}
+  <p class="credit">Frameworks by Greg Doersching (Next Level Exchange), adapted for Eden. Eden's standard: 20 RPs a day, on track by noon.</p>
+ </div>${dial()}</div></section>
+ <section class="band"><div class="wrap">${TRACKS.map((t,i)=>{const ls=P.filter(x=>x.track===t[0]);return `<div class="track"><div><div class="n">Section ${ROMAN[i]} · ${ls.length} sessions</div><h2>${esc(t[1])}</h2><p class="mut small">${esc(t[2])}</p></div><div class="list">${ls.map(row).join('')}</div></div>`}).join('')}</div></section>`}
 
-function track(k){tabs(k);const t=TRACKS.find(x=>x[0]===k),ls=P.filter(x=>x.track===k);
- $('#app').innerHTML=`<section class="band ph"><div class="wrap" style="grid-template-columns:minmax(0,1fr)"><div><div class="meta">Tab · ${ls.length} plays</div><h1>${esc(t[1])}</h1><p class="obj">${esc(t[2])}</p></div></div></section>
- <section class="band"><div class="wrap"><div class="plays">${ls.map(card).join('')}</div></div></section>`}
+function track(k){ix(k);const i=TRACKS.findIndex(x=>x[0]===k),t=TRACKS[i],ls=P.filter(x=>x.track===k);
+ $('#app').innerHTML=`<section class="band ph"><div class="wrap"><div><div class="code">Section ${ROMAN[i]} · ${ls.length} sessions</div><h1>${esc(t[1])}</h1><p class="obj">${esc(t[2])}</p></div></div></section>
+ <section class="band"><div class="wrap"><div class="list">${ls.map(row).join('')}</div></div></section>`}
 
-function how(){tabs('how');
- const steps=[['Pick the play','Check the arc and the session log. New, or untouched for 8 weeks. Say if it is a deeper pass or a refresher.'],['Read the page','Ten minutes the day before: objective, keys, drill. Read the call sheet for any slide you have not taught.'],['Set up','Run the setup list. Name a note taker. Open the deck in Eden University and press Present.'],['Run the series','Keep to the minutes. When time runs short, call an audible from the page, never cut the drill.'],['Watch the film','After the session, do the film review on the page. Log the session in the arc.'],['Check the scoreboard','Next week, check the scoreboard line before you teach anything new.']];
- $('#app').innerHTML=`<section class="band ph"><div class="wrap" style="grid-template-columns:minmax(0,1fr)"><div><div class="meta">For every Eden trainer</div><h1>How to run a play</h1><p class="obj">The same six steps every time, whoever is teaching.</p></div></div></section>
- <section class="band"><div class="wrap"><div class="how">${steps.map((s,i)=>`<div><div class="disp">Step ${i+1}</div><h3>${esc(s[0])}</h3><p class="mut" style="margin:0">${esc(s[1])}</p></div>`).join('')}</div>
- <div class="panel" style="margin-top:20px"><h3>House rules for every play</h3><ul style="margin:0;padding-left:20px"><li>Any industry first. A construction line is a sector example, and is labelled that way.</li><li>Eden's standard is 20 RPs a day, 100 a week, on track by noon. Greg's 14 to 15 is NLE's benchmark.</li><li>Be creative with gatekeepers. Never impersonate a real person, a client or an agency, never use a ruse for personal or protected data, and never mislead anyone about the job, the client or a placement.</li><li>Use your own real stories, first names only. Never invent one.</li><li>No candidate or client names on screen, and no one's pay, health, family or age.</li></ul></div></div></section>`}
+function how(){ix('how');
+ const steps=[['Choose the session','Check the arc and the session log. New, or untouched for eight weeks. Say when it is a deeper pass or a refresher.'],['Prepare','Ten minutes the day before: the objective, what to land, the drill. Read the notes for any slide you have not taught.'],['Set the room','Work through the setup list. Name a note taker. Open the deck in Eden University and present it full screen.'],['Run it','Keep to the minutes. When time runs short, take an adjustment from the page. Never cut the drill.'],['Follow up','Do the follow-up on the page the same day, and log the session in the arc.'],['Check the proof','Next week, check the proof line before you teach anything new.']];
+ $('#app').innerHTML=`<section class="band ph"><div class="wrap"><div><div class="code">Method</div><h1>How to run a session</h1><p class="obj">The same six steps, whoever is teaching.</p></div></div></section>
+ <section class="band"><div class="wrap"><div class="how">${steps.map((s,i)=>`<div><span class="n">${String(i+1).padStart(2,'0')}</span><b>${esc(s[0])}</b><p>${esc(s[1])}</p></div>`).join('')}</div>
+ <div class="rules"><h3>House rules for every session</h3><ul style="margin:0;padding-left:18px"><li>Any industry first. A sector line is an example, and is labelled as one.</li><li>Eden's standard is 20 RPs a day, 100 a week, on track by noon. Greg's 14 to 15 is NLE's benchmark.</li><li>Be creative at the front desk. Never impersonate a real person, a client or an agency; never use a ruse for personal or protected data; never mislead anyone about the job, the client or a placement.</li><li>Use your own real stories, first names only. Never invent one.</li><li>No candidate or client names on screen, and nothing about anyone's pay, health, family or age.</li></ul></div></div></section>`}
 
-function play(id){const x=byId(id);if(!x){home();return}tabs(x.track);const p=x.play||{},S=x.slides||[];
- const tot=(p.series||[]).reduce((a,b)=>a+(+b.min||0),0)||1;
+function play(id){const x=byId(id);if(!x){home();return}ix(x.track);const p=x.play||{},S=x.slides||[];
  const same=P.filter(y=>y.track===x.track),i=same.indexOf(x),pv=same[i-1],nx=same[i+1];
- const noPlay=!x.play?`<div class="panel"><p class="mut" style="margin:0">The play sheet for this lesson is still being written. The call sheet below has the trainer notes so far.</p></div>`:'';
- $('#app').innerHTML=`<section class="band ph"><div class="wrap"><div class="jersey">${esc(code(x))}</div><div>
-  <div class="meta">${esc(TRACKS.find(t=>t[0]===x.track)[1])} · Level ${esc(x.level)}${(x.chapters||[]).length?' · Chapters '+esc(x.chapters.join(', ')):''}</div>
+ const ti=TRACKS.find(t=>t[0]===x.track);
+ $('#app').innerHTML=`<section class="band ph"><div class="wrap"><div>
+  <div class="code">${esc(code(x))} · ${esc(ti[1])}</div>
   <h1>${esc(pname(x))}</h1>
   <p class="obj">${md(p.objective||x.summary)}</p>
-  <div class="facts"><span><b>Lesson</b> ${esc(title(x))}</span><span><b>Time</b> ${esc(p.minutes||x.minutes||30)} min</span>${p.personnel?`<span><b>Personnel</b> ${md(p.personnel)}</span>`:''}</div>
-  <div class="row" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><a class="btn gold" href="${DECKS}#l-${esc(x.id)}-learn">Open the deck</a><a class="btn ghost" style="color:#f3f1e8;border-color:#5d7a68" href="${DECKS}#l-${esc(x.id)}-quiz">Quiz</a><a class="btn ghost" style="color:#f3f1e8;border-color:#5d7a68" href="${DECKS}#l-${esc(x.id)}-drill">Desk drill</a></div>
- </div></div></section>
- <section class="band"><div class="wrap" style="display:grid;gap:20px">${noPlay}
- ${x.play?`<div class="grid2"><div class="panel"><h3>The series</h3>
-  <div class="series" role="img" aria-label="Session blocks by minutes">${p.series.map(s=>`<div style="flex:${+s.min||1}" title="${esc(s.block)}">${esc(s.min)}′</div>`).join('')}</div>
-  <ol class="slist">${p.series.map(s=>`<li><span class="m">${esc(s.min)}′</span><span><b>${esc(s.block)}</b><br><span class="mut small">${md(s.what)}</span></span></li>`).join('')}</ol></div>
-  <div style="display:grid;gap:20px;align-content:start"><div class="panel"><h3>Setup</h3><ul class="ck">${(p.setup||[]).map(s=>`<li>${md(s)}</li>`).join('')}</ul></div>
-  <div class="panel"><h3>What you must land</h3><ol class="keys">${(p.keys||[]).map(s=>`<li>${md(s)}</li>`).join('')}</ol></div></div></div>
- ${p.drill?`<div class="drill"><h3>The drill: ${esc(p.drill.name)}</h3><p style="margin:0">${md(p.drill.how)}</p><p class="good"><b>Good sounds like:</b> ${md(p.drill.good)}</p></div>`:''}
- <div class="grid2"><div class="panel"><h3>Audibles</h3><div class="aud">${(p.audibles||[]).map(a=>`<div><b>${esc(a.if)}</b><span>${md(a.then)}</span></div>`).join('')}</div></div>
- <div class="panel fs"><div><h3>Film</h3><p style="margin:0">${md(p.film)}</p></div><div><h3>Scoreboard</h3><p style="margin:0">${md(p.scoreboard)}</p></div></div></div>`:''}
- <div class="panel call"><h3>Call sheet · slide by slide</h3><p class="mut small">The trainer notes behind each slide of the deck. Tap a slide to open its notes.</p>
- ${S.map((s,j)=>`<details${j===0?' open':''}><summary><span class="sn">${String(j+1).padStart(2,'0')}</span><span>${md(String(s.h||s.q||title(x)).replace(/\n/g,' '))}</span><span class="ty">${esc(TYPE[s.t]||'Slide')}</span></summary><div class="nt">${s.notes?notes(s.notes):'<p class="mut">No notes yet for this slide.</p>'}</div></details>`).join('')}</div>
- <div class="pnav">${pv?`<a class="btn ghost" href="#play-${esc(pv.id)}">← ${esc(code(pv))} ${esc(pname(pv))}</a>`:'<span></span>'}${nx?`<a class="btn ghost" href="#play-${esc(nx.id)}">${esc(code(nx))} ${esc(pname(nx))} →</a>`:''}</div>
+  <div class="acts"><a class="btn light" href="${DECKS}#l-${esc(x.id)}-learn">Open the deck</a><a class="btn line" href="${DECKS}#l-${esc(x.id)}-quiz">Quiz</a><a class="btn line" href="${DECKS}#l-${esc(x.id)}-drill">Desk drill</a></div>
+ </div><dl class="spec"><dt>Lesson</dt><dd>${esc(title(x))}</dd><dt>Time</dt><dd>${esc(p.minutes||x.minutes||30)} min</dd><dt>Level</dt><dd>${esc(x.level)}</dd>${(x.chapters||[]).length?`<dt>Chapters</dt><dd>${esc(x.chapters.join(', '))}</dd>`:''}</dl></div></section>
+ <section class="band"><div class="wrap">
+ ${x.play?`<div class="sheet"><div>
+  <div class="blk"><h3>Run of show</h3><div class="tl" role="img" aria-label="Blocks by minutes">${p.series.map(s=>`<i style="flex:${+s.min||1}"></i>`).join('')}</div>
+  <ol class="ros">${p.series.map(s=>`<li><span class="mn">${esc(s.min)}<small> min</small></span><span><b>${esc(s.block)}</b>${md(s.what)}</span></li>`).join('')}</ol></div>
+  <div class="blk"><h3>Who's in the room</h3><p style="color:var(--body);margin:0">${md(p.personnel)}</p></div>
+ </div><div>
+  <div class="blk"><h3>Before you start</h3><ul class="ck">${(p.setup||[]).map(s=>`<li>${md(s)}</li>`).join('')}</ul></div>
+  <div class="blk"><h3>What to land</h3><ol class="keys">${(p.keys||[]).map(s=>`<li><span>${md(s)}</span></li>`).join('')}</ol></div>
+ </div></div>
+ ${p.drill?`<div class="drill" style="margin-top:44px"><h3>The drill</h3><h2>${esc(p.drill.name)}</h2><p style="margin:0;color:var(--body)">${md(p.drill.how)}</p><p class="good"><b style="color:var(--ink)">What good sounds like.</b> ${md(p.drill.good)}</p></div>`:''}
+ <div class="sheet" style="margin-top:44px"><div class="blk"><h3>Adjustments</h3><div class="adj">${(p.audibles||[]).map(a=>`<div><b>${esc(a.if)}</b><span>${md(a.then)}</span></div>`).join('')}</div></div>
+ <div class="blk"><div class="pair"><div><h3>Follow-up</h3><p>${md(p.film)}</p></div><div><h3>Proof it worked</h3><p>${md(p.scoreboard)}</p></div></div></div></div>`:''}
+ <div class="blk notes" style="margin-top:56px"><h3>Slide notes</h3><p class="mut small">The notes behind each slide of the deck. Open a slide to read them.</p>
+ ${S.map((s,j)=>`<details${j===0?' open':''}><summary><span class="sn">${String(j+1).padStart(2,'0')}</span><span class="h">${md(String(s.h||s.q||title(x)).replace(/\n/g,' '))}</span><span class="ty">${esc(TYPE[s.t]||'Slide')}</span></summary><div class="nt">${s.notes?notes(s.notes):'<p class="mut">No notes yet.</p>'}</div></details>`).join('')}</div>
+ <div class="pnav">${pv?`<a href="#play-${esc(pv.id)}"><span>Previous · ${esc(code(pv))}</span>${esc(pname(pv))}</a>`:'<span></span>'}${nx?`<a href="#play-${esc(nx.id)}" style="text-align:right"><span>Next · ${esc(code(nx))}</span>${esc(pname(nx))}</a>`:''}</div>
  </div></section>`;window.scrollTo(0,0)}
 
 function route(){const h=location.hash.slice(1);if(h.startsWith('play-'))return play(h.slice(5));if(TRACKS.some(t=>t[0]===h))return track(h);if(h==='how')return how();home()}
 window.addEventListener('hashchange',route);
-fetch('playbook.json').then(r=>r.json()).then(d=>{P=d.sort((a,b)=>TRACKS.findIndex(t=>t[0]===a.track)-TRACKS.findIndex(t=>t[0]===b.track)||a.order-b.order);route()}).catch(()=>{$('#app').innerHTML='<div class="band"><div class="wrap"><p class="empty">The plays didn\'t load. Reload the page.</p></div></div>'});
+fetch('playbook.json').then(r=>r.json()).then(d=>{P=d.sort((a,b)=>TRACKS.findIndex(t=>t[0]===a.track)-TRACKS.findIndex(t=>t[0]===b.track)||a.order-b.order);route()}).catch(()=>{$('#app').innerHTML='<div class="band"><div class="wrap"><p class="empty">The playbook didn\'t load. Reload the page.</p></div></div>'});
 }
 </script>
 </body></html>
