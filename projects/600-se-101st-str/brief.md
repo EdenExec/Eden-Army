@@ -12,7 +12,7 @@ cover: false
 
 ## Executive summary
 
-- **Goal:** 600 SE 101st Ave, Vancouver, WA 98664 is legal, insured, furnished and listed as a short-term rental, earning more than it costs, with a local team running it while the family lives in Florida.
+- **Goal:** 600 SE 101st Ave, Vancouver, WA 98664 is legal, insured, furnished and listed as a short-term rental, earning more than it costs, with a local team running it while the family lives part time in Idaho; the family keeps it as its crash pad whenever it is back in Washington (Kev, 27 Dec 2026).
 - **Owner:** Keys does the research, expense tracking and back-end work; Kev decides, signs and approves every spend, send and publish.
 - **First gate:** confirm the jurisdiction and whether Vancouver lets a whole home be rented when the owner lives elsewhere. Nothing is bought until that answer is SETTLED and Docket has reviewed it.
 
@@ -80,3 +80,10 @@ cover: false
 
 - Keys never books, signs, lists publicly, spends or contacts a vendor, insurer, HOA, city office, platform or guest. Every spend, send and publish goes through `npm run qc -- submit keys ...`.
 - KDTW Group, kept apart from Eden's books. No family personal data beyond the address and house facts.
+
+## Kev's answers, 27 Dec 2026
+
+- Family lives in Idaho part time; this house is its Washington crash pad and an STR between stays (not Florida).
+- Title: Allyson Williams and Kevin Williams, bought while married (community property).
+- Channel: Vrbo plus word-of-mouth direct bookings; Airbnb only as a fallback if booking goals are missed.
+- No HOA; inside the City of Vancouver.
