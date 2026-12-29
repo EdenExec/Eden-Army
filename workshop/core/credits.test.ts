@@ -8,6 +8,9 @@ test("reads Scout's run line in either seat spelling", () => {
   assert.deepEqual(parseLine("- 2026-11-03 (run 15:58-16:15 PT) · EL-033 · 110 rows · paid credits 0 (refused: ZoomInfo credits exhausted on kev1 seat) · free records 14"),
     { date: "2026-11-03", seat: "kev1", paid: 0, exhausted: true });
   assert.deepEqual(parseLine("- 2026-11-09 · EL-040 · seat nick2 · paid credits 1,250 · free 3"), { date: "2026-11-09", seat: "nick2", paid: 1250, exhausted: false });
+  for (const prose of ["seat unconfirmed (seats.md missing)", "seat still unconfirmed", "paid credits 0 · seat not named", "no seat named"])
+    assert.equal(parseLine(`- 2026-11-12 · EL-037 · ${prose}`)?.seat, "unknown", prose);
+  assert.equal(parseLine("- 2026-11-12: two audiences on the Kev 1 seat (28 + 27 = 55)")?.seat, "kev1");
   assert.equal(parseLine("Notes about the month"), null);
   assert.equal(mondayOf("2026-11-10"), "2026-11-09");
 });

@@ -13,7 +13,7 @@ IN ORDER:
 1. Read the Look Ahead page data (ArtifactData list of items, weeks, months on https://claude.ai/artifact/W6m2KGscEaeG7i2Q2w3CHU).
 2. Read the three calendars per calendar-refresh.md, this Sunday to 12 weeks out. Read only.
 3. Mirror calendar items; never touch items with source "page".
-3a. Refresh the Command Center card per calendar-refresh.md step 3a: list items and weeks with out_dir, run `npm run lookahead-mirror -- <dir>`, then get meta/lookahead on the Command Center and set the new file pinned to that version.
+3a. Refresh the Command Center card per calendar-refresh.md step 3a: list items and weeks with out_dir, run `npm run lookahead-mirror -- <dir>`, then get meta/lookahead on the Command Center and set the new file pinned to that version. Then refresh `runway/current` and `meta/runway` per mid-range-schedule.md section 4, steps 1 to 3 (the card reads `meta/runway` first).
 4. Check the next 14 days for conflicts and hard edges.
 5. If anything changed or conflicts: one ticket to Radar on the Command Center (https://claude.ai/artifact/WF9MaVZaf3qkf2354wcHDW, collection tickets, agent "radar", lane "home", createdBy "lookahead"), one line.
 6. Update employees/lookahead/memory/live/now.json with counts only; commit "Hawk refresh <date>" and push.

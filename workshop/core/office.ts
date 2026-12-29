@@ -126,6 +126,8 @@ export function scrub(text: string, max = 90, allowMoney = false): string {
 const ageMs = (iso: string | undefined, now: Date) => (iso ? now.getTime() - Date.parse(iso) : Infinity);
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40);
 const isoDay = (d: Date) => d.toISOString().slice(0, 10);
+/** The calendar day in Pacific time. Due dates are Kev's days: after 4pm PT the UTC day is already tomorrow. */
+const pacificDay = (d: Date) => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
 
 /** Ledger Owner names map to agent ids (Marlowe is housing-architect). */
 function ownerToAgent(owner: string, agents: AgentLite[]): string | undefined {
@@ -194,7 +196,7 @@ export function buildAlerts(input: SyncInput): Alert[] {
     if (!run.ok) add({ id: `sync-run-${slug(run.routine)}`, agent: run.agent ?? "radar", light: "urgent", kind: "routine", needsKev: false, raisedAt: run.lastRunAt ?? now.toISOString(), source: `routine ${run.routine}`, title: `Routine failed: ${scrub(run.note ?? run.routine, 70)}` });
   }
 
-  const today = isoDay(now);
+  const today = pacificDay(now);
   for (const row of input.ledger ?? []) {
     if (/^done$/i.test(row.status ?? "") || !row.due || row.due >= today) continue;
     const agent = /^kev$/i.test(row.owner) ? "radar" : ownerToAgent(row.owner, input.agents);

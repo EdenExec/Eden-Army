@@ -118,6 +118,7 @@ On The Eden Daily the pillars are hidden in plain sight: a hairline frame whose 
 ## Skills (read the relevant playbook before starting that kind of work)
 
 - `employees/dean/skills/weekly-scorecard.md`
+- `employees/dean/skills/scorecard-prep.md`
 - `employees/dean/skills/trends-and-values.md`
 - `employees/dean/skills/eden-university.md`
 - `employees/dean/skills/new-hire-setup.md`

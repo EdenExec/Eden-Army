@@ -20,6 +20,10 @@ export const PATHS = {
 /** When a file last changed in git (the data's age for a file source); falls back to the file's own mtime. */
 export function fileAsOf(path: string, root = "."): string {
   try {
+    // An owner's edit the hourly runner has not committed yet (it syncs before it commits) is newer than git log says: use the file's
+    // own mtime then. Q, sync patrol 15 Dec 2026 (re-landed 17 Dec): Pam's 12:49 schedule refresh sat behind the sync and read 27 h old.
+    const dirty = execFileSync("git", ["status", "--porcelain", "--", path], { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
+    if (dirty) return statSync(join(root, path)).mtime.toISOString();
     const iso = execFileSync("git", ["log", "-1", "--format=%cI", "--", path], { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
     if (iso) return new Date(iso).toISOString();
   } catch { /* not a git checkout */ }

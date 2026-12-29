@@ -135,6 +135,7 @@ Every Wednesday session is logged with the chapter codes it covered, and whether
 | Wed 2 Dec (planned) | 3.5 MEP: who's who on a mechanical job · 3.10 VP of Operations at an MEP contractor · 4.8 Selling above the line | 3.5 MEP new, 3.10 new hiring authority, 4.8 new (moved from 18 Nov) | Built Tue 1 Dec; `projects/workforce/eden-university/2026-12-02-headhunter-training.md` |
 | Wed 9 Dec (planned) | 3.5 Project executives vs senior PMs · 3.10 the Project Executive · 4.9 Emotional intelligence | 3.5 PX new, 3.10 PX deeper pass (one row on 11 Nov), 4.9 new | Built Tue 8 Dec; `projects/workforce/eden-university/2026-12-09-headhunter-training.md` |
 | Wed 16 Dec (planned) | 3.5 Safety managers · 3.10 the Talent Acquisition manager · 3.1 The RP and the MP | All new (3.1 folds in the 11 Dec review's consultant first call and cold MP and flip marketing) | Built Tue 15 Dec; `projects/workforce/eden-university/2026-12-16-headhunter-training.md`. 3.3 Sourcing moves to 6 Jan, 4.10 to 13 Jan |
+| Wed 23 Dec (planned) | No session on the calendar (Christmas week; Eden<>10X at 9:15). Optional 25-min: 1.3 From 1-year goal to this week's numbers, the 20-RP floor | 1.3 new, if run | Built Tue 22 Dec; `projects/workforce/eden-university/2026-12-23-headhunter-training.md`. 30 Dec assumed off; 6 Jan 3.3 Sourcing next |
 
 **Never covered yet as a group session:** 3.2, 3.3, 3.10, every Level 4 chapter except a taste of 4.2, and all of Level 5. (Levels 0 and 1 were done last year and are refreshed this November.)
 

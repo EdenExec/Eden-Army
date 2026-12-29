@@ -14,9 +14,12 @@ const ymd = (ms: number) => new Date(ms).toISOString().slice(0, 10);
 export function mondayOf(date: string): string { const d = new Date(date + "T12:00:00Z"); return ymd(d.getTime() - ((d.getUTCDay() + 6) % 7) * DAY); }
 
 export type CreditLine = { date: string; seat: string; paid: number; exhausted: boolean };
+const NOT_A_SEAT = /^(?:not|still|un\w+|to|is|was|the|an|no|on|per|this|that|one|same|which|running|named)$/i;
 export function parseLine(line: string): CreditLine | null {
   const m = /^\s*-\s*(\d{4}-\d{2}-\d{2})/.exec(line); if (!m) return null;
-  const seat = /\bseat[:\s]+([A-Za-z][\w-]*)/i.exec(line)?.[1] ?? /\b(?:on\s+)?([A-Za-z][\w-]*)\s+seat\b/i.exec(line)?.[1] ?? "unknown";
+  // Prose is not a name: "seat not named" and "seat still unconfirmed" are an unknown seat, not seats called "not" and "still". "Kev 1 seat" is kev1.
+  const names = [/\bseat[:\s]+([A-Za-z][\w-]*)/i, /\b([A-Za-z][\w-]*(?:\s\d+)?)\s+seat\b/i].map((re) => re.exec(line)?.[1]?.replace(/\s/g, ""));
+  const seat = names.find((n) => n && !NOT_A_SEAT.test(n)) ?? "unknown";
   const paid = Number(/paid(?:\s+credits)?[:\s]+(\d[\d,]*)/i.exec(line)?.[1]?.replace(/,/g, "") ?? 0);
   return { date: m[1]!, seat: seat.toLowerCase(), paid, exhausted: /exhausted/i.test(line) };
 }

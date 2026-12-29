@@ -99,6 +99,10 @@ try {
   const tools = existsSync(toolsFile) ? (JSON.parse(readFileSync(toolsFile, "utf8")) as Tool[]) : [];
   const existing = json<Record<string, { version: number; data?: unknown }>>("existing") ?? {};
   const feed = buildFeed(input, tools, json("seen") ?? {}, json("activity") ?? {}, existing["meta/records"]?.data as never, carryPublished(json("published") ?? {}, existing));
+  // No ledger read this run (the sync patrol has no Notion): keep the last real count instead of writing a false 0.
+  const counts = (feed.docs["meta/sync"] as { counts: { ledgerOpen: number } }).counts;
+  const lastCounts = (existing["meta/sync"]?.data as { counts?: { ledgerOpen?: number } } | undefined)?.counts;
+  if (!flags.has("ledger") && lastCounts?.ledgerOpen !== undefined) counts.ledgerOpen = lastCounts.ledgerOpen;
   const ops = planWrites(feed.docs, existing);
   const batches = chunk(ops, 50);
   if (flags.has("dry")) {

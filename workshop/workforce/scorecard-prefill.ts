@@ -7,7 +7,7 @@
 import "../lib/env.ts";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
-import { addDays, countActivities, daysAtGoal, makeClient, ptDate, ptMidnightUtc, weekdayOf, ROSTER, type Windows } from "./recruiting-board.ts";
+import { addDays, countActivities, daysAtGoal, makeClient, ptDate, ptMidnightUtc, weekdayOf, scorecardRoster, ROSTER, type Windows } from "./recruiting-board.ts";
 
 const flag: Record<string, string> = {};
 const args = process.argv.slice(2);
@@ -36,7 +36,7 @@ const client = makeClient(key);
 const after = new Date(fromMs).toISOString().replace(".000Z", "Z");
 const [activities, jobs] = await Promise.all([client.activities(after), client.jobs()]);
 const counts = countActivities(activities, jobs, [], w);
-const recruiters = ROSTER.filter((p) => p.group === "recruiter" && !p.hidden && p.ids.length);
+const recruiters = scorecardRoster(weekEnd);
 // --all yes adds leadership rows (Nick, Kev) after the team total; they never count in the team row.
 const leaders = flag.all ? ROSTER.filter((p) => p.group === "leadership" && p.ids.length) : [];
 const rows = recruiters.map((p) => {

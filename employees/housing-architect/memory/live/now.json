@@ -1,9 +1,9 @@
 {
-  "task": "Check-in 18 Dec 2026 (sync patrol t-202612182025-smrl): desk refreshed",
-  "status": "18 Dec 2026 14:55 PT: live memory, desk, QC and git log reviewed. No change since 14 Dec: no new Kev taps or notes, no Marlowe commits, no Marlowe QC items. Open: hot-tub pick waits on Kev's 3 answers; eden-ranch-idaho brief done (land ~2028); orangery board parked until an Unsplash key lands; workshop patch with Barny, gated on Kev. Status decks due today 1:50pm PT were not built (missed again); rolled to after Sabbath. Nothing published, sent, spent or committed.",
+  "task": "Check-in 27 Dec 2026 (sync patrol t-202612271420-smrl): desk refreshed",
+  "status": "27 Dec 2026 06:47 PT: live memory, git log, QC queue and Marlowe's Desk cards and notes checked. Since 22 Dec: Kev picked Dot Radar owl concept A (23 Dec); no other Marlowe project work found in git. Open: hot-tub pick still waits on Kev (latest card 25 Dec, unanswered; no new notes). Keys' 26 Dec session bears on it but does not settle it: the Vancouver house is owned by the family, kept for its own stays and as a future rental, so the landlord question applies only if the tub is for a different, leased home. Not assumed either way. eden-ranch-idaho brief done (land ~2028); orangery board parked, Unsplash and Pexels keys empty in this environment; Workshop patch still does not apply. No Marlowe items in QC. Not checked: board feedback, the 25 Dec status deck page, the live Workshop page. Nothing published, sent, spent or committed.",
   "state": "idle",
-  "lastHeard": "2026-12-18T22:55:00Z",
-  "updated": "2026-12-18T22:55:00Z",
+  "lastHeard": "2026-12-27T14:47:36Z",
+  "updated": "2026-12-27T14:47:36Z",
   "counts": {
     "waitingOnKev": 3,
     "openProjects": 2,
@@ -11,12 +11,12 @@
     "inFlight": 0
   },
   "focus": "Portable 4-person hot tub for the rental backyard, moves to the forever house later",
-  "ticket": "t-202612182025-smrl",
+  "ticket": "t-202612271420-smrl",
   "recommendation": "120V plug-and-play rotomolded tub first; wood-fired (Goodland) second if burning is allowed",
   "waitingOnKev": [
-    "Where is the rental (Vancouver WA, Florida, other)?",
-    "Ground pad or deck?",
-    "Landlord OK with a tub?"
+    "Which home is the hot tub for: the Boise home, the Vancouver house, or another?",
+    "Ground pad or deck? (pick: ground pad)",
+    "If that home is leased: landlord OK with a tub? (falls away for the Vancouver house)"
   ],
   "openProjects": [
     "eden-ranch-idaho (brief done, land ~2028)",
@@ -27,14 +27,14 @@
     "patch": "projects/barny-workshop/design-sweep-2026-11-15/workshop.patch",
     "mock": "projects/barny-workshop/design-sweep-2026-11-15/mock.html",
     "shots": "projects/barny-workshop/design-sweep-2026-11-15/shots/",
-    "state": "closed for Marlowe; awaiting Barny to apply and republish with Kev's yes",
-    "checked": "2026-11-19: git apply --check passes"
+    "state": "back with Marlowe: patch is stale and must be rebased before Barny applies it with Kev's yes",
+    "checked": "2026-12-27: git apply --check still fails on the repo's workshop.html, which changed again on 22 Dec PT"
   },
-  "next": "After Saturday sundown 19 Dec: build projects/eden-ranch-idaho/status/2026-12-18.md and the hot-tub status deck, open a status card on the Desk, and put the 3 hot-tub questions to Kev as one-tap choices (default if silent: 120V plug-and-play tub on a ground pad, pending landlord OK).",
-  "lastRun": "2026-12-18T22:55:00Z",
-  "nextDue": "2026-12-20T02:00:00Z",
+  "next": "Next working session: rebase the Workshop patch on the current workshop.html, then hand it to Barny for Kev's yes. When Kev names the home, size the tub; if it is the Vancouver house, check insurance hot-tub exclusions and rental rules with Keys first. If silent, plan for a ground pad and buy nothing. Weekly status due Fri 1 Jan 1:50pm PT.",
+  "lastRun": "2026-12-27T14:47:36Z",
+  "nextDue": "2027-01-01T21:50:00Z",
   "missed": [
-    "Status decks due Fri 11 Dec 1:50pm PT not built; rolled to 18 Dec",
-    "Status decks due Fri 18 Dec 1:50pm PT not built; rolled to after Sabbath (Sat 19 Dec sundown)"
+    "Marlowe's own status decks for Fri 11 Dec and Fri 18 Dec not built; Radar filed the weekly status cards from repo evidence (Desk: status-2026-12-11-housing-architect, status-2026-12-18-housing-architect)",
+    "Marlowe's own status deck for Fri 25 Dec not built in this repo; a status card is on the Desk (status-2026-12-25-housing-architect)"
   ]
 }
