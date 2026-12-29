@@ -8,7 +8,7 @@
 
 ## Summary
 
-You will be able to explain every critical element of a search agreement in plain English: what the fee is calculated on, how payments are scheduled, when they fall due, who owns a candidate and for how long, how a replacement guarantee works, why refunds are avoided, and what exclusivity covers. You will also know which questions to send to Docket and Kev or Nick instead of answering on the call.
+You will be able to explain every critical element of a search agreement in plain English: what the fee is calculated on, how payments are scheduled, when they fall due, who owns a candidate and for how long, how a replacement guarantee works, why refunds are avoided, and what exclusivity covers. You will also know which questions to send to legal review and leadership instead of answering on the call.
 
 ## Why it matters at Eden
 
@@ -18,7 +18,7 @@ Murphy's Law runs through Greg's workbook: if anything can go wrong, it will. In
 
 Greg calls this possibly the most important Foundation module to break down for your own firm. Terms vary from firm to firm and client to client. Some firms are 100% retained, some 100% contingent, and some customise every deal. His facilitator guide says the best way to teach it is to walk the recruiter through the firm's own agreements, line by line.
 
-So this lesson teaches the elements and the reasons behind each one. The actual numbers, durations and wording are Eden's standard terms, in Eden's current agreement. Kev and Nick set exceptions. Docket, Eden's contracts agent, checks any wording against that agreement.
+So this lesson teaches the elements and the reasons behind each one. The actual numbers, durations and wording are Eden's standard terms, in Eden's current agreement. Leadership sets exceptions. Legal review checks any wording against that agreement.
 
 Before you quote anything, Greg says you should be able to answer four questions without hesitating:
 - What's the fee for contingent agreements?
@@ -73,7 +73,7 @@ NLE shows three patterns:
 - **A short free-replacement window** (30 days in the sample). It requires written notice of the facts within a few business days of the termination, and a paid invoice. Its stated purpose is to let the client satisfy themselves that the candidate's experience and the information provided are accurate.
 - **A pro-rated credit** (90 days in the sample). The client gets a credit toward a replacement search for each day left in the guarantee period.
 
-**On refunds,** NLE's sample language says the guarantee is the client's sole remedy. Greg's guide asks every firm to decide whether it ever offers refunds and when. That is a Kev and Nick decision, worded by Docket.
+**On refunds,** NLE's sample language says the guarantee is the client's sole remedy. Greg's guide asks every firm to decide whether it ever offers refunds and when. That is a leadership decision, worded by legal review.
 
 Eden's guarantee length, conditions and remedy are whatever Eden's agreement says. Don't promise a length on a call. Read it from the agreement.
 
@@ -92,7 +92,7 @@ Whether a fee applies to a client-sourced or referred candidate during an exclus
 
 ## The other clauses to settle (Greg's discussion list)
 
-Greg's facilitator guide lists more points every firm must decide. At Eden, recruiters should know that these exist and route them correctly. The answers come from Eden's agreement, Docket, and Kev and Nick.
+Greg's facilitator guide lists more points every firm must decide. At Eden, recruiters should know that these exist and route them correctly. The answers come from Eden's agreement, legal review, and leadership.
 
 - **Hands-off (non-solicitation).** Do we agree not to recruit out of a client? For how long, starting when? Is it different for contingent and retained? This shapes your depth charts and the Name Game.
 - **Right of first refusal.** Do we give clients first look at candidates, and how long do they have for a go/no-go?
@@ -102,7 +102,7 @@ Greg's facilitator guide lists more points every firm must decide. At Eden, recr
 - **Interview travel.** Who pays for an out-of-town candidate's visit, and does the client want us at in-person interviews?
 - **Cancellation.** Is anything owed if the client cancels or fills the role themselves?
 - **Replacement at a higher salary.** Is there an extra fee on the difference?
-- **Client paper.** Will we sign the client's own vendor or recruiting agreement? Large companies, hospital systems and banks often insist on it. Never sign or agree to one yourself. It goes to Docket, then Kev and Nick.
+- **Client paper.** Will we sign the client's own vendor or recruiting agreement? Large companies, hospital systems and banks often insist on it. Never sign or agree to one yourself. It goes to legal review, then leadership.
 
 ## Frameworks
 
@@ -132,9 +132,9 @@ Greg's facilitator guide lists more points every firm must decide. At Eden, recr
 ### Eden's routing rule for contract questions
 
 1. Explain: any element exactly as Eden's agreement states it.
-2. Escalate to Kev and Nick: any request to change a standard term.
-3. Send to Docket: client paper, unusual clauses, and any wording you're unsure of.
-4. Check with counsel through Docket: anything with legal risk (background checks, refunds, disputes).
+2. Escalate to leadership: any request to change a standard term.
+3. Send to legal review: client paper, unusual clauses, and any wording you're unsure of.
+4. Check with counsel through legal review: anything with legal risk (background checks, refunds, disputes).
 
 ## Scripts
 
@@ -156,7 +156,7 @@ Greg's facilitator guide lists more points every firm must decide. At Eden, recr
 
 **Client asks to change a term**
 
-> I understand why you'd ask. That's outside our standard terms, so it isn't mine to agree on this call. Let me take it to Kev and Nick today and come back to you tomorrow. And if we can flex it, what could you do on your side, like exclusivity or 48-hour feedback?
+> I understand why you'd ask. That's outside our standard terms, so it isn't mine to agree on this call. Let me take it to leadership today and come back to you tomorrow. And if we can flex it, what could you do on your side, like exclusivity or 48-hour feedback?
 
 **Client sends their own vendor agreement**
 
@@ -164,8 +164,8 @@ Greg's facilitator guide lists more points every firm must decide. At Eden, recr
 
 ## Eden take
 
-- The numbers in this lesson are NLE's examples. At Eden, the only numbers you quote are Eden's standard terms, read from the current agreement. Kev and Nick set exceptions.
-- Docket is your first stop for any contract wording question. Recruiters explain the agreement; they don't draft or amend it.
+- The numbers in this lesson are NLE's examples. At Eden, the only numbers you quote are Eden's standard terms, read from the current agreement. Leadership sets exceptions.
+- Legal review is your first stop for any contract wording question. Recruiters explain the agreement; they don't draft or amend it.
 - Log every submittal in Crelate with the date and the hiring authority. Candidate ownership and the protection window only work if the record exists.
 - Capture every comp component at intake (base, bonus, commission, sign-on, car allowance, equity). It drives the offer, the fee estimate and the invoice.
 - The lockdown call and the Resignation to Day 90 work protect the guarantee period. A placement that sticks is the cheapest guarantee there is.
@@ -176,7 +176,7 @@ Greg's facilitator guide lists more points every firm must decide. At Eden, recr
 
 - Quoting NLE's example figures (35%, thirds, a $10,000 first payment, 30 or 90 days) as if they were Eden's.
 - Agreeing to a change of terms on the call to keep the deal moving.
-- Signing, or saying "that's fine" to, a client's own vendor agreement without Docket's review.
+- Signing, or saying "that's fine" to, a client's own vendor agreement without legal review.
 - Calling the guarantee a refund, or promising a candidate will stay.
 - Missing the affiliate risk: presenting to one division and not logging it when another division hires.
 - Sending a resume without a signed agreement and a logged submittal.
@@ -187,11 +187,11 @@ Greg's facilitator guide lists more points every firm must decide. At Eden, recr
 
 1. Get Eden's current contingent and rolling-retainer agreements from your pod leader.
 2. For each clause, write one plain-English sentence a VP of operations would understand: fee basis, schedule, payment terms, ownership, guarantee, remedy, exclusivity.
-3. Mark each of Greg's additional discussion points (hands-off, first refusal, expenses, trailing hires, change of spec, interview travel, cancellation, salary overage, client paper) as "in our agreement", "Kev and Nick decide" or "ask Docket".
+3. Mark each of Greg's additional discussion points (hands-off, first refusal, expenses, trailing hires, change of spec, interview travel, cancellation, salary overage, client paper) as "in our agreement", "leadership decides" or "ask legal review".
 4. Take a made-up regional sales director package (base, a commission estimate, a car allowance) and estimate the fee on the agreement's definition of compensation.
 5. Explain the agreement out loud to your pod leader in under four minutes, and take three curveball questions.
 
-**Proof:** Your one-page plain-English summary of both agreements, with the routing marks, reviewed and initialled by your pod leader and checked against the agreement by Docket.
+**Proof:** Your one-page plain-English summary of both agreements, with the routing marks, reviewed and initialled by your pod leader and checked against the agreement in legal review.
 
 ## Check yourself
 
@@ -235,7 +235,7 @@ Answer: B. Greg's prompt-payment tie-in. The exact days are in Eden's agreement.
 
 - A. Sign it so you don't lose the search
 - B. Strike out the clauses you dislike and sign
-- C. Thank them, send it to Docket for review, loop in Kev and Nick, and send Eden's standard agreement meanwhile
+- C. Thank them, send it to legal review for review, loop in leadership, and send Eden's standard agreement meanwhile
 - D. Ignore it and start the search
 
 Answer: C. Client paper is a firm decision. Recruiters never sign or amend agreements.
@@ -256,13 +256,13 @@ Answer: A. Greg's trade-off: billing on acceptance is fast, but a fall-off befor
 - C. Guarantee
 - D. Hands-off
 
-Answer: B. Greg lists trailing hires as a point to settle. At Eden, check the agreement or ask Docket before you raise it with the client.
+Answer: B. Greg lists trailing hires as a point to settle. At Eden, check the agreement or ask legal review before you raise it with the client.
 
 **8. A VP of operations asks, "Can we do a flat fee instead?" What's the right answer on the call?**
 
 - A. "Sure, what number works?"
 - B. "We never do that."
-- C. "Our standard terms are [as stated]. Any change to that is Kev and Nick's call. What's driving the request?"
+- C. "Our standard terms are [as stated]. Any change to that is leadership's call. What's driving the request?"
 - D. "Only if you sign today."
 
 Answer: C. Clarify the reason (L.A.C.E.S.), state the standard terms, and escalate. Never improvise terms.
@@ -277,10 +277,10 @@ Answer: C. Clarify the reason (L.A.C.E.S.), state the standard terms, and escala
 - **Replacement guarantee?** A replacement search at no fee or expenses only if the hire leaves within the period. Not a refund.
 - **Prompt-payment tie-in?** The guarantee is valid only if the fee is paid in full within a set number of days of acceptance.
 - **Pro-rated guarantee (NLE example)?** A credit toward a replacement for each day left in the guarantee period.
-- **"Sole remedy"?** Sample language that makes the guarantee the client's only remedy, meaning no refunds. Eden's position is Kev and Nick's call.
+- **"Sole remedy"?** Sample language that makes the guarantee the client's only remedy, meaning no refunds. Eden's position is leadership's call.
 - **Three things exclusivity must cover?** Other recruiters' candidates, direct applicants and internal referrals. All go through one filter.
 - **Trailing hire?** A further hire your placed candidate brings to the client within a set window.
-- **Who reviews client paper at Eden?** Docket, then Kev and Nick. Recruiters never sign agreements.
+- **Who reviews client paper at Eden?** Legal review, then leadership. Recruiters never sign agreements.
 
 ## Roleplay
 
@@ -293,13 +293,13 @@ Answer: C. Clarify the reason (L.A.C.E.S.), state the standard terms, and escala
   - Explained the affiliate clause with a relevant example
   - Explained the guarantee as a replacement commitment, not a refund
   - Clarified the reason behind each request before responding
-  - Asked for something in return for any flexibility, and escalated to Kev and Nick
-  - Sent the vendor agreement to Docket instead of agreeing to it
+  - Asked for something in return for any flexibility, and escalated to leadership
+  - Sent the vendor agreement to legal review instead of agreeing to it
   - Left with a dated next step
 
 ## Trainer notes
 
-NLE runs this as one 27-minute chapter. Greg's facilitator guide says to walk the recruiter line by line through the firm's own agreements, then work through the additional discussion points when it's appropriate. At Eden, run this with Eden's current contingent and rolling-retainer agreements printed, and with Docket's review of each clause beforehand. Don't teach any number that Docket hasn't confirmed.
+NLE runs this as one 27-minute chapter. Greg's facilitator guide says to walk the recruiter line by line through the firm's own agreements, then work through the additional discussion points when it's appropriate. At Eden, run this with Eden's current contingent and rolling-retainer agreements printed, and with legal review of each clause beforehand. Don't teach any number that legal review hasn't confirmed.
 
 ### Discussion questions, with the answers we want
 
@@ -309,19 +309,19 @@ Trainer to fill from Eden's data: contingent and the rolling retainer (and retai
 
 **2. What fee range does Eden work at, and what is it calculated on?**
 
-Answer from Eden's standard terms only. Stress the definition of compensation and which compensation components it includes (bonus, commission, sign-on, allowances). Kev and Nick set exceptions.
+Answer from Eden's standard terms only. Stress the definition of compensation and which compensation components it includes (bonus, commission, sign-on, allowances). Leadership sets exceptions.
 
 **3. Does Eden offer a replacement guarantee? How long, and is it different for contingent and committed?**
 
-Read it from the agreement, once Docket has confirmed it (see flags). Teach the conditions (prompt payment, written notice) as firmly as the length.
+Read it from the agreement, once legal review has confirmed it (see flags). Teach the conditions (prompt payment, written notice) as firmly as the length.
 
 **4. Does Eden offer refunds? If so, when?**
 
-Kev and Nick's decision, worded by Docket. The default teaching point from Greg is that the guarantee is the remedy, which keeps us finishing the work rather than handing money back.
+Leadership's decision, worded by legal review. The default teaching point from Greg is that the guarantee is the remedy, which keeps us finishing the work rather than handing money back.
 
 **5. Does Eden sign agreements the client originates? If so, when?**
 
-The recruiter's answer is always "it goes to review". The firm's answer is Kev and Nick's, on Docket's advice. Large companies, hospital systems and banks often require their own paper, so set expectations early.
+The recruiter's answer is always "it goes to review". The firm's answer is leadership's, on the advice of legal review. Large companies, hospital systems and banks often require their own paper, so set expectations early.
 
 **6. How long is our hands-off period, and when does it start? Is it different for contingent and retained?**
 
@@ -329,23 +329,23 @@ From Eden's agreement and policy. Tie it to the Name Game and depth charts: know
 
 **7. A placed controller brings two of her people to the client within months. What happens?**
 
-Check whether Eden's agreement has a trailing-hire clause, and its window. If it doesn't, treat it as a relationship and BD conversation, not a billing one, and tell Kev and Nick.
+Check whether Eden's agreement has a trailing-hire clause, and its window. If it doesn't, treat it as a relationship and BD conversation, not a billing one, and tell your pod leader and leadership.
 
 ### Running the session
 
-- Start with a Murphy's Law story from Eden's own history: real, anonymised, and cleared with Kev or Nick.
+- Start with a Murphy's Law story from Eden's own history: real, anonymised, and cleared with leadership.
 - Read each clause aloud, then have a recruiter restate it in plain English as if to a VP of operations.
 - Run three curveballs per recruiter: the affiliate hire, the refund request, and the client paper.
-- End with the routing rule: explain, escalate, send to Docket.
+- End with the routing rule: explain, escalate, send to legal review.
 - Revisit any wrong quiz answers before moving on.
 
 ## Flags
 
-- Docket: Bridger's notes record Eden's limit as a 120-day guarantee, with contract payments "in escrow" for 120 days. Neither appears in the NLE written guides, which show a 10-day prompt-payment condition, a 30-day free replacement with 5-business-day written notice, and a 90-day pro-rated credit. Confirm Eden's actual guarantee length, conditions and any escrow practice against Eden's agreement before anyone teaches a number.
-- Docket: confirm Eden's fee basis (base or total compensation, and which compensation components count: bonus, commission, sign-on, car allowance, equity).
-- Docket: confirm Eden's payment trigger (acceptance, resignation, start, or after N days) and the rolling retainer schedule.
-- Docket: confirm Eden's candidate ownership window and affiliate wording.
-- Docket and Kev and Nick: decide and document Eden's position on refunds, flat fees, multi-position fees, trailing hires, change of spec, cancellation balances, replacement salary overage, interview travel and expenses.
-- Docket and Kev and Nick: decide Eden's hands-off (non-solicitation) terms by client type, and whether Eden ever signs client paper. Recruiters need a one-line rule for each.
-- Legal: expenses for background checks bring FCRA duties (written disclosure and authorisation). Check with Docket and counsel.
+- Legal review: the earlier notes record Eden's limit as a 120-day guarantee, with contract payments "in escrow" for 120 days. Neither appears in the NLE written guides, which show a 10-day prompt-payment condition, a 30-day free replacement with 5-business-day written notice, and a 90-day pro-rated credit. Confirm Eden's actual guarantee length, conditions and any escrow practice against Eden's agreement before anyone teaches a number.
+- Legal review: confirm Eden's fee basis (base or total compensation, and which compensation components count: bonus, commission, sign-on, car allowance, equity).
+- Legal review: confirm Eden's payment trigger (acceptance, resignation, start, or after N days) and the rolling retainer schedule.
+- Legal review: confirm Eden's candidate ownership window and affiliate wording.
+- Legal review and leadership: decide and document Eden's position on refunds, flat fees, multi-position fees, trailing hires, change of spec, cancellation balances, replacement salary overage, interview travel and expenses.
+- Legal review and leadership: decide Eden's hands-off (non-solicitation) terms by client type, and whether Eden ever signs client paper. Recruiters need a one-line rule for each.
+- Legal: expenses for background checks bring FCRA duties (written disclosure and authorisation). Check with legal review and counsel.
 - NLE's sample figures (35%, a $10,000 first payment, one third up front, one year of ownership) are illustrations only. The lesson labels them as NLE's examples.

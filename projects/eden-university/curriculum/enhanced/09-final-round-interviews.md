@@ -388,10 +388,10 @@ Teach the arguments, not the article's statistics. The honest Eden question is t
 ## Flags
 
 - Greg's prep packet gives gendered dress guidance. Eden replaced it with 'ask the client, tell the candidate'.
-- 'Take the job away strenuously' and 'close them to the umm' are pressure tactics. Eden teaches an honest gut check and uses the floor test only to confirm the range. Kev and Nick to confirm.
+- 'Take the job away strenuously' and 'close them to the umm' are pressure tactics. Eden teaches an honest gut check and uses the floor test only to confirm the range. Leadership to confirm.
 - Greg's scheduling script and debrief ask about family. Replaced with Eden's approved questions.
 - The counteroffer article in Greg's packet is a third-party reprint with named sources and statistics (for example, that most who accept counteroffers leave within 6 to 12 months). Eden teaches the arguments, not the statistics. Do not hand out the reprint without permission.
-- Greg's packet is branded for another firm and includes third-party articles. Eden needs its own candidate-facing prep packet; Kev and Nick to approve the text.
-- Exit pay, PTO payout and benefits continuation vary by state and employer. Eden points candidates to their HR; recruiters do not give legal or benefits advice. Check with Docket and counsel.
-- Notice periods, non-competes and non-solicits: some candidates have contracts that change the two-week norm. Washington and other states limit non-competes. Check with Docket and counsel before advising.
-- Greg's resignation letter template says the decision is made with the family's best interests in mind. Eden's version should be neutral; Kev and Nick to approve a template.
+- Greg's packet is branded for another firm and includes third-party articles. Eden needs its own candidate-facing prep packet; leadership to approve the text.
+- Exit pay, PTO payout and benefits continuation vary by state and employer. Eden points candidates to their HR; recruiters do not give legal or benefits advice. Check with legal review and counsel.
+- Notice periods, non-competes and non-solicits: some candidates have contracts that change the two-week norm. Washington and other states limit non-competes. Check with legal review and counsel before advising.
+- Greg's resignation letter template says the decision is made with the family's best interests in mind. Eden's version should be neutral; leadership to approve a template.

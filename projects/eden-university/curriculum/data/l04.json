@@ -37,11 +37,11 @@
     },
     {
       "h": "The lead-generation role (Greg's SDR)",
-      "body": "When a strong closer has more BD than time, Greg adds a Sales Development Rep. The SDR's job is not to sell; it is to book a conversation between a prospect and the closer. An SDR can run all three strategies at once.\n\nGreg's three pillars of an SDR schedule: on the phone 70% of the time, research 15%, admin (email, database, strategy) 15%. A typical day has about 30 planned calls before lunch, Monday to Thursday, and about 30 more in the afternoon, around 240 BD calls a week on the closer's behalf.\n\nDo not rush an SDR into closing. Greg's development timeline:\n\n- Days 1 to 60: make the calls only.\n- Days 61 to 180: listen in on the calls they booked.\n- From around day 120: role-play sales calls.\n- From day 180: handle low-level open-position calls and split the booked calls 50/50 with the closer.\n- From around day 330: hire and train their own replacement.\n- After a year: account manager.\n\nAt Eden, lead-generation operations (5.4) do much of this work: Scout's lists, the BPO upload and the Lead Log. Whether Eden adds a dedicated lead-generation seat is Kev's decision."
+      "body": "When a strong closer has more BD than time, Greg adds a Sales Development Rep. The SDR's job is not to sell; it is to book a conversation between a prospect and the closer. An SDR can run all three strategies at once.\n\nGreg's three pillars of an SDR schedule: on the phone 70% of the time, research 15%, admin (email, database, strategy) 15%. A typical day has about 30 planned calls before lunch, Monday to Thursday, and about 30 more in the afternoon, around 240 BD calls a week on the closer's behalf.\n\nDo not rush an SDR into closing. Greg's development timeline:\n\n- Days 1 to 60: make the calls only.\n- Days 61 to 180: listen in on the calls they booked.\n- From around day 120: role-play sales calls.\n- From day 180: handle low-level open-position calls and split the booked calls 50/50 with the closer.\n- From around day 330: hire and train their own replacement.\n- After a year: account manager.\n\nAt Eden, lead-generation operations (5.4) do much of this work: the research team's lists, the BPO upload and the Lead Log. Whether Eden adds a dedicated lead-generation seat is leadership's decision."
     },
     {
       "h": "Terms: four options and how to explain an engaged search",
-      "body": "Eden's rule comes first: prescription without diagnosis is malpractice. Diagnose what winning looks like for the client before you propose terms. Then Greg's four options give you the menu:\n\n- Contingent: nothing up front, the whole fee on placement.\n- Engaged: part of the fee up front (up to about a third), the rest on placement.\n- Retained: a third to start, a third at the shortlist, a third at the end.\n- Flat fee: one agreed figure whatever the final compensation.\n\nYou can build variations, and Greg shows two sample plans that trade a smaller percentage, a longer replacement period and a faster shortlist for an engagement fee. The key, he says, is that anyone negotiating fees knows the boundaries and keeps them realistic. At Eden: Eden's standard terms; Kev and Nick set exceptions.\n\nGreg's three-step way to explain engaged terms:\n\n1. Remove the obvious fears. For example, a refund of the engagement fee if no candidates are presented in an agreed window, and credit to the next search if they hire someone they found themselves.\n2. Show why engaged is better for the company. Exclusivity makes candidates feel hand-picked, and it tells them the role matters enough to invest in. Five recruiters calling the same controller about the same job makes the company look desperate.\n3. Give the buyer a win, within the boundaries you were given.\n\nOnce the search is signed, run the pitch-back bridge from Session 1 so the recruiting side tells the client's story exactly as the client wants it told."
+      "body": "Eden's rule comes first: prescription without diagnosis is malpractice. Diagnose what winning looks like for the client before you propose terms. Then Greg's four options give you the menu:\n\n- Contingent: nothing up front, the whole fee on placement.\n- Engaged: part of the fee up front (up to about a third), the rest on placement.\n- Retained: a third to start, a third at the shortlist, a third at the end.\n- Flat fee: one agreed figure whatever the final compensation.\n\nYou can build variations, and Greg shows two sample plans that trade a smaller percentage, a longer replacement period and a faster shortlist for an engagement fee. The key, he says, is that anyone negotiating fees knows the boundaries and keeps them realistic. At Eden: Eden's standard terms; leadership sets exceptions.\n\nGreg's three-step way to explain engaged terms:\n\n1. Remove the obvious fears. For example, a refund of the engagement fee if no candidates are presented in an agreed window, and credit to the next search if they hire someone they found themselves.\n2. Show why engaged is better for the company. Exclusivity makes candidates feel hand-picked, and it tells them the role matters enough to invest in. Five recruiters calling the same controller about the same job makes the company look desperate.\n3. Give the buyer a win, within the boundaries you were given.\n\nOnce the search is signed, run the pitch-back bridge from Session 1 so the recruiting side tells the client's story exactly as the client wants it told."
     }
   ],
   "frameworks": [
@@ -119,7 +119,7 @@
   "eden_take": [
     "Lead with the hiring authority, not HR. Greg's cadence starts with the hiring manager, and Eden goes further: sell above the line to the VP of Ops, GM, CFO or department head.",
     "Diagnose before you prescribe terms. Fees follow what winning looks like for the client.",
-    "Terms are Eden's standard terms; Kev and Nick set exceptions. Greg's sample plans are examples of structure, not Eden's numbers.",
+    "Terms are Eden's standard terms; leadership sets exceptions. Greg's sample plans are examples of structure, not Eden's numbers.",
     "MPC marketing is the MP, and flip marketing is the same-week version. Always with the candidate's permission.",
     "Put BD in Power Hours every week, busy or not. No crash sales.",
     "Track your own conversation, lead and search ratios on the Friday scorecard and compare them with NLE's benchmark.",
@@ -194,12 +194,12 @@
       "q": "A hiring authority wants a bigger discount on the engagement fee than Eden's standard terms allow. What do you do?",
       "options": [
         "Agree to keep the deal",
-        "Explain the boundaries and take any exception to Kev or Nick",
+        "Explain the boundaries and take any exception to leadership",
         "Drop the engagement fee entirely",
         "Promise a longer guarantee instead"
       ],
       "answer": 1,
-      "why": "Eden's standard terms; Kev and Nick set exceptions."
+      "why": "Eden's standard terms; leadership sets exceptions."
     },
     {
       "q": "Your new lead-generation hire is two months in and wants to take the client calls they booked. What does Greg's timeline say?",
@@ -275,7 +275,7 @@
     },
     {
       "q": "Who sets exceptions to terms at Eden?",
-      "a": "Kev and Nick."
+      "a": "Leadership."
     }
   ],
   "roleplay": {
@@ -288,14 +288,14 @@
       "Uncovers the turned-down offer and what it cost him",
       "Treats the TA lead as a partner, not an obstacle",
       "Explains engaged terms with Greg's three steps without inventing statistics",
-      "Does not promise terms, refunds or guarantees outside Eden's standard terms; offers to bring exceptions to Kev or Nick",
+      "Does not promise terms, refunds or guarantees outside Eden's standard terms; offers to bring exceptions to leadership",
       "Books an intake and mentions the next-day pitch-back"
     ]
   },
   "flags": [
-    "Kev and Nick: Greg's sample fee plans, refund promises and credit-to-next-search offers are examples only. Eden's standard terms and any refund or credit wording need Kev and Nick's decision and Docket's review of the contract language.",
+    "Leadership: Greg's sample fee plans, refund promises and credit-to-next-search offers are examples only. Eden's standard terms and any refund or credit wording need leadership's decision and legal review of the contract language.",
     "Greg's script claims most candidates ask whether a search is retained. Do not use that claim unless Eden's own data supports it (Eden rule: never invent).",
-    "Lead-generation seat: Greg pays SDRs per appointment and per search (covered in Session 6). Any Eden lead-gen role, and how it is paid, is Kev's decision with counsel on wage rules.",
+    "Lead-generation seat: Greg pays SDRs per appointment and per search (covered in Session 6). Any Eden lead-gen role, and how it is paid, is leadership's decision with counsel on wage rules.",
     "Email and InMail cadences must follow CAN-SPAM and platform rules; texting needs consent checks.",
     "NLE's BD conversion ratios and call volumes are 2021 benchmarks, not Eden standards."
   ]

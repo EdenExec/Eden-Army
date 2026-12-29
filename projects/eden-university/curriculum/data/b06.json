@@ -19,7 +19,7 @@
   ],
   "minutes": 30,
   "summary": "You will understand Greg Doersching's Talent Vault: a short newsletter of up to five blinded, vetted candidates sent on a fixed three-week rhythm to hiring authorities. You will be able to build an edition from Eden's template, submit candidates with the internal form, and follow up on the replies.",
-  "why": "Most companies only hear from recruiters when they have an opening. A steady, useful Talent Vault keeps Eden in front of VPs of operations, GMs and owners between searches, and shows them we know where the good people are. Done well, it services clients (4.10), deepens relationships (4.11) and fills the MP pipeline. Done badly, it is spam that risks candidates' confidentiality, which is why every send needs Kev's yes.",
+  "why": "Most companies only hear from recruiters when they have an opening. A steady, useful Talent Vault keeps Eden in front of VPs of operations, GMs and owners between searches, and shows them we know where the good people are. Done well, it services clients (4.10), deepens relationships (4.11) and fills the MP pipeline. Done badly, it is spam that risks candidates' confidentiality, which is why every send needs leadership's yes.",
   "sections": [
     {
       "h": "What the Talent Vault is",
@@ -39,11 +39,11 @@
     },
     {
       "h": "How the Talent Vault works for clients",
-      "body": "Greg includes a short explainer for clients: the Vault features candidates who have recently come through the firm's search process, they are top-tier, mostly local, some open to relocation, and they are featured regularly so employers can meet them.\n\nHis terms for Vault hires are the same installment plan as session 4: a flat service charge, paid in three equal parts within 5 days of start, at day 45 and at day 90; if the hire leaves voluntarily or is fired for cause in those 90 days, no further payments. Each profile in his example shows a flat service charge.\n\nEden's version keeps the structure but leaves the number as a placeholder. The amount, and whether it appears in the newsletter at all, comes from Eden's standard terms, with Kev and Nick setting exceptions."
+      "body": "Greg includes a short explainer for clients: the Vault features candidates who have recently come through the firm's search process, they are top-tier, mostly local, some open to relocation, and they are featured regularly so employers can meet them.\n\nHis terms for Vault hires are the same installment plan as session 4: a flat service charge, paid in three equal parts within 5 days of start, at day 45 and at day 90; if the hire leaves voluntarily or is fired for cause in those 90 days, no further payments. Each profile in his example shows a flat service charge.\n\nEden's version keeps the structure but leaves the number as a placeholder. The amount, and whether it appears in the newsletter at all, comes from Eden's standard terms, with leadership setting exceptions."
     },
     {
       "h": "Keeping the Vault full",
-      "body": "Greg's best source of Vault candidates is a requirement, not a hope: every recruiter submits candidates on a deadline. His example asks each person to put forward one candidate a week using the internal submission form.\n\nAt Eden, that maps to the pod. Each recruiter submits one Vault candidate a week from their MPC list, on the Eden submission form in the tools file, to the pod leader. The pod leader picks the best five for the next edition, checks the blinding, and gets Kev's yes before anything goes out.\n\nThe Vault email itself is three lines: you are sharing a number of talented people in an area who are ready for a change, the outline is attached, and you invite a reply or call."
+      "body": "Greg's best source of Vault candidates is a requirement, not a hope: every recruiter submits candidates on a deadline. His example asks each person to put forward one candidate a week using the internal submission form.\n\nAt Eden, that maps to the pod. Each recruiter submits one Vault candidate a week from their MPC list, on the Eden submission form in the tools file, to the pod leader. The pod leader picks the best five for the next edition, checks the blinding, and gets leadership's yes before anything goes out.\n\nThe Vault email itself is three lines: you are sharing a number of talented people in an area who are ready for a change, the outline is attached, and you invite a reply or call."
     }
   ],
   "frameworks": [
@@ -80,7 +80,7 @@
         "Each candidate approved their blurb in writing.",
         "Blinding check passed (no names, employers, project names or identifying details).",
         "Pod leader reviewed.",
-        "Kev said yes to this edition.",
+        "Leadership said yes to this edition.",
         "Recipient list current, opt-outs removed, sending setup compliant."
       ]
     }
@@ -112,12 +112,12 @@
     }
   ],
   "eden_take": [
-    "Every send needs Kev's yes. No exceptions.",
+    "Every send needs leadership's yes. No exceptions.",
     "Every featured candidate approves their blinded blurb in writing first.",
     "Blind by type and range, not names. If a blurb could only describe one person, rewrite it.",
     "Targeted editions match each desk's niche, for example operations, finance and accounting, and sales and technology. Each desk picks its own.",
     "Recipients are hiring authorities above the line, not HR inboxes.",
-    "Service charge lines stay placeholders until set under Eden's standard terms; Kev and Nick set exceptions.",
+    "Service charge lines stay placeholders until set under Eden's standard terms; leadership sets exceptions.",
     "Every reply or click becomes an MP, logged in Crelate.",
     "Keep the three-week rhythm. Pillar 4, Discipline: do every task like you love it."
   ],
@@ -179,12 +179,12 @@
       "q": "An edition is ready, blinded and approved by the candidates. What else must happen before it goes out?",
       "options": [
         "Nothing",
-        "Kev's yes",
+        "Leadership's yes",
         "A client's permission",
         "Post it on LinkedIn first"
       ],
       "answer": 1,
-      "why": "Every send needs Kev's yes."
+      "why": "Every send needs leadership's yes."
     },
     {
       "q": "A VP of operations clicks on a quality director's profile. What do you do?",
@@ -217,7 +217,7 @@
         "Nothing ever"
       ],
       "answer": 1,
-      "why": "Kev and Nick set exceptions; NLE's numbers are examples only."
+      "why": "Leadership sets exceptions; NLE's numbers are examples only."
     }
   ],
   "cards": [
@@ -263,7 +263,7 @@
     },
     {
       "q": "Before any send",
-      "a": "Candidate approvals, blinding check, pod leader review, Kev's yes."
+      "a": "Candidate approvals, blinding check, pod leader review, leadership's yes."
     },
     {
       "q": "Eden's targeted editions",
@@ -284,10 +284,10 @@
     ]
   },
   "flags": [
-    "Every Talent Vault send needs Kev's yes before it goes out.",
+    "Every Talent Vault send needs leadership's yes before it goes out.",
     "Every featured candidate must approve their blinded blurb in writing; confirm where that approval is stored in Crelate.",
-    "Bulk email rules apply (real sender, Eden's postal address, opt-out, list hygiene). Docket and counsel to confirm the sending setup and software.",
-    "Whether a service charge appears in the newsletter, and at what amount, is a Kev and Nick decision under Eden's standard terms; the T&C behind it must be checked by Docket.",
-    "Kev to decide the targeted editions, the recipient lists and the send day."
+    "Bulk email rules apply (real sender, Eden's postal address, opt-out, list hygiene). Legal review and counsel to confirm the sending setup and software.",
+    "Whether a service charge appears in the newsletter, and at what amount, is a leadership decision under Eden's standard terms; the T&C behind it must be checked by legal review.",
+    "Leadership to decide the targeted editions, the recipient lists and the send day."
   ]
 }

@@ -96,11 +96,15 @@ function syncFlags(dump: string): string[] {
   return flags;
 }
 
-/** True when a bench or meta/crelate write carries an older asOf than the document already live, so pushing it would move the page back in time. */
+/** True when a bench or meta/crelate write carries older source data than the document already live, so pushing it would move the page back in time. */
 export function olderThanLive(w: { op: string; collection: string; doc_id: string; data?: unknown }, live: unknown): boolean {
   if (w.op !== "set" || !(w.collection === "benches" || (w.collection === "meta" && w.doc_id === "crelate"))) return false;
-  const at = (d: unknown) => Date.parse(String((d as { asOf?: unknown } | undefined)?.asOf ?? ""));
-  return at(w.data) < at(live);                                              // NaN on either side compares false: write as before
+  // Compare source dates when both carry one: a bench's asOf drops from the sync time to the source's age once the source passes its window,
+  // and holding that write would keep the page saying "fresh" over old data (Q, 29 Dec 2026: Projects).
+  const of = (d: unknown, k: "asOf" | "sourceAsOf") => Date.parse(String((d as Record<string, unknown> | undefined)?.[k] ?? ""));
+  const src = [of(w.data, "sourceAsOf"), of(live, "sourceAsOf")] as const;
+  if (!src.some(Number.isNaN)) return src[0] < src[1];
+  return of(w.data, "asOf") < of(live, "asOf");                                              // NaN on either side compares false: write as before
 }
 
 function prepOut(outbox: string, dump: string, dest: string): void {

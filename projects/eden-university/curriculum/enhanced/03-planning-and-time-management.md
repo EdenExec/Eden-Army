@@ -112,7 +112,7 @@ The ranking sheet scores each JO and tracks two numbers:
 - 13: 80%
 - 14: 90%
 
-The criteria Greg scores sit in a chart that isn't in Eden's notes from the handout (see Flags). Until Kev and Nick set Eden's, use the draft below.
+The criteria Greg scores sit in a chart that isn't in Eden's notes from the handout (see Flags). Until leadership sets Eden's, use the draft below.
 
 **Eden draft scoring (for approval).** Seven factors, each scored 1 (no or weak) or 2 (yes or strong), for a total of 7 to 14:
 1. Must-dos clear and confirmed in writing.
@@ -120,7 +120,7 @@ The criteria Greg scores sit in a chart that isn't in Eden's notes from the hand
 3. Range is in the market.
 4. A real timeline or urgency.
 5. FTI feedback comes back within 48 hours.
-6. Terms agreed (Eden's standard terms; Kev and Nick set exceptions).
+6. Terms agreed (Eden's standard terms; leadership sets exceptions).
 7. Position on the client pyramid: collaborative or consultative, not competing with three agencies.
 
 **Eden take:**
@@ -142,7 +142,7 @@ Greg sends a scheduling link with almost every email, so candidates and clients 
 - Say "exclusive" or "just awarded" only when it's true.
 - Don't claim you're "mid-project with a deadline" to create urgency.
 - Skip "you've probably heard of us".
-- Greg's BD email lists his fee percentage and guarantee. Eden doesn't put fees or terms in a cold email. Terms come after diagnosis, on Eden's standard terms; Kev and Nick set exceptions.
+- Greg's BD email lists his fee percentage and guarantee. Eden doesn't put fees or terms in a cold email. Terms come after diagnosis, on Eden's standard terms; leadership sets exceptions.
 - Every booked call lands in your calendar and every email is logged in Crelate.
 
 ## Frameworks at a glance
@@ -341,8 +341,8 @@ Greg sends a scheduling link with almost every email, so candidates and clients 
 
 ## Flags
 
-- Weekly Ranking Sheet criteria: Greg's scoring factors weren't captured in the text of the handout. The Eden draft (seven factors scored 1 or 2) is a proposal. Kev and Nick to approve it, or replace it with Greg's original chart from NLE.
-- Greg's BD email states a fee percentage and a one-year guarantee. Eden doesn't put fees or terms in outreach; Eden's standard terms apply, and Kev and Nick set exceptions. Not taught.
+- Weekly Ranking Sheet criteria: Greg's scoring factors weren't captured in the text of the handout. The Eden draft (seven factors scored 1 or 2) is a proposal. Leadership to approve it, or replace it with Greg's original chart from NLE.
+- Greg's BD email states a fee percentage and a one-year guarantee. Eden doesn't put fees or terms in outreach; Eden's standard terms apply, and leadership sets exceptions. Not taught.
 - Greg's LinkedIn and database emails use "mid-project, deadline", "EXCLUSIVE SEARCH just awarded" and "you've probably heard of us". Eden uses them only when literally true, and drops the hype.
 - Scheduling tool: Greg uses a public booking link. Confirm which scheduler Eden uses and whether it's approved for candidate and client booking.
 - NLE averages (15 to 18 dials an hour, 1 in 25, 1 in 3, 3 per placement, 25 dials per P-90) are NLE benchmarks, not Eden standards. Eden's standard is 20 RPs a day, 100 a week.

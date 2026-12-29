@@ -32,7 +32,7 @@ The purpose of the system is to reward teamwork. A placement is made of distinct
 
 One person can earn more than one column. If the owner signed the client, one recruiter managed the client and another found and managed the candidate, the credit splits one quarter, one quarter, and one half. Each person's credit then counts toward their own total for the year. Greg admits there are grey areas; most of the time the rules decide it, and the owner is the tiebreaker for the rest.
 
-Notice how the system maps to Eden's process: the intake and pitch-back, the submittal packet, the depth chart, and logging every activity in Crelate. Logging is not admin; it is the record of who did the work. How Eden itself credits placements is Kev's plan, checked with Tally.
+Notice how the system maps to Eden's process: the intake and pitch-back, the submittal packet, the depth chart, and logging every activity in Crelate. Logging is not admin; it is the record of who did the work. How Eden itself credits placements is leadership's plan, checked with finance.
 
 ## The process questions every plan answers
 
@@ -45,7 +45,7 @@ Greg's sample plan shows the questions any commission process must answer clearl
 
 He also explains why he moved away from a draw against commission: it creates legal grey areas (is the person truly an employee, how far in the hole can they go), it reads as less commitment to a new hire than a base salary, and money owed on a negative draw is rarely recovered.
 
-At Eden, chapter 5.5 is this process: how commission is calculated and checked, run with Tally. A pod leader's part is making sure the inputs are right (who did what, logged in Crelate, the packet on file), never knowing or discussing anyone's result.
+At Eden, chapter 5.5 is this process: how commission is calculated and checked, run with finance. A pod leader's part is making sure the inputs are right (who did what, logged in Crelate, the packet on file), never knowing or discussing anyone's result.
 
 ## Not every role is a commission role
 
@@ -58,7 +58,7 @@ For non-commission roles, Greg uses two team ideas instead:
 
 For a lead-generation rep, he adds small rewards tied to activity outcomes: an appointment that actually takes place (a real sales conversation, not someone looking for a job), a search that comes from it, and a placement within a year.
 
-These are Greg's structures, and Eden's plans are Kev's. What a pod leader takes from this is the principle: reward the work each role actually controls, and give everyone a reason to want the whole pod to win.
+These are Greg's structures, and Eden's plans are leadership's. What a pod leader takes from this is the principle: reward the work each role actually controls, and give everyone a reason to want the whole pod to win.
 
 ## Six things that make people stay
 
@@ -77,7 +77,7 @@ Each of Greg's six has a home in Eden's weekly rhythm:
 
 - Appreciation: name one specific thing each person did well in the Friday review. Specific beats general.
 - Being in the know: share the pod's numbers and the firm's direction, and tie each person's week to their 10-5-3-1 and quarterly rocks.
-- Understanding: the burnout score on the scorecard is the early warning. A high score gets a conversation the same day, about work and workload. If someone tells you they are dealing with something outside work, listen, do not ask for details, make the temporary work adjustments you can, and bring Kev in for anything beyond that. Do not write personal details in the scorecard, Crelate or anywhere else.
+- Understanding: the burnout score on the scorecard is the early warning. A high score gets a conversation the same day, about work and workload. If someone tells you they are dealing with something outside work, listen, do not ask for details, make the temporary work adjustments you can, and bring leadership in for anything beyond that. Do not write personal details in the scorecard, Crelate or anywhere else.
 - Growth: use the arc. Who is ready for the next chapter, the next level, or a rock that stretches them?
 - Tactful discipline: radical candor. Care personally and challenge directly, in private, about the work.
 - Fun: celebrate placements, first PTCs and good weeks as a pod, in Boise and Vancouver both.
@@ -123,7 +123,7 @@ Seven Pillars tie-in: Transparency (radical candor and being in the know) and Ri
 
 **When someone mentions something personal**
 
-> Thanks for telling me. You don't need to share any more than you want to. Let's look at what we can move off your desk for the next couple of weeks, and I'll loop in Kev so we can support you properly.
+> Thanks for telling me. You don't need to share any more than you want to. Let's look at what we can move off your desk for the next couple of weeks, and I'll loop in leadership so we can support you properly.
 
 **A pod member asks what a colleague earned on a placement**
 
@@ -131,20 +131,20 @@ Seven Pillars tie-in: Transparency (radical candor and being in the know) and Ri
 
 ## The Eden take
 
-- Process only, never anyone's figures. Pod leaders make sure inputs are right; Kev and Tally run the numbers.
+- Process only, never anyone's figures. Pod leaders make sure inputs are right; leadership and finance run the numbers.
 - Crelate logging is the record of who did the work. A missing resume or unlogged RP can cost a teammate credit under any credit system.
 - The burnout score is Greg's understanding-in-a-crisis principle made weekly. Respond the same day, about work.
-- Never ask about health, family or personal circumstances, and never record them. Route anything beyond work adjustments to Kev.
+- Never ask about health, family or personal circumstances, and never record them. Route anything beyond work adjustments to leadership.
 - Growth runs through the arc and the 10-5-3-1 with quarterly rocks. Do not keep a strong recruiter in place because the pod needs them there.
 - Tactful discipline is radical candor: care personally, challenge directly, in private.
-- Greg's bonus pool, team bonus and lead-generation incentives are ideas for Kev, not Eden policy.
+- Greg's bonus pool, team bonus and lead-generation incentives are ideas for leadership, not Eden policy.
 
 ## Pitfalls
 
 - Treating commission as appreciation. Money is not the same as being noticed.
 - Assuming people feel appreciated because nobody has complained.
 - Discussing anyone's pay, credit split or commission, even in passing.
-- Letting credit disputes fester instead of sending them to Kev with the Crelate record.
+- Letting credit disputes fester instead of sending them to leadership with the Crelate record.
 - Asking for details when someone hints at a personal crisis, or writing it down.
 - Holding a strong recruiter back from the next level because the pod depends on them.
 - Giving hard feedback in front of the pod.
@@ -157,7 +157,7 @@ Seven Pillars tie-in: Transparency (radical candor and being in the know) and Ri
 4. In this Friday's review, give each person one specific piece of appreciation.
 5. Check that every placement in progress has the Crelate record a credit system relies on: who signed, who managed the client, who built the packet, who recruited the candidate.
 
-**Proof:** The audit table (people by six points, with dates and planned actions) and a note of the appreciation given on Friday. Reviewed with Nick. No pay or personal details in either.
+**Proof:** The audit table (people by six points, with dates and planned actions) and a note of the appreciation given on Friday. Reviewed with leadership. No pay or personal details in either.
 
 ## Practice conversation
 
@@ -167,16 +167,16 @@ Seven Pillars tie-in: Transparency (radical candor and being in the know) and Ri
 
 **Who Claude plays:** Morgan (made up), Level 4 recruiter, two and a half years in, Boise. Reliable, quiet, does not like to complain. Hidden: carrying five active JOs plus covering a teammate's clients, and has had a hard few weeks outside work that they will hint at but not explain. Will clam up if pressed for personal details. Would value being told specifically what they have done well lately.
 
-**Your goal:** Open the conversation safely, find the work-related causes, agree concrete workload changes, show specific appreciation, and route anything personal to Kev without probing or recording it.
+**Your goal:** Open the conversation safely, find the work-related causes, agree concrete workload changes, show specific appreciation, and route anything personal to leadership without probing or recording it.
 
 **You are scored on:**
 
 - Thanks Morgan for an honest score before anything else
 - Asks open questions about the work and the workload
 - Gives one specific piece of appreciation
-- When Morgan hints at something personal, does not ask for details and offers support through Kev
+- When Morgan hints at something personal, does not ask for details and offers support through leadership
 - Agrees at least one concrete change (a JO reassigned, the covered clients handed back, a lighter week)
-- Does not discuss pay or promise anything only Kev can decide
+- Does not discuss pay or promise anything only leadership can decide
 - Agrees a check-in before next Friday, and writes nothing personal in the scorecard or Crelate
 
 ## Check yourself
@@ -185,7 +185,7 @@ Seven Pillars tie-in: Transparency (radical candor and being in the know) and Ri
    - A. Equally three ways
    - B. Recruiter one half; colleague one quarter; pod leader one quarter
    - C. All to the recruiter
-   - D. All to Kev
+   - D. All to leadership
    - *Answer: B. Four equal columns; the recruiter holds two (Candidate Recruitment and Candidate Management).*
 2. What must be on file to claim the Candidate Recruitment column in Greg's system?
    - A. A LinkedIn connection
@@ -220,13 +220,13 @@ Seven Pillars tie-in: Transparency (radical candor and being in the know) and Ri
 7. A recruiter missed the RP standard three weeks running. Where and how do you raise it?
    - A. In the Friday review, in front of the pod
    - B. In private, directly and kindly, about the work, with a plan
-   - C. By email to Kev only
+   - C. By email to leadership only
    - D. Not at all; it might hurt morale
    - *Answer: B. Tactful discipline preserves dignity; radical candor is private and direct.*
 
 ## Trainer notes
 
-- Read Greg's disclaimer aloud at the start, then Eden's: process only, never anyone's figures. If anyone asks for a number, the answer is Kev.
+- Read Greg's disclaimer aloud at the start, then Eden's: process only, never anyone's figures. If anyone asks for a number, the answer is leadership.
 - Teach the four columns with a whiteboard and quarters, not dollars. Walk through two made-up placements and have pod leaders assign the columns.
 - Spend more time on the six things that make people stay than on credit. That is where pod leaders have the most control.
 - Practise the burnout-8 conversation in pairs. Watch for anyone who asks a personal question; stop and replay it.
@@ -234,11 +234,11 @@ Seven Pillars tie-in: Transparency (radical candor and being in the know) and Ri
 - Connect to 5.5: the operations lead and pod leaders support the commission process by keeping Crelate records clean, not by seeing results.
 - Time: 5 minutes on the disclaimer and the case against eat-what-you-kill, 10 on credit and process, 5 on non-commission roles, 15 on the six and the role play.
 
-## Flags for Kev, Nick, Docket and counsel
+## Flags for leadership, legal review and counsel
 
 - Process only: this lesson deliberately leaves out every figure in Greg's handout (salaries, bonus percentages, incentive amounts, revenue targets and his worked fee example). Do not add Eden's figures to it.
-- Kev and Tally decision: Eden's own credit-split rules, cash-in definition, payment timing and guarantee adjustments. The four-column system is taught as NLE's model, not Eden policy.
-- Legal (Docket and counsel): draws against commission, recovering negative draws, holding commission until refund windows pass, and deductions after a fall-off all touch wage law in Idaho and Washington.
+- Leadership and finance decision: Eden's own credit-split rules, cash-in definition, payment timing and guarantee adjustments. The four-column system is taught as NLE's model, not Eden policy.
+- Legal review and counsel: draws against commission, recovering negative draws, holding commission until refund windows pass, and deductions after a fall-off all touch wage law in Idaho and Washington.
 - Legal: classifying research, admin and lead-generation roles (exempt or non-exempt, overtime) and how any incentives are paid needs counsel before Eden creates such a seat.
-- Personal crises: pod leaders must not ask about or record health, family or personal circumstances. Leave, accommodation or any formal adjustment goes to Kev, who involves counsel where needed.
-- Kev decision: whether Eden adopts a team bonus or bonus pool of any kind. Greg's are ideas only.
+- Personal crises: pod leaders must not ask about or record health, family or personal circumstances. Leave, accommodation or any formal adjustment goes to leadership, who involves counsel where needed.
+- Leadership decision: whether Eden adopts a team bonus or bonus pool of any kind. Greg's are ideas only.

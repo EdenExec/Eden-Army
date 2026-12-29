@@ -72,7 +72,7 @@ These are Eden's versions of the worksheets and templates that come with Greg Do
 
 ## 2. Talent Vault newsletter template (Eden)
 
-> **Before any send:** every featured candidate has approved their blurb in writing, the pod leader has checked the blinding, and **Kev has said yes to this edition**. No exceptions.
+> **Before any send:** every featured candidate has approved their blurb in writing, the pod leader has checked the blinding, and **leadership has said yes to this edition**. No exceptions.
 
 **Rules (Greg's, kept):** every three weeks on a fixed day, two pages at most, five candidates at most, sent as a PDF attached to an email. One general edition plus targeted editions.
 **Eden's targeted editions:** one per desk niche. General examples: operations; finance and accounting; sales and technology. Each desk picks its own.
@@ -94,7 +94,7 @@ CANDIDATE [Eden ID]: [Title]
   Track record:  - [Outcome-based accomplishment 1]
                  - [Outcome-based accomplishment 2]
                  - [Outcome-based accomplishment 3]
-  Service charge: [Placeholder. Set under Eden's standard terms; Kev and Nick set exceptions.
+  Service charge: [Placeholder. Set under Eden's standard terms; leadership sets exceptions.
                   Leave out entirely unless approved for this edition.]
 
 (Repeat for up to five candidates.)
@@ -184,7 +184,7 @@ A short note that can sit at the bottom of an edition or go to a client who asks
 
 > The Eden Talent Vault features people who have recently come through our search process. They are vetted, they have asked us to represent them, and most are local to the region (some will relocate). We feature a few at a time so companies like yours can meet strong people before they are on the open market.
 >
-> **Terms.** Hires from the Vault are covered by Eden's standard terms, which we will send with any introduction. [Placeholder for the payment structure. Greg's model is a flat service charge in three equal installments (within 5 days of start, day 45, day 90) with no further payments if the hire leaves voluntarily or is let go for cause in that window. Eden uses this wording only if Kev and Nick adopt it and Docket approves it.]
+> **Terms.** Hires from the Vault are covered by Eden's standard terms, which we will send with any introduction. [Placeholder for the payment structure. Greg's model is a flat service charge in three equal installments (within 5 days of start, day 45, day 90) with no further payments if the hire leaves voluntarily or is let go for cause in that window. Eden uses this wording only if leadership adopts it and legal review approves it.]
 
 ---
 
@@ -222,11 +222,11 @@ A short note that can sit at the bottom of an edition or go to a client who asks
 - Blurb could describe more than one person in our market: yes / no
 - Companies the candidate does not want to see this (to remove from the send list): ______
 
-**Service charge:** leave blank. Set under Eden's standard terms; Kev and Nick set exceptions.
+**Service charge:** leave blank. Set under Eden's standard terms; leadership sets exceptions.
 
 **Additional notes:** anything else relevant to the profile or likely clients. Attach the blinded profile.
 
-**Pod leader:** reviewed ______ · Kev's yes for this edition ______
+**Pod leader:** reviewed ______ · leadership's yes for this edition ______
 
 ---
 
@@ -247,9 +247,9 @@ Greg's one-page sample covers a flat-charge MPC placement. Teach what each part 
 
 ## Flags
 
-- **Docket must check Greg's Terms and Conditions sample against Eden's own agreement** before any clause, timing (5, 45, 90 days; 180 and 365 days) or protection language is taught as Eden's, or used with a client.
-- **Every Talent Vault send needs Kev's yes.** The example edition above is invented and for training only.
-- Whether a service charge appears in the Vault, and at what amount, is set under Eden's standard terms; Kev and Nick set exceptions. NLE's figures (21 percent, $21,000) are examples, not Eden rates.
-- Candidate written approval of every blurb must be stored in Crelate; Kev to confirm where.
-- Bulk sends must meet commercial email rules (real sender, Eden's postal address, unsubscribe). Docket and counsel to confirm the sending software and setup.
+- **Legal review must check Greg's Terms and Conditions sample against Eden's own agreement** before any clause, timing (5, 45, 90 days; 180 and 365 days) or protection language is taught as Eden's, or used with a client.
+- **Every Talent Vault send needs leadership's yes.** The example edition above is invented and for training only.
+- Whether a service charge appears in the Vault, and at what amount, is set under Eden's standard terms; leadership sets exceptions. NLE's figures (21 percent, $21,000) are examples, not Eden rates.
+- Candidate written approval of every blurb must be stored in Crelate; leadership to confirm where.
+- Bulk sends must meet commercial email rules (real sender, Eden's postal address, unsubscribe). Legal review and counsel to confirm the sending software and setup.
 - Eden's off-limits list must be checked on every target list and every Vault send list.

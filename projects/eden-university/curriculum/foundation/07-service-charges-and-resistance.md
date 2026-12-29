@@ -69,7 +69,7 @@ Greg separates two kinds of paid-up-front search.
 - Exclusivity, so we avoid the frustration of several firms on one search.
 - Retained clients very often become repeat retained clients.
 
-**At Eden,** the committed option is Eden's rolling retainer. Teach the reasoning above. The exact payments, milestones, credits and guarantee are Eden's standard terms. Read them from Eden's current agreement, not from NLE's examples. Kev and Nick set exceptions.
+**At Eden,** the committed option is Eden's rolling retainer. Teach the reasoning above. The exact payments, milestones, credits and guarantee are Eden's standard terms. Read them from Eden's current agreement, not from NLE's examples. Leadership sets exceptions.
 
 ## Presenting your professional recommendation
 
@@ -80,7 +80,7 @@ Then present the recommendation with complete confidence. Greg's points:
 - **Reframe for clarity.** For contingent, say something like: "It sounds as if this hire is more of a luxury than a necessity right now. Is that accurate?" It shows you listened, and gives the client a chance to say "No, it's critical".
 - **Say what each path means.** Contingent is thorough but not proactive: you may hear from us next week or next quarter. Committed is a dedicated search, with a plan, a presentation the client approves before the first call, full market coverage, and a first right of refusal on the candidates it produces.
 - **Make the process equal.** The quality of the process doesn't change between options. What changes is the approach and how much resource goes in.
-- **Bring in a partner for big decisions.** Greg suggests setting up a follow-up call with "me and my partner" to discuss next steps. At Eden that's your pod leader, or Kev or Nick.
+- **Bring in a partner for big decisions.** Greg suggests setting up a follow-up call with "me and my partner" to discuss next steps. At Eden that's your pod leader, or leadership.
 - **Close for next steps.** Make sure nothing is left to discuss or clarify. Get a timeframe for the signed agreement. Use the time on the phone to clear any open questions. Ask: "What haven't we talked about that's important to you in making this decision?" and "What needs to happen for you to authorise this?"
 
 ## The four fee objections
@@ -108,13 +108,13 @@ Greg's first rule of negotiation: never give something up without asking for som
 Know your three lists before the call:
 - **Will give:** things that cost little.
 - **Can flex for something back:** for example, the length of the replacement guarantee, when the payment is due, the size of the first payment, or exclusivity on a contingent search.
-- **Never move:** at Eden, anything outside Eden's standard terms. That goes to Kev and Nick before you say yes.
+- **Never move:** at Eden, anything outside Eden's standard terms. That goes to leadership before you say yes.
 
 Greg also suggests rewarding clients who share the risk, for example a longer guarantee on a retained search. That is a firm decision at Eden, not a desk one.
 
 Examples of a fair trade:
 - "We can look at the payment timing if the search is exclusive."
-- "If you can commit to interview blocks and 48-hour feedback, I can recommend that to Kev."
+- "If you can commit to interview blocks and 48-hour feedback, I can recommend that to leadership."
 
 Never say yes to a term on the call that you can't commit Eden to.
 
@@ -147,7 +147,7 @@ Never say yes to a term on the call that you can't commit Eden to.
 
 1. Never give something up without asking for something in return.
 2. Know what you'll give, what you'll flex for a trade, and what never moves.
-3. Anything outside Eden's standard terms goes to Kev and Nick before you agree.
+3. Anything outside Eden's standard terms goes to leadership before you agree.
 
 ## Scripts
 
@@ -186,7 +186,7 @@ Never say yes to a term on the call that you can't commit Eden to.
 ## Eden take
 
 - Every fee conversation starts from a finished diagnosis. If you can't state the cost of the vacancy and the must-dos, you're not ready to recommend.
-- Eden's committed option is the rolling retainer. Teach Greg's reasoning, but quote only Eden's standard terms from the current agreement. Kev and Nick set every exception.
+- Eden's committed option is the rolling retainer. Teach Greg's reasoning, but quote only Eden's standard terms from the current agreement. Leadership sets every exception.
 - Use the fee decision to move clients up the pyramid: contingent is competitive, the rolling retainer is collaborative, and a strategic retained partnership is consultative.
 - Greg's open-recruiting numbers (15 a day, 75 a week) are NLE's benchmark. Eden's RP standard is 20 a day and 100 a week, and a committed client gets that market coverage on their story, logged in Crelate, and reported weekly.
 - Weekly reports for committed clients come straight from Crelate activity: who we spoke with, which companies, and why each was in or out. Never pad them.
@@ -199,7 +199,7 @@ Never say yes to a term on the call that you can't commit Eden to.
 - Quoting a structure or fee before diagnosing the search.
 - Saying "usually", "typically" or "normally we charge", which invites a discount.
 - Answering the first objection you hear instead of clarifying the real one.
-- Discounting on the call. Anything outside Eden's standard terms needs Kev and Nick first.
+- Discounting on the call. Anything outside Eden's standard terms needs leadership first.
 - Giving a concession without getting anything back.
 - Letting a contingent client believe they're getting a dedicated search.
 - Using NLE's example percentages, payment splits or guarantee lengths as if they were Eden's.
@@ -268,7 +268,7 @@ Answer: B. Make sure the objection you answer is the real, and the only, one. Th
 
 - A. Agree at once to build goodwill
 - B. Refuse. Terms never move.
-- C. Ask for something in return (for example exclusivity, or faster payment), and take anything outside Eden's standard terms to Kev and Nick before agreeing
+- C. Ask for something in return (for example exclusivity, or faster payment), and take anything outside Eden's standard terms to leadership before agreeing
 - D. Agree, but don't put it in writing
 
 Answer: C. Never give without getting, and never commit Eden to non-standard terms on the call.
@@ -295,7 +295,7 @@ Answer: B. Whatever the source, every candidate goes through the same filter. Wh
 
 - **Contingent in one line?** No fee until a hire. Low risk for the client, high risk for us. Thorough, but not proactive.
 - **Retained versus financially committed (Greg)?** Retained: later payments fall due on a timeline. Committed: later payments fall due on performance milestones, with a non-refundable first payment and exclusivity.
-- **Eden's version of the committed search?** The rolling retainer, on Eden's standard terms. Kev and Nick set exceptions.
+- **Eden's version of the committed search?** The rolling retainer, on Eden's standard terms. Leadership sets exceptions.
 - **Rule before any recommendation?** Prescription without diagnosis is malpractice.
 - **Insight leads to...?** Influence. The more insight you have into an organisation, the more influence you have with it.
 - **Goal of the recommendation?** To work with the client, not for the client.
@@ -317,13 +317,13 @@ Answer: B. Whatever the source, every candidate goes through the same filter. Wh
   - Used "our professional service charge" language and quoted only Eden's standard terms
   - Clarified each objection before answering it
   - Offered milestones or weekly reports for "What if you can't find anyone?"
-  - Didn't discount. Any concession was traded, and flagged for Kev and Nick.
+  - Didn't discount. Any concession was traded, and flagged for leadership.
   - Turned "Let me get back to you" into a joint call with the CEO, or a dated next step
   - Never ran down a competitor or invented a deadline
 
 ## Trainer notes
 
-NLE runs three chapters (25, 18 and 23 minutes). Greg's facilitator guide says to teach the firm's own terms here, even if you only offer one or two structures. At Eden, run this with the current agreement on the table and Kev or Nick in the room for the negotiation section. Have each recruiter script a recommendation for each structure and roleplay it, as the guide recommends.
+NLE runs three chapters (25, 18 and 23 minutes). Greg's facilitator guide says to teach the firm's own terms here, even if you only offer one or two structures. At Eden, run this with the current agreement on the table and someone from leadership in the room for the negotiation section. Have each recruiter script a recommendation for each structure and roleplay it, as the guide recommends.
 
 ### Discussion questions, with the answers we want
 
@@ -337,7 +337,7 @@ When the client's urgency is low and we don't want ours to be higher, to test a 
 
 **3. What terms could you offer retained or rolling-retainer clients as a reward for sharing the risk?**
 
-Greg's examples are a longer guarantee, weekly market reports, first right of refusal, and better payment timing. At Eden, any change to standard terms is Kev and Nick's call. The trainer should list what Eden actually allows.
+Greg's examples are a longer guarantee, weekly market reports, first right of refusal, and better payment timing. At Eden, any change to standard terms is leadership's call. The trainer should list what Eden actually allows.
 
 **4. What benefits of a retained or committed search can you share with a client?**
 
@@ -349,7 +349,7 @@ Ask: "What haven't we talked about that's important to you?" "What needs to happ
 
 **6. Which terms can you flex, so you can follow "never give without getting"?**
 
-Per Greg: guarantee length, payment timing, the size of the first payment, and exclusivity on a contingent search. At Eden, list which of these Kev and Nick allow and what we ask in return (exclusivity, interview blocks, 48-hour feedback, access to decision makers).
+Per Greg: guarantee length, payment timing, the size of the first payment, and exclusivity on a contingent search. At Eden, list which of these leadership allows and what we ask in return (exclusivity, interview blocks, 48-hour feedback, access to decision makers).
 
 **7. What's your script for "Your fee is too high"?**
 
@@ -361,24 +361,24 @@ Clarify which fear it is (the spec, or our effort). Offer milestones and weekly 
 
 **9. What's your script for "What if we find someone on our own?"**
 
-Explain the ripple effect and the full-process value, and say every candidate goes through the same filter. Then state what Eden's agreement actually says about client-sourced candidates, as confirmed by Docket.
+Explain the ripple effect and the full-process value, and say every candidate goes through the same filter. Then state what Eden's agreement actually says about client-sourced candidates, as confirmed by legal review.
 
 ### Running the session
 
 - Open with the agreement. Walk Eden's standard terms line by line before teaching any script.
 - Do the reduce-to-the-ridiculous math live on the whiteboard with a made-up plant manager package.
 - Run the four objections as rapid-fire rounds: 60 seconds each, with the room scoring L.A.C.E.S.
-- Have Kev or Nick state the never-move terms in their own words.
+- Have leadership state the never-move terms in their own words.
 - Revisit any wrong quiz answers before moving on.
 
 ## Flags
 
-- Docket: check every fee mechanic taught here against Eden's actual agreement. That includes the rolling retainer payments and milestones, the balance true-up when the final salary differs, the non-refundable first payment, and contingent-to-retained conversion.
-- Docket: NLE's scripts quote example terms (35% of first-year identifiable compensation, 30% of base, a $10,000 first payment, thirds at 0, 30 and 60 days, a 30-day guarantee if paid on time). They are examples only, not Eden's terms. The lesson leaves placeholders for Eden's standard terms.
-- Docket: "What if we find someone on our own?" Whether a fee applies to a candidate the client finds during an exclusive search depends on Eden's agreement. Confirm the clause before recruiters answer it.
-- Kev and Nick: NLE suggests rewarding retained clients with longer guarantees, and the "no retainer until two candidates are accepted for interview" variant. These are firm-level decisions, not desk ones.
+- Legal review: check every fee mechanic taught here against Eden's actual agreement. That includes the rolling retainer payments and milestones, the balance true-up when the final salary differs, the non-refundable first payment, and contingent-to-retained conversion.
+- Legal review: NLE's scripts quote example terms (35% of first-year identifiable compensation, 30% of base, a $10,000 first payment, thirds at 0, 30 and 60 days, a 30-day guarantee if paid on time). They are examples only, not Eden's terms. The lesson leaves placeholders for Eden's standard terms.
+- Legal review: "What if we find someone on our own?" Whether a fee applies to a candidate the client finds during an exclusive search depends on Eden's agreement. Confirm the clause before recruiters answer it.
+- Leadership: NLE suggests rewarding retained clients with longer guarantees, and the "no retainer until two candidates are accepted for interview" variant. These are firm-level decisions, not desk ones.
 - Ethics: NLE's "too high" rebuttal implies the competing firm sends candidates to higher-paying clients first. Eden doesn't run down competitors. The lesson keeps the "one standard fee, presented on merit" point and drops the insinuation.
-- Ethics: NLE's "one fee for all clients" claim can't be made at Eden if Kev and Nick have set any exceptions. Recruiters should say Eden has standard terms, not that every client pays the same.
+- Ethics: NLE's "one fee for all clients" claim can't be made at Eden if leadership has set any exceptions. Recruiters should say Eden has standard terms, not that every client pays the same.
 - Open recruiting: name the client in RPs only with the client's permission. Note it on the JO in Crelate.
-- Bridger's notes captured only Chapter 1. The professional recommendation scripts and all of Chapter 3 (the four objections and the negotiation rule) come from the NLE guides. Module 7 was his biggest gap, and it's now closed.
+- The earlier notes captured only Chapter 1. The professional recommendation scripts and all of Chapter 3 (the four objections and the negotiation rule) come from the NLE guides. Module 7 was his biggest gap, and it's now closed.
 - The notes' "container" in the committed-search line looks like a typo. The guides describe a committed search as sitting between contingent and retained.

@@ -78,7 +78,7 @@ Do not rush an SDR into closing. Greg's development timeline:
 - From around day 330: hire and train their own replacement.
 - After a year: account manager.
 
-At Eden, lead-generation operations (5.4) do much of this work: Scout's lists, the BPO upload and the Lead Log. Whether Eden adds a dedicated lead-generation seat is Kev's decision.
+At Eden, lead-generation operations (5.4) do much of this work: the research team's lists, the BPO upload and the Lead Log. Whether Eden adds a dedicated lead-generation seat is leadership's decision.
 
 ## Terms: four options and how to explain an engaged search
 
@@ -89,7 +89,7 @@ Eden's rule comes first: prescription without diagnosis is malpractice. Diagnose
 - Retained: a third to start, a third at the shortlist, a third at the end.
 - Flat fee: one agreed figure whatever the final compensation.
 
-You can build variations, and Greg shows two sample plans that trade a smaller percentage, a longer replacement period and a faster shortlist for an engagement fee. The key, he says, is that anyone negotiating fees knows the boundaries and keeps them realistic. At Eden: Eden's standard terms; Kev and Nick set exceptions.
+You can build variations, and Greg shows two sample plans that trade a smaller percentage, a longer replacement period and a faster shortlist for an engagement fee. The key, he says, is that anyone negotiating fees knows the boundaries and keeps them realistic. At Eden: Eden's standard terms; leadership sets exceptions.
 
 Greg's three-step way to explain engaged terms:
 
@@ -163,7 +163,7 @@ Once the search is signed, run the pitch-back bridge from Session 1 so the recru
 
 - Lead with the hiring authority, not HR. Greg's cadence starts with the hiring manager, and Eden goes further: sell above the line to the VP of Ops, GM, CFO or department head.
 - Diagnose before you prescribe terms. Fees follow what winning looks like for the client.
-- Terms are Eden's standard terms; Kev and Nick set exceptions. Greg's sample plans are examples of structure, not Eden's numbers.
+- Terms are Eden's standard terms; leadership sets exceptions. Greg's sample plans are examples of structure, not Eden's numbers.
 - MPC marketing is the MP, and flip marketing is the same-week version. Always with the candidate's permission.
 - Put BD in Power Hours every week, busy or not. No crash sales.
 - Track your own conversation, lead and search ratios on the Friday scorecard and compare them with NLE's benchmark.
@@ -205,7 +205,7 @@ Once the search is signed, run the pitch-back bridge from Session 1 so the recru
 - Uncovers the turned-down offer and what it cost him
 - Treats the TA lead as a partner, not an obstacle
 - Explains engaged terms with Greg's three steps without inventing statistics
-- Does not promise terms, refunds or guarantees outside Eden's standard terms; offers to bring exceptions to Kev or Nick
+- Does not promise terms, refunds or guarantees outside Eden's standard terms; offers to bring exceptions to leadership
 - Books an intake and mentions the next-day pitch-back
 
 ## Check yourself
@@ -236,10 +236,10 @@ Once the search is signed, run the pitch-back bridge from Session 1 so the recru
    - *Answer: C. Prescription without diagnosis is malpractice.*
 5. A hiring authority wants a bigger discount on the engagement fee than Eden's standard terms allow. What do you do?
    - A. Agree to keep the deal
-   - B. Explain the boundaries and take any exception to Kev or Nick
+   - B. Explain the boundaries and take any exception to leadership
    - C. Drop the engagement fee entirely
    - D. Promise a longer guarantee instead
-   - *Answer: B. Eden's standard terms; Kev and Nick set exceptions.*
+   - *Answer: B. Eden's standard terms; leadership sets exceptions.*
 6. Your new lead-generation hire is two months in and wants to take the client calls they booked. What does Greg's timeline say?
    - A. Let them, it builds confidence
    - B. Have them listen in on the calls they booked first, then role-play, before taking any
@@ -256,16 +256,16 @@ Once the search is signed, run the pitch-back bridge from Session 1 so the recru
 ## Trainer notes
 
 - Open with a show of hands: who did BD last week because their JOs were thin? That is crash sales.
-- Build one six-list plan live for a real niche (for example, food manufacturers in the Portland metro) so people see how fast 150 contacts come together with Scout's help.
+- Build one six-list plan live for a real niche (for example, food manufacturers in the Portland metro) so people see how fast 150 contacts come together with the research team's help.
 - Role-play the 30-day open-position call twice: once leading with the fee (wrong) and once leading with diagnosis.
-- On terms, teach the reasoning of each option. Do not put Eden's actual percentages on a slide; they are Kev and Nick's to state.
+- On terms, teach the reasoning of each option. Do not put Eden's actual percentages on a slide; they are leadership's to state.
 - For pod leaders, spend five minutes on the lead-generation development timeline and how it maps to 5.4.
 - Time: 5 minutes on why BD fails, 15 on the three strategies and the math, 10 on lead generation, 10 on terms and role play.
 
-## Flags for Kev, Nick, Docket and counsel
+## Flags for leadership, legal review and counsel
 
-- Kev and Nick: Greg's sample fee plans, refund promises and credit-to-next-search offers are examples only. Eden's standard terms and any refund or credit wording need Kev and Nick's decision and Docket's review of the contract language.
+- Leadership: Greg's sample fee plans, refund promises and credit-to-next-search offers are examples only. Eden's standard terms and any refund or credit wording need leadership's decision and legal review of the contract language.
 - Greg's script claims most candidates ask whether a search is retained. Do not use that claim unless Eden's own data supports it (Eden rule: never invent).
-- Lead-generation seat: Greg pays SDRs per appointment and per search (covered in Session 6). Any Eden lead-gen role, and how it is paid, is Kev's decision with counsel on wage rules.
+- Lead-generation seat: Greg pays SDRs per appointment and per search (covered in Session 6). Any Eden lead-gen role, and how it is paid, is leadership's decision with counsel on wage rules.
 - Email and InMail cadences must follow CAN-SPAM and platform rules; texting needs consent checks.
 - NLE's BD conversion ratios and call volumes are 2021 benchmarks, not Eden standards.

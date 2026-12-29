@@ -296,7 +296,7 @@ If I send it, will you (1) set a 20-minute call tomorrow when you can talk freel
 
 **2. A client wants to run a search contingent. What can you ask for in return?**
 
-Exclusivity for a set window (Greg's example is 10 business days), direct access to the hiring authority for intake and feedback, a committed interview turnaround (for example 48 hours), and agreement to Eden's standard terms. Any variation from standard terms goes to Kev and Nick.
+Exclusivity for a set window (Greg's example is 10 business days), direct access to the hiring authority for intake and feedback, a committed interview turnaround (for example 48 hours), and agreement to Eden's standard terms. Any variation from standard terms goes to leadership.
 
 **3. Redirect with a question: 'Would I manage direct reports?' / 'Will you extend the guarantee from 30 to 90 days?' / 'Where's the job?' / 'Just send me info about your firm.'**
 
@@ -308,7 +308,7 @@ Is it the fee? Is it the guarantee wording? Is it that someone above you needs t
 
 **5. Use Reduce to the ridiculous on a client asking for a fee cut.**
 
-Teach the method, not a rate: break the difference into a per-week or per-day number against the cost of the seat sitting empty (a $200,000-a-year VP of sales seat unfilled costs the client far more each week than the fee difference). Rates are Eden's standard terms; Kev and Nick set exceptions.
+Teach the method, not a rate: break the difference into a per-week or per-day number against the cost of the seat sitting empty (a $200,000-a-year VP of sales seat unfilled costs the client far more each week than the fee difference). Rates are Eden's standard terms; leadership sets exceptions.
 
 **6. Why is Feel, Felt, Found so persuasive?**
 
@@ -320,12 +320,12 @@ Ask what they want from the other processes that this one lacks, what would need
 
 **8. What is your client's protocol for background checks, drug testing, credit checks, references and other screening?**
 
-This should be captured at intake (4.2). If not, ask now and log it on the JO. Any background check through a screening company needs the candidate's written disclosure and authorisation (FCRA). That process belongs to the client and Docket, not to the recruiter.
+This should be captured at intake (4.2). If not, ask now and log it on the JO. Any background check through a screening company needs the candidate's written disclosure and authorisation (FCRA). That process belongs to the client and legal review, not to the recruiter.
 
 ## Flags
 
 - Greg's family section asks about a spouse's employment and income, children's ages, schools, activities and special needs. Eden has removed these and teaches only its safe pair of questions. Trainers must not reintroduce them.
-- The Take Away close is taught in matching language only. Kev and Nick to confirm the wording is in line with 'we only match'.
-- Similar situation stories must be real and anonymised. Pods should build a shared, permissioned story bank; Kev to decide where it lives.
-- Relocation tax treatment, repayment clauses and state tax comparisons: teach as questions to ask the client, never as advice. Anything legal goes to Docket and counsel.
-- Greg's collaborative exercise uses a 35% to 30% fee example. Fee numbers at Eden follow Eden's standard terms; Kev and Nick set exceptions.
+- The Take Away close is taught in matching language only. Leadership to confirm the wording is in line with 'we only match'.
+- Similar situation stories must be real and anonymised. Pods should build a shared, permissioned story bank; leadership to decide where it lives.
+- Relocation tax treatment, repayment clauses and state tax comparisons: teach as questions to ask the client, never as advice. Anything legal goes to legal review and counsel.
+- Greg's collaborative exercise uses a 35% to 30% fee example. Fee numbers at Eden follow Eden's standard terms; leadership sets exceptions.

@@ -49,7 +49,7 @@ If you take a MAPPING search, tell the client plainly where it sits in your prio
 
 Greg gives a transitional script for each Can't Help reason. Each one keeps the door open.
 
-- **Outside the niche:** say you are not the right recruiter, that you would rather turn them down than let them down, and tell them exactly what you do place so they call you for that. If the need is urgent and they have no other option, Greg says a search outside the niche can only run on a fully retained, milestone basis. At Eden, that call belongs to Kev and Nick.
+- **Outside the niche:** say you are not the right recruiter, that you would rather turn them down than let them down, and tell them exactly what you do place so they call you for that. If the need is urgent and they have no other option, Greg says a search outside the niche can only run on a fully retained, milestone basis. At Eden, that call belongs to leadership.
 - **The candidate doesn't exist:** first restate their wish list back to them, item by item, and ask if it's accurate. Hearing it aloud often does the work. Then say you would rather under-promise, and ask if they are open to adjusting the parameters.
 - **Unrealistic terms:** name the red flag, say you want a long relationship, and that you would rather wait for the right assignment than start with a failure outside your control.
 
@@ -121,7 +121,7 @@ Never assume the client knows your process. Close the intake by saying you are i
 - Access to every decision maker.
 - A decision soon after the final interview.
 
-**When the client asks "What's your fee?" too early,** Greg uses an analogy most clients get. Asking a recruiter's fee before describing the search is like asking a builder to price a house with no plans, no size, no materials and no schedule. Then he states the fee plainly, says he has never won a search by being cheapest nor lost one by being most expensive, and steers back to the need. At Eden, state Eden's standard terms. Kev and Nick set exceptions. Module 7 covers how to recommend a structure.
+**When the client asks "What's your fee?" too early,** Greg uses an analogy most clients get. Asking a recruiter's fee before describing the search is like asking a builder to price a house with no plans, no size, no materials and no schedule. Then he states the fee plainly, says he has never won a search by being cheapest nor lost one by being most expensive, and steers back to the need. At Eden, state Eden's standard terms. Leadership sets exceptions. Module 7 covers how to recommend a structure.
 
 ## Frameworks
 
@@ -204,7 +204,7 @@ Never assume the client knows your process. Close the intake by saying you are i
 - Log the bucket on the JO in Crelate the same day: Can't Help (with the reason), MAPPING, or Quality Search Assignment. Only Quality Search Assignments get Power Hours and a depth chart.
 - Take the intake with the hiring authority (a VP of operations, GM, CFO or department head), not only with HR or a talent partner. If you can't reach the decision maker, the search isn't qualified yet.
 - A Can't Help JO still feeds the desk. Flip-market your MPC to that client the same week, and log the out-of-niche need as industry intel.
-- Turning a search down out of niche is a desk decision; offering a retained out-of-niche search is a firm decision. That one goes to Kev and Nick.
+- Turning a search down out of niche is a desk decision; offering a retained out-of-niche search is a firm decision. That one goes to leadership.
 - Use the cost-of-vacancy questions to diagnose, not to pressure. Lost revenue, a delayed launch, contract penalties and a manager covering two roles are real costs the client often hasn't added up. Help them see it, then recommend.
 - Ask for three interview blocks two weeks out. It's the cleanest test of a committed client, and it gives you a deadline for the PTCs.
 - Seven Pillars: this is Winning (know the rules, clarity and strategy) and Transparency (an honest no beats a hopeful yes).
@@ -343,7 +343,7 @@ NLE runs this module as three video chapters (19, 23 and 30 minutes), each follo
 
 **1. What makes a JO an unequivocal Can't Help at Eden, by type of position, candidate qualifications, and terms?**
 
-Positions: anything outside the recruiter's desk niche (for example a finance or IT role asked of a plant-operations desk), or hourly hires Eden doesn't place. Before saying no, check whether another Eden desk covers it. Qualifications: combinations that don't exist or are priced far below market (a 20-year banking CFO at a senior accountant's base). Terms: anything below Eden's standard terms that Kev and Nick haven't approved, a client with many firms working it, or a client who keeps rejecting people who meet the stated must-dos.
+Positions: anything outside the recruiter's desk niche (for example a finance or IT role asked of a plant-operations desk), or hourly hires Eden doesn't place. Before saying no, check whether another Eden desk covers it. Qualifications: combinations that don't exist or are priced far below market (a 20-year banking CFO at a senior accountant's base). Terms: anything below Eden's standard terms that leadership hasn't approved, a client with many firms working it, or a client who keeps rejecting people who meet the stated must-dos.
 
 **2. Beyond urgency, what else must you see or hear to call it a Quality Search Assignment?**
 
@@ -375,7 +375,7 @@ The clip itself isn't in the written guides. Teach the idea the chapter supports
 
 **9. If the client won't go further until you state your fee, what do you say?**
 
-Use the house-plans analogy, state Eden's standard terms plainly and without apology, say we don't win on price, and steer back to diagnosis. Don't negotiate on this call. Terms outside the standard go to Kev and Nick.
+Use the house-plans analogy, state Eden's standard terms plainly and without apology, say we don't win on price, and steer back to diagnosis. Don't negotiate on this call. Terms outside the standard go to leadership.
 
 **10. What's the short list of what you commit to and what you ask of the client?**
 
@@ -391,10 +391,10 @@ We commit to: screened candidates against the must-dos with a cover page, a week
 
 ## Flags
 
-- Fee: NLE's early-fee script quotes a specific percentage "on a retained basis". Teach Eden's standard terms only (Kev and Nick set exceptions) and have Docket confirm the wording recruiters use against Eden's agreement.
-- Out-of-niche searches: NLE suggests accepting them only on a fully retained, milestone basis. Kev and Nick decide whether Eden ever takes these.
-- Mutual expectations: NLE asks for exclusivity, routing all candidates through the recruiter, and a financial commitment. These are contract terms. Docket should check them against Eden's agreement before recruiters promise or ask for them.
-- Pay transparency: the salary-range question to the client is fine, but where Eden or the client posts the role, state pay-transparency laws (for example Washington, where the Vancouver office sits) may require a range. Check with Docket and counsel.
-- Assessments: if a client uses personality or skills tests, or background checks, those carry legal requirements (FCRA written disclosure and authorisation for background checks). Check with Docket and counsel.
+- Fee: NLE's early-fee script quotes a specific percentage "on a retained basis". Teach Eden's standard terms only (leadership sets exceptions) and have legal review confirm the wording recruiters use against Eden's agreement.
+- Out-of-niche searches: NLE suggests accepting them only on a fully retained, milestone basis. Leadership decides whether Eden ever takes these.
+- Mutual expectations: NLE asks for exclusivity, routing all candidates through the recruiter, and a financial commitment. These are contract terms. Legal review should check them against Eden's agreement before recruiters promise or ask for them.
+- Pay transparency: the salary-range question to the client is fine, but where Eden or the client posts the role, state pay-transparency laws (for example Washington, where the Vancouver office sits) may require a range. Check with legal review and counsel.
+- Assessments: if a client uses personality or skills tests, or background checks, those carry legal requirements (FCRA written disclosure and authorisation for background checks). Check with legal review and counsel.
 - NLE's video trivia quiz questions were dropped. They test attention to the video, not the skill.
-- Bridger's notes record only Chapter 2. Chapters 1 and 3 here come from the NLE guides. A trainer should review the ten-area intake against Eden's current JO template in Crelate so the two match.
+- The earlier notes record only Chapter 2. Chapters 1 and 3 here come from the NLE guides. A trainer should review the ten-area intake against Eden's current JO template in Crelate so the two match.

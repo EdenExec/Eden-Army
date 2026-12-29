@@ -148,7 +148,7 @@ Eden's version keeps the bones but protects mornings for Power Hours: 20 RPs on 
 - The CEC role is an Eden decision: a dedicated coordinator, a sourcer, or a rotation inside each pod.
 - Protect morning Power Hours for 20 RPs on track by noon; fit MPC calls and discovery inside them.
 - Every client conversation becomes an MP owned by a recruiter; every interested candidate goes to discovery.
-- Kev's yes before every Vault send still applies inside this rhythm.
+- Leadership's yes before every Vault send still applies inside this rhythm.
 - Pod leaders review the rotation in the Friday scorecard and autopsy: emails sent, calls, connects, MPs, new MPCs.
 
 ## Pitfalls
@@ -255,8 +255,8 @@ Eden's version keeps the bones but protects mornings for Power Hours: 20 RPs on 
 
 ## Flags
 
-- Kev and Nick to decide whether Eden creates a CEC role, and who does it (coordinator, sourcer or pod rotation).
+- Leadership to decide whether Eden creates a CEC role, and who does it (coordinator, sourcer or pod rotation).
 - Emails sent in a pod leader's name require their consent, and they must be ready to take the call.
-- Bulk emails and farming sends must meet commercial email rules (real sender, Eden's address, opt-out). Docket and counsel to confirm.
-- Every Talent Vault send within the rotation still needs Kev's yes.
+- Bulk emails and farming sends must meet commercial email rules (real sender, Eden's address, opt-out). Legal review and counsel to confirm.
+- Every Talent Vault send within the rotation still needs leadership's yes.
 - Greg's time-allocation chart assumes a recruiter's whole week is MPC work; pod leaders to fit it around Power Hours and the 20-RP standard rather than replace them.

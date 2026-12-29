@@ -352,7 +352,7 @@ Call the real hiring authority, not HR; use news triggers; lead with a real MPC;
 
 **4. What defines ownership in our office? What are the rules for candidate ownership and past client ownership?**
 
-This needs Eden's written policy (see flags). Until it exists, the trainer should state the current practice from Kev or Nick: who owns a candidate in Crelate, how long a hands-off window lasts after a podmate's contact, and which companies are off-limits as clients.
+This needs Eden's written policy (see flags). Until it exists, the trainer should state the current practice from leadership: who owns a candidate in Crelate, how long a hands-off window lasts after a podmate's contact, and which companies are off-limits as clients.
 
 **5. What time each day is your planning time?**
 
@@ -380,10 +380,10 @@ Usually email, chat, phone notifications, podmates and research rabbit holes. Co
 
 ## Flags
 
-- NLE's Prime Directive 4 ('at least 15 presentations') counts RPs and MPs together. Eden's standard of 20 is RPs alone. Kev and Nick to decide whether Eden adopts the Prime Directives and with what numbers (including NLE's 4 hours on the phone and 120 attempts).
-- Eden needs a written ownership and hands-off policy before this is taught: who owns a candidate in Crelate, the hands-off window after a podmate's voicemail or conversation, and the rule for people at client companies. Kev and Nick to decide.
-- NLE suggests recording calls so you can stay present. Check each state's consent rules first; Washington generally requires every party's consent. Check with Docket and counsel, and decide whether Eden records at all.
+- NLE's Prime Directive 4 ('at least 15 presentations') counts RPs and MPs together. Eden's standard of 20 is RPs alone. Leadership to decide whether Eden adopts the Prime Directives and with what numbers (including NLE's 4 hours on the phone and 120 attempts).
+- Eden needs a written ownership and hands-off policy before this is taught: who owns a candidate in Crelate, the hands-off window after a podmate's voicemail or conversation, and the rule for people at client companies. Leadership to decide.
+- NLE suggests recording calls so you can stay present. Check each state's consent rules first; Washington generally requires every party's consent. Check with legal review and counsel, and decide whether Eden records at all.
 - The worked example uses NLE's illustrative $25,000 average fee. Each recruiter's real average fee should come from their pod leader and not be printed in shared training.
 - All ratios here are NLE's examples. Eden should publish its own from Crelate (RPs per recruit, PTCs per FTI, FTIs per placement, MPs per JO).
-- Bridger's notes read tip 5 as 'let it ring 10 times'. The guide says start each hour with ten dials without hanging up. This lesson follows the guide.
-- Bridger's notes mention 'golden' or 'platinum' hours for internal deal talk. They aren't in the written guide, so they're probably from the video. Confirm Eden's version (open and closed times) with Kev.
+- The earlier notes read tip 5 as 'let it ring 10 times'. The guide says start each hour with ten dials without hanging up. This lesson follows the guide.
+- The earlier notes mention 'golden' or 'platinum' hours for internal deal talk. They aren't in the written guide, so they're probably from the video. Confirm Eden's version (open and closed times) with leadership.

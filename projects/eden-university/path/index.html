@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eden training path</title>
+<meta name="claude:search" content="A development tracker for Eden University: every recruiter is a head token on a six-level training path, from Recruiter GPS at the bottom to Pod leader at the top. Drag a person up the path to move them. Zoom out for the whole team by level, or into one level to see the lesson each person is on. Black and cream, fine rules, like a refined org chart crossed with a progress map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Norwester;src:url(norwester.woff2) format("woff2");font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#121211);--paper:light-dark(#fbfbf8,#1a1a18);--ink:light-dark(#141413,#ecebe6);--body:light-dark(#4a4740,#c9c4b8);--mut:light-dark(#7a766d,#8c877c);--rule:light-dark(#dedad1,#302f2c);--ox:light-dark(#823030,#c99a8e);--oxs:light-dark(#f1e5e2,#2a1d1b);--night:#161615;--cream:#f2efe8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ox);outline-offset:3px}
+.pad{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.disp{font-family:Norwester,"Arial Narrow",Impact,sans-serif;font-weight:400;letter-spacing:.04em;text-transform:uppercase}
+header{background:var(--night);color:var(--cream);padding-block:clamp(22px,3.5vw,44px)}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+@media(max-width:720px){header .wrap{grid-template-columns:minmax(0,1fr)}}
+.kick{font-size:13px;font-weight:600;color:#c99a8e;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.kick img{width:24px;height:24px;filter:invert(1);border-radius:50%}
+h1{font-family:Norwester,"Arial Narrow",Impact,sans-serif;font-weight:400;letter-spacing:.03em;text-transform:uppercase;font-size:clamp(38px,6vw,72px);line-height:.98;margin:0}
+header p{color:#d9d4c8;margin:14px 0 0;max-width:60ch}
+.stats{display:flex;gap:0;border-left:1px solid #34332f}
+.stats div{padding:0 20px;border-right:1px solid #34332f}
+.stats b{display:block;font-family:Norwester,Impact,sans-serif;font-weight:400;font-size:34px;line-height:1;font-variant-numeric:tabular-nums}
+.stats span{font-size:12px;color:#8c877c}
+.bar{position:sticky;top:0;z-index:6;background:var(--bg);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;gap:8px;min-height:56px;flex-wrap:wrap;padding-block:8px}
+.crumb{font-weight:700;font-size:14px;margin-right:auto;display:flex;align-items:center;gap:8px}
+.crumb button{background:none;border:0;padding:6px 0;cursor:pointer;color:var(--mut);font-weight:600}
+.crumb button:hover{color:var(--ink)}
+.zoom{display:flex;border:1px solid var(--rule)}
+.zoom button{min-width:44px;min-height:40px;border:0;border-right:1px solid var(--rule);background:var(--paper);cursor:pointer;font-weight:600;font-size:13px;padding:0 10px}
+.zoom button:last-child{border-right:0}
+.zoom button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.btn{min-height:40px;padding:8px 14px;border:1px solid var(--ink);background:transparent;cursor:pointer;font-weight:600;font-size:13px}
+main{padding-block:28px 60px}
+.stage{position:relative}
+.view{transition:opacity .35s ease,transform .45s cubic-bezier(.2,.7,.2,1);transform-origin:var(--ox-x,50%) var(--ox-y,50%)}
+.view.out{opacity:0;transform:scale(.96)}
+.view.in{opacity:0;transform:scale(1.04)}
+/* overview */
+.climb{position:relative;display:grid;gap:10px;padding-left:44px}
+.climb::before{content:"";position:absolute;left:15px;top:20px;bottom:20px;width:1px;background:var(--ink);opacity:.35}
+.lvl{position:relative;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:center;background:var(--paper);border:1px solid var(--rule);padding:18px 20px;min-height:104px;cursor:zoom-in;transition:border-color .15s,background .15s}
+.lvl:hover{border-color:var(--ink)}
+.lvl.hot{border-color:var(--ox);background:var(--oxs)}
+.lvl::before{content:"";position:absolute;left:-34px;top:50%;width:11px;height:11px;margin-top:-6px;border-radius:50%;background:var(--bg);border:1px solid var(--ink)}
+.lvl.has::before{background:var(--ox);border-color:var(--ox)}
+@media(max-width:720px){.lvl{grid-template-columns:minmax(0,1fr)}.climb{padding-left:30px}.climb::before{left:8px}.lvl::before{left:-27px}}
+.lvl .n{font-family:Norwester,Impact,sans-serif;color:var(--ox);letter-spacing:.08em;font-size:13px}
+.lvl h2{font-size:20px;font-weight:700;margin:2px 0 4px;line-height:1.2}
+.lvl p{margin:0;font-size:13px;color:var(--mut)}
+.lane{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;min-height:64px}
+.lane:empty::after,.dropzone:empty::after{content:"Drag someone here";font-size:13px;color:var(--mut);align-self:center}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;color:var(--mut);margin-top:8px}
+/* token */
+.tok{display:inline-flex;flex-direction:column;align-items:center;gap:4px;width:66px;background:none;border:0;padding:2px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.tok svg{width:44px;height:44px;display:block}
+.tok .hd{fill:var(--ink)}
+.tok.new .hd{fill:var(--mut)}
+.tok .ring{fill:none;stroke:var(--ox);stroke-width:1.5;opacity:0}
+.tok:hover .ring,.tok:focus-visible .ring{opacity:1}
+.tok b{font-size:12px;font-weight:700;line-height:1.15;text-align:center;max-width:66px}
+.tok i{font-style:normal;font-size:11px;color:var(--mut);line-height:1}
+.tok.lift{opacity:.25}
+.ghost{position:fixed;z-index:50;pointer-events:none;transform:translate(-50%,-60%) scale(1.12);filter:drop-shadow(0 8px 14px rgba(0,0,0,.25))}
+/* level detail */
+.lhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end;margin-bottom:22px}
+.lhead .n{font-family:Norwester,Impact,sans-serif;color:var(--ox);letter-spacing:.08em;font-size:14px}
+.lhead h2{font-size:clamp(28px,4vw,40px);font-weight:700;margin:4px 0 6px;line-height:1.1}
+.lhead p{margin:0;color:var(--body)}
+.entry{border:1px dashed var(--ink);padding:14px 16px;margin-bottom:18px;display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:14px;align-items:center}
+.entry.hot{border-style:solid;border-color:var(--ox);background:var(--oxs)}
+.entry b{font-size:14px}.entry span{display:block;font-size:12px;color:var(--mut)}
+@media(max-width:600px){.entry{grid-template-columns:minmax(0,1fr)}}
+.stations{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:0;border-top:1px solid var(--ink);border-left:1px solid var(--rule)}
+.st{position:relative;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:14px 14px 12px;min-height:150px;background:var(--paper);display:flex;flex-direction:column;gap:8px;transition:background .15s}
+.st.hot{background:var(--oxs);box-shadow:inset 0 0 0 1px var(--ox)}
+.st .c{font-family:Norwester,Impact,sans-serif;letter-spacing:.06em;font-size:13px;color:var(--mut)}
+.st .c em{font-style:normal;color:var(--ox)}
+.st .t{font-weight:700;font-size:14px;line-height:1.3}
+.st .dropzone{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;min-height:62px}
+.st .dropzone:empty::after{content:"";}
+.st.has .c em::before{content:"● "}
+/* tray + roster */
+.tray{margin-top:34px;padding-top:16px;border-top:1px solid var(--ink)}
+.tray h3,.roster h3{font-size:13px;color:var(--ox);margin:0 0 10px;font-weight:700}
+.tray .lane{background:transparent}
+.tray.hot{background:var(--oxs)}
+.roster{margin-top:40px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:12px;color:var(--mut);font-weight:600;border-bottom:1px solid var(--ink)}
+td.nm{font-weight:700}
+td small{color:var(--mut)}
+/* sheet */
+dialog{border:1px solid var(--ink);background:var(--paper);color:var(--ink);padding:22px;max-width:min(440px,calc(100vw - 32px));width:100%}
+dialog::backdrop{background:rgba(20,20,19,.45)}
+dialog h2{font-size:22px;margin:0 0 4px}
+dialog label{display:block;font-size:13px;font-weight:600;margin:16px 0 6px}
+dialog select{width:100%;min-height:44px;font-size:16px;border:1px solid var(--rule);background:var(--bg);padding:8px}
+dialog .row{display:flex;gap:8px;justify-content:flex-end;margin-top:18px}
+dialog .btn.pri{background:var(--ink);color:var(--bg)}
+dialog ul{list-style:none;padding:0;margin:8px 0 0;font-size:13px;color:var(--body)}
+dialog li{padding:6px 0;border-bottom:1px solid var(--rule)}
+.note{font-size:13px;color:var(--mut)}
+.empty{padding:40px 0;color:var(--mut);text-align:center}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;font-size:14px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none;z-index:60}
+#toast.on{opacity:1}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+@media(max-width:700px){.bar{position:static}.lhead{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.view{transition:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body>
+<header class="pad"><div class="wrap"><div>
+ <div class="kick"><img src="eden-globe.png" alt="">Eden University · Leadership view</div>
+ <h1>The training path</h1>
+ <p>Where every recruiter stands, from Recruiter GPS to Pod leader. Drag a person to move them up the path. Open a level to see the lesson each one is on.</p>
+</div><div class="stats" id="stats"></div></div></header>
+<div class="bar pad"><div class="wrap">
+ <div class="crumb" id="crumb"></div>
+ <div class="zoom" id="zoom" role="group" aria-label="Zoom"></div>
+</div></div>
+<main class="pad"><div class="wrap stage"><div class="view" id="view"><p class="empty">Loading the path…</p></div>
+ <section class="tray" id="tray" data-drop="tray"><h3>Not on the path yet</h3><div class="lane" id="trayLane" data-drop="tray"></div><p class="note" style="margin:8px 0 0">Incoming hires and anyone not started. Drag them onto Level 0 on their first day.</p></section>
+ <section class="roster"><h3>Roster</h3><div class="scroll"><table class="stack" id="roster"><thead><tr><th>Person</th><th>Role</th><th>Level</th><th>Lesson</th><th>Moved</th></tr></thead><tbody></tbody></table></div><p class="note" id="foot"></p></section>
+</div></main>
+<dialog id="sheet"><h2 id="sName"></h2><div class="note" id="sRole"></div>
+ <label for="sLevel">Level</label><select id="sLevel"></select>
+ <label for="sStation">Lesson or chapter</label><select id="sStation"></select>
+ <div class="row"><button class="btn" type="button" id="sCancel">Cancel</button><button class="btn pri" type="button" id="sSave">Move</button></div>
+ <label style="margin-top:20px">Journey so far</label><ul id="sHist"></ul>
+</dialog>
+<div id="toast" role="status"></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let LV=[],ST=[],PEOPLE={},MOVES=[],db=null,user=null,me=null,zoom=null,canWrite=false,loaded=false;
+const stById=id=>ST.find(s=>s.id===id);
+const ini=n=>String(n||'?').split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase();
+const day=t=>{const d=new Date(t);return isNaN(d)?'':d.toLocaleDateString(undefined,{month:'short',day:'numeric'})};
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),1800)}
+const people=()=>Object.entries(PEOPLE).map(([id,p])=>({id,...p})).sort((a,b)=>(a.sort||99)-(b.sort||99)||String(a.name).localeCompare(String(b.name)));
+
+function tok(p){const st=p.station?stById(p.station):null;const isNew=p.level==null;
+ return `<button type="button" class="tok${isNew?' new':''}" data-p="${esc(p.id)}" aria-label="${esc(p.name)}${p.level!=null?', Level '+esc(p.level):''}${st?', '+esc(st.code):''}. Drag to move, or press to choose."><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring" cx="22" cy="22" r="21"/><circle class="hd" cx="22" cy="15.5" r="7.5"/><path class="hd" d="M7.5 39c1.6-8.4 7.6-13 14.5-13s12.9 4.6 14.5 13z"/></svg><b>${esc(p.name)}</b>${zoom==null&&st?`<i>${esc(st.code)}</i>`:''}</button>`}
+
+function stats(){const ps=people(),on=ps.filter(p=>p.level!=null);const avg=on.length?(on.reduce((a,p)=>a+p.level,0)/on.length).toFixed(1):'–';
+ $('#stats').innerHTML=[[on.length,'on the path'],[ps.length-on.length,'not started'],[avg,'average level']].map(([b,s])=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('')}
+
+function chrome(){$('#crumb').innerHTML=zoom==null?`<span>The whole team · all six levels</span>`:`<button type="button" id="up">All levels</button><span>/</span><span>Level ${zoom} · ${esc(LV[zoom].name)}</span>`;
+ const u=$('#up');if(u)u.onclick=()=>go(null);
+ $('#zoom').innerHTML=`<button type="button" data-z="" aria-pressed="${zoom==null}" title="Whole team">All</button>`+LV.map(l=>`<button type="button" data-z="${l.n}" aria-pressed="${zoom===l.n}" title="Level ${l.n}: ${esc(l.name)}">${l.n}</button>`).join('');
+ $('#zoom').querySelectorAll('button').forEach(b=>b.onclick=()=>go(b.dataset.z===''?null:+b.dataset.z))}
+
+function overview(){const ps=people();
+ return `<div class="climb">${LV.slice().reverse().map(l=>{const here=ps.filter(p=>p.level===l.n);const n=ST.filter(s=>s.level===l.n).length;
+  return `<div class="lvl${here.length?' has':''}" data-drop="L${l.n}" data-open="${l.n}" tabindex="0" role="button" aria-label="Level ${l.n}, ${esc(l.name)}, ${here.length} people. Open the level."><div><div class="n">Level ${l.n} · ${n} ${l.n<2?'chapters':'lessons and chapters'}</div><h2>${esc(l.name)}</h2><p>${esc(l.outcome)}. Signed off by ${esc(l.signoff.toLowerCase())}.</p></div><div><div class="lane" data-drop="L${l.n}">${here.map(tok).join('')}</div></div></div>`}).join('')}</div>`}
+
+function detail(n){const l=LV[n],ps=people().filter(p=>p.level===n),ss=ST.filter(s=>s.level===n);
+ const at=id=>ps.filter(p=>p.station===id);
+ return `<div class="lhead"><div><div class="n">Level ${n} · ${ps.length} ${ps.length===1?'person':'people'}</div><h2>${esc(l.name)}</h2><p>${esc(l.outcome)}. Signed off by ${esc(l.signoff.toLowerCase())}.</p></div><div style="display:flex;gap:8px">${n>0?`<button class="btn" type="button" data-z="${n-1}">↓ Level ${n-1}</button>`:''}${n<5?`<button class="btn" type="button" data-z="${n+1}">Level ${n+1} ↑</button>`:''}</div></div>
+ <div class="entry" data-drop="L${n}"><div><b>Started the level</b><span>In Level ${n}, lesson not set yet</span></div><div class="lane" data-drop="L${n}">${ps.filter(p=>!p.station||!stById(p.station)||stById(p.station).level!==n).map(tok).join('')}</div></div>
+ <div class="stations">${ss.map(s=>{const h=at(s.id);return `<div class="st${h.length?' has':''}" data-drop="S${esc(s.id)}"><div class="c">${esc(s.code)} <em>${s.kind==='chapter'?'chapter':'lesson'}</em></div><div class="t">${esc(s.title)}</div><div class="dropzone" data-drop="S${esc(s.id)}">${h.map(tok).join('')}</div></div>`}).join('')}</div>`}
+
+function render(){if(!LV.length)return;chrome();stats();
+ const v=$('#view');v.innerHTML=!loaded?`<p class="empty">${db?'Loading the roster…':'Open this page in Claude to load the team.'}</p>`:(zoom==null?overview():detail(zoom));
+ v.querySelectorAll('[data-open]').forEach(e=>{e.addEventListener('click',ev=>{if(ev.target.closest('.tok'))return;const r=e.getBoundingClientRect(),vr=v.getBoundingClientRect();v.style.setProperty('--ox-x',(r.left-vr.left+r.width/2)+'px');v.style.setProperty('--ox-y',(r.top-vr.top+r.height/2)+'px');go(+e.dataset.open)});e.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&ev.target===e)go(+e.dataset.open)})});
+ v.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>go(+b.dataset.z));
+ $('#trayLane').innerHTML=people().filter(p=>p.level==null).map(tok).join('');
+ roster();wire()}
+
+function roster(){const ps=people();$('#roster tbody').innerHTML=ps.map(p=>{const s=p.station?stById(p.station):null;return `<tr><td class="nm">${esc(p.name)}</td><td>${esc(p.role||'')}</td><td>${p.level==null?'<small>Not started</small>':'Level '+esc(p.level)+' · '+esc(LV[p.level]?.name||'')}</td><td>${s?esc(s.code)+' · '+esc(s.title):'<small>–</small>'}</td><td>${p.updated?esc(day(p.updated)):'<small>–</small>'}${p.estimate?' <small>(starting estimate)</small>':''}</td></tr>`}).join('');
+ $('#foot').textContent=canWrite?'Drag a person, or press their head to choose a level and lesson. Every move is kept.':'You can view the path. Only leadership can move people.'}
+
+async function go(z){const v=$('#view');if(z===zoom)return;v.classList.add(z==null?'in':'out');await new Promise(r=>setTimeout(r,matchMedia('(prefers-reduced-motion:reduce)').matches?0:180));zoom=z;try{location.hash=z==null?'':'level-'+z}catch(e){}render();v.classList.remove('in','out');v.classList.add(z==null?'out':'in');requestAnimationFrame(()=>requestAnimationFrame(()=>v.classList.remove('in','out')))}
+
+/* moving */
+async function move(pid,target){const p=PEOPLE[pid];if(!p)return;if(!canWrite){toast('Only leadership can move people');return}
+ let level=null,station=null;
+ if(target==='tray'){level=null}else if(target[0]==='L'){level=+target.slice(1);station=(p.level===level&&p.station&&stById(p.station)?.level===level&&zoom==null)?p.station:null}else if(target[0]==='S'){station=target.slice(1);level=stById(station)?.level??null}
+ if(level===p.level&&station===(p.station||null))return;
+ const from={level:p.level??null,station:p.station||null},at=new Date().toISOString();
+ const prev={...p};PEOPLE[pid]={...p,level,station,updated:at,by:me,estimate:false};render();
+ try{await db.doc('people/'+pid).update({level,station,updated:at,by:me,estimate:false});
+  const mid=at.replace(/\D/g,'').slice(0,14)+'-'+pid;await db.doc('moves/'+mid).set({person:pid,from,to:{level,station},at,by:me});
+  toast(`${p.name} → ${level==null?'not started':'Level '+level+(station?' · '+stById(station).code:'')}`)}
+ catch(e){PEOPLE[pid]=prev;render();toast('That move did not save')}}
+
+let drag=null;
+function wire(){document.querySelectorAll('.tok').forEach(t=>{t.onpointerdown=e=>{if(e.button!==0)return;drag={id:t.dataset.p,x:e.clientX,y:e.clientY,el:t,moved:false};t.setPointerCapture(e.pointerId)};
+ t.onpointermove=e=>{if(!drag||drag.el!==t)return;if(!drag.moved&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<6)return;
+  if(!drag.moved){if(!canWrite){drag=null;toast('Only leadership can move people');return}drag.moved=true;const g=t.cloneNode(true);g.classList.add('ghost');document.body.appendChild(g);drag.g=g;t.classList.add('lift')}
+  drag.g.style.left=e.clientX+'px';drag.g.style.top=e.clientY+'px';const d=dropAt(e.clientX,e.clientY);document.querySelectorAll('.hot').forEach(h=>{if(h!==d)h.classList.remove('hot')});if(d)d.classList.add('hot');autoscroll(e.clientY)};
+ t.onpointerup=e=>{if(!drag||drag.el!==t)return;const d=drag.moved?dropAt(e.clientX,e.clientY):null;const was=drag;drag=null;if(was.g)was.g.remove();t.classList.remove('lift');document.querySelectorAll('.hot').forEach(h=>h.classList.remove('hot'));
+  if(was.moved){if(d)move(was.id,d.dataset.drop)}else openSheet(was.id)};
+ t.onpointercancel=()=>{if(drag?.g)drag.g.remove();drag=null;t.classList.remove('lift')}})}
+function dropAt(x,y){const el=document.elementFromPoint(x,y);if(!el)return null;let d=el.closest('[data-drop]');if(d&&(d.classList.contains('lane')||d.classList.contains('dropzone'))){const box=d.parentElement.closest('[data-drop]');if(box&&box.dataset.drop===d.dataset.drop)d=box}return d}
+function autoscroll(y){const m=60;if(y<m)scrollBy(0,-12);else if(y>innerHeight-m)scrollBy(0,12)}
+
+/* sheet */
+let sheetP=null;
+function openSheet(pid){const p=PEOPLE[pid];if(!p)return;sheetP=pid;$('#sName').textContent=p.name;$('#sRole').textContent=p.role||'';
+ const lv=$('#sLevel');lv.innerHTML='<option value="">Not started</option>'+LV.map(l=>`<option value="${l.n}">Level ${l.n} · ${esc(l.name)}</option>`).join('');lv.value=p.level==null?'':String(p.level);
+ const fill=()=>{const n=lv.value===''?null:+lv.value;$('#sStation').innerHTML='<option value="">Not set</option>'+(n==null?'':ST.filter(s=>s.level===n).map(s=>`<option value="${esc(s.id)}">${esc(s.code)} · ${esc(s.title)}</option>`).join(''));$('#sStation').value=(p.level===n&&p.station)?p.station:''};
+ fill();lv.onchange=()=>{p0=null;fill()};let p0;
+ [lv,$('#sStation'),$('#sSave')].forEach(e=>e.disabled=!canWrite);
+ const h=MOVES.filter(m=>m.person===pid).sort((a,b)=>String(b.at).localeCompare(String(a.at))).slice(0,12);
+ $('#sHist').innerHTML=h.length?h.map(m=>`<li>${esc(day(m.at))}: ${esc(lab(m.from))} → ${esc(lab(m.to))}</li>`).join(''):'<li>No moves yet.</li>';
+ $('#sheet').showModal()}
+const lab=x=>x&&x.level!=null?'Level '+x.level+(x.station&&stById(x.station)?' · '+stById(x.station).code:''):'not started';
+$('#sCancel').onclick=()=>$('#sheet').close();
+$('#sSave').onclick=()=>{const n=$('#sLevel').value,s=$('#sStation').value;$('#sheet').close();move(sheetP,n===''?'tray':s?'S'+s:'L'+n)};
+function person(){const m=/^#p-([a-z0-9_-]+)$/.exec(location.hash);if(!m||!loaded)return false;const p=PEOPLE[m[1]];if(!p)return false;const z=p.level==null?null:p.level;const done=()=>setTimeout(()=>{openSheet(m[1]);const t=document.querySelector('.tok[data-p="'+m[1]+'"]');if(t)t.scrollIntoView({block:'center'})},420);if(z!==zoom){zoom=z;render()}done();return true}
+window.addEventListener('hashchange',()=>{if(person())return;const m=/^#level-(\d)$/.exec(location.hash);const z=m?+m[1]:null;if(z!==zoom)go(z)});
+
+async function boot(){
+ try{const r=await fetch('stations.json');const d=await r.json();LV=d.levels;ST=d.stations}catch(e){$('#view').innerHTML='<p class="empty">The path did not load. Reload the page.</p>';return}
+ const m=/^#level-(\d)$/.exec(location.hash);zoom=m?+m[1]:null;render();
+ try{const c=window.claude;if(!c||!c.use){render();return}
+  const [d,u]=await Promise.all([c.use('db'),c.use('user')]);db=d;user=u;
+  if(!db){render();return}
+  if(user){try{me=await user.id()}catch(e){}try{canWrite=!!(await user.canEdit())}catch(e){}}
+  const tmo=setTimeout(()=>{if(!loaded){$('#view').innerHTML='<p class="empty">Still loading. Check your connection.</p>'}},10000);
+  db.collection('people').onSnapshot(sn=>{clearTimeout(tmo);const n={};sn.docs.forEach(x=>{n[x.id]={...x.data()}});if(drag)return;const first=!loaded;PEOPLE=n;loaded=true;render();if(first)person()},()=>{clearTimeout(tmo);$('#view').innerHTML='<p class="empty">Could not load the team.</p>'});
+  db.collection('moves').onSnapshot(sn=>{MOVES=sn.docs.map(x=>({...x.data()}))},()=>{});
+ }catch(e){render()}}
+boot();
+}
+</script>
+</body></html>
