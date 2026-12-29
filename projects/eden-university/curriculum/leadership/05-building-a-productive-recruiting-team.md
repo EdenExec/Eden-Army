@@ -187,7 +187,7 @@ At Eden this is servicing clients (4.10) and the review pack: a weekly update to
 4. Have one newer recruiter listen in on a screen, then run Greg's five questions and a CLAMPS score before you share yours.
 5. Write down what they heard that you missed, and what they missed.
 
-**Proof:** The JO effort table (JO, type, unique people reached, status, next step) and the listen-in notes with both sets of CLAMPS scores, reviewed with Nick.
+**Proof:** The JO effort table (JO, type, unique people reached, status, next step) and the listen-in notes with both sets of CLAMPS scores, reviewed with leadership.
 
 ## Practice conversation
 
@@ -263,10 +263,10 @@ At Eden this is servicing clients (4.10) and the review pack: a weekly update to
 - Tie to the operations lead's Stage 2 in the arc: first-pass QC and work-only coaching notes are exactly this session's effort audit and listen-in.
 - Time: 10 minutes on philosophy and capacity, 10 on the placement stages, 10 on the script, 10 on listening, patience and client deliverables.
 
-## Flags for Kev, Nick, Docket and counsel
+## Flags for leadership, legal review and counsel
 
-- Legal (Docket and counsel): the money conversation in Qualify and Interview must follow salary-history bans where they apply (Washington and Oregon restrict asking about pay history; check Idaho and others). Teach 'what are you looking for', not 'what do you make'.
+- Legal review and counsel: the money conversation in Qualify and Interview must follow salary-history bans where they apply (Washington and Oregon restrict asking about pay history; check Idaho and others). Teach 'what are you looking for', not 'what do you make'.
 - The RP introduction ('I ran across your profile') must be true every time. Never invent a source, a referral or a prior call.
-- Kev and Nick decision: whether Eden adopts a minimum unique-people standard per search type, and the numbers. NLE's 75, 100 and 125 are his benchmarks.
+- Leadership decision: whether Eden adopts a minimum unique-people standard per search type, and the numbers. NLE's 75, 100 and 125 are his benchmarks.
 - Greg's handout shows several employees' billing curves over six years. Left out on purpose; Eden never teaches anyone's figures.
 - Listen-ins on live calls, or recordings of them, need a check of each state's call-recording consent rules first.

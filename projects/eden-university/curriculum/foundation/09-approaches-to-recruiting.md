@@ -335,7 +335,7 @@ NLE runs three chapters (29, 20 and 39 minutes). Greg's facilitator guide asks t
 
 **1. Are most of the candidates you recruit active or passive? How do you find the target pool?**
 
-Passive, almost always, for the leaders and specialists our clients pay us to find. Find them by mapping competitors' teams and news (expansions, acquisitions, new sites, leadership changes), from depth charts, from LinkedIn and ZoomInfo through Scout, and above all from referrals gathered on every RP.
+Passive, almost always, for the leaders and specialists our clients pay us to find. Find them by mapping competitors' teams and news (expansions, acquisitions, new sites, leadership changes), from depth charts, from LinkedIn and ZoomInfo through the research team, and above all from referrals gathered on every RP.
 
 **2. What's the clear purpose of your RPs, and how do you say it?**
 
@@ -359,7 +359,7 @@ They should be open, about the candidate, high-gain and easy to answer. For exam
 
 **7. What accolades could you use in a Market Mastery opener?**
 
-Only true ones: Eden's search track record, the industries, roles and markets we place, the offices in Boise and Vancouver, the depth of our network, and real, anonymised outcomes. The trainer confirms the approved list with Kev or Nick.
+Only true ones: Eden's search track record, the industries, roles and markets we place, the offices in Boise and Vancouver, the depth of our network, and real, anonymised outcomes. The trainer confirms the approved list with leadership.
 
 **8. Benefits for a candidate of a small, young company, and of a large, established one?**
 
@@ -386,6 +386,6 @@ Decide by Greg's four reasons and the client's permission. Use the story-first s
 - Ethics: NLE's location selling points include more career options for a spouse and better schools. Eden doesn't ask about spouses or children. Recruiters may describe the area's facts if the candidate raises home life, and should otherwise ask: "What would need to be true at home for a move to work?"
 - Ethics: Market Mastery accolades and every hard fact must be real and current. No invented placements or stats. Check claims with the client.
 - Confidentiality: decide with the client, and note it on the JO in Crelate, whether we may name them on RPs. Tie this to the open-recruiting permission in Module 7.
-- Pay: where state pay-transparency laws (for example Washington) or the client's own posting make a range public, recruiters may need to share it when asked. See Module 10 and check with Docket.
+- Pay: where state pay-transparency laws (for example Washington) or the client's own posting make a range public, recruiters may need to share it when asked. See Module 10 and check with legal review.
 - NLE's examples (biotech, wealth management, PR and advertising firms, sales roles) are replaced with examples from a rotating mix of industries, so the lesson works on any desk. Sector detail belongs in the sector deep dives. Greg's frameworks are unchanged.
-- Bridger's notes were full here. The new items come from the guides: the third call-to-action option, the established-company benefits, the basic and enhanced scripts, the benefits of naming the client, the confidentiality script, and the passive back-out risk.
+- The earlier notes were full here. The new items come from the guides: the third call-to-action option, the established-company benefits, the basic and enhanced scripts, the benefits of naming the client, the confidentiality script, and the passive back-out risk.

@@ -58,7 +58,7 @@ Greg's front-desk plays are Eden technique. Use them with confidence and a light
 
 The tone is the whole game: sound like you belong there. Preparation is what makes a play sound natural.
 
-- **Research first.** The company site's team and news pages, LinkedIn, Scout's ZoomInfo lists, trade association and conference speaker lists, press releases and award news, and your own depth chart (the Name Game).
+- **Research first.** The company site's team and news pages, LinkedIn, the research team's ZoomInfo lists, trade association and conference speaker lists, press releases and award news, and your own depth chart (the Name Game).
 - **Then make the call.** Pick the play that fits the company, ask for a name or a direct extension, and keep it short. If the first try doesn't land, thank them, try another play or another department later, and work the next research source.
 - **Log what you learn.** A title, a team structure, or a name for the depth chart is a win even without a connect.
 
@@ -164,7 +164,7 @@ The heart of the CIS is the **Hot Button questions**: the areas the client named
 3. Resume and CIS come back.
 4. Book the screen (30 minutes); request references only with the candidate's written authorisation.
 5. Live screen against every must-do.
-6. Submittal packet on Eden's template, Kev reviews, PTC.
+6. Submittal packet on Eden's template, pod leader review, PTC.
 
 ## Scripts
 
@@ -342,7 +342,7 @@ The heart of the CIS is the **Hot Button questions**: the areas the client named
 
 **Role-play the two kinds of no back to back.** Give one stopper (volunteered by the role-player) and one misinformation no. The recruiter has to tell them apart within a sentence.
 
-**Walk the CIS line by line before anyone sends it.** Eden keeps: search status and reason for looking; compensation target for this role; relocation and travel; schedule expectations (weekend coverage, travel); non-compete or repayment clauses (tuition, relocation, sign-on); likelihood of a counteroffer; the software they use (the ERP, CRM or industry systems they work in); the Hot Buttons. Remove the hourly contract-rate question (not Eden's model) and the hobbies question (not needed). The work-authorisation wording, the reference disclosure and the reference request go to Docket and counsel before use (see Flags).
+**Walk the CIS line by line before anyone sends it.** Eden keeps: search status and reason for looking; compensation target for this role; relocation and travel; schedule expectations (weekend coverage, travel); non-compete or repayment clauses (tuition, relocation, sign-on); likelihood of a counteroffer; the software they use (the ERP, CRM or industry systems they work in); the Hot Buttons. Remove the hourly contract-rate question (not Eden's model) and the hobbies question (not needed). The work-authorisation wording, the reference disclosure and the reference request go to legal review and counsel before use (see Flags).
 
 **Greg's email reference form** (relationship, duties, strengths, areas to improve, people skills, technical skills, reason for leaving, would you rehire, and a 1 to 5 trait scale) belongs in the proposed 3.13 References chapter. Don't teach it here beyond "references need written authorisation".
 
@@ -351,8 +351,8 @@ The heart of the CIS is the **Hot Button questions**: the areas the client named
 ## Flags
 
 - Stoppers: Greg's list includes a spouse's career and children's lifestyle. Eden never asks about these. The lesson teaches respecting what a candidate volunteers and logging a neutral revisit date with no family detail. Trainer to confirm Crelate note wording.
-- Candidate Information Sheet, work authorisation: Greg's form asks about citizenship status. Wording about work authorisation and sponsorship should be confirmed with Docket and counsel before Eden uses any version of it.
-- Candidate Information Sheet, references and disclosure: Greg collects references and a reference-check authorisation at the start. Whether Eden's reference process triggers FCRA disclosure and authorisation rules is a Docket and counsel question. Until confirmed, no reference contact without written authorisation.
-- Compensation question: Greg's CIS asks for target total compensation. That's fine as a target for this role; it must not become a salary-history question where state law bars it (for example Washington and Oregon). Check with Docket and counsel for each state Eden recruits in.
+- Candidate Information Sheet, work authorisation: Greg's form asks about citizenship status. Wording about work authorisation and sponsorship should be confirmed with legal review and counsel before Eden uses any version of it.
+- Candidate Information Sheet, references and disclosure: Greg collects references and a reference-check authorisation at the start. Whether Eden's reference process triggers FCRA disclosure and authorisation rules is a legal review and counsel question. Until confirmed, no reference contact without written authorisation.
+- Compensation question: Greg's CIS asks for target total compensation. That's fine as a target for this role; it must not become a salary-history question where state law bars it (for example Washington and Oregon). Check with legal review and counsel for each state Eden recruits in.
 - "Always be closing": NLE's label conflicts with Eden's match-not-sell rule. Taught here as "confirm the next step".
-- Kev or Nick decision: whether Eden adopts a written CIS as standard pre-work before the screen, and which template it uses.
+- Leadership decision: whether Eden adopts a written CIS as standard pre-work before the screen, and which template it uses.

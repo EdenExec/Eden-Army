@@ -286,7 +286,7 @@ Greg's run time is 52 minutes (Condensed 24, Complete 28). On the page, about 35
 
 **1. In executive search, is a Condensed check a good segue into recruiting or marketing? How many a week?**
 
-Yes, but later, not on the call. Reference contacts are former bosses, clients and peers of the people we place, which is our market in any industry. A sensible target is two to three Condensed checks a week across live MPCs, each one logged with a follow-up. Kev and Nick can set a pod number.
+Yes, but later, not on the call. Reference contacts are former bosses, clients and peers of the people we place, which is our market in any industry. A sensible target is two to three Condensed checks a week across live MPCs, each one logged with a follow-up. Leadership can set a pod number.
 
 **2. Give four Condensed questions that confirm endorsement and get selling points.**
 
@@ -307,8 +307,8 @@ Opening: relationship and dates; scope of the role (sites, people, budget). Mana
 ## Flags
 
 - Greg's material cites a study that 50% of verifications showed a discrepancy. The source isn't given. Don't quote the number until it's verified.
-- Greg's opening questions include confirming the candidate's past compensation with the reference. In states and cities with salary-history bans, don't. Check with Docket and counsel on whether Eden asks this anywhere.
+- Greg's opening questions include confirming the candidate's past compensation with the reference. In states and cities with salary-history bans, don't. Check with legal review and counsel on whether Eden asks this anywhere.
 - Greg's list includes 'excessive use of vacation or sick time'. Eden drops this: health and leave questions carry ADA and FMLA risk.
-- Whether Eden recruiters run Condensed checks before presenting an MPC, or leave all checks to the hiring authority, is a process decision for Kev and Nick. This lesson teaches the Condensed check as optional.
-- Background, credit and criminal checks are separate from references and need the FCRA's written disclosure and authorisation. Eden's role in them should be documented with Docket and counsel.
-- Proposed new chapter 3.13 References. Needs Kev's sign-off before it joins the Continued Education checklist.
+- Whether Eden recruiters run Condensed checks before presenting an MPC, or leave all checks to the hiring authority, is a process decision for leadership. This lesson teaches the Condensed check as optional.
+- Background, credit and criminal checks are separate from references and need the FCRA's written disclosure and authorisation. Eden's role in them should be documented with legal review and counsel.
+- Proposed new chapter 3.13 References. Needs leadership's sign-off before it joins the Continued Education checklist.

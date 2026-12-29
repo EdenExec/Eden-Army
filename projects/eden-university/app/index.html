@@ -207,7 +207,7 @@ body.dk-presenting{overflow:hidden}
 <div class="scrim" id="scrim" hidden></div><aside class="drawer" id="menu" aria-label="Menu" hidden></aside>
 <dialog id="req" aria-labelledby="req-h"><form method="dialog" id="req-f">
  <div class="dh"><b id="req-h">Request training</b><button class="x" type="button" id="req-x" aria-label="Close">×</button></div>
- <p class="mut small">Want to go deeper on something? Tell us the topic. Requests are pooled for Kev and the leaders to review.</p>
+ <p class="mut small">Want to go deeper on something? Tell us the topic. Requests are pooled for leadership to review.</p>
  <label for="req-t" class="small"><b>Topic</b></label><input id="req-t" maxlength="140" required placeholder="For example: handling counteroffers on senior roles">
  <label for="req-d" class="small"><b>What would help</b> <span class="mut">(optional)</span></label><textarea id="req-d" maxlength="1200" placeholder="What's hard about it today, a situation you ran into, or the format you'd like (slides, role-play, a live session). Work facts only: no candidate or client names, pay or personal details."></textarea>
  <label for="req-l" class="small"><b>Related lesson</b> <span class="mut">(optional)</span></label><select id="req-l"></select>
@@ -262,7 +262,7 @@ function home(){
   <p class="credit">Built on Next Level Exchange training by Greg Doersching, adapted for Eden: our language, our standards, his frameworks.</p>
   <div class="row">${next?`<button class="btn" type="button" data-go="${esc(next.id)}">${status(next.id)?'Continue':'Start'}: ${esc(next.eden_title||next.title)}</button>`:''}<a class="btn ghost" href="#team">Team board</a></div>
   <div class="stats"><div class="stat"><b>${done}</b><span>lessons done</span></div><div class="stat"><b>${avg==null?'–':avg+'%'}</b><span>quiz average</span></div><div class="stat"><b>${rps}</b><span>role-plays run</span></div></div>
-  <p class="note">A lesson is done when you score 80% or more on its quiz and log its desk drill. Your progress is visible to the team and Kev.</p>
+  <p class="note">A lesson is done when you score 80% or more on its quiz and log its desk drill. Your progress is visible to the team and leadership.</p>
  </div><div class="ladder" aria-label="Progress by Eden University level">${ladder||'<span>Levels fill in as lessons load.</span>'}</div></div></div>
  <div class="band" style="padding-top:0"><div class="wrap">${tracks||'<p class="empty">No lessons match that search.</p>'}${q?'':`<section class="track"><header><h2>Sector deep dives</h2><span class="mut small">The core tracks work in any industry. Deep dives teach one sector's roles, language, hiring authorities and market.</span></header><div class="chips">${SECTORS.map(x=>`<div class="lc" aria-disabled="true"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div></section>`}</div></div>`;
 }
@@ -430,9 +430,9 @@ $('#req-f').addEventListener('submit',async e=>{e.preventDefault();const t=$('#r
   $('#req-t').value='';$('#req-d').value='';$('#req-m').textContent='Sent. Thanks, it’s in the pool for review.';$('#req-mine').innerHTML=reqMineHTML(items)}
  catch(err){$('#req-m').textContent='Couldn’t send it. Try again in a minute.'}
  $('#req-s').disabled=false});
-async function requests(){$('#app').innerHTML=`<div class="band"><div class="wrap"><h1>Training requests</h1><p class="mut">Topics the team has asked to go deeper on, newest first. Only Kev and editors can see this list.</p><div id="rq" class="panel"><p class="mut">Loading…</p></div></div></div>`;
+async function requests(){$('#app').innerHTML=`<div class="band"><div class="wrap"><h1>Training requests</h1><p class="mut">Topics the team has asked to go deeper on, newest first. Only leadership can see this list.</p><div id="rq" class="panel"><p class="mut">Loading…</p></div></div></div>`;
  if(!db){$('#rq').innerHTML='<p class="empty">Sign in to Claude to see requests.</p>';return}
- let rows=[];try{const sn=await db.collection('requests').get();sn.docs.forEach(d=>{((d.data().items)||[]).forEach(r=>rows.push(Object.assign({who:d.id},r)))})}catch(e){$('#rq').innerHTML='<p class="empty">Only Kev and editors can see the pooled requests. Use Request training to add yours.</p>';return}
+ let rows=[];try{const sn=await db.collection('requests').get();sn.docs.forEach(d=>{((d.data().items)||[]).forEach(r=>rows.push(Object.assign({who:d.id},r)))})}catch(e){$('#rq').innerHTML='<p class="empty">Only leadership can see the pooled requests. Use Request training to add yours.</p>';return}
  if(!rows.length){$('#rq').innerHTML='<p class="empty">No requests yet.</p>';return}
  const ids=[...new Set(rows.map(r=>r.who))];try{if(user&&user.profiles){const ps=await user.profiles(ids);ids.forEach((i,k)=>{if(!NAMES[i])NAMES[i]=(ps[k]&&ps[k].name)||(ps[i]&&ps[i].name)||''})}}catch(e){}
  rows.sort((a,b)=>String(b.at).localeCompare(String(a.at)));

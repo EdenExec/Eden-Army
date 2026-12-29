@@ -386,7 +386,7 @@ It depends on the niche, and each sector deep dive lists its own. Examples: a CP
 
 **9. If you use Self as MPC, what statistics, accolades or facts will you use?**
 
-Only real, permitted ones: placements in the last 12 months by role, average tenure of placements if Eden tracks it, the size of your mapped market, and what you know about their competitors' hiring. Check with Kev or Nick before quoting any client name.
+Only real, permitted ones: placements in the last 12 months by role, average tenure of placements if Eden tracks it, the size of your mapped market, and what you know about their competitors' hiring. Check with leadership before quoting any client name.
 
 **10. A client says 'yes, we're fully staffed.' What three questions keep the conversation going?**
 
@@ -402,11 +402,11 @@ Most new Eden recruiters should start with MPC, because it leans on a real candi
 
 ## Flags
 
-- Marketing an MPC needs the candidate's clear permission, and naming them or sending a resume needs a second yes for each company. Kev and Nick to confirm how Eden records that consent in Crelate.
+- Marketing an MPC needs the candidate's clear permission, and naming them or sending a resume needs a second yes for each company. Leadership to confirm how Eden records that consent in Crelate.
 - NLE's extra MPC script says to give 'any reason' for why the candidate wasn't placed with the first client. Eden teaches that the reason must be true. Taught Eden's way.
-- NLE's Self as MPC scripts name-drop clients, quote testimonials and cite retention and tenure statistics. Kev and Nick to decide which placement numbers, client names and testimonials recruiters may quote, with client permission.
-- Greg's exclusivity ask (a ten-business-day exclusive window with a high-urgency candidate). Kev and Nick to decide whether Eden uses it and how it's worded.
+- NLE's Self as MPC scripts name-drop clients, quote testimonials and cite retention and tenure statistics. Leadership to decide which placement numbers, client names and testimonials recruiters may quote, with client permission.
+- Greg's exclusivity ask (a ten-business-day exclusive window with a high-urgency candidate). Leadership to decide whether Eden uses it and how it's worded.
 - Naming clash: NLE's 'Flipping the Call' is not Eden's 'flip marketing'. Consider calling Greg's version 'the flip to MP' in Eden material.
 - NLE's quiz offers 'someone who is married' as an MPC factor. Eden never asks about marital status; the question was rewritten.
 - Recruiting the hiring authority (Greg's objective 4) must follow Eden's hands-off rules for client companies, which are not yet written down (see Lesson 2).
-- Bridger's notes said the Four C's are only headings here. The written guide defines them with examples, used above.
+- The earlier notes said the Four C's are only headings here. The written guide defines them with examples, used above.

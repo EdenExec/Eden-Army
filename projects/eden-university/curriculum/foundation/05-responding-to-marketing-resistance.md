@@ -200,7 +200,7 @@ That last question turns a no into a search profile. It's also the start of Eden
 - Every story in the Expand step is real and anonymised. If you don't have one yet, use one from your pod with permission, or skip the story. Never invent a placement or a client.
 - L.A.C.E.S. lives in Eden's Accountability pillar. Owning the objection, instead of blaming the client, is accountability on the phone.
 - Answering before is Eden's transparency pillar: raise the commute, the pay gap or the notice period before the client finds it.
-- 'What's your fee?' is usually an answer-later at Eden. Prescription without diagnosis is malpractice. Teach the reasoning; Eden's standard terms apply, and Kev and Nick set exceptions.
+- 'What's your fee?' is usually an answer-later at Eden. Prescription without diagnosis is malpractice. Teach the reasoning; Eden's standard terms apply, and leadership sets exceptions.
 - Never send a resume without the candidate's permission for that company and without fee terms agreed. When you do send, it's a submittal packet with a cover page against the must-dos.
 - 'We use postings' hands you a list of competitors. That's flip marketing: the people you recruit from those competitors become MPCs.
 - Log the objection, the L.A.C.E.S. step you used and the outcome in Crelate. Over a month it shows which objections you lose and why, which is your autopsy material.
@@ -335,7 +335,7 @@ Discussion questions from the NLE facilitator's guide, adapted to Eden, with the
 
 **2. A client says 'Your fees are too high.' What alternatives or perspectives could you offer?**
 
-First clarify: too high compared with what? Then expand: the cost of the empty seat (lost revenue, overtime and burnout on the team, work they can't take on, and in some industries contract penalties); the difference between a posting's active pool and the passive pool; and the structures within Eden's standard terms (contingent, retained, rolling retainer) that may fit better. Exceptions go to Kev and Nick.
+First clarify: too high compared with what? Then expand: the cost of the empty seat (lost revenue, overtime and burnout on the team, work they can't take on, and in some industries contract penalties); the difference between a posting's active pool and the passive pool; and the structures within Eden's standard terms (contingent, retained, rolling retainer) that may fit better. Exceptions go to leadership.
 
 **3. What was your biggest takeaway from the 'Hypnosis Prognosis' clip?**
 
@@ -363,13 +363,13 @@ Listen; Acknowledge; listened; Clarify; alternative approaches; found; Seek agre
 
 ## Flags
 
-- NLE suggests sharing a placement story in the empathy step (Bridger's notes even suggest making one up if you have none). Eden allows only real, anonymised stories. Taught Eden's way.
-- EDEN-STYLE says L.A.C.E.S. already lives in Eden's Accountability pillar. Kev to confirm Eden's letters match Greg's (Listen, Acknowledge, Clarify, Expand, Seek agreement) so the two versions don't conflict.
-- Greg's 'send me a resume' rebuttal says you spoke with people the candidate worked with. That must be true, and reference conversations need the candidate's permission. Background checks need FCRA written disclosure and authorisation; check with Docket and counsel.
+- NLE suggests sharing a placement story in the empathy step (the earlier notes even suggest making one up if you have none). Eden allows only real, anonymised stories. Taught Eden's way.
+- EDEN-STYLE says L.A.C.E.S. already lives in Eden's Accountability pillar. Leadership to confirm Eden's letters match Greg's (Listen, Acknowledge, Clarify, Expand, Seek agreement) so the two versions don't conflict.
+- Greg's 'send me a resume' rebuttal says you spoke with people the candidate worked with. That must be true, and reference conversations need the candidate's permission. Background checks need FCRA written disclosure and authorisation; check with legal review and counsel.
 - NLE's HR rebuttal used an analogy about trusting 'your wife's interpretation'. Eden doesn't refer to spouses; replaced with a truck analogy.
-- NLE's 'we don't use recruiters' rebuttal offers to train the client's internal team or take over their recruiting. Kev and Nick to decide whether Eden offers that.
-- The 'your fees are too high' discussion belongs with chapter 4.4 and Module 7. Eden's standard terms apply; Kev and Nick set exceptions.
+- NLE's 'we don't use recruiters' rebuttal offers to train the client's internal team or take over their recruiting. Leadership to decide whether Eden offers that.
+- The 'your fees are too high' discussion belongs with chapter 4.4 and Module 7. Eden's standard terms apply; leadership sets exceptions.
 - The facilitator's guide refers to a video clip ('Hypnosis Prognosis') that isn't in the written material. Rewatch while access lasts or drop the question.
-- The guide gives no answer key for the timing exercise. The trainer notes give Eden's suggested answers; Kev or Nick to confirm.
+- The guide gives no answer key for the timing exercise. The trainer notes give Eden's suggested answers; leadership to confirm.
 - NLE's celebrity analogies were replaced with everyday ones to keep real people's names out of Eden material.
-- This lesson feeds the proposed new chapter 4.12, Client objections, which still needs Kev's yes.
+- This lesson feeds the proposed new chapter 4.12, Client objections, which still needs leadership's yes.

@@ -224,4 +224,4 @@ At Eden the list is the Crelate activity log for the day: RPs, MPs and notes. Th
 
 - Only market candidates who have given clear permission; confirm how Eden records that consent in Crelate.
 - Coaching from call recordings: check the state's consent rules before recording any call.
-- Kev and Nick to confirm whether pod leaders run Greg's stand-up and recap daily, or fold them into existing Power Hour check-ins.
+- Leadership to confirm whether pod leaders run Greg's stand-up and recap daily, or fold them into existing Power Hour check-ins.

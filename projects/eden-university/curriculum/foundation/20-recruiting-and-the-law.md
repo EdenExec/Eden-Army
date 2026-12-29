@@ -4,11 +4,11 @@
 
 NLE title: *Recruiting and the Law*. Eden University level 2, chapters 2.8, 2.6. About 35 minutes on the page.
 
-**Status:** Needs Docket and counsel review before teaching. Written from Eden's earlier TRU notes and Eden's ethics lines; no NLE source guide for this module was in the upload.
+**Status:** Needs review by counsel and legal before teaching. Written from Eden's earlier TRU notes and Eden's ethics lines; no NLE source guide for this module was in the upload.
 
 ## In one minute
 
-NEEDS DOCKET AND COUNSEL REVIEW BEFORE TEACHING. You'll know the US employment laws that touch every search (Title VII, the ADEA, the Pregnancy Discrimination Act, the ADA, the Equal Pay Act, state pay-transparency and salary-history laws, I-9 work eligibility and the FCRA), what each means on an Eden desk, and when to stop and say 'check with Docket and counsel'. This is principles, not legal advice.
+NEEDS DOCKET AND COUNSEL REVIEW BEFORE TEACHING. You'll know the US employment laws that touch every search (Title VII, the ADEA, the Pregnancy Discrimination Act, the ADA, the Equal Pay Act, state pay-transparency and salary-history laws, I-9 work eligibility and the FCRA), what each means on an Eden desk, and when to stop and say 'check with legal review and counsel'. This is principles, not legal advice.
 
 ## Why it matters on an Eden desk
 
@@ -16,11 +16,11 @@ A recruiter is part of the hiring process, so the law applies to us as much as t
 
 ## How to use this lesson
 
-**Status: needs Docket and counsel review before it's taught.** There is no NLE source guide for this module in Eden's upload. It's written from Eden's earlier TRU notes on Greg's module (three chapters: laws on discrimination; reference checking and the Fair Credit Reporting Act; contracts, staffing issues and benefits), from Eden's ethics lines, and with the errors in those notes corrected.
+**Status: needs review by counsel and legal before it's taught.** There is no NLE source guide for this module in Eden's upload. It's written from Eden's earlier TRU notes on Greg's module (three chapters: laws on discrimination; reference checking and the Fair Credit Reporting Act; contracts, staffing issues and benefits), from Eden's ethics lines, and with the errors in those notes corrected.
 
 Three rules:
 - This is about principles. It's not legal advice, and it's US only. Eden works in Idaho and Washington and recruits across many states, and state and city law often goes further than federal law.
-- When anything legal comes up on a call, the answer is: 'Let me check with Docket and counsel and come back to you.'
+- When anything legal comes up on a call, the answer is: 'Let me check with legal review and counsel and come back to you.'
 - If a client asks you to do something you think is unlawful, stop, don't do it, and tell your pod leader the same day.
 
 ## Discrimination law: who and what is protected
@@ -34,7 +34,7 @@ Employment agencies are covered by federal anti-discrimination law in their own 
 - **Equal Pay Act:** equal pay for substantially equal work, regardless of sex.
 - **Immigration law (IRCA):** no discrimination on citizenship status or national origin in hiring.
 
-Each law has its own employer-size thresholds, and many states add protected classes and cover smaller employers. Docket and counsel own the details.
+Each law has its own employer-size thresholds, and many states add protected classes and cover smaller employers. Legal review and counsel own the details.
 
 Two ways discrimination happens:
 - **Disparate treatment:** treating someone differently because of a protected trait. 'He's 58, they'll want someone younger.'
@@ -82,14 +82,14 @@ If a candidate volunteers something protected (a pregnancy, a health issue, thei
 - **Pay transparency:** a growing number of states and cities require pay ranges in job postings or on request. Washington, where Eden has its Vancouver office, is one; Colorado, California and New York are others. If Eden posts a role, ask the client for the range and check the rules for that location.
 - **Salary-history bans:** many states and cities bar employers, and sometimes their agents, from asking about past pay. Washington, Oregon and California are among them. Where they apply, ask about expectations and what the candidate would be walking away from, not what they earn. Let the candidate volunteer it if they choose.
 
-The Candidate Compensation Worksheet in Module 18 has to follow these rules. Docket keeps the current list of states.
+The Candidate Compensation Worksheet in Module 18 has to follow these rules. Legal review keeps the current list of states.
 
 ## Work eligibility and the I-9
 
 - Every US employer must complete Form I-9 to verify identity and work authorisation, normally within three business days of the start date. That's the client's job.
 - Before an offer, we can ask the two lawful questions: authorised to work in the US, and need for sponsorship now or later. Ask everyone the same way.
 - Don't ask for documents, don't ask about citizenship, and don't screen out people because they 'sound foreign' or hold a particular status. That's citizenship or national origin discrimination.
-- If a client asks for 'US citizens only', check with Docket and counsel. It's lawful only in narrow cases, such as some government contract work.
+- If a client asks for 'US citizens only', check with legal review and counsel. It's lawful only in narrow cases, such as some government contract work.
 
 ## References, background checks and the FCRA
 
@@ -103,7 +103,7 @@ At Eden, the client runs background checks with its own provider. We track the s
 
 ## Contracts, staffing issues and the rest
 
-**Contracts.** A contract needs an offer, acceptance and consideration. Silence is generally **not** acceptance. There are narrow exceptions, so don't rely on them: get Eden's fee agreement signed before you present, and confirm any change in writing. Fees and terms follow Eden's standard terms; Kev and Nick set exceptions. Agreements and disputes go to Docket and counsel.
+**Contracts.** A contract needs an offer, acceptance and consideration. Silence is generally **not** acceptance. There are narrow exceptions, so don't rely on them: get Eden's fee agreement signed before you present, and confirm any change in writing. Fees and terms follow Eden's standard terms; leadership sets exceptions. Agreements and disputes go to legal review and counsel.
 
 **Staffing issues.** Eden does direct-hire search. Contract staffing brings separate questions (who is the employer, worker classification, co-employment, wage and hour) that need counsel before Eden does any.
 
@@ -177,7 +177,7 @@ At Eden, the client runs background checks with its own provider. We track the s
 
 **Any legal question on a call**
 
-> Good question, and I don't want to guess. Let me check with Docket and counsel and come back to you today.
+> Good question, and I don't want to guess. Let me check with legal review and counsel and come back to you today.
 
 ## Eden take
 
@@ -187,7 +187,7 @@ At Eden, the client runs background checks with its own provider. We track the s
 - Background checks are the client's, with FCRA written disclosure and authorisation. We track, we don't run.
 - Silence is not acceptance. Get the fee agreement signed before you present.
 - Record calls only where the state allows it. Be creative with gatekeepers, but never impersonate a real person, client or agency, and never ruse for personal or protected data.
-- Anything legal: 'Check with Docket and counsel.' Tell your pod leader the same day about any discriminatory request.
+- Anything legal: 'Check with legal review and counsel.' Tell your pod leader the same day about any discriminatory request.
 
 ## Pitfalls
 
@@ -225,7 +225,7 @@ At Eden, the client runs background checks with its own provider. We track the s
 - Turns 'physical job' into essential functions, without health questions
 - Uncovers the real retention issue (the owner)
 - Ends with 7 to 10 lawful must-dos the client agrees to
-- Says they'll tell their pod leader and check anything uncertain with Docket and counsel
+- Says they'll tell their pod leader and check anything uncertain with legal review and counsel
 
 ## Check yourself
 
@@ -287,7 +287,7 @@ At Eden, the client runs background checks with its own provider. We track the s
 
 ## Trainer notes
 
-Greg's module runs 58 minutes in three chapters: laws pertaining to discrimination (25), reference checking and the Fair Credit Reporting Act (17), contracts, staffing issues and benefits (16). On the page, about 35 minutes. Don't run it as a group session until Docket and counsel have signed off. When it runs, have counsel or Docket in the room for questions.
+Greg's module runs 58 minutes in three chapters: laws pertaining to discrimination (25), reference checking and the Fair Credit Reporting Act (17), contracts, staffing issues and benefits (16). On the page, about 35 minutes. Don't run it as a group session until legal review and counsel have signed off. When it runs, have counsel or legal review in the room for questions.
 
 ### Discussion questions, with answers for Eden
 
@@ -303,13 +303,13 @@ Spouse's job and income, children's ages and schools, birthdays, and sick-time q
 
 A reference check is our conversation with people the candidate named, with their permission. A background check is a consumer report from a screening company and needs FCRA written disclosure and authorisation. The client runs those.
 
-**4. When do you say 'check with Docket and counsel'?**
+**4. When do you say 'check with legal review and counsel'?**
 
 Any time a question touches what's lawful to ask, contracts and guarantees, background checks, recording, non-competes, immigration, or a client's request you're unsure about. Better a day's delay than a guess.
 
 **5. A client wants 'US citizens only' for an IT project manager. What do you do?**
 
-Don't apply it. Ask whether there's a specific legal requirement (some government contract work), and check with Docket and counsel before the search goes further. Meanwhile ask every candidate the two lawful authorisation questions.
+Don't apply it. Ask whether there's a specific legal requirement (some government contract work), and check with legal review and counsel before the search goes further. Meanwhile ask every candidate the two lawful authorisation questions.
 
 ## Flags
 
@@ -321,5 +321,5 @@ Don't apply it. Ask whether there's a specific legal requirement (some governmen
 - The earlier notes' line that an agency is covered 'after dealing even once' with a covered employer is softened to 'covered when it refers candidates to covered employers'. Counsel to confirm.
 - State examples (Washington and Oregon salary-history and pay-transparency rules, Washington call-recording consent) must be checked by counsel for current law, and whether they apply to Eden as an agency.
 - Eden needs a written policy for discriminatory requests: who the recruiter tells, and whether Eden walks away from the search.
-- Whether Eden ever runs or relays background checks, and how reference permission is recorded in Crelate, should be documented with Docket.
-- Proposed new chapter 2.8 Recruiting and the law, under the 90-day checklist. Needs Kev's sign-off.
+- Whether Eden ever runs or relays background checks, and how reference permission is recorded in Crelate, should be documented with legal review.
+- Proposed new chapter 2.8 Recruiting and the law, under the 90-day checklist. Needs leadership's sign-off.

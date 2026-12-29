@@ -29,7 +29,7 @@ The JSON is a single object:
   "quiz": [ { "q": "Question", "options": ["A", "B", "C", "D"], "answer": 2, "why": "One-line explanation" } ],
   "cards": [ { "q": "Flashcard front", "a": "Flashcard back" } ],
   "roleplay": { "role": "client | candidate | gatekeeper | reference | counteroffer boss", "setup": "Scenario the recruiter is dropped into", "persona": "Who Claude plays: name (made up), title, company type, mood, hidden concerns", "goal": "What the recruiter must achieve", "success": ["Criteria the coach scores against"] },
-  "flags": ["Anything a trainer must check before teaching: legal, ethics, or an Eden decision Kev or Nick has to make"]
+  "flags": ["Anything a trainer must check before teaching: legal, ethics, or an Eden decision leadership has to make"]
 }
 ```
 

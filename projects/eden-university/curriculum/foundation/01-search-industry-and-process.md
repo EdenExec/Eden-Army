@@ -94,7 +94,7 @@ Greg sorts fee agreements into two families.
 
 Not every client with a need is a real prospect. Walk away, or say so plainly, when the role is outside your niche, when the client wants someone who doesn't exist at the pay on offer, or when four other firms are already working it.
 
-At Eden, fees follow the diagnosis. Eden's standard terms cover contingent, retained and the rolling retainer. Kev and Nick set exceptions. Chapter 4.4 teaches the detail.
+At Eden, fees follow the diagnosis. Eden's standard terms cover contingent, retained and the rolling retainer. Leadership sets exceptions. Chapter 4.4 teaches the detail.
 
 ## Where the search industry came from
 
@@ -341,9 +341,9 @@ Their real duties and the scale of what they run; how they meet each must-do; wh
 ## Flags
 
 - NLE's worked example for market potential doesn't add up (it shows 50 openings as '20% of 250' and then 25 placements). This lesson uses its own consistent Eden example; trainers should not reuse NLE's numbers.
-- Eden has no written daily MP standard. The lesson quotes NLE's benchmark (about 6 to 10 MPs a day). Kev and Nick to set Eden's number.
-- Contact cadence (each candidate every six months, each hiring authority every quarter) is NLE's example, not Eden policy. Kev and Nick to confirm, and how it fits the MPC follow-up cadence.
-- Eden needs a written hands-off rule for client companies (who counts as a client, for how long, and how it fits flip marketing). Kev and Nick to decide before this is taught.
-- Step 8, references: reference calls need the candidate's permission, and any background check needs written FCRA disclosure and authorisation. Check with Docket and counsel.
-- The guide asks each firm to teach its own history. Kev to supply Eden's origin story for Chapter 3.
+- Eden has no written daily MP standard. The lesson quotes NLE's benchmark (about 6 to 10 MPs a day). Leadership to set Eden's number.
+- Contact cadence (each candidate every six months, each hiring authority every quarter) is NLE's example, not Eden policy. Leadership to confirm, and how it fits the MPC follow-up cadence.
+- Eden needs a written hands-off rule for client companies (who counts as a client, for how long, and how it fits flip marketing). Leadership to decide before this is taught.
+- Step 8, references: reference calls need the candidate's permission, and any background check needs written FCRA disclosure and authorisation. Check with legal review and counsel.
+- The guide asks each firm to teach its own history. Leadership to supply Eden's origin story for Chapter 3.
 - Some NLE quiz items test details only in the video (for example the colour of a shirt). They are dropped here; anything else video-only was not available.

@@ -11,7 +11,7 @@ You will know the five traits Greg looks for in a recruiter hire, the three soft
 
 ## Why it matters at Eden
 
-Eden hires in classes: two to five people starting the same Monday, no more than one class every six to eight weeks. Every seat in a class is weeks of Kev's and Nick's time, and the operations lead's, through Levels 0 to 2. A mis-hire costs that time, the class's momentum and real money. Greg's method makes the interview do the filtering, so the people who arrive on Monday already know what the job is and chose it anyway.
+Eden hires in classes: two to five people starting the same Monday, no more than one class every six to eight weeks. Every seat in a class is weeks of leadership's time and the operations lead's, through Levels 0 to 2. A mis-hire costs that time, the class's momentum and real money. Greg's method makes the interview do the filtering, so the people who arrive on Monday already know what the job is and chose it anyway.
 
 ## Five traits to look for
 
@@ -51,7 +51,7 @@ Greg adds two rules. Interview at least three people for each position and hire 
 
 When your pod members meet a candidate, they are selling Eden whether they mean to or not. Greg's advice is to coach them beforehand. Ask them to talk specifically about the leadership they get, the small unexpected ways the firm recognises people, and above all whether they feel appreciated. If your team cannot say those things honestly, that is a pod problem to fix before the class arrives.
 
-At Eden, a team member who meets a class candidate should be able to explain the arc in a sentence (GPS, 10-5-3-1, Level 2 with Nick and the operations lead, then Wednesday Headhunter Training), describe a normal day with Power Hours, and say what the Friday scorecard is and why it helps. Give them a short, consistent set of questions so every candidate is assessed on the same things.
+At Eden, a team member who meets a class candidate should be able to explain the arc in a sentence (GPS, 10-5-3-1, Level 2 with the trainer and the operations lead, then Wednesday Headhunter Training), describe a normal day with Power Hours, and say what the Friday scorecard is and why it helps. Give them a short, consistent set of questions so every candidate is assessed on the same things.
 
 ## Setting honest expectations
 
@@ -104,14 +104,14 @@ His remedy is training the right thing at the right time. A new hire follows a p
 
 **A candidate asks what they will earn**
 
-> I'll walk you through how the role is paid and how commission works as a process, and Kev will go through the offer itself. What I can tell you is that year one is about building skill and inventory, and the people who do the activity build from there.
+> I'll walk you through how the role is paid and how commission works as a process, and someone from leadership will go through the offer itself. What I can tell you is that year one is about building skill and inventory, and the people who do the activity build from there.
 
 ## The Eden take
 
 - Hire in classes. Run the interview loop for the whole class together so every candidate faces the same questions and exercises.
 - Add an industry background to Greg's favourite profiles. Someone who has done the work earns a candidate's trust fast.
 - Make the Name Gathering exercise match the desk: ten companies in its niche, find the people in one role.
-- Week 0 is with Kev. The pod leader's job in hiring is the phone screen, the team meeting and the exercise, not the offer.
+- Week 0 is with the trainer. The pod leader's job in hiring is the phone screen, the team meeting and the exercise, not the offer.
 - We never ask about household income, partners, children, age, health or religion, and we never record them.
 - Seven Pillars tie-in: Righteousness and Transparency. Tell candidates the truth about the job so the right ones choose it.
 
@@ -130,9 +130,9 @@ His remedy is training the right thing at the right time. A new hire follows a p
 2. Write one question for each of the Big 3 soft skills and one each for emotional intelligence and motivation.
 3. Build a Name Gathering exercise: ten real companies in your desk's niche in your market and the role to find. Time yourself doing it first.
 4. Write a three-line brief for pod members who meet candidates: leadership, recognition, appreciation, the arc in one sentence.
-5. Send the kit to Nick, and to Docket for a legal check on the questions and any assessment.
+5. Send the kit to leadership, and to legal review for a legal check on the questions and any assessment.
 
-**Proof:** The interview kit (job description script, six questions, the timed exercise with your own time, and the team brief), with Nick's sign-off and Docket's note.
+**Proof:** The interview kit (job description script, six questions, the timed exercise with your own time, and the team brief), with leadership's sign-off and the note from legal review.
 
 ## Practice conversation
 
@@ -188,7 +188,7 @@ His remedy is training the right thing at the right time. A new hire follows a p
    - *Answer: B. It mirrors the depth chart and the Name Game, the core of an Eden desk.*
 6. A candidate asks what the top producer at Eden makes. What do you do?
    - A. Give a rough figure to excite them
-   - B. Explain how pay and commission work as a process and leave the offer to Kev
+   - B. Explain how pay and commission work as a process and leave the offer to leadership
    - C. Tell them to ask the top producer
    - D. Show them last year's commission report
    - *Answer: B. Eden never shares anyone's figures; Greg also warns that big numbers set the wrong expectation.*
@@ -205,14 +205,14 @@ His remedy is training the right thing at the right time. A new hire follows a p
 - Have two pod leaders role-play the phone screen in front of the group: one describes the job honestly, the other plays an applicant. Then compare how scary the honest version felt.
 - Run the Name Gathering exercise live on the pod leaders themselves. Ten companies, ten minutes. It recalibrates what you expect from a candidate.
 - Spend five minutes on the never-ask list. Practise the steer-back when a candidate volunteers family details.
-- Connect to Level 0 and the arc: hiring a class means hiring people into GPS week with Kev, not onto a full desk.
+- Connect to Level 0 and the arc: hiring a class means hiring people into GPS week with the trainer, not onto a full desk.
 - Time: 10 minutes on traits and soft skills, 10 on the staged process, 10 on role play, 5 on expectations and the law.
 
-## Flags for Kev, Nick, Docket and counsel
+## Flags for leadership, legal review and counsel
 
-- Legal (Docket and counsel): the interview question set, any written assessment test (validity and disparate-impact risk), and any use of school transcripts must be checked before use.
+- Legal review and counsel: the interview question set, any written assessment test (validity and disparate-impact risk), and any use of school transcripts must be checked before use.
 - Removed from Greg's handout: noting whether a hire is the primary household earner. Eden does not ask or record this.
-- Recruitment ads: Greg's sample ads target bartenders and college athletes and quote first-year earnings. Any Eden ad must be checked by counsel for non-discriminatory wording and for pay-range posting rules (Washington requires a range in postings for Vancouver roles; Idaho rules differ). Kev decides any earnings language.
+- Recruitment ads: Greg's sample ads target bartenders and college athletes and quote first-year earnings. Any Eden ad must be checked by counsel for non-discriminatory wording and for pay-range posting rules (Washington requires a range in postings for Vancouver roles; Idaho rules differ). Leadership decides any earnings language.
 - Mis-hire cost and national billing averages are NLE's 2021 illustrations, not Eden data.
-- Kev decision: whether Eden adopts a formal assessment test for hiring classes, and which one.
-- Offers, pay and start terms are Kev's. Pod leaders do not discuss figures with applicants.
+- Leadership decision: whether Eden adopts a formal assessment test for hiring classes, and which one.
+- Offers, pay and start terms are leadership's. Pod leaders do not discuss figures with applicants.
