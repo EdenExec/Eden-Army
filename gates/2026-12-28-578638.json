@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-28-578638",
+  "subject": "Boise office one-pager: Idaho filing, agent, work comp",
+  "preparer": "docket",
+  "checker": "tally",
+  "status": "open",
+  "items": [
+    {
+      "label": "Idaho foreign registration base filing fee",
+      "claimed": 100,
+      "unit": "usd",
+      "source": "sos.idaho.gov/business-forms, Foreign Business Entities, Foreign Registration Statement, base filing fee; Idaho Code 30-21-214(b)(23)"
+    },
+    {
+      "label": "Paper filing total before any speed add-on",
+      "claimed": 120,
+      "unit": "usd",
+      "source": "sos.idaho.gov/business-forms, Foreign Registration Statement, total for paper"
+    },
+    {
+      "label": "Expedited add-on",
+      "claimed": 40,
+      "unit": "usd",
+      "source": "archive.sos.idaho.gov Foreign Reg Statement PDF, instructions, fee item b"
+    },
+    {
+      "label": "Same-day add-on",
+      "claimed": 100,
+      "unit": "usd",
+      "source": "archive.sos.idaho.gov Foreign Reg Statement PDF, instructions, fee item c"
+    },
+    {
+      "label": "Northwest Registered Agent yearly price",
+      "claimed": 125,
+      "unit": "usd",
+      "source": "northwestregisteredagent.com/llc/idaho/cost, registered agent price per year"
+    },
+    {
+      "label": "Idaho work comp quote, yearly",
+      "claimed": 758,
+      "unit": "usd",
+      "source": "Command Center cockpit Doc 28 Dec 2026 (Drive 1QfRZ7XBUr431THUd1Af5d0V_KqDCfLuh_i0QR8-rVrs); better, Haley's quote itself in Kev's email"
+    },
+    {
+      "label": "Daily penalty, flat alternative",
+      "claimed": 25,
+      "unit": "usd",
+      "source": "Idaho Code 72-319(4)"
+    },
+    {
+      "label": "Daily penalty per employee",
+      "claimed": 2,
+      "unit": "usd",
+      "source": "Idaho Code 72-319(4)"
+    },
+    {
+      "label": "Added award to an uninsured injured worker",
+      "claimed": 10,
+      "unit": "pct",
+      "source": "Idaho Code 72-210"
+    },
+    {
+      "label": "Assumed business name certificate, online",
+      "claimed": 25,
+      "unit": "usd",
+      "source": "sos.idaho.gov/business-forms, Certificate of Assumed Business Name, base filing fee"
+    },
+    {
+      "label": "Days from the Wyoming certificate date to the last usable date stated",
+      "claimed": 90,
+      "unit": "days",
+      "source": "Certificate dated 18 Dec 2026 (Drive 1ckUS6dZ4Pttk7m08WbQymlyqp_3sHoj7); form instructions window; count to 18 Mar 2027"
+    }
+  ],
+  "createdAt": "2026-12-28T17:18:26.060Z"
+}

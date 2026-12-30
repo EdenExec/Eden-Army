@@ -76,7 +76,7 @@ Identify: build the depth chart of every operations director and strong site man
 
 **Eden model answer**
 
-Contingent carries more risk for the recruiter: we invest the full effort and are paid only if the client hires our candidate, often while competing with other firms and the internal team. It fits when the client is testing us, the need is not urgent, or we are in the competitive tier of the pyramid. Retained fits when the role is critical, confidential or hard to fill, and it buys exclusivity, responsiveness and commitment. At Eden we diagnose first: prescription without diagnosis is malpractice. Terms follow Eden's standard; Kev and Nick set exceptions.
+Contingent carries more risk for the recruiter: we invest the full effort and are paid only if the client hires our candidate, often while competing with other firms and the internal team. It fits when the client is testing us, the need is not urgent, or we are in the competitive tier of the pyramid. Retained fits when the role is critical, confidential or hard to fill, and it buys exclusivity, responsiveness and commitment. At Eden we diagnose first: prescription without diagnosis is malpractice. Terms follow Eden's standard; leadership sets exceptions.
 
 **A good answer includes**
 
@@ -501,7 +501,7 @@ Pattern interrupt means not giving the standard 'recruiter from XYZ' answer that
 
 - Cost of the vacancy: what does a key seat (a controller, a plant manager, a top sales rep) sitting empty for 90 days cost them in missed deadlines, overtime and lost business, compared to the fee?
 - Judge by the candidate: "If the person I present isn't worth the fee, don't hire them. You pay nothing on a contingent search unless you do."
-- Structure: talk about the right structure for the risk (contingent, retained, a rolling retainer), always within Eden's standard terms; Kev and Nick set exceptions.
+- Structure: talk about the right structure for the risk (contingent, retained, a rolling retainer), always within Eden's standard terms; leadership sets exceptions.
 
 **A good answer includes**
 
@@ -723,7 +723,7 @@ We ask of you:
 
 **Eden model answer**
 
-Usually contingent on that individual: the candidate already exists, the work to find them is done, and the client takes no risk until they hire. It's an easy way in and a chance to show what we do. Use the win to start a conversation about moving up the pyramid (collaborative or consultative) on the next search. All terms per Eden's standard; Kev and Nick set exceptions.
+Usually contingent on that individual: the candidate already exists, the work to find them is done, and the client takes no risk until they hire. It's an easy way in and a chance to show what we do. Use the win to start a conversation about moving up the pyramid (collaborative or consultative) on the next search. All terms per Eden's standard; leadership sets exceptions.
 
 **A good answer includes**
 
@@ -814,13 +814,13 @@ Usually contingent on that individual: the candidate already exists, the work to
 - Payment timing, in exchange for exclusivity or faster feedback.
 - Structure (contingent, retained, rolling retainer), in exchange for commitment.
 - Multiple-hire terms, in exchange for a set of searches.
-All within Eden's standard terms; Kev and Nick approve exceptions.
+All within Eden's standard terms; leadership approves exceptions.
 
 **A good answer includes**
 
 - Lists tradeable items
 - Pairs each give with a get
-- Notes Kev and Nick approve exceptions
+- Notes leadership approves exceptions
 
 ### 7. Script your answers to: "What if we pay you up front and you can't find anyone?" and "What if we find someone on our own?"
 
@@ -863,7 +863,7 @@ Eden works contingent, retained, and the rolling retainer, and the goal is to mo
 
 **Eden model answer**
 
-The fee is calculated on the compensation set out in Eden's standard terms, usually first-year identifiable compensation: base salary plus guaranteed or identifiable items like a sign-on bonus, a guaranteed bonus or a car allowance. Packages vary by industry: field, operations and sales roles may carry a vehicle allowance or per diem, sales roles carry commission, technology roles often include equity, and finance and healthcare leaders often carry a target bonus. So you need to know exactly what counts before the offer. Check Eden's standard terms; Kev and Nick set exceptions.
+The fee is calculated on the compensation set out in Eden's standard terms, usually first-year identifiable compensation: base salary plus guaranteed or identifiable items like a sign-on bonus, a guaranteed bonus or a car allowance. Packages vary by industry: field, operations and sales roles may carry a vehicle allowance or per diem, sales roles carry commission, technology roles often include equity, and finance and healthcare leaders often carry a target bonus. So you need to know exactly what counts before the offer. Check Eden's standard terms; leadership sets exceptions.
 
 **A good answer includes**
 
@@ -878,14 +878,14 @@ The fee is calculated on the compensation set out in Eden's standard terms, usua
 
 **Eden model answer**
 
-A replacement guarantee means that if the placed candidate leaves or is let go within a set period, we run a replacement search. Know the length in Eden's standard terms, whether it differs for contingent and committed searches, and what voids it (for example, late payment or the client changing the role). Exceptions go to Kev and Nick.
+A replacement guarantee means that if the placed candidate leaves or is let go within a set period, we run a replacement search. Know the length in Eden's standard terms, whether it differs for contingent and committed searches, and what voids it (for example, late payment or the client changing the role). Exceptions go to leadership.
 
 **A good answer includes**
 
 - Defines the guarantee
 - Knows to check length and conditions
 - Notes what can void it
-- Routes exceptions to Kev and Nick
+- Routes exceptions to leadership
 
 ### 4. A client sends you their own fee agreement. What do you do?
 
@@ -893,14 +893,14 @@ A replacement guarantee means that if the placed candidate leaves or is let go w
 
 **Eden model answer**
 
-Don't sign it yourself. Thank them, read it for the key terms (fee basis, guarantee, payment terms, ownership period of candidates, liability and indemnity), and send it to Kev and Nick. Anything legal goes to Docket and counsel. Where possible, offer Eden's standard agreement instead.
+Don't sign it yourself. Thank them, read it for the key terms (fee basis, guarantee, payment terms, ownership period of candidates, liability and indemnity), and send it to leadership. Anything legal goes to legal review and counsel. Where possible, offer Eden's standard agreement instead.
 
 **A good answer includes**
 
 - Does not sign on their own
 - Names key terms to check
-- Escalates to Kev and Nick
-- Legal goes to Docket and counsel
+- Escalates to leadership
+- Legal goes to legal review and counsel
 
 ### 5. Name the critical elements every fee agreement should cover.
 
@@ -1881,13 +1881,13 @@ It shows empathy, shows they're not alone, and gives a real (anonymised) result.
 
 **Eden model answer**
 
-Get them at intake. Background and credit checks need written disclosure and authorisation (FCRA), and some states limit credit checks and criminal history questions. Anything legal: check with Docket and counsel. Tell the candidate early so there are no surprises.
+Get them at intake. Background and credit checks need written disclosure and authorisation (FCRA), and some states limit credit checks and criminal history questions. Anything legal: check with legal review and counsel. Tell the candidate early so there are no surprises.
 
 **A good answer includes**
 
 - Gets them at intake
 - FCRA disclosure
-- Docket and counsel
+- Legal review and counsel
 - No surprises
 
 ## F17 · References that tell you something
@@ -1948,7 +1948,7 @@ Yes: references are often managers and leaders in your market, and reference cal
 
 **Eden model answer**
 
-Get the candidate's permission first. Check dates, roles and results, and ask open-ended questions. Background, criminal and credit checks need written disclosure and authorisation (FCRA). Don't ask a reference about protected topics. Anything legal: Docket and counsel.
+Get the candidate's permission first. Check dates, roles and results, and ask open-ended questions. Background, criminal and credit checks need written disclosure and authorisation (FCRA). Don't ask a reference about protected topics. Anything legal: legal review and counsel.
 
 **A good answer includes**
 
@@ -2222,6 +2222,6 @@ Example: MPs to VPs of operations. Plan: script the opener, role-play it twice w
 - Dropped: the trivia quiz items about the videos (shirt colours, props and so on). They test attention, not skill.
 - Dropped: the two 'biggest takeaway from the video clip' exercises (one in Module 5 and one in Module 10, and Greg's 'Critical Control Points' clip in Module 6). They depend on video content that isn't in the workbook.
 - Dropped or rewritten for ethics: Greg's candidate data sheet includes spouse's name, profession and income, children's names and ages, special needs and birthdays. Module 16's pre-closing section asks about the spouse's job and income and the children's ages, schools and special needs, and its 'Is It' close example asks whether the candidate's husband is on board. None of these appear here. The f11, f12 and f16 exercises use Eden's lines instead: 'What would need to be true at home for a move to work?' and 'Is there anyone else involved in this decision?'
-- Gatekeeper creativity (Kev, 21 Dec): Greg's Pattern Interrupt plays, including 'I'm just calling him back', are kept. The hard lines are no impersonating a real person, client or agency, and no ruse for personal data.
-- Firm-policy questions in Module 8 (agreement mix, fee percentages, guarantees, refunds, client paper) are answered as 'know Eden's standard terms; Kev and Nick set exceptions', with no percentages printed. Reduce to the Ridiculous math in f16 is marked as illustrative.
-- Legal flags: background, credit and criminal checks need FCRA disclosure and authorisation; salary history is not asked where state law bars it; pay-transparency rules can change how a range is shared. Anything legal goes to Docket and counsel.
+- Gatekeeper creativity (Eden rule, 21 Dec): Greg's Pattern Interrupt plays, including 'I'm just calling him back', are kept. The hard lines are no impersonating a real person, client or agency, and no ruse for personal data.
+- Firm-policy questions in Module 8 (agreement mix, fee percentages, guarantees, refunds, client paper) are answered as 'know Eden's standard terms; leadership sets exceptions', with no percentages printed. Reduce to the Ridiculous math in f16 is marked as illustrative.
+- Legal flags: background, credit and criminal checks need FCRA disclosure and authorisation; salary history is not asked where state law bars it; pay-transparency rules can change how a range is shared. Anything legal goes to legal review and counsel.

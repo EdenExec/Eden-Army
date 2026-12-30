@@ -77,3 +77,14 @@ Caution: the Bridger, Nick, Kev and Evan M live desks carry another session's ed
 ## Evan M on his desk (18 Dec 2026)
 
 Kev: Evan M's scorecard opens Thursday evening through Sunday like the others. From 18 Dec his weekly scorecard runs on his desk, not the Round Table: every Thursday open writes `meta/week` and `prefill/<weekOf>` to all seven desks, Evan M's included, and his card compiles from his desk like the rest.
+
+## Leader scorecard (Kev and Nick, 29 Dec 2026)
+
+Page: https://claude.ai/artifact/SJgbbZvue8Ly3f7aJLXZ38 (source `projects/workforce/leader-scorecard/`). Leadership only: every db path is admin read and write, so a recruiter shared in by mistake still reads nothing. Share it only with leaders (Nick, Evan for Vancouver) as Editors. Never share it with a recruiter.
+
+- `lead/<weekOf>__<leaderUid>__<slug>`: one leader's grid for one person (wr[8] Poor to Excellent, cvr[7] core values, score 0 to 100, private note, share flag). Blank means "didn't see enough"; it does not count.
+- `self/<weekOf>`: {slug: self_score}. **Dean writes it at the Sunday close** from each desk's `weeks/<weekOf>.self_score`.
+- `release/<weekOf>__<slug>`: written only when a leader confirms the release dialog: avg, self, gap, form (`short` or `full`), deep (bool), and only the notes the writer marked OK to share.
+- Defaults: gap over 15 = deep dive; gap within 10 with both at 80 or more = short form next week (radical candor plus the commission and revenue report); otherwise the full scorecard.
+
+**Safeguards for the Sunday close (Dean):** copy to the Round Table card and the recruiter's desk only from `release/` docs with `released: true`: the averaged score, next week's form and the shared notes. Never copy `lead/` grids, unshared notes or anything for a person with no release. A `released: false` doc means a leader held it back after releasing; remove what was copied. Next week's short form goes onto the desk only after Kev approves the desk short-form mode (not built yet).

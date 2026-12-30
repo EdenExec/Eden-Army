@@ -108,7 +108,7 @@ Greg's quiz point: **don't avoid red flags** in the client debrief for fear of r
 
 ### Section 3. The continued sell
 
-Greg's reasoning: people want what they can't have. Remind the client there are two sides to this decision, and the candidate isn't a sure bet to **accept** an offer. (Bridger's notes have this section blank.)
+Greg's reasoning: people want what they can't have. Remind the client there are two sides to this decision, and the candidate isn't a sure bet to **accept** an offer. (the earlier notes have this section blank.)
 - "On a scale of 1 to 10, how interested do you think he is? Why?"
 - "Did he say how your role compares with others he's considering?"
 - "In your view, and so I can pass it on, **why** is this the best opportunity for him?"
@@ -161,7 +161,7 @@ Get the timeframe clear so you can set the candidate's expectations honestly.
 - **Same-day debriefs, both sides, booked before the FTI.** It's Execution and Accountability in one habit.
 - **Alignment runs on the must-dos.** The client debrief walks the same list as the cover page, so the submittal, the FTI and the debrief all measure the same thing.
 - **The continued sell is a two-sided check.** Honest about the candidate's interest and options; no invented competing offers, no pressure.
-- **Feedback stays lawful.** If a client's reason for passing touches age, family, health, religion, national origin or any protected trait ("he's a bit old for our pace", "she has young kids"), don't pass it on and don't act on it. Write it down and tell Kev the same day.
+- **Feedback stays lawful.** If a client's reason for passing touches age, family, health, religion, national origin or any protected trait ("he's a bit old for our pace", "she has young kids"), don't pass it on and don't act on it. Write it down and tell your pod leader the same day.
 - **Crelate after every debrief:** notes, CLAMPS update, stage moved (interviewing, references, offer or DQ/decline) and the next step dated. The recap becomes the next candidate's prep.
 - **Releasing well is BD.** The candidate you release with respect today is tomorrow's MPC, referral or hiring authority.
 - **Pillars:** Transparency (honest feedback both ways) and Execution (follow through on every step).
@@ -212,7 +212,7 @@ Get the timeframe clear so you can set the candidate's expectations honestly.
 - **NLE next-steps question "Who else needs to get involved with this decision? Spouse?"** replaced with "Is there anyone else involved in this decision?" Don't prompt with spouse or family.
 - **NLE quiz distractor "invite the candidate and spouse to dinner"** must not appear in Eden material.
 - **"Anything personally that could present a problem"** taught as timing only (milestones, bonus dates, planned trips); don't probe family or health.
-- **Greg's "continued sell" ("people want what they can't have")** is selling language; Eden teaches it as the two-sided check. No implied competing offers. Kev to confirm the name and framing.
-- **Client feedback that touches protected traits:** do not relay or act on it; record it and tell Kev the same day; Docket and counsel if needed.
+- **Greg's "continued sell" ("people want what they can't have")** is selling language; Eden teaches it as the two-sided check. No implied competing offers. Leadership to confirm the name and framing.
+- **Client feedback that touches protected traits:** do not relay or act on it; record it and tell your pod leader the same day; legal review and counsel if needed.
 - **"Educate the candidate why more time is needed... not second runner-up":** stay truthful; never invent a reason for a delay.
-- **Pay discussed in the interview:** if the client asked for current or past pay in a state that bars it, note it and tell Kev.
+- **Pay discussed in the interview:** if the client asked for current or past pay in a state that bars it, note it and tell your pod leader.

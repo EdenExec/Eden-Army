@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-27-a2d290",
+  "subject": "600 SE 101st STR permit and insurance review (Docket brief, 27 Dec 2026)",
+  "preparer": "docket",
+  "checker": "tally",
+  "status": "open",
+  "items": [
+    {
+      "label": "City STR permit fee, 2026",
+      "claimed": 265,
+      "unit": "usd",
+      "source": "VMC Title 20 PDF dated 5 May 2026 (cityofvancouver.us/wp-content/uploads/2026/06/...May-5-2026_linked-headings.pdf), chapter 20.190 fee table, row 'Short-Term Rental'; cross-check City 'Development Review Fees Planning Engineering and Fire 2026' PDF row 30. 2027 table not published as of 27 Dec 2026"
+    },
+    {
+      "label": "City cap on active STR permits",
+      "claimed": 870,
+      "unit": "count",
+      "source": "VMC 20.430.050.A.3.a.iii(C), Total rental limitation, same Title 20 PDF"
+    },
+    {
+      "label": "State minimum primary liability cover, aggregate",
+      "claimed": 1000000,
+      "unit": "usd",
+      "source": "RCW 64.37.050(1), app.leg.wa.gov"
+    },
+    {
+      "label": "Vancouver total lodging tax rate from 1 Jan 2027 (39 or fewer units)",
+      "claimed": 11,
+      "unit": "pct",
+      "source": "DOR Q1 2027 lodging flyer XLSX, dor.wa.gov/sites/default/files/2026-11/Q127_Lodging-flyer.xlsx, row Clark / Vancouver / 39 or fewer units, column 'Total lodging tax rate'"
+    },
+    {
+      "label": "Vancouver combined sales tax rate from 1 Jan 2027",
+      "claimed": 9,
+      "unit": "pct",
+      "source": "DOR notice 'Local sales tax change: City of Vancouver, Local Law Enforcement Programs', dor.wa.gov/sites/default/files/2026-11/Q127_Vancouver_LLEP.pdf, column 'Total sales tax rate'"
+    },
+    {
+      "label": "Vancouver lodging rate change, Q4 2026 to Q1 2027",
+      "claimed": 0.1,
+      "unit": "pct",
+      "source": "Q1 2027 total lodging rate (Q127 flyer) minus Q4 2026 total lodging rate (dor.wa.gov/sites/default/files/2026-08/Q426%20_Lodging-flyer.xlsx), Vancouver 39 or fewer units"
+    },
+    {
+      "label": "City business licence fee 2027, in-City gross over $4,000 to $53,000",
+      "claimed": 54,
+      "unit": "usd",
+      "source": "cityofvancouver.us/business/permits-licenses-and-inspections/business-and-special-licenses/, table 'On January 1, 2027, city fees changed', middle tier, per licence"
+    },
+    {
+      "label": "City business licence 2027 minimum, in-City gross over $53,000",
+      "claimed": 550,
+      "unit": "usd",
+      "source": "Same City page and table, top tier: per-licence fee plus one calculated employee, stated minimum"
+    },
+    {
+      "label": "State business licence opening fee",
+      "claimed": 50,
+      "unit": "usd",
+      "source": "dor.wa.gov/open-business/apply-business-license/variable-business-license-fees, 'Open/reopen a business'"
+    },
+    {
+      "label": "Fees at filing in 2027, low (2026 permit fee carried)",
+      "claimed": 369,
+      "unit": "usd",
+      "source": "Sum: 2026 STR permit fee (item 1) + state opening fee (item 9) + 2027 City licence middle tier (item 7)"
+    },
+    {
+      "label": "Fees at filing in 2027, high (2026 permit fee carried)",
+      "claimed": 865,
+      "unit": "usd",
+      "source": "Sum: 2026 STR permit fee (item 1) + state opening fee (item 9) + 2027 City licence top-tier minimum (item 8)"
+    },
+    {
+      "label": "IRC 280A personal-use floor, days",
+      "claimed": 14,
+      "unit": "days",
+      "source": "26 USC 280A(d)(1)(A), the fixed-day prong of 'greater of'"
+    },
+    {
+      "label": "IRC 280A personal-use share of fair-rental days",
+      "claimed": 10,
+      "unit": "pct",
+      "source": "26 USC 280A(d)(1)(B)"
+    },
+    {
+      "label": "IRC 280A(g) rental-day threshold (rented fewer than this many days: income excluded, no deductions)",
+      "claimed": 15,
+      "unit": "days",
+      "source": "26 USC 280A(g)"
+    },
+    {
+      "label": "RCW 64.37 owner-occupied carve-out, months of owner occupancy per calendar year",
+      "claimed": 6,
+      "unit": "count",
+      "source": "RCW 64.37.010(9)(b)(i)"
+    },
+    {
+      "label": "Uniform WA deed of trust, months... occupancy period after move-in, days to occupy",
+      "claimed": 60,
+      "unit": "days",
+      "source": "Freddie Mac/Fannie Mae Form 3048 (07/2021) Washington Deed of Trust, Section 6 Occupancy, days within which Borrower must occupy"
+    }
+  ],
+  "createdAt": "2026-12-27T03:32:11.509Z",
+  "doc": "employees/docket/briefs/600-se-101st-str-permit-insurance-review.md",
+  "ask": "Kev: yes to the AmFam quote request and the City cap question"
+}

@@ -1,0 +1,11 @@
+{
+  "episode": "foundation-1",
+  "characters": 7807,
+  "rendered_characters": 1112,
+  "model": "eleven_multilingual_v2",
+  "voices": {
+    "GUIDE": "PerZoH0r6nxBZXCoIPpv",
+    "KID": "s3TPKV1kjDlVtZbl4Ksh"
+  },
+  "duration_s": 678.948571
+}

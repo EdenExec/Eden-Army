@@ -174,7 +174,7 @@ function h(t,a){var e=document.createElement(t);if(a)for(var k in a){if(k==='tex
 var SLUG='__SLUG__',NAME='__NAME__';
 var CRO=SLUG==='nick'||SLUG==='kev'; /* Kev, 17 Dec: top-down command center on Nick's and Kev's desks. */ /* Kev, 17 Dec: Nick's revenue folder is company-wide revenue, read from the CRO lens. */
 var PODL={evan:'Vancouver',noah:'Vancouver'}[SLUG]; /* Kev, 18 Dec: Evan's and Noah's leadership sync notes get their own folder. */
-var FOLDERS=[['home','Home']].concat(CRO?[['cc','Command center']]:[]).concat([['sc','Scorecard'],['goals','Goals & Plans'],['edu','Continued Education'],['rev',CRO?'Company revenue':'Revenue & commission'],['pto','PTO']]).concat(PODL?[['notes','Leadership sync']]:[]).concat(CRO?[['rvw','Leadership review']]:[]);
+var FOLDERS=[['home','Home']].concat(CRO?[['cc','Command center']]:[]).concat([['sc','Scorecard'],['goals','Goals & Plans'],['edu','Continued Education'],['rev',CRO?'Company revenue':'Revenue & commission'],['pto','PTO']]).concat(PODL?[['notes','Leadership sync']]:[]).concat(CRO?[['rvw','Leadership review']]:[]).concat(CRO?[['dev','Team development']]:[]);
 var db=null,uid=null,canWrite=false,G={},GP={},GY=String(new Date().getFullYear()+(new Date().getMonth()===11?1:0)),EDU={},LEAD={edu:{},rev:{},pto:{}},CO=null,COP=null,COF=null,COE=null,TEAM={},SUG=[],MODS=[],LVL=null,REV=[],PTO=[],folder='home',gpart=-1,loaded=false,T={};
 var H={owner:false,scState:'Loading…',scHot:false};
 function snap(x){return x&&x.exists!==false?(x.data?x.data():x):null}
@@ -379,6 +379,15 @@ function modBlock(){var w=h('div');w.appendChild(h('p',{class:'note',text:'Add a
   w.appendChild(h('div',{class:'form'},h('div',{class:'two'},h('label',{class:'f'},h('span',{text:'Track'}),tk),h('label',{class:'f'},h('span',{text:'Code'}),cd),h('label',{class:'f'},h('span',{text:'Title'}),tt)),msg,add));
   MODS.forEach(function(m){w.appendChild(h('div',{class:'item'},h('div',null,h('b',{text:m.code+'  '+m.title}),h('small',{text:'Track '+m.track+' · added '+dlabel(m.added)+' by '+m.by})),h('button',{type:'button',class:'btn sm ghost',text:'Remove',onclick:function(){MODS=MODS.filter(function(x){return x.code!==m.code});saveDoc('cur/modules',{list:MODS},'cm');mergeMods();render()}})))});
   return w}
+/* Kev, 29 Dec: a Team development folder on Kev's and Nick's desks: the training path, the playbook, the recruiter hiring pipeline and each person's continued-education journey. */
+var DEV_PATH='https://claude.ai/artifact/RXxC1iTfgbAJuDqkYUz3Qm',DEV_PEOPLE=[["evan", "Evan"], ["noah", "Noah"], ["andrew", "Andrew (Juice)"], ["bridger", "Bridger"], ["evanm", "Evan M."], ["henry", "Henry D."], ["austin", "Austin M."], ["duane", "Duane H."], ["brendan", "Brendan C."], ["riley", "Riley H."], ["sadie", "Sadie K."], ["harrison", "Harrison"]];
+function devLink(href,title,sub){return h('a',{class:'item',href:href,target:'_blank',rel:'noopener',style:'display:block;text-decoration:none;color:inherit'},h('b',{text:title}),h('div',{class:'note',text:sub}))}
+function pageDev(){var s=h('section',null,h('h2',{text:'Team development'}),h('p',{class:'note',text:'Where everyone stands in their development, who is coming in, and how we train. Each link opens in its own page.'}));
+  var top=h('div');[['https://claude.ai/artifact/SJgbbZvue8Ly3f7aJLXZ38','Leader scorecard','Leadership only. Score everyone at once, compare with self scores, and release to a scorecard only when ready.'],[DEV_PATH,'The training path','Every person on the six levels, from Recruiter GPS to Pod leader. Drag to move them; zoom into a level to see each lesson.'],['https://claude.ai/artifact/4Nasro5TiVN8G5Wta6k2jT','Recruiter hiring pipeline','Applicants from the pre-screen, scored and tagged by vertical.'],['https://claude.ai/artifact/AHSp26JqPJ6MRY23DvgZnZ','Hiring punch list','Open seats and next steps for each hire.'],['https://claude.ai/artifact/RZHoGR9daDUYeH1ie3qSoD','Trainer playbook','One page per session: run of show, what to land, the drill and the slide notes.'],['https://claude.ai/artifact/HvndSDZzNnPVMg2TP5Q6WZ#team','Eden University team board','Lessons done, quiz averages and role-plays, per person.']].forEach(function(x){top.appendChild(devLink(x[0],x[1],x[2]))});
+  s.appendChild(det('Open the boards','',true,top));
+  var ppl=h('div');DEV_PEOPLE.forEach(function(p){ppl.appendChild(devLink(DEV_PATH+'#p-'+p[0],p[1],'Continued education journey: level, current lesson and every move'))});
+  s.appendChild(det('Each person\u2019s journey',DEV_PEOPLE.length+' people',false,ppl));
+  return s}
 function pageCC(){var s=h('section',null,h('h2',{text:'Command center'}),h('p',{class:'note',text:'Top down: offices, people and the curriculum. Open a section to work in it.'}));
   s.appendChild(det('Offices this week',COF&&COF.weekLabel?'Week of '+COF.weekLabel:'',true,officeBlock()));
   var D=(CO&&CO.deals)||[],yr=String(new Date().getFullYear());var byO={};D.forEach(function(r){if(r.kind!=='closed'||r.status==='Fell off'||String(r.date||'').slice(0,4)!==yr)return;var o=officeOf(r.slug||'');byO[o]=(byO[o]||0)+credit(r)});
@@ -522,7 +531,7 @@ function nav(){var n=$('folders');n.innerHTML='';FOLDERS.forEach(function(f){n.a
 function render(){nav();badges();var fx=$('fx'),sc=$('fsc');$('doc').textContent=folder==='home'?'Your desk':FOLDERS.filter(function(f){return f[0]===folder})[0][1];
   sc.hidden=folder!=='sc';fx.hidden=folder==='sc';if(folder==='sc')return;fx.innerHTML='';fx.appendChild(h('div',{id:'fxmsg',class:'banner',hidden:'hidden'}));
   if(!loaded&&folder!=='home'){fx.appendChild(h('p',{class:'note',text:'Loading…'}));return}
-  fx.appendChild(folder==='home'?pageHome():folder==='notes'?podNotes():folder==='goals'?pageGoals():folder==='edu'?pageEdu():folder==='cc'?pageCC():folder==='rvw'?pageRvw():folder==='rev'?(CRO?pageCo():pageRev()):(CRO?(function(){var w=h('div');w.appendChild(pageTeamPto());w.appendChild(pagePto());return w})():pagePto()))}
+  fx.appendChild(folder==='home'?pageHome():folder==='notes'?podNotes():folder==='goals'?pageGoals():folder==='edu'?pageEdu():folder==='cc'?pageCC():folder==='rvw'?pageRvw():folder==='dev'?pageDev():folder==='rev'?(CRO?pageCo():pageRev()):(CRO?(function(){var w=h('div');w.appendChild(pageTeamPto());w.appendChild(pagePto());return w})():pagePto()))}
 function go(f){folder=f;gpart=-1;revOpen=null;ptoOpen=false;try{localStorage.setItem('hub-f-'+SLUG,f)}catch(e){}render();window.scrollTo(0,0)}
 async function loadAll(){
   async function one(p){try{return snap(await db.doc(p).get())}catch(e){return null}}

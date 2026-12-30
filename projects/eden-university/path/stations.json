@@ -1,0 +1,441 @@
+{
+"levels": [
+{
+"n": 0,
+"name": "Recruiter GPS",
+"outcome": "Knows where they are going and where they stand today",
+"signoff": "Leadership"
+},
+{
+"n": 1,
+"name": "Vision and 10-5-3-1",
+"outcome": "A written 10-5-3-1 that leadership has read",
+"signoff": "Leadership"
+},
+{
+"n": 2,
+"name": "Operationally excellent",
+"outcome": "Desk live, logging right, scorecard in on time",
+"signoff": "Operations lead"
+},
+{
+"n": 3,
+"name": "Headhunter and niche expert",
+"outcome": "Fills searches in their niche and talks like an insider",
+"signoff": "Operations lead"
+},
+{
+"n": 4,
+"name": "CEO of your desk",
+"outcome": "Owns searches end to end and builds their own book",
+"signoff": "Leadership"
+},
+{
+"n": 5,
+"name": "Pod leader",
+"outcome": "Runs a pod: scorecards, coaching, QC, lead gen",
+"signoff": "Leadership"
+}
+],
+"stations": [
+{
+"id": "c0-1",
+"level": 0,
+"code": "0.1",
+"title": "Where you're going",
+"kind": "chapter"
+},
+{
+"id": "c0-2",
+"level": 0,
+"code": "0.2",
+"title": "Where you are today",
+"kind": "chapter"
+},
+{
+"id": "c0-3",
+"level": 0,
+"code": "0.3",
+"title": "How Eden works",
+"kind": "chapter"
+},
+{
+"id": "c0-4",
+"level": 0,
+"code": "0.4",
+"title": "The Seven Pillars and the six Must-Dos",
+"kind": "chapter"
+},
+{
+"id": "c1-1",
+"level": 1,
+"code": "1.1",
+"title": "Vision",
+"kind": "chapter"
+},
+{
+"id": "c1-2",
+"level": 1,
+"code": "1.2",
+"title": "Your 10-5-3-1 (10-year, 5-year, 3-year and 1-year goals)",
+"kind": "chapter"
+},
+{
+"id": "c1-3",
+"level": 1,
+"code": "1.3",
+"title": "From 1-year goal to this week's numbers",
+"kind": "chapter"
+},
+{
+"id": "c1-4",
+"level": 1,
+"code": "1.4",
+"title": "The weekly rhythm",
+"kind": "chapter"
+},
+{
+"id": "c2-1",
+"level": 2,
+"code": "2.1",
+"title": "Desk live",
+"kind": "chapter"
+},
+{
+"id": "c2-2",
+"level": 2,
+"code": "2.2",
+"title": "Crelate",
+"kind": "chapter"
+},
+{
+"id": "c2-3",
+"level": 2,
+"code": "2.3",
+"title": "Crelate in Claude, read-only",
+"kind": "chapter"
+},
+{
+"id": "c2-4",
+"level": 2,
+"code": "2.4",
+"title": "The Friday scorecard and the 42-box card",
+"kind": "chapter"
+},
+{
+"id": "c2-5",
+"level": 2,
+"code": "2.5",
+"title": "The submittal packet and the client's Must Dos",
+"kind": "chapter"
+},
+{
+"id": "c2-6",
+"level": 2,
+"code": "2.6",
+"title": "Data discipline",
+"kind": "chapter"
+},
+{
+"id": "c2-7",
+"level": 2,
+"code": "2.7",
+"title": "Your daily rhythm and time blocks",
+"kind": "chapter"
+},
+{
+"id": "f02",
+"level": 2,
+"code": "F02",
+"title": "Plan the work, work the plan: from billing goal to Power Hours",
+"kind": "lesson"
+},
+{
+"id": "f20",
+"level": 2,
+"code": "F20",
+"title": "Recruiting and the law: the principles every desk needs",
+"kind": "lesson"
+},
+{
+"id": "e03",
+"level": 2,
+"code": "E03",
+"title": "Plan the week, work the plan: the numbers, the Power Hours and the ranking sheet",
+"kind": "lesson"
+},
+{
+"id": "e04",
+"level": 2,
+"code": "E04",
+"title": "From profile to packet: present a candidate who obviously matches",
+"kind": "lesson"
+},
+{
+"id": "f01",
+"level": 3,
+"code": "F01",
+"title": "How search works at Eden: your niche, the ten steps, the business",
+"kind": "lesson"
+},
+{
+"id": "f03",
+"level": 3,
+"code": "F03",
+"title": "The MP: open with the Four C's, lead with a real MPC",
+"kind": "lesson"
+},
+{
+"id": "f04",
+"level": 3,
+"code": "F04",
+"title": "Getting through: gatekeepers and voicemails",
+"kind": "lesson"
+},
+{
+"id": "f09",
+"level": 3,
+"code": "F09",
+"title": "The RP: open with the Four C's, tell the client's story",
+"kind": "lesson"
+},
+{
+"id": "f10",
+"level": 3,
+"code": "F10",
+"title": "Candidate objections: L.A.C.E.S. on the RP",
+"kind": "lesson"
+},
+{
+"id": "f11",
+"level": 3,
+"code": "F11",
+"title": "Longer, better RPs: gatekeepers, voicemail, name gathering and the deep questions",
+"kind": "lesson"
+},
+{
+"id": "f12",
+"level": 3,
+"code": "F12",
+"title": "The screen: candidate data sheets that decide who we present",
+"kind": "lesson"
+},
+{
+"id": "f13",
+"level": 3,
+"code": "F13",
+"title": "Match, don't sell: from the matching matrix to the PTC call",
+"kind": "lesson"
+},
+{
+"id": "f14",
+"level": 3,
+"code": "F14",
+"title": "Prepping the FTI: both sides ready, no surprises",
+"kind": "lesson"
+},
+{
+"id": "f15",
+"level": 3,
+"code": "F15",
+"title": "The debrief: both sides, same day, nothing left unsaid",
+"kind": "lesson"
+},
+{
+"id": "f16",
+"level": 3,
+"code": "F16",
+"title": "Pre-closing: no surprises at the offer",
+"kind": "lesson"
+},
+{
+"id": "f17",
+"level": 3,
+"code": "F17",
+"title": "References: collect early, verify late",
+"kind": "lesson"
+},
+{
+"id": "f18",
+"level": 3,
+"code": "F18",
+"title": "Offer, lockdown and the first 90 days",
+"kind": "lesson"
+},
+{
+"id": "e01",
+"level": 3,
+"code": "E01",
+"title": "The first RP: three starting points, one honest story",
+"kind": "lesson"
+},
+{
+"id": "e02",
+"level": 3,
+"code": "E02",
+"title": "Attract, don't chase: telling the job's story when good people are scarce",
+"kind": "lesson"
+},
+{
+"id": "e05",
+"level": 3,
+"code": "E05",
+"title": "The FTI, start to finish: commit, prep, interview, debrief",
+"kind": "lesson"
+},
+{
+"id": "e06",
+"level": 3,
+"code": "E06",
+"title": "The qualifying call: match, money and CLAMPS",
+"kind": "lesson"
+},
+{
+"id": "e07",
+"level": 3,
+"code": "E07",
+"title": "Sourcing: competitor maps, Boolean and X-ray",
+"kind": "lesson"
+},
+{
+"id": "e08",
+"level": 3,
+"code": "E08",
+"title": "Closing without pushing: no surprises, confirmed fit",
+"kind": "lesson"
+},
+{
+"id": "e09",
+"level": 3,
+"code": "E09",
+"title": "The final round: prep, debrief, confirm, resign",
+"kind": "lesson"
+},
+{
+"id": "f05",
+"level": 4,
+"code": "F05",
+"title": "Client objections: L.A.C.E.S. and the five you'll hear every week",
+"kind": "lesson"
+},
+{
+"id": "f06",
+"level": 4,
+"code": "F06",
+"title": "Sort, qualify and take the search: the intake that wins it",
+"kind": "lesson"
+},
+{
+"id": "f07",
+"level": 4,
+"code": "F07",
+"title": "Fees: diagnose, recommend, and hold the line on value",
+"kind": "lesson"
+},
+{
+"id": "f08",
+"level": 4,
+"code": "F08",
+"title": "The fee agreement, clause by clause",
+"kind": "lesson"
+},
+{
+"id": "f19",
+"level": 4,
+"code": "F19",
+"title": "Twenty habits for a long career on the desk",
+"kind": "lesson"
+},
+{
+"id": "b01",
+"level": 4,
+"code": "B01",
+"title": "Why we market candidates: MPC or STAR",
+"kind": "lesson"
+},
+{
+"id": "b02",
+"level": 4,
+"code": "B02",
+"title": "Farming Crelate for MPCs",
+"kind": "lesson"
+},
+{
+"id": "b03",
+"level": 4,
+"code": "B03",
+"title": "The MPC discovery conversation",
+"kind": "lesson"
+},
+{
+"id": "b04",
+"level": 4,
+"code": "B04",
+"title": "Target lists, service charges and guarantees for MPCs",
+"kind": "lesson"
+},
+{
+"id": "b05",
+"level": 4,
+"code": "B05",
+"title": "MP sequences: Platinum, Gold, Silver, Bronze",
+"kind": "lesson"
+},
+{
+"id": "b06",
+"level": 4,
+"code": "B06",
+"title": "The Eden Talent Vault newsletter",
+"kind": "lesson"
+},
+{
+"id": "l04",
+"level": 4,
+"code": "L04",
+"title": "Building a cornerstone client base: three BD strategies, a lead-gen engine and engaged terms",
+"kind": "lesson"
+},
+{
+"id": "b07",
+"level": 5,
+"code": "B07",
+"title": "Running the Vault and the farm together: the weekly MPC engine",
+"kind": "lesson"
+},
+{
+"id": "l01",
+"level": 5,
+"code": "L01",
+"title": "From one desk to a pod: the pieces of the work",
+"kind": "lesson"
+},
+{
+"id": "l02",
+"level": 5,
+"code": "L02",
+"title": "Hiring for an Eden class: who to look for and how to interview",
+"kind": "lesson"
+},
+{
+"id": "l03",
+"level": 5,
+"code": "L03",
+"title": "Research that keeps callers calling: market mastery for a pod",
+"kind": "lesson"
+},
+{
+"id": "l05",
+"level": 5,
+"code": "L05",
+"title": "Growing recruiters in a pod: full effort on every search, one skill at a time",
+"kind": "lesson"
+},
+{
+"id": "l06",
+"level": 5,
+"code": "L06",
+"title": "Credit, commission process and appreciation: keeping the pod you built",
+"kind": "lesson"
+}
+]
+}

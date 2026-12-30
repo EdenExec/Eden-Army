@@ -1,6 +1,6 @@
 # Furnishing, turnover, cleaning and local management
 
-The family will be in Florida, so the house must run without them. This playbook turns the house into a guest-ready rental and lines up the people who keep it that way.
+The family lives in Idaho part time and uses the house as a crash pad when in Washington, so the house must run without them, flip cleanly into and out of family stays, and keep a locked owner's closet. This playbook turns the house into a guest-ready rental and lines up the people who keep it that way.
 
 ## Furnishing plan
 
@@ -23,7 +23,7 @@ Compare three ways to run it, with costs as a share of revenue or per turnover:
 |---|---|---|
 | Full-service local property manager | Listing, pricing, guest messages, cleaning, maintenance | A percentage of booking revenue |
 | Co-host plus cleaner | Co-host handles guests and on-site issues; cleaner per turnover | Co-host percentage plus a fee per clean |
-| Self-managed from Florida | Kev or an agent handles messages and pricing; local cleaner and handyman | Fee per clean plus hourly repairs |
+| Self-managed from Idaho | Kev or an agent handles messages and pricing; local cleaner and handyman | Fee per clean plus hourly repairs |
 
 For each candidate company or person: name, service area, what is included, fees as published or UNVERIFIED, reviews, licence and insurance, contract term and exit. You research from public pages only. Asking for a quote or proposal is a `send_message` QC item with the exact text. Their agreements go to Docket before Kev signs.
 

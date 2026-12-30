@@ -365,10 +365,10 @@ Every name you add makes the next JO faster. That is how you become the niche ex
 
 ## Flags
 
-- Pay transparency: Washington and several other states require a pay range in job postings. Before Eden posts any role, check with Docket and counsel on who must include what.
-- Greg's sample emails open with 'an exclusive search just awarded our firm'. Eden may say exclusive or retained only when true. Kev and Nick to confirm the wording standard.
+- Pay transparency: Washington and several other states require a pay range in job postings. Before Eden posts any role, check with legal review and counsel on who must include what.
+- Greg's sample emails open with 'an exclusive search just awarded our firm'. Eden may say exclusive or retained only when true. Leadership to confirm the wording standard.
 - Naming the client in emails and postings: confirm with each client whether we may name them. The default should be confidential.
-- Email blasts to the database: confirm opt-out and commercial email rules (CAN-SPAM, and Canada's CASL for any Canadian contacts) with Docket and counsel.
-- Greg's job board list (CareerBuilder, Monster, Craigslist and others) is dated. Kev and Nick to decide which boards, if any, Eden uses, and whether paid resume databases are worth the spend given the digital rentals stance.
+- Email blasts to the database: confirm opt-out and commercial email rules (CAN-SPAM, and Canada's CASL for any Canadian contacts) with legal review and counsel.
+- Greg's job board list (CareerBuilder, Monster, Craigslist and others) is dated. Leadership to decide which boards, if any, Eden uses, and whether paid resume databases are worth the spend given the digital rentals stance.
 - The boss's-alma-mater search is one lane among many. It must never become a filter that screens people out by background.
 - ReferenceUSA is replaced in this lesson by ZoomInfo and industry lists. Confirm that matches Eden's current tool stack.

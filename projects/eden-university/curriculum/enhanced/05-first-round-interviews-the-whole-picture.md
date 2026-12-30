@@ -377,7 +377,7 @@ A prepared hiring authority runs a better FTI, and a fast debrief keeps a good c
 ## Flags
 
 - Family question: Greg asks "how do your friends and family feel about this opportunity?" and treats no conversation at home as a red flag. Eden replaces it with its two approved questions about the decision. Trainer to confirm the wording on the scheduling call.
-- Salary history: Greg coaches candidates to answer current-compensation questions "honestly and accurately". Several states (Washington and Oregon among them) bar employers from asking salary history. This lesson coaches the expectation for this role and the right to decline current pay. Confirm the state list with Docket and counsel.
+- Salary history: Greg coaches candidates to answer current-compensation questions "honestly and accurately". Several states (Washington and Oregon among them) bar employers from asking salary history. This lesson coaches the expectation for this role and the right to decline current pay. Confirm the state list with legal review and counsel.
 - Video prep: Greg's original includes gendered appearance tips (makeup, skirts). Rewritten as neutral guidance.
 - Recording interviews or prep calls: not in Greg's handout, but if anyone records a prep call or a client debrief, check that state's consent rules first.
-- Client-side FTI prep and the 48-hour feedback ask are Eden additions, not Greg's. Kev or Nick to confirm the feedback standard.
+- Client-side FTI prep and the 48-hour feedback ask are Eden additions, not Greg's. Leadership to confirm the feedback standard.

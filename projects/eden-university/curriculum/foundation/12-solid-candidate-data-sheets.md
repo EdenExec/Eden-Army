@@ -32,7 +32,7 @@ Add the mole offer from Module 11: pay data before a review, resume critique, th
 
 ## 2. The condensed data sheet: Greg's Five R's
 
-Use the condensed data sheet when the candidate is **locked in for an extended time** and can't leave before then: a controller who won't leave until the company's system conversion goes live next year, or a software engineer with a retention bonus vesting in eight months. It takes five minutes and keeps them on file for future searches. (Bridger's notes have four R's; the NLE source has five.)
+Use the condensed data sheet when the candidate is **locked in for an extended time** and can't leave before then: a controller who won't leave until the company's system conversion goes live next year, or a software engineer with a retention bonus vesting in eight months. It takes five minutes and keeps them on file for future searches. (the earlier notes have four R's; the NLE source has five.)
 
 1. **Responsibilities.** "What are your main responsibilities? Walk me through a day." Add the specifics of their industry: the size and scope of what they run (budget, revenue, headcount, sites, systems).
 2. **Relocation.** "Where would you be motivated to move? What ties do you have there? Where would you consider? Where would you never go?"
@@ -71,7 +71,7 @@ Put the big rocks first: before you spend 15 minutes on lease terms, find out wh
 **Segment 3. Compensation** · *Principle 3: Stay engaging and conversational.*
 Greg's list is long: base, raises, bonus and how it's calculated, commissions, vehicle and allowances (car, phone, laptop, travel), profit sharing and retirement, stock or ownership, 401(k) match, money owed if they resign early (sign-on or relocation clawbacks, tuition repayment), health, vision and dental, continuing education, expense account, PTO and whether it rolls over, other perks, and what they expect to move.
 His two cautions: never assume any piece of a package is "standard", and know your form well enough that you stay the prepared professional instead of reading a list.
-**Eden line:** the purpose is to understand **what a move must replace and what they expect**, not to record their pay history. Ask about structure and what they'd leave on the table, and get their **expectation** for this role. Do not ask for current salary, last raise, W-2 or prior pay where state law bars it (Washington, Oregon, California and a growing list of others). Where it is legal, a candidate may volunteer it; the submittal still carries only their stated expectation. When in doubt, check with Docket and counsel.
+**Eden line:** the purpose is to understand **what a move must replace and what they expect**, not to record their pay history. Ask about structure and what they'd leave on the table, and get their **expectation** for this role. Do not ask for current salary, last raise, W-2 or prior pay where state law bars it (Washington, Oregon, California and a growing list of others). Where it is legal, a candidate may volunteer it; the submittal still carries only their stated expectation. When in doubt, check with legal review and counsel.
 
 **Segment 4. Roles and responsibilities** · *Principle 4: Ask open-ended, story questions. Principle 5: If you don't know, ask.*
 Current and past companies, titles, dates and who they reported to; why they left each and why they joined the current one; main duties and how they're measured; initiatives for the year; next step and what's limiting advancement; technical skills (ERP and CRM systems, coding languages, clinical systems, lean manufacturing).
@@ -170,7 +170,7 @@ What you expect from the candidate:
 - **No family profiling.** Eden doesn't collect spouse, children, birthdays, age, religion, health or pregnancy. The open questions ("anyone else involved in this decision?", "what would need to be true at home?") give you what you need for relocation and timing.
 - **Work authorisation:** ask only "Are you authorised to work in the US for any employer?" and "Will you need sponsorship now or later?" Never ask about citizenship or national origin.
 - **Crelate is the data sheet.** Fields complete, stage moved (dog pound, go/no-go, gatekeeper, pending PTC), CLAMPS scored. If it isn't in Crelate, it didn't happen.
-- **Red flags go to the owner recruiter and Kev,** the same way an unmet must-do does. Never stretch a candidate to fit.
+- **Red flags go to the owner recruiter and your pod leader,** the same way an unmet must-do does. Never stretch a candidate to fit.
 - **Pillars:** Transparency ("I'd rather turn you down than let you down") and Execution (prepared, organised, follow-through on what you promised).
 
 ## Pitfalls
@@ -194,7 +194,7 @@ What you expect from the candidate:
 4. In Crelate, complete the record, score CLAMPS, set the stage, and write three quantified proof statements and any red flags with your follow-up questions.
 5. Set mutual expectations out loud before you hang up.
 
-**Proof:** both Crelate records, reviewed by Nick (recruiters) or Bridger (interns): three quantified statements that could be cover-page bullets, red flags with the questions you asked, the salary expectation field filled and no pay-history field, and nothing on spouse, children or age.
+**Proof:** both Crelate records, reviewed by your pod leader (recruiters) or the intern lead (interns): three quantified statements that could be cover-page bullets, red flags with the questions you asked, the salary expectation field filled and no pay-history field, and nothing on spouse, children or age.
 
 ## Trainer notes
 
@@ -223,7 +223,7 @@ What you expect from the candidate:
 
 - **NLE personal-information section:** spouse's name, profession and income; children's names, ages and interests; special needs; birthday. Not collected at Eden (marital and family status, disability, age risk). Do not teach.
 - **NLE relocation section:** spouse's hometown, where parents and children live, public or private schools, home value, equity and mortgage rate, state income tax. Replaced with Eden's open questions. Own or rent and lease timing are kept for relocation planning.
-- **NLE compensation section:** current base, last and next raise, previous year's W-2, 401(k) loans. Salary history is barred in Washington (Eden's Vancouver office), Oregon, California and other states, and may apply to recruiters acting for employers. Eden teaches structure and expectation only. Docket and counsel to set the multi-state rule.
+- **NLE compensation section:** current base, last and next raise, previous year's W-2, 401(k) loans. Salary history is barred in Washington (Eden's Vancouver office), Oregon, California and other states, and may apply to recruiters acting for employers. Eden teaches structure and expectation only. Legal review and counsel to set the multi-state rule.
 - **NLE timeframe section:** "Have you talked with your spouse or children about a move?" replaced with "Is there anyone else involved in this decision?"
 - **NLE mutual expectations:** "help you with family issues or special needs" and "share all family issues related to your candidacy" replaced with "tell me anything that affects your timing or ability to start". "Available to interview during normal business hours" softened; "commit to not taking a counteroffer" taught as "talk to me before deciding", tied to the lockdown call.
 - **Work visas and employment eligibility:** ask only authorisation and sponsorship need; no citizenship or national-origin questions. Confirm wording with counsel.

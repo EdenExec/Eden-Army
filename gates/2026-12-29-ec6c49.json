@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-29-ec6c49",
+  "subject": "Eden Staffing legal 06: drug testing, insurance and call recording statutory figures",
+  "preparer": "docket",
+  "checker": "tally",
+  "status": "open",
+  "items": [
+    {
+      "label": "Florida new-program notice period before testing",
+      "claimed": 60,
+      "unit": "days",
+      "source": "flsenate.gov 2026 Fla. Stat. 440.102(3)(b): days between the one-time notice to employees and the start of testing"
+    },
+    {
+      "label": "Florida window to contest a positive",
+      "claimed": 5,
+      "unit": "days",
+      "source": "Fla. Stat. 440.102(3)(a)8, 2026: working days to contest or explain a confirmed positive to the MRO"
+    },
+    {
+      "label": "Idaho window to request a retest",
+      "claimed": 7,
+      "unit": "days",
+      "source": "Idaho Code 72-1706(2): working days from first confirmed positive notification"
+    },
+    {
+      "label": "Florida civil recording damages per day",
+      "claimed": 100,
+      "unit": "usd",
+      "source": "Fla. Stat. 934.10(1)(b), 2026: liquidated damages daily rate"
+    },
+    {
+      "label": "Florida civil recording damages alternative amount",
+      "claimed": 1000,
+      "unit": "usd",
+      "source": "Fla. Stat. 934.10(1)(b), 2026: the alternative lump sum"
+    },
+    {
+      "label": "Idaho recording maximum prison term, years",
+      "claimed": 5,
+      "unit": "count",
+      "source": "Idaho Code 18-6702(1): maximum term in years"
+    },
+    {
+      "label": "Idaho recording maximum fine",
+      "claimed": 5000,
+      "unit": "usd",
+      "source": "Idaho Code 18-6702(1): maximum fine"
+    },
+    {
+      "label": "CloudTalk Starter recording retention, months",
+      "claimed": 1,
+      "unit": "count",
+      "source": "help.cloudtalk.io article 2144945, Starter plan retention in months"
+    }
+  ],
+  "createdAt": "2026-12-29T22:22:46.657Z"
+}

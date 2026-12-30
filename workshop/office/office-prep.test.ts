@@ -5,7 +5,7 @@ import { existsSync, mkdtempSync, mkdirSync, readFileSync, writeFileSync } from 
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-import { pullBoard, toolPublished } from "./office-prep.ts";
+import { olderThanLive, pullBoard, toolPublished } from "./office-prep.ts";
 
 const prep = (...args: string[]) => execFileSync(process.execPath, ["workshop/office/office-prep.ts", ...args], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
 function dump(): string {
@@ -139,5 +139,33 @@ describe("tool page dates from the artifact list", () => {
     writeFileSync(join(d, "artifacts.txt"), "- (mine) Runway — https://claude.ai/artifact/LL1hw8T3s9Bqk8tJchv8Xv — updated 2026-11-15\n");
     prep("in", d, v);
     assert.equal((JSON.parse(readFileSync(join(d, "published.json"), "utf8")) as Record<string, string>).runway, "2026-11-15T00:00:00.000Z");
+  });
+});
+
+describe("a failed pull never moves a bench back in time", () => {
+  const w = (collection: string, doc_id: string, asOf?: string) => ({ op: "set", collection, doc_id, data: { asOf } });
+  const live = { asOf: "2026-12-28T02:46:19.482Z" }, old = "2026-12-17T18:49:11.416Z", now = "2026-12-28T04:20:23.758Z";
+  test("older fallback data is held; newer, equal and undated writes go through", () => {
+    assert.equal(olderThanLive(w("benches", "recruiting", old), live), true);
+    assert.equal(olderThanLive(w("meta", "crelate", old), live), true);
+    assert.equal(olderThanLive(w("benches", "recruiting", now), live), false);
+    assert.equal(olderThanLive(w("benches", "client", old), { asOf: old }), false);
+    assert.equal(olderThanLive(w("benches", "recruiting", old), undefined), false);
+    assert.equal(olderThanLive(w("benches", "recruiting"), live), false);
+    assert.equal(olderThanLive(w("agents", "dean", old), live), false);
+  });
+  test("a source that aged past its window still goes through; an older source is held", () => {
+    const src = "2026-12-28T14:49:30.000Z", shown = { asOf: "2026-12-29T14:49:17.608Z", sourceAsOf: src };
+    const aged = (sourceAsOf: string) => ({ op: "set", collection: "benches", doc_id: "projects", data: { asOf: sourceAsOf, sourceAsOf } });
+    assert.equal(olderThanLive(aged(src), shown), false);
+    assert.equal(olderThanLive(aged(old), shown), true);
+  });
+  test("run through `out`: the older bench is dropped and the newer one is kept", () => {
+    const d = dump(), outbox = mkdtempSync(join(tmpdir(), "outbox-")), dest = mkdtempSync(join(tmpdir(), "dest-"));
+    mkdirSync(join(d, "benches"));
+    writeFileSync(join(d, "existing.json"), JSON.stringify({ "benches/recruiting": { version: 3, data: live }, "benches/university": { version: 4, data: live } }));
+    writeFileSync(join(outbox, "batch-1.json"), JSON.stringify({ writes: [{ ...w("benches", "recruiting", old), if_version: 3 }, { ...w("benches", "university", now), if_version: 4 }] }));
+    prep("out", outbox, d, dest);
+    assert.deepEqual((JSON.parse(readFileSync(join(dest, "writes.json"), "utf8")) as { doc_id: string }[]).map((x) => x.doc_id), ["university"]);
   });
 });

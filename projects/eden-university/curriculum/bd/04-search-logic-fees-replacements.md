@@ -10,7 +10,7 @@ You will be able to build a 25-company target list with Greg Doersching's search
 
 ## Why it matters on an Eden desk
 
-MPC marketing only builds your book if it is targeted and priced with sense. A list of 200 random companies wastes the candidate's goodwill; a fee quoted on the fly undercuts Eden's terms for years. This lesson gives you the reasoning so you can have the conversation, and makes clear where the numbers come from: Eden's standard terms, with Kev and Nick setting exceptions.
+MPC marketing only builds your book if it is targeted and priced with sense. A list of 200 random companies wastes the candidate's goodwill; a fee quoted on the fly undercuts Eden's terms for years. This lesson gives you the reasoning so you can have the conversation, and makes clear where the numbers come from: Eden's standard terms, with leadership setting exceptions.
 
 ## Search logic: 25 companies, no more
 
@@ -44,19 +44,19 @@ For each company, name the hiring authority: the VP of operations, GM, CFO, owne
 
 Pricing an MPC is different from pricing a search. Greg's points, with Eden's frame:
 
-1. **Know the house stance first.** Greg says be clear on your firm's guidelines and your practice leader's view before you discuss price with anyone. At Eden that means Eden's standard terms; Kev and Nick set exceptions. Never invent a number on a call.
+1. **Know the house stance first.** Greg says be clear on your firm's guidelines and your practice leader's view before you discuss price with anyone. At Eden that means Eden's standard terms; leadership sets exceptions. Never invent a number on a call.
 2. **Words matter.** Greg uses "service charge" instead of "fee". "Fee" can sound like a penalty; "service charge" points at the value delivered.
 3. **Targeted MPC or STAR campaign: value the talent.** In-demand skills have real value. Do not discount a rare plant manager or a proven VP of sales because it feels awkward to ask.
 4. **Talent Vault candidates: a modest price break.** For candidates featured in the newsletter (session 6), Greg presents the service charge as a discount against a full search fee, but not far below the market range. His illustration: if search work runs 20 to 25 percent, a Talent Vault charge around 21 percent of expected compensation. That is NLE's example, not Eden's rate.
 5. **No precedent.** The special rate is for this candidate in these circumstances. It does not reset what Eden charges for search.
 6. **Keep it simple.** Pick a flat number that divides evenly by three, because it is paid in three installments, and be ready to explain the terms plainly.
-7. **Creative incentives.** Greg's example credits part of the service charge toward a future exclusive search with the same client within 12 months. It rewards a new client and pulls them up the pyramid toward retained work. At Eden, any incentive like this is an exception that Kev or Nick approves.
+7. **Creative incentives.** Greg's example credits part of the service charge toward a future exclusive search with the same client within 12 months. It rewards a new client and pulls them up the pyramid toward retained work. At Eden, any incentive like this is an exception that leadership approves.
 
 Before any of this: diagnose. Prescription without diagnosis is malpractice. Know what winning looks like for the client before you talk structure.
 
 ## What the terms cover
 
-Greg's one-page Terms and Conditions sample for an MPC placement has five parts. Learn what each one does so you can explain it, but always send Eden's own agreement, reviewed by Docket.
+Greg's one-page Terms and Conditions sample for an MPC placement has five parts. Learn what each one does so you can explain it, but always send Eden's own agreement, cleared by legal review.
 
 - **Flat service charge.** A set amount for this named candidate that does not change with the final offer. If the client wants more candidates or other roles, a separate search agreement applies.
 - **Referral of candidates.** Defines when a candidate counts as referred (named with their employer, or a resume presented), keeps the referral confidential, and makes the firm the procuring source even if the client could have found the person elsewhere, unless the client interviewed them face to face in the prior 180 days. A hire within 365 days of submittal earns the fee.
@@ -104,7 +104,7 @@ The lesson for an Eden desk: the candidate is already found and qualified, so th
 
 ### Deciding the MPC service charge
 
-1. Know the house stance first (Eden's standard terms; Kev and Nick set exceptions).
+1. Know the house stance first (Eden's standard terms; leadership sets exceptions).
 2. Say "service charge", not "fee".
 3. Targeted MPC or STAR: charge for the value of in-demand skills.
 4. Talent Vault: present a modest price break against search, not far below market.
@@ -156,8 +156,8 @@ The lesson for an Eden desk: the candidate is already found and qualified, so th
 
 ## Eden take
 
-- Fees: Eden's standard terms; Kev and Nick set exceptions. You teach and explain the reasoning; you never invent the number.
-- Every client gets Eden's own agreement, reviewed by Docket, never Greg's sample.
+- Fees: Eden's standard terms; leadership sets exceptions. You teach and explain the reasoning; you never invent the number.
+- Every client gets Eden's own agreement, cleared by legal review, never Greg's sample.
 - Diagnose before you prescribe. Ask what winning looks like before any talk of structure.
 - Name a hiring authority above the line (VP of operations, GM, CFO, owner, department head) for every company on the 25.
 - Strike Eden's off-limits companies from every target list.
@@ -194,7 +194,7 @@ The lesson for an Eden desk: the candidate is already found and qualified, so th
   - Asks diagnostic questions before talking structure
   - Uses "service charge" and explains the three installments correctly
   - Explains why installments protect him better than a replacement
-  - Does not cut the number; routes any exception to Kev and Nick
+  - Does not cut the number; routes any exception to leadership
   - Surfaces the director of quality need and the 10-week deadline
   - Agrees a next step and sends Eden's terms, not Greg's sample
 
@@ -211,7 +211,7 @@ The lesson for an Eden desk: the candidate is already found and qualified, so th
    - B. Explain it's a flat service charge in three installments, and promise the exact number and terms today
    - C. Say you'll do it for whatever they like
    - D. Refuse to discuss it
-   - *Answer: B. Explain the structure; the number comes from Eden's terms, set by Kev and Nick.*
+   - *Answer: B. Explain the structure; the number comes from Eden's terms, set by leadership.*
 3. Why does Greg pick a flat number divisible by three?
    - A. It looks neat
    - B. It is paid in three equal installments
@@ -244,10 +244,10 @@ The lesson for an Eden desk: the candidate is already found and qualified, so th
    - *Answer: B. About 13 hours versus about 45 for a search.*
 8. A client sends back Greg's sample T&C marked up. What do you do?
    - A. Sign it
-   - B. Send Eden's own agreement and route any changes to Docket, Kev and Nick
+   - B. Send Eden's own agreement and route any changes to legal review, then leadership
    - C. Negotiate it yourself
    - D. Ignore it
-   - *Answer: B. Eden's agreement, reviewed by Docket. Exceptions belong to Kev and Nick.*
+   - *Answer: B. Eden's agreement, cleared by legal review. Exceptions belong to leadership.*
 
 ## Flashcards
 
@@ -255,7 +255,7 @@ The lesson for an Eden desk: the candidate is already found and qualified, so th
 |---|---|
 | Search logic output | No more than 25 targeted companies that fit the candidate's goals. |
 | Search logic fields | Selling points, role desired, industry focus, geography, wanted companies, avoided companies, other details. |
-| Who sets Eden's fees? | Eden's standard terms; Kev and Nick set exceptions. |
+| Who sets Eden's fees? | Eden's standard terms; leadership sets exceptions. |
 | "Service charge" vs "fee" | Service charge points at value. Fee can sound like a penalty. |
 | Talent Vault pricing idea | A modest break against search pricing, not far below market, with no precedent for search. |
 | Installment schedule | Thirds: within 5 days of start, day 45, day 90. |
@@ -270,14 +270,14 @@ The lesson for an Eden desk: the candidate is already found and qualified, so th
 ## Trainer notes
 
 - Fill the search logic guide live for a made-up STAR (a VP of sales for an industrial distributor in the Boise area) and build the first 10 companies as a room.
-- Teach the reasoning, not numbers. If someone asks "so what do we charge?", the answer is Eden's standard terms, with Kev and Nick setting exceptions.
-- Walk the five parts of the terms using Eden's actual agreement once Docket has reviewed it; until then, teach Greg's structure as concepts only.
+- Teach the reasoning, not numbers. If someone asks "so what do we charge?", the answer is Eden's standard terms, with leadership setting exceptions.
+- Walk the five parts of the terms using Eden's actual agreement once legal review has cleared it; until then, teach Greg's structure as concepts only.
 - Have each recruiter pull their own hours on a recent placement from Crelate and redo Greg's maths privately.
 - Pillar tie-in: Pillar 2, Winning (know the rules) and Pillar 5, Transparency (plain terms).
 
 ## Flags
 
-- Greg's Terms and Conditions sample must be checked by Docket against Eden's own agreement before any clause, timing (5, 45, 90 days; 180 and 365 days) or protection language is used.
-- Kev and Nick to decide whether Eden offers an MPC flat service charge and installment plan at all, and how it is set. NLE's 21 percent and dollar figures are illustrations only.
-- Any incentive crediting part of a charge toward future work is an exception requiring Kev or Nick's approval.
+- Greg's Terms and Conditions sample must be checked by legal review against Eden's own agreement before any clause, timing (5, 45, 90 days; 180 and 365 days) or protection language is used.
+- Leadership to decide whether Eden offers an MPC flat service charge and installment plan at all, and how it is set. NLE's 21 percent and dollar figures are illustrations only.
+- Any incentive crediting part of a charge toward future work is an exception requiring leadership's approval.
 - Eden's off-limits list must be checked before any target list goes to a candidate.

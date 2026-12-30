@@ -16,12 +16,12 @@
     "5.3"
   ],
   "minutes": 40,
-  "summary": "You will be able to set up research for a pod so that callers spend their hours on RPs and MPs: what a researcher does, how to build competitor-ladder lists, how to organise Crelate into verified market lists, and how to write an attraction-based posting. You will also know how to direct research support, whether it is a person, an intern or Scout.",
+  "summary": "You will be able to set up research for a pod so that callers spend their hours on RPs and MPs: what a researcher does, how to build competitor-ladder lists, how to organise Crelate into verified market lists, and how to write an attraction-based posting. You will also know how to direct research support, whether it is a person, an intern or the research team.",
   "why": "Must-Do 3 says chop tomorrow's wood today. A pod only hits 20 RPs a day per recruiter if the names are ready before the morning starts. Greg's session is about turning research from something every recruiter does badly at 8am into a system the pod runs well. Done right, a new JO turns into a warm list of verified people in thirty minutes instead of a day of LinkedIn scrolling.",
   "sections": [
     {
       "h": "What a researcher is for",
-      "body": "Greg's researcher does all the admin work plus building call lists, managing job postings, sending targeted emails and InMails, and above all managing the database. His summary: everything that keeps you off the phone. The amount of data has become overwhelming, and the people who are supposed to be on the phone end up on the computer.\n\nHis job description for the role has six goals:\n\n- Master finding information online, specific to the firm's niche.\n- Grow the network of sources recruiters use to follow trends in their market.\n- Grow the database with people in the niche.\n- Strengthen the recruiting plan for specific searches.\n- Coordinate all online search efforts for the office.\n- Keep the people who are supposed to be on the phone off the computer and on the phone.\n\nAt Eden, research is a shared service before it is a seat: Scout builds lists and market maps, intern-ops helps with data and the Lead Log, and Claude workflows (4.7) save time on packets and postings. The pod leader directs it."
+      "body": "Greg's researcher does all the admin work plus building call lists, managing job postings, sending targeted emails and InMails, and above all managing the database. His summary: everything that keeps you off the phone. The amount of data has become overwhelming, and the people who are supposed to be on the phone end up on the computer.\n\nHis job description for the role has six goals:\n\n- Master finding information online, specific to the firm's niche.\n- Grow the network of sources recruiters use to follow trends in their market.\n- Grow the database with people in the niche.\n- Strengthen the recruiting plan for specific searches.\n- Coordinate all online search efforts for the office.\n- Keep the people who are supposed to be on the phone off the computer and on the phone.\n\nAt Eden, research is a shared service before it is a seat: the research team builds lists and market maps, intern-ops helps with data and the Lead Log, and Claude workflows (4.7) save time on packets and postings. The pod leader directs it."
     },
     {
       "h": "The immersion project and the market map",
@@ -41,7 +41,7 @@
     },
     {
       "h": "Interns, offshore help, and directing the work",
-      "body": "Greg covers two other sources of research help. Offshore support can work while you sleep and often has a high return, but you do not really know how much time you are getting, there can be language barriers, and you still have to train them. Interns are fast online, are graded by you, and can become future employees; Greg rotates interns by semester so there is always one in seat.\n\nHis closing rules for anyone directing research:\n\n- Researchers do not belong on the phone.\n- Give them structure and guidance, then let them do the work.\n- Do not second-guess the work. If a name is on the list, make the call.\n\nAt Eden, the last rule matters most. When Scout or an intern builds a list against the competitor ladder, the recruiter calls it. Arguing with the list is how a pod ends up back on LinkedIn at 9am."
+      "body": "Greg covers two other sources of research help. Offshore support can work while you sleep and often has a high return, but you do not really know how much time you are getting, there can be language barriers, and you still have to train them. Interns are fast online, are graded by you, and can become future employees; Greg rotates interns by semester so there is always one in seat.\n\nHis closing rules for anyone directing research:\n\n- Researchers do not belong on the phone.\n- Give them structure and guidance, then let them do the work.\n- Do not second-guess the work. If a name is on the list, make the call.\n\nAt Eden, the last rule matters most. When the research team or an intern builds a list against the competitor ladder, the recruiter calls it. Arguing with the list is how a pod ends up back on LinkedIn at 9am."
     }
   ],
   "frameworks": [
@@ -96,9 +96,9 @@
     }
   ],
   "eden_take": [
-    "Research at Eden is a shared service first: Scout, intern-ops, the Lead Log and Claude workflows. A dedicated seat is Kev's call.",
+    "Research at Eden is a shared service first: the research team, intern-ops, the Lead Log and Claude workflows. A dedicated seat is leadership's call.",
     "The competitor ladder is the depth chart. No RPs on a new JO until the ladder is in Crelate.",
-    "Verified and Diamond lists map to Crelate Buckets and tags. Nick sets the naming standard so every pod uses the same lists.",
+    "Verified and Diamond lists map to Crelate Buckets and tags. Leadership sets the naming standard so every pod uses the same lists.",
     "Greg's tracking of companies and placed candidates on the move is the news sweep, and it feeds flip marketing.",
     "Postings lead with appreciation and leadership, and use a Background Profile written from the must-dos.",
     "Seven Pillars tie-in: Execution means prepared and organised. Research is how a pod is prepared before 8am."
@@ -263,15 +263,15 @@
       "Holds Greg's line: if they are on the list, make the call",
       "Agrees a specific RP target from the list for today, on track by noon",
       "Gets the unlogged calls into Crelate",
-      "Sets up a way for list feedback to go to research (Scout or intern-ops)",
+      "Sets up a way for list feedback to go to research (the research team or intern-ops)",
       "Stays on work: no personal questions"
     ]
   },
   "flags": [
-    "Legal (Docket and counsel): Greg's mass-texting of Diamond candidates. Texting needs a consent check under the TCPA and state rules before Eden does it.",
+    "Legal review and counsel: Greg's mass-texting of Diamond candidates. Texting needs a consent check under the TCPA and state rules before Eden does it.",
     "Legal: job postings for Washington roles must carry a pay range under Washington law; check Idaho and Oregon rules too. Counsel confirms posting templates.",
-    "Data: any offshore support or intern access to Crelate needs a data-access decision (what they can see, candidate privacy, discreet clients). Kev and Nick decide; ties to chapter 2.6.",
+    "Data: any offshore support or intern access to Crelate needs a data-access decision (what they can see, candidate privacy, discreet clients). Leadership decides; ties to chapter 2.6.",
     "Interns from high school work-study programmes (in Greg's handout) raise youth-employment rules; check with counsel before Eden uses them.",
-    "Kev and Nick decision: the Crelate naming standard for verified and Diamond lists across pods."
+    "Leadership decision: the Crelate naming standard for verified and Diamond lists across pods."
   ]
 }

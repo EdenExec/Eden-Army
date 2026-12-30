@@ -10,6 +10,9 @@ cover: false
 
 # Uncle Mike options for the Vancouver rental
 
+> **Correction (Kev, 27 Dec 2026):** the family is not moving to Florida. It lives in Idaho part time and keeps the house as its Washington crash pad. Florida references below (family residence, occupancy) predate this; Docket's 27 Dec review supersedes them.
+
+
 KDTW Group, family money. Private: not for any team surface, not Eden's books. Analysis only: no outreach, no terms sent, nothing signed. Ticket t-202610211409-hu09.
 
 ## Executive summary

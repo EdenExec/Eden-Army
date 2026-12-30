@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-24-1f1fa2",
+  "subject": "Finance and Revenue benches, 24 Dec 2026 (QuickBooks pull by Tally)",
+  "preparer": "tally",
+  "checker": "docket",
+  "status": "passed",
+  "items": [
+    {
+      "label": "EPG revenue month to date, 1-24 Dec 2026 (QuickBooks)",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), pull 24 Dec (Claude standing in for Tally): P&L 2026-12-01 to 2026-12-24, Total income",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Own QuickBooks pull 24 Dec: P&L Total Income"
+    },
+    {
+      "label": "EPG expenses month to date, 1-24 Dec 2026 (QuickBooks)",
+      "claimed": 9315.4,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), pull 24 Dec (Claude standing in for Tally): P&L 2026-12-01 to 2026-12-24, Total expenses",
+      "recomputed": 9315.4,
+      "ok": true,
+      "note": "Own QuickBooks pull 24 Dec: P&L Total Expenses"
+    },
+    {
+      "label": "EPG revenue year to date, 1 Jan-24 Dec 2026 (QuickBooks)",
+      "claimed": 590228,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), pull 24 Dec (Claude standing in for Tally): P&L 2026-01-01 to 2026-12-24, Total income (Sales + Services)",
+      "recomputed": 590228,
+      "ok": true,
+      "note": "Own QuickBooks pull 24 Dec: P&L Total Income"
+    },
+    {
+      "label": "EPG cash on hand 24 Dec 2026 (QuickBooks, cash basis)",
+      "claimed": 76357.96,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), pull 24 Dec (Claude standing in for Tally): balance sheet cash basis as of 2026-12-24, Bank accounts total",
+      "recomputed": 76357.96,
+      "ok": true,
+      "note": "Own QuickBooks pull 24 Dec: cash-basis balance sheet, Bank Accounts"
+    },
+    {
+      "label": "EPG open AR in QuickBooks 24 Dec 2026",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), pull 24 Dec (Claude standing in for Tally): A/R aging summary as of 2026-12-24 (accrual only)",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Own QuickBooks pull 24 Dec: A/R aging returned no outstanding receivables"
+    },
+    {
+      "label": "EPG open AR 31+ days in QuickBooks 24 Dec 2026",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), pull 24 Dec (Claude standing in for Tally): A/R aging 31 days and older as of 2026-12-24",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Own QuickBooks pull 24 Dec: A/R aging returned no outstanding receivables, so no 31+ balance"
+    },
+    {
+      "label": "EPG open AP 24 Dec 2026",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "QuickBooks (EPG), pull 24 Dec (Claude standing in for Tally): A/P aging summary as of 2026-12-24",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Own QuickBooks pull 24 Dec: A/P aging returned no outstanding payables"
+    },
+    {
+      "label": "EPG customers with sales month to date (QuickBooks, cash basis)",
+      "claimed": 0,
+      "unit": "count",
+      "source": "QuickBooks (EPG), pull 24 Dec (Claude standing in for Tally): Sales by Customer 2026-12-01 to 2026-12-24, cash basis, count of customers",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Own QuickBooks pull 24 Dec: Sales by Customer, cash basis, returned no sales"
+    },
+    {
+      "label": "EPG owed past due, Cash Pulse placements, as of 24 Dec 2026",
+      "claimed": 195150,
+      "unit": "usd",
+      "source": "EPG Cash Pulse placements rows (collection empty 24 Dec; saved dataset v7, 17 Oct): sum of open where status open and due before 2026-12-24",
+      "recomputed": 195150,
+      "ok": true,
+      "note": "Own sum from saved dataset v7 (17 Oct); placements collection confirmed empty: 8 rows"
+    },
+    {
+      "label": "EPG owed invoiced not yet due, Cash Pulse, as of 24 Dec 2026",
+      "claimed": 0,
+      "unit": "usd",
+      "source": "EPG Cash Pulse placements rows (collection empty 24 Dec; saved dataset v7, 17 Oct): sum of open where status open and due on or after 2026-12-24",
+      "recomputed": 0,
+      "ok": true,
+      "note": "Own sum from saved dataset v7 (17 Oct); placements collection confirmed empty: no open rows due on or after 24 Dec"
+    },
+    {
+      "label": "EPG coming, starts not yet invoiced, Cash Pulse, as of 24 Dec 2026",
+      "claimed": 187100,
+      "unit": "usd",
+      "source": "EPG Cash Pulse placements rows (collection empty 24 Dec; saved dataset v7, 17 Oct): sum of open where status upcoming, excluding Megawatt 62054 (moved to 2027)",
+      "recomputed": 187100,
+      "ok": true,
+      "note": "Own sum from saved dataset v7 (17 Oct); placements collection confirmed empty: 5 upcoming rows, 62054 excluded"
+    }
+  ],
+  "createdAt": "2026-12-24T14:46:47.311Z",
+  "doc": "projects/virtual-office/benches/revenue.json",
+  "checkedBy": "docket",
+  "closedAt": "2026-12-24T14:47:38.120Z"
+}
