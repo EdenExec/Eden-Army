@@ -1,18 +1,19 @@
 {
-  "updated": "2026-12-27T22:46:36Z",
-  "on": "Sun 27 Dec 2026: read Hawk's weekly runway only (t-202612272120-hwrw); inbox, Superhuman, Gmail and calendar not checked. Nothing sent, booked, spent or published. Not committed.",
+  "updated": "2026-12-31T20:46:01Z",
+  "on": "Thu 31 Dec 2026: sync patrol check-in, status only (t-202612312021-sjen). Checked qc/pending and the git log since 27 Dec; inbox, Superhuman, Gmail and calendar not checked. Nothing drafted, sent, booked, spent or published. Not committed.",
   "doc": "employees/host/drafts/2026-12-14-noah-carmel-lead-sheets.md",
-  "ticket": "t-202612272120-hwrw",
+  "ticket": "t-202612312021-sjen",
   "waitingOnKev": [
     "Noah email (drafted for Mon 14 Dec): no send recorded in this file; confirm sent or drop",
     "Brian Skenandore reply: pick seat-fit option (A/B/C) and data center option (1/2), then paste into Superhuman Drafts",
     "Newsletter: OK to name people on Eden University sign-offs (Dean's pick: yes, name and module only)",
     "Newsletter: team totals or direction only (Dean's pick: totals)",
-    "Approve and send the Nick email (attach the .docx first)",
+    "Approve and send the Nick email (attach the .docx first) (QC 2026-10-23-cdbb36, still pending)",
     "Pay ranges, hours, start date, links (Nick fills)",
     "Sales Intern commission terms (TBD)",
-    "Clear or reject in QC the date-passed pending items: 2026-10-23-52fd95, 2026-12-08-260797, 2026-12-08-cdc74b, 2026-12-08-e72063",
-    "Four LinkedIn drafts from 27 Oct still pending in QC (listed under qc): approve, or drop as stale (Jenny's pick: drop and redraft for January)"
+    "Clear or reject in QC the date-passed or superseded pending items: 2026-10-22-1037d4 (superseded), 2026-10-23-52fd95, 2026-12-08-260797, 2026-12-08-cdc74b, 2026-12-08-e72063",
+    "Four LinkedIn drafts from 27 Oct still pending in QC (listed under qc): approve, or drop as stale (Jenny's pick: drop and redraft for January)",
+    "2027 team kickoff note: review the draft at employees/host/drafts/2027-team-kickoff.md (added 31 Dec, commit 30bd86ea; marked not sent)"
   ],
   "next": "Marlowe design check on the newsletter block once Dean's first real dean.md lands; then next live session: inbox sweep; move projects/comms/drafts/2026-10-31-una-post3.md into Superhuman Drafts; render una.png; Marlowe check",
   "docket": [
@@ -39,14 +40,15 @@
     "json": "projects/lookahead/runway-block/weekly/2026-12-27.json",
     "received": "Runway 27 Dec to 20 Feb read. No changes; dropped 20 Dec Family and 25 Dec Christmas (past). 7 dates, 1 tentative (7 Jan Family). Comms prep: Luis' birthday today (27 Dec) and Chris Catalano's (7 Jan) are personal notes for Kev to send himself, nothing drafted; holiday out-of-office wording only if Kev asks; C12 Forum 19 Jan prep pack is Jethro's. Travel: none implied beyond the unset break research (ends 31 Dec), only on Kev's say via Radar. Open decisions: none. Nothing sent, booked or published. Not committed."
   },
-  "status": "24 Dec: desk check-in only, no new work. Older asks still open in this file; some are past their dates (see waitingOnKev).",
+  "status": "31 Dec: desk check-in only, no new work in this check. Host items listed in waitingOnKev are still open; some are past their dates.",
   "due": [
     "30 Nov items (week LinkedIn drafts for the Boise State intern; the Family decision): no update found in this check; confirm with Radar",
-    "Christmas-break travel research (15 to 31 Dec): window is mostly past and nothing is recorded as set; only on Kev's say via Radar",
+    "Christmas-break travel research (15 to 31 Dec): window ends today and nothing is recorded as set; only on Kev's say via Radar",
     "Next live session: inbox sweep, drafts into Superhuman only"
   ],
-  "updatedAt": "2026-12-27T22:46:36Z",
+  "updatedAt": "2026-12-31T20:46:01Z",
   "recent": [
+    "31 Dec: sync patrol check-in, status only (t-202612312021-sjen)",
     "27 Dec: read Hawk's weekly runway, no action (t-202612272120-hwrw)",
     "24 Dec: sync patrol check-in, status only (t-202612241420-shst)",
     "20 Dec: read Hawk's weekly runway, no action (t-202612202120-hwrw)",
