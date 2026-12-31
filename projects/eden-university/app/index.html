@@ -173,6 +173,17 @@ body.dk-presenting{overflow:hidden}
 .scrim{position:fixed;inset:0;background:rgba(20,20,19,.35);z-index:50}
 .drawer{position:fixed;top:0;left:0;bottom:0;width:min(340px,88vw);background:var(--bg);border-right:3px solid var(--ink);z-index:51;overflow-y:auto;padding:16px 18px calc(24px + env(safe-area-inset-bottom,0px));box-shadow:4px 0 24px rgba(0,0,0,.12)}
 .drawer .dh{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+#ask-fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.drawer.ask{left:auto;right:0;border-right:0;border-left:3px solid var(--ink);width:min(440px,94vw);display:flex;flex-direction:column;box-shadow:-4px 0 24px rgba(0,0,0,.12)}
+.ask .ctx{font-size:13px;background:var(--chip);border-radius:4px;padding:8px 10px;margin-bottom:10px}
+.ask .ctx b{display:block;font-size:13px}
+.ask .log{flex:1;overflow-y:auto;display:grid;gap:10px;align-content:start;padding:4px 0 10px}
+.ask .qa{white-space:pre-wrap;font-size:15px;line-height:1.5;padding:10px 12px;border-radius:8px}
+.ask .qa.me{background:var(--sel);color:var(--selt);justify-self:end;max-width:90%}
+.ask .qa.them{background:var(--card);border:1px solid var(--line)}
+.ask .qa.sys{color:var(--mut);font-size:13px;background:none;padding:0 2px}
+.ask textarea{min-height:84px}
+.ask .row{gap:8px}
 .drawer .dh b{font-size:16px}
 .drawer .x{width:40px;height:40px;border:1px solid var(--line);background:var(--card);border-radius:4px;font-size:20px;cursor:pointer}
 .drawer h3{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin:18px 0 6px}
@@ -200,10 +211,19 @@ body.dk-presenting{overflow:hidden}
  <div class="wrap">
   <button class="burger" type="button" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   <a class="brand" href="#">Eden University<small>Eden Partner Group</small></a>
-  <input id="q" type="search" placeholder="Search lessons" aria-label="Search lessons">
+  <input id="q" type="search" placeholder="Search lessons, or ask a question" aria-label="Search lessons, or ask a question">
   <nav class="nav" aria-label="Views"><a class="btn ghost sm" id="nav-home" href="#">Path</a><a class="btn ghost sm" id="nav-team" href="#team">Team</a><button class="btn sm" type="button" id="req-btn">Request training</button></nav>
  </div>
 </div>
+<button class="btn" id="ask-fab" type="button">Ask a question</button>
+<aside class="drawer ask" id="ask" aria-label="Ask a question" hidden>
+ <div class="dh"><b>Ask a question</b><button class="x" type="button" id="ask-x" aria-label="Close">×</button></div>
+ <div class="ctx" id="ask-ctx"></div>
+ <div class="log" id="ask-log" aria-live="polite"></div>
+ <label for="ask-q" class="small"><b>Your question</b></label><textarea id="ask-q" maxlength="1200" placeholder="For example: what does Greg mean by this line on the slide?"></textarea>
+ <div class="row" style="margin-top:8px"><button class="btn" type="button" id="ask-go">Ask</button><button class="btn ghost sm" type="button" id="ask-trainer">Still unclear? Send to the trainers</button></div>
+ <p class="note" style="margin:8px 0 0">Answers come from the lesson, Greg's frameworks and Eden's standards. Work facts only: no candidate or client names, pay or personal details.</p>
+</aside>
 <div class="scrim" id="scrim" hidden></div><aside class="drawer" id="menu" aria-label="Menu" hidden></aside>
 <dialog id="req" aria-labelledby="req-h"><form method="dialog" id="req-f">
  <div class="dh"><b id="req-h">Request training</b><button class="x" type="button" id="req-x" aria-label="Close">×</button></div>
@@ -295,14 +315,14 @@ function slideHTML(x,s,i,n,rev){
 let DK={id:null,i:0,rev:false,notes:false};
 function deck(x){const S=x.slides||[];if(!S.length)return '';if(DK.id!==x.id)DK={id:x.id,i:0,rev:false,notes:DK.notes};
  return `<section class="dk" aria-label="Slide deck"><div class="dk-stage" id="dk-stage" tabindex="0" aria-roledescription="slide deck" title="Click or use the arrow keys">${slideHTML(x,S[DK.i],DK.i,S.length,DK.rev)}</div>
- <div class="dk-bar"><button class="btn ghost sm" type="button" id="dk-prev" aria-label="Previous slide">←</button><span class="ct" id="dk-ct">${DK.i+1} / ${S.length}</span><button class="btn ghost sm" type="button" id="dk-next" aria-label="Next slide">→</button><button class="btn ghost sm" type="button" id="dk-nt" aria-pressed="${DK.notes}">Trainer notes</button><button class="btn ghost sm" type="button" id="dk-fs">Present</button><div class="dk-dots">${S.map((_,j)=>`<button type="button" data-dk="${j}" aria-label="Slide ${j+1}" aria-current="${j===DK.i}"></button>`).join('')}</div></div>
+ <div class="dk-bar"><button class="btn ghost sm" type="button" id="dk-prev" aria-label="Previous slide">←</button><span class="ct" id="dk-ct">${DK.i+1} / ${S.length}</span><button class="btn ghost sm" type="button" id="dk-next" aria-label="Next slide">→</button><button class="btn ghost sm" type="button" id="dk-nt" aria-pressed="${DK.notes}">Trainer notes</button><button class="btn ghost sm" type="button" id="dk-fs">Present</button><button class="btn ghost sm" type="button" id="dk-ask">Ask about this slide</button><div class="dk-dots">${S.map((_,j)=>`<button type="button" data-dk="${j}" aria-label="Slide ${j+1}" aria-current="${j===DK.i}"></button>`).join('')}</div></div>
  <div class="dk-notes" id="dk-notes" ${DK.notes?'':'hidden'}>${notesHTML(S[DK.i].notes)||'<p class="mut">No notes for this slide.</p>'}</div></section>`}
 function deckWire(x){document.body.classList.remove('dk-presenting');document.querySelectorAll('.dk-x').forEach(b=>b.remove());const S=x.slides||[];const st=$('#dk-stage');if(!st)return;
  const fit=()=>{const s=st.querySelector('.dk-s');if(!s)return;const w=st.clientWidth,h=st.clientHeight,k=Math.min(w/1920,h/1080);s.style.transform=`scale(${k})`;s.style.left=((w-1920*k)/2)+'px';s.style.top=((h-1080*k)/2)+'px'};
  const draw=()=>{st.innerHTML=slideHTML(x,S[DK.i],DK.i,S.length,DK.rev);$('#dk-ct').textContent=`${DK.i+1} / ${S.length}`;document.querySelectorAll('[data-dk]').forEach(b=>b.setAttribute('aria-current',String(+b.dataset.dk===DK.i)));$('#dk-notes').innerHTML=notesHTML(S[DK.i].notes)||'<p class="mut">No notes for this slide.</p>';shrink();fit()};
  const shrink=()=>{const s=st.querySelector('.dk-s');if(!s)return;const ft=s.querySelector('.ft');const kids=[...s.children].filter(c=>c!==ft&&!c.classList.contains('wm'));kids.forEach(c=>c.style.zoom='');const sr=()=>s.getBoundingClientRect();const k=()=>sr().height/1080||1;const lim=(ft?(ft.getBoundingClientRect().top-sr().top)/k():1080-128)-24;const over=()=>Math.max(...kids.map(c=>(c.getBoundingClientRect().bottom-sr().top)/k()))>lim;let z=1;while(over()&&z>.62){z-=.04;kids.forEach(c=>c.style.zoom=z)}};
  const go=d=>{const s=S[DK.i];if(d>0&&s.t==='check'&&!DK.rev){DK.rev=true;return draw()}const j=Math.max(0,Math.min(S.length-1,DK.i+d));if(j===DK.i)return;DK.i=j;DK.rev=false;draw()};
- $('#dk-prev').onclick=()=>go(-1);$('#dk-next').onclick=()=>go(1);
+ $('#dk-prev').onclick=()=>go(-1);{const a=$('#dk-ask');if(a)a.onclick=()=>openAsk();}$('#dk-next').onclick=()=>go(1);
  st.onclick=e=>{const r=st.getBoundingClientRect();go(e.clientX-r.left<r.width/3?-1:1)};
  st.onkeydown=e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(1)}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(-1)}};
  document.querySelectorAll('[data-dk]').forEach(b=>b.onclick=()=>{DK.i=+b.dataset.dk;DK.rev=false;draw()});
@@ -455,6 +475,44 @@ async function boot(){
   if(db&&uid){try{const snap=await db.doc('done/'+uid).get();if(snap.exists){const v=snap.data();ME=JSON.parse(JSON.stringify(v));if(!ME.L)ME.L={}}}catch(e){}loaded=true}
   route()}catch(e){}
 }
+/* ---------- ask a question (Kev, 31 Dec: it should follow the trainee through the process) ---------- */
+const ASK={};
+const slideText=sl=>{const out=[];const walk=v=>{if(v==null)return;if(typeof v==='string'){out.push(v.replace(/\*/g,''));return}if(Array.isArray(v)){v.forEach(walk);return}if(typeof v==='object')Object.entries(v).forEach(([k,x])=>{if(k!=='notes'&&k!=='t'&&k!=='dark'&&k!=='size'&&k!=='hl'&&k!=='fill'&&k!=='grid')walk(x)})};walk(sl);return out.join(' · ')};
+function askCtx(){const h=location.hash.slice(1);if(!cur||!/^l-/.test(h))return {key:'general',label:'Eden University',sub:'General question'};
+ const S=cur.slides||[],onDeck=tab==='learn'&&S.length&&DK.id===cur.id,sl=onDeck?S[DK.i]:null;
+ return {key:cur.id,lesson:cur,slide:sl,si:onDeck?DK.i:null,n:S.length,label:(cur.eden_title||cur.title),sub:sl?`Slide ${DK.i+1} of ${S.length}: ${String(sl.h||sl.q||'').replace(/\*/g,'').replace(/\n/g,' ')}`:({learn:'The full lesson',quiz:'Quiz',cards:'Flashcards',role:'Role-play',wb:'Workbook',drill:'Desk drill'}[tab]||'This lesson')}}
+function askDraw(){const c=askCtx();$('#ask-ctx').innerHTML=`<b>${esc(c.label)}</b>${esc(c.sub)}`;const L=ASK[c.key]||[];
+ $('#ask-log').innerHTML=L.length?L.map(m=>`<div class="qa ${m.who}">${esc(m.t)}</div>`).join(''):'<div class="qa sys">Ask anything about what you\'re looking at. The answer comes from this lesson and Greg\'s frameworks, in Eden\'s words.</div>';const lg=$('#ask-log');lg.scrollTop=lg.scrollHeight}
+function openAsk(q){$('#ask').hidden=false;askDraw();if(q)$('#ask-q').value=q;setTimeout(()=>$('#ask-q').focus(),30)}
+function closeAsk(){$('#ask').hidden=true}
+$('#ask-fab').onclick=()=>{$('#ask').hidden?openAsk():closeAsk()};
+$('#ask-x').onclick=closeAsk;
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#ask').hidden)closeAsk()});
+window.addEventListener('hashchange',()=>{if(!$('#ask').hidden)askDraw()});
+document.addEventListener('click',e=>{if(!$('#ask').hidden&&e.target.closest('#dk-prev,#dk-next,[data-dk],#dk-stage'))setTimeout(askDraw,30)});
+$('#ask-q').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.metaKey||e.ctrlKey)){e.preventDefault();$('#ask-go').click()}});
+$('#q').addEventListener('keydown',e=>{const v=$('#q').value.trim();if(e.key==='Enter'&&v&&(/\?$/.test(v)||/^(why|what|how|when|who|where|can|should|is|do|does)\b/i.test(v))){e.preventDefault();openAsk(v)}});
+function lessonBrief(x){if(!x)return '';const parts=[`Lesson: ${x.eden_title||x.title} (NLE module: ${x.title}). Summary: ${x.summary||''}`];if(x.why)parts.push('Why it matters at Eden: '+x.why);(x.sections||[]).forEach(s=>parts.push(s.h+': '+s.body));(x.frameworks||[]).forEach(f=>parts.push('Framework '+f.name+': '+(f.steps||[]).join(' / ')));if((x.eden_take||[]).length)parts.push('The Eden take: '+x.eden_take.join(' / '));if((x.pitfalls||[]).length)parts.push('Pitfalls: '+x.pitfalls.join(' / '));return parts.join('\n').slice(0,9000)}
+$('#ask-go').onclick=async()=>{const q=$('#ask-q').value.trim();if(!q)return;const c=askCtx();const L=ASK[c.key]=ASK[c.key]||[];L.push({who:'me',t:q});$('#ask-q').value='';
+ if(!sample){L.push({who:'sys',t:'Answers need Claude, which isn\'t available in this view. Use "Still unclear? Send to the trainers" and a trainer will pick it up.'});askDraw();return}
+ const hold={who:'them',t:'…'};L.push(hold);askDraw();const b=$('#ask-go');b.disabled=true;
+ const hist=L.slice(0,-2).slice(-6).map(m=>(m.who==='me'?'TRAINEE: ':m.who==='them'?'COACH: ':'NOTE: ')+m.t).join('\n');
+ const slide=c.slide?`\nThe trainee is looking at slide ${c.si+1} of ${c.n}. Its text: ${slideText(c.slide)}\nTrainer notes for that slide: ${String(c.slide.notes||'').replace(/\*/g,'')}`:'';
+ const prompt=`You are the training coach inside Eden University, the recruiter training program of Eden Partner Group, an executive search firm. The lessons adapt Greg Doersching's Next Level Exchange frameworks to Eden's language and standards.
+House rules: teach for any industry (a construction line is only a sector example); Eden's standard is 20 RPs a day, 100 a week, on track by noon (Greg's 14 to 15 is NLE's benchmark); be creative at the front desk but never impersonate a real person, a client or an agency, never use a ruse for personal or protected data, never mislead anyone about the job, the client or a placement; never invent a story, placement or statistic; never ask about salary history, family, age or health. Name no Eden staff; say "your pod leader" or "leadership".
+${lessonBrief(c.lesson)}${slide}
+${hist?'\nThe conversation so far:\n'+hist+'\n':''}
+Trainee's question: ${q}
+Answer in plain, direct English, as a sharp coach would, in 2 to 6 short paragraphs or a few bullets. Explain what Greg means and why it matters on an Eden desk, with one concrete example of what to do or say. If the lesson doesn't settle it, say so and suggest sending it to the trainers. No headings.`;
+ try{const res=await sample(prompt,{cache:false,onText:u=>{hold.t=u.text;const last=$('#ask-log .qa:last-child');if(last)last.textContent=u.text}});hold.t=String(res.text||'').trim()||'No answer came back. Try again, or send it to the trainers.'}
+ catch(e){hold.who='sys';hold.t='The coach could not answer just now ('+((e&&e.code)||'error')+'). Try again, or send it to the trainers.'}
+ b.disabled=false;askDraw()};
+$('#ask-trainer').onclick=async()=>{const c=askCtx();const L=ASK[c.key]||[];const lastQ=[...L].reverse().find(m=>m.who==='me');const q=($('#ask-q').value.trim()||(lastQ&&lastQ.t)||'').slice(0,1100);
+ if(!q){$('#ask-q').focus();return}if(!db||!uid){(ASK[c.key]=L).push({who:'sys',t:'Sign in to Claude to send questions to the trainers.'});askDraw();return}
+ try{const sn=await db.doc('requests/'+uid).get();const items=sn.exists?((sn.data().items)||[]).slice():[];items.push({t:('Question: '+q).slice(0,140),d:(c.sub?c.label+' · '+c.sub+'\n':'')+q,l:c.lesson?c.lesson.id:'',at:new Date().toISOString()});await db.doc('requests/'+uid).set({items:items.slice(-50),updated:new Date().toISOString()});
+  (ASK[c.key]=L).push({who:'sys',t:'Sent to the trainers. It joins the training requests leadership reviews.'});$('#ask-q').value=''}
+ catch(e){(ASK[c.key]=L).push({who:'sys',t:'That did not send. Try again in a moment.'})}askDraw()};
+
 boot();
 }
 </script>
