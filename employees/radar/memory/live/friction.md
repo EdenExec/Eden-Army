@@ -44,3 +44,4 @@ One dated line per slowdown: what stopped, why, what would remove it. Q reads th
 - 2026-12-29: 8a needed general-purpose stand-ins for Tally and Docket again (agent files list mcp__Intuit_QuickBooks__*; connector is mcp__Intuit-QuickBooks__*). Q's fix still not landed. The 28 Dec ticket-paging item is fixed in ticket-runner.md.
 - 2026-12-30: 8a needed general-purpose stand-ins for Tally and Docket again (agent files list mcp__Intuit_QuickBooks__*; connector is mcp__Intuit-QuickBooks__*). Q's fix still not landed.
 - 2026-12-31: 8a needed stand-ins for Tally and Docket again (agent files list mcp__Intuit_QuickBooks__*; connector is mcp__Intuit-QuickBooks__*). Q's fix still not landed.
+- 2026-12-31 08:43 PT runner: `doneAt` typed by hand ran ahead of the real clock, and the scoreboard silently skips a done ticket dated in the future. Take `pickedAt` and `doneAt` from `date -u` at the moment of the write.
