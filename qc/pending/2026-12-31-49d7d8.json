@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-31-49d7d8",
+  "status": "pending",
+  "createdAt": "2026-12-31T18:29:01.328Z",
+  "employee": "dean",
+  "kind": "send_message",
+  "summary": "Job descriptions for Riley, Sadie, Harrison: draft PDF ready for Kev's inbox",
+  "detail": "Draft email to Kev (kev@edenexec.com), subject: Job descriptions - Riley, Sadie, Harrison (draft). Body: 'Attached: Riley is ready to use as-is. Sadie is a first draft from the intern-ops track, pending your and Nick's confirmation on hours, rate, reporting line and duties. Harrison is blocked: role, last name and start date still TBD, so no JD exists yet. Real names used per your 31 Dec note.' Attachment: the rendered PDF at /tmp/claude-0/s/069431427031/scratchpad/out/job-descriptions.pdf (source markdown: /tmp/claude-0/s/069431427031/scratchpad/job-descriptions.md). Also note: the existing Team Development artifact (https://claude.ai/artifact/RXxC1iTfgbAJuDqkYUz3Qm) is read:owner, so Nick cannot open it; this server cannot change sharing, so making it the shared Nick+Kev folder needs Kev to add Nick as a viewer/editor by hand in claude.ai, or Kev can say to build a fresh shared artifact instead.",
+  "recipients": [
+    "kev@edenexec.com"
+  ]
+}
