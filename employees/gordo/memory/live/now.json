@@ -1,18 +1,18 @@
 {
-  "task": "Sync patrol check-in Sun 27 Dec (ticket t-202612271420-sgor): read live memory and git log since 22 Dec; no new Gordo commits or answers on file. Status only. Not checked today: season dates, hunter-ed options and prices, license rules, USGS gauges, weather, calendar, mail. No bookings, spends, registrations or messages made.",
-  "since": "2026-12-27T07:47:22-07:00",
+  "task": "Sync patrol check-in Thu 31 Dec (ticket t-202612311620-sgor): read Gordo's live and seed memory, git log since 27 Dec and qc/; no new Gordo work or answers found. Status only. Not checked today: season dates, hunter-ed options and prices, license rules, USGS gauges, weather, calendar, mail. No bookings, spends, registrations or messages made.",
+  "since": "2026-12-31T09:46:44-07:00",
   "state": "waiting",
-  "blockedOn": "Kev's yes/no on hunter education; 31 Dec edge for pheasant and Area 2 forest grouse (dates last read 22 Dec)",
+  "blockedOn": "Kev's yes/no on hunter education; the 31 Dec close for pheasant and Area 2 forest grouse is today (dates last read 22 Dec)",
   "currentFocus": "Hunter-ed decision; Boise trout, birds, golf (14 handicap) and chess (brand new) plans in draft; no trip logged",
   "open": [
     "No Gordo item in qc/: the hunter-ed spend is not drafted or queued",
     "No live trip plan; trip log is empty",
-    "No Radar brief of yes/no ideas on file",
-    "projects/hobbies does not exist: no Sunday lab review filed, including for today, 27 Dec",
+    "No Radar brief of yes/no ideas found in Gordo's files",
+    "projects/hobbies does not exist: no Sunday lab review filed, including 27 Dec; next Sunday is 3 Jan",
     "memory/live/README.md still says no first-session questions are answered; hobbies.md shows otherwise"
   ],
   "waitsOnKev": [
-    "Hunter ed yes/no, 4 days to the 31 Dec edge. Recommended (A): if Kev wants pheasant or forest grouse this season, online, $38, about 4 to 6 hours, no field day (price and format last read 22 Dec), plus a license, which is not drafted. Otherwise it can wait: quail, chukar and gray partridge run to 31 Jan 2027. Silence: nothing is drafted or bought, and the 31 Dec window lapses",
+    "Hunter ed yes/no. Today, 31 Dec, is the last day for pheasant and Area 2 forest grouse (last read 22 Dec). Recommended (A): let that window go and take the course in January; quail, chukar and gray partridge run to 31 Jan 2027. Course options and prices need a re-read first. A license is also needed and is not drafted. Silence: nothing is drafted or bought, and the 31 Dec window lapses",
     "What to do first this winter (trout, birds, golf or chess), which trips include G, and whether a bird dog is wanted"
   ],
   "nextActions": [
@@ -21,6 +21,6 @@
     "Re-check USGS gauge, NWS and IDFG water rules before any trip plan (not checked today)",
     "Ask Atlas, through Radar, what G is on now before a father-son trip"
   ],
-  "dateSensitive": "Last read 22 Dec, not re-checked 27 Dec, IDFG 2026-2027 upland booklet (https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf): pheasant roosters and Area 2 forest grouse close Thu 31 Dec; quail, chukar and gray partridge run to 31 Jan 2027. Hunter ed options and prices last read 22 Dec: https://idfg.idaho.gov/hunt/education. Next Sabbath Fri 1 Jan 5:18pm to Sat 2 Jan 5:18pm MST (npm run sabbath, 27 Dec): nothing planned or pushed in it.",
-  "updated": "2026-12-27T07:47:22-07:00"
+  "dateSensitive": "TODAY Thu 31 Dec: pheasant roosters and Area 2 forest grouse close (last read 22 Dec, not re-checked today, IDFG 2026-2027 upland booklet: https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf). Quail, chukar and gray partridge run to 31 Jan 2027. Passed: Sun 27 Dec lab review, not filed. Hunter ed options and prices last read 22 Dec: https://idfg.idaho.gov/hunt/education. Next Sabbath Fri 1 Jan 5:18pm to Sat 2 Jan 5:18pm MST (npm run sabbath, 31 Dec): nothing planned or pushed in it.",
+  "updated": "2026-12-31T09:46:44-07:00"
 }

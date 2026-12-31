@@ -1,15 +1,15 @@
 ---
 title: Eden Staffing · draft note to Nick
-subtitle: DRAFT for Kev to send, not sent · refreshed 30 December 2026
+subtitle: DRAFT for Kev to send, not sent · refreshed 31 December 2026
 author: Pam
 date: 2026-12-30
 toc: false
 cover: false
 ---
 
-**DRAFT for Kev. Nothing here has been sent.** Covers ES-03 (trades list, due Tue 27 Oct, slipped) and ES-05 (provider shortlist, due Fri 30 Oct, slipped). Dates refreshed 30 Dec; send Wed 30 Dec.
+**DRAFT for Kev. Nothing here has been sent.** Covers ES-03 (trades list, due Tue 27 Oct, slipped) and ES-05 (provider shortlist, due Fri 30 Oct, slipped). Dates refreshed 31 Dec; send Thu 31 Dec.
 
-To: Nick. From: Kev. Suggested send: Wed 30 Dec. Your yes is needed first (standing rule: nothing goes to Nick without it).
+To: Nick. From: Kev. Suggested send: Thu 31 Dec. Your yes is needed first (standing rule: nothing goes to Nick without it).
 
 Subject: Eden Staffing: trades list by Monday 4 January
 
