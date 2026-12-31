@@ -87,7 +87,8 @@ main{padding-block:28px 60px}
 .st .dropzone:empty::after{content:"";}
 .st.has .c em::before{content:"● "}
 /* tray + roster */
-.tray{margin-top:34px;padding-top:16px;border-top:1px solid var(--ink)}
+.tray{margin-top:34px;padding:14px 16px 12px;border-top:1px solid var(--ink);position:sticky;bottom:0;z-index:5;background:var(--bg);box-shadow:0 -10px 24px rgba(0,0,0,.06)}
+.tray:has(.lane:empty){position:static;box-shadow:none}
 .tray h3,.roster h3{font-size:13px;color:var(--ox);margin:0 0 10px;font-weight:700}
 .tray .lane{background:transparent}
 .tray.hot{background:var(--oxs)}
@@ -128,13 +129,13 @@ dialog li{padding:6px 0;border-bottom:1px solid var(--rule)}
  <div class="zoom" id="zoom" role="group" aria-label="Zoom"></div>
 </div></div>
 <main class="pad"><div class="wrap stage"><div class="view" id="view"><p class="empty">Loading the path…</p></div>
- <section class="tray" id="tray" data-drop="tray"><h3>Not on the path yet</h3><div class="lane" id="trayLane" data-drop="tray"></div><p class="note" style="margin:8px 0 0">Incoming hires and anyone not started. Drag them onto Level 0 on their first day.</p></section>
+ <section class="tray" id="tray" data-drop="tray"><h3>Not on the path yet</h3><div class="lane" id="trayLane" data-drop="tray"></div><p class="note" style="margin:6px 0 0">Drag someone up onto a level, or tap them and choose Start Level 0.</p></section>
  <section class="roster"><h3>Roster</h3><div class="scroll"><table class="stack" id="roster"><thead><tr><th>Person</th><th>Role</th><th>Level</th><th>Lesson</th><th>Moved</th></tr></thead><tbody></tbody></table></div><p class="note" id="foot"></p></section>
 </div></main>
 <dialog id="sheet"><h2 id="sName"></h2><div class="note" id="sRole"></div>
  <label for="sLevel">Level</label><select id="sLevel"></select>
  <label for="sStation">Lesson or chapter</label><select id="sStation"></select>
- <div class="row"><button class="btn" type="button" id="sCancel">Cancel</button><button class="btn pri" type="button" id="sSave">Move</button></div>
+ <div class="row"><button class="btn" type="button" id="sStart" hidden>Start Level 0</button><button class="btn" type="button" id="sCancel">Cancel</button><button class="btn pri" type="button" id="sSave">Move</button></div>
  <label style="margin-top:20px">Journey so far</label><ul id="sHist"></ul>
 </dialog>
 <div id="toast" role="status"></div>
@@ -200,10 +201,10 @@ function wire(){document.querySelectorAll('.tok').forEach(t=>{t.onpointerdown=e=
   if(!drag.moved){if(!canWrite){drag=null;toast('Only leadership can move people');return}drag.moved=true;const g=t.cloneNode(true);g.classList.add('ghost');document.body.appendChild(g);drag.g=g;t.classList.add('lift')}
   drag.g.style.left=e.clientX+'px';drag.g.style.top=e.clientY+'px';const d=dropAt(e.clientX,e.clientY);document.querySelectorAll('.hot').forEach(h=>{if(h!==d)h.classList.remove('hot')});if(d)d.classList.add('hot');autoscroll(e.clientY)};
  t.onpointerup=e=>{if(!drag||drag.el!==t)return;const d=drag.moved?dropAt(e.clientX,e.clientY):null;const was=drag;drag=null;if(was.g)was.g.remove();t.classList.remove('lift');document.querySelectorAll('.hot').forEach(h=>h.classList.remove('hot'));
-  if(was.moved){if(d)move(was.id,d.dataset.drop)}else openSheet(was.id)};
- t.onpointercancel=()=>{if(drag?.g)drag.g.remove();drag=null;t.classList.remove('lift')}})}
+  asY=null;if(was.moved){if(d)move(was.id,d.dataset.drop);else toast('Drop them on a level or a lesson. Or tap them to choose.')}else openSheet(was.id)};
+ t.onpointercancel=t.onlostpointercapture=()=>{if(!drag||drag.el!==t)return;if(drag.g)drag.g.remove();drag=null;asY=null;t.classList.remove('lift');document.querySelectorAll('.hot').forEach(h=>h.classList.remove('hot'))}})}
 function dropAt(x,y){const el=document.elementFromPoint(x,y);if(!el)return null;let d=el.closest('[data-drop]');if(d&&(d.classList.contains('lane')||d.classList.contains('dropzone'))){const box=d.parentElement.closest('[data-drop]');if(box&&box.dataset.drop===d.dataset.drop)d=box}return d}
-function autoscroll(y){const m=60;if(y<m)scrollBy(0,-12);else if(y>innerHeight-m)scrollBy(0,12)}
+let asY=null,asRaf=0;function autoscroll(y){asY=y;if(!asRaf){const step=()=>{if(!drag||!drag.moved||asY==null){asRaf=0;return}const m=110;let v=0;if(asY<m)v=-Math.ceil((m-asY)/6);else if(asY>innerHeight-m)v=Math.ceil((asY-(innerHeight-m))/6);if(v)scrollBy(0,v);asRaf=requestAnimationFrame(step)};asRaf=requestAnimationFrame(step)}}
 
 /* sheet */
 let sheetP=null;
@@ -211,12 +212,13 @@ function openSheet(pid){const p=PEOPLE[pid];if(!p)return;sheetP=pid;$('#sName').
  const lv=$('#sLevel');lv.innerHTML='<option value="">Not started</option>'+LV.map(l=>`<option value="${l.n}">Level ${l.n} · ${esc(l.name)}</option>`).join('');lv.value=p.level==null?'':String(p.level);
  const fill=()=>{const n=lv.value===''?null:+lv.value;$('#sStation').innerHTML='<option value="">Not set</option>'+(n==null?'':ST.filter(s=>s.level===n).map(s=>`<option value="${esc(s.id)}">${esc(s.code)} · ${esc(s.title)}</option>`).join(''));$('#sStation').value=(p.level===n&&p.station)?p.station:''};
  fill();lv.onchange=()=>{p0=null;fill()};let p0;
- [lv,$('#sStation'),$('#sSave')].forEach(e=>e.disabled=!canWrite);
+ [lv,$('#sStation'),$('#sSave'),$('#sStart')].forEach(e=>e.disabled=!canWrite);$('#sStart').hidden=p.level!=null;
  const h=MOVES.filter(m=>m.person===pid).sort((a,b)=>String(b.at).localeCompare(String(a.at))).slice(0,12);
  $('#sHist').innerHTML=h.length?h.map(m=>`<li>${esc(day(m.at))}: ${esc(lab(m.from))} → ${esc(lab(m.to))}</li>`).join(''):'<li>No moves yet.</li>';
  $('#sheet').showModal()}
 const lab=x=>x&&x.level!=null?'Level '+x.level+(x.station&&stById(x.station)?' · '+stById(x.station).code:''):'not started';
 $('#sCancel').onclick=()=>$('#sheet').close();
+$('#sStart').onclick=()=>{$('#sheet').close();move(sheetP,'L0')};
 $('#sSave').onclick=()=>{const n=$('#sLevel').value,s=$('#sStation').value;$('#sheet').close();move(sheetP,n===''?'tray':s?'S'+s:'L'+n)};
 function person(){const m=/^#p-([a-z0-9_-]+)$/.exec(location.hash);if(!m||!loaded)return false;const p=PEOPLE[m[1]];if(!p)return false;const z=p.level==null?null:p.level;const done=()=>setTimeout(()=>{openSheet(m[1]);const t=document.querySelector('.tok[data-p="'+m[1]+'"]');if(t)t.scrollIntoView({block:'center'})},420);if(z!==zoom){zoom=z;render()}done();return true}
 window.addEventListener('hashchange',()=>{if(person())return;const m=/^#level-(\d)$/.exec(location.hash);const z=m?+m[1]:null;if(z!==zoom)go(z)});
