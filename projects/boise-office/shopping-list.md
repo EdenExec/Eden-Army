@@ -3,62 +3,54 @@ title: Boise office shopping list
 org: eden
 ---
 
-# Boise office shopping list (draft 2)
+# Boise office shopping list (draft 3)
 
 Prices are search snapshots, not live cart prices. Every figure is UNVERIFIED until checked on the store site. Nothing is in a cart or bought.
 
 ## What the plan needs
 | Item | Qty |
 |---|---|
-| Butcher-block-style desk tops | 6 bull pen desks (4 ft each) and 1 for Kev's room (5 ft) |
-| Round tables, 4 seats | 2 (front office and Zoom room) |
+| Desk tops (6 bull pen, 1 for Kev's room) | 7 |
+| Round tables, 4 seats (front office, Zoom room) | 2 |
+| Bull pen desk chairs | 6 |
 | Chairs for the round tables | 8 |
 | Folding tables, desks for Kev and Nick | already owned |
 
-Four 8 ft tops cover it: three make six 4 ft desks, one makes Kev's 5 ft desk with a 3 ft offcut.
-
-## Top options (8 ft x 25 in, 1.5 in thick)
-| Option | Price | Four needed | Notes |
+## Desk tops: cheaper IKEA options
+| Option | Price | Seven needed | Notes |
 |---|---|---|---|
-| [Hampton Bay finished engineered birch, Home Depot](https://homedepot.com/p/Hampton-Bay-8-ft-L-x-25-in-D-Finished-Engineered-Birch-Butcher-Block-Countertop-PWBRAB386352490/318686095) | $170.10 | $680 | Cheapest, already finished, engineered (not solid) |
-| Hampton Bay unfinished solid birch, Home Depot | $249 to $274 | $996 to $1,096 | Solid; the $249 listing showed 0 in stock |
-| [Hampton Bay unfinished acacia, Home Depot](https://www.homedepot.com/p/Hampton-Bay-8-ft-L-x-25-in-D-Unfinished-Acacia-Butcher-Block-Countertop-in-With-Standard-Edge-TP-AC-001/319958689) | $309 to $314 | about $1,240 | Darker, more grain |
-| Menards birch, 96 x 25 | $201 on sale in 2022 | about $800 | Old price; check the store |
-| [Lowe's allen + roth oak](https://www.lowes.com/pd/Unfinished-8-ft-x-25-in-x-1-5-in-Unfinished-Oak-Wood-Butcher-block-Countertop/5017236377) | $400 | $1,600 | Too dear |
+| [EKBACKEN laminate countertop, ash effect, 74 x 25 in](https://www.ikea.com/us/en/p/ekbacken-countertop-ash-effect-laminate-30337623/) | $79.99 (was $109, sale while supply lasts) | $560 | Cheapest wood-look 74 in top; laminate on particleboard, not real wood |
+| SÄLJAN laminate countertop, 74 in, oak effect | not found (stone effects are $129) | about $900 if $129 | Check the oak price on the site |
+| LAGKAPTEN tabletop, wood effect, 47 1/4 x 23 5/8 in | no US price found (Canada $50 CAD) | likely $280 to $350 | Already desk size, so no cutting; check the US price |
+| [KARLBY oak veneer, 74 in](https://www.ikea.com/us/en/p/karlby-countertop-oak-veneer-70335207/) | $199 | $1,393 | Dropped; too dear |
+| Hampton Bay finished engineered birch, 8 ft, Home Depot | $170.10 | $340 for 2 boards | One 8 ft board makes two 4 ft desks, so 4 boards cover 7 to 8 desks; $680 for 4 |
 
-Similar materials, unpriced: [Allwood birch edge-glued panels](https://homedepot.com/p/1-5-in-x-2-ft-x-5-ft-Allwood-Birch-Edge-Glued-Project-Panel-EGB-6-4x24x60SE/308562950) ($218 for 2 x 5 ft), and birch plywood with a solid edge band.
+Each IKEA 74 in top makes one desk; trim it to 4 or 5 ft or keep the full 6 ft.
 
-## IKEA pieces
-| Item | Qty | Price each |
+## Round tables (4 seats)
+| Option | Price | Two needed |
 |---|---|---|
-| DOCKSTA round table, 40.5 in, white | 2 | $279 |
-| [TEODORES chair, 2-pack](https://www.ikea.com/us/en/p/teodores-chair-white-s59399837/) | 4 packs | $110 |
+| VIHALS, white, 42 1/8 in | $109.99 | $220 (check it is round) |
+| [NASINGE, white, 47 1/4 in](https://www.ikea.com/us/en/p/naesinge-table-white-50587531) | $199.99 | $400 |
+| DOCKSTA, white, 40 1/2 in (earlier pick) | $279 | $558 |
 
-## Legs (7 desks, 28 legs, 28 in tall)
-| Option | Price | Total | Notes |
+## Other pieces
+| Item | Qty | Price | Total |
 |---|---|---|---|
-| Easy4Home hairpin, set of 4, Walmart | $19.99 | $140 | Cheapest; quality unknown |
-| [Hettich black steel hairpin, set of 4, Home Depot](https://homedepot.com/p/Hettich-28-in-Black-Matte-Steel-Hairpin-Table-Legs-4-Pack-9340393/327770123) | $42.58 | $298 | Safer choice |
-| 4x4 posts, 8 ft, pressure treated pine | about $9.70 | about $100 for 10 posts | Cut 3 legs per post; needs leg brackets; treated wood is greenish and not calm. Brackets not priced |
+| [Hettich 28 in hairpin legs, set of 4, Home Depot](https://homedepot.com/p/Hettich-28-in-Black-Matte-Steel-Hairpin-Table-Legs-4-Pack-9340393/327770123) | 7 sets | $42.58 | $298 |
+| Mainstays mesh desk chair, Walmart | 6 | $64 | $384 |
+| [TEODORES chair, 2-pack, IKEA](https://www.ikea.com/us/en/p/teodores-chair-white-s59399837/) | 4 packs | $110 | $440 |
 
-## Bull pen desk chairs (6)
-| Option | Price | Total | Notes |
-|---|---|---|---|
-| Mainstays ergonomic mesh, Walmart | $64 | $384 | Cheapest decent option |
-| ATHOPE high-back mesh, Walmart | $89.99 | $540 | Headrest and lumbar |
-| IKEA MARKUS | $299.99 | $1,800 | Far over budget |
-
-## Rough total (cheapest sensible path)
+## Rough total (cheapest path)
 | Line | Estimate |
 |---|---|
-| Tops, 4 (finished engineered birch) | $680 |
-| Legs, Hettich | $298 |
-| Desk chairs, 6 | $384 |
-| Round tables, 2 | $558 |
-| Round table chairs, 8 | $440 |
-| **Subtotal before tax and delivery** | **$2,360** |
+| 7 EKBACKEN tops | $560 |
+| 2 VIHALS tables | $220 |
+| Legs, desk chairs, table chairs | $1,122 |
+| **Subtotal before tax and delivery** | **$1,902** |
+| Same with NASINGE tables | $2,082 |
 
 ## Watch points
-- Workstations alone (tops, legs, desk chairs) come to about $1,360, under the $2.5k to $3k budget.
-- Hairpin legs under a 8 ft top cut to 4 ft are fine; check the load rating on each listing.
-- Every price is a search snapshot. Walmart repeats the same chair under different names and sellers, so match model numbers.
+- Workstations alone (tops, legs, desk chairs) come to about $1,242, well inside the $2.5k to $3k budget.
+- The EKBACKEN price is a sale price and may end.
+- Laminate wears and chips faster than real wood. Edge-glued birch or the Home Depot boards are sturdier if that matters.
