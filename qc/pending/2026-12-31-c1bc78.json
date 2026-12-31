@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-31-c1bc78",
+  "status": "pending",
+  "createdAt": "2026-12-31T19:03:18.483Z",
+  "employee": "dean",
+  "kind": "publish",
+  "summary": "Publish Friday desk artifacts for Riley, Sadie, Harrison (duplicated from the current Vancouver hub-template.html)",
+  "detail": "Create three new private Claude artifacts from /home/user/eden-army/projects/workforce/scorecard-desk/hubout/riley.html, hubout/sadie.html, hubout/harrison.html (generated 31 Dec from the live hub-template.html, same shell as Evan/Noah/Andrew/Bridger). Each needs: db capabilities declared to match an existing live desk, meta/week seeded, and for Riley and Sadie the Scorecard tab's fields need Kev's yes before going live (coordinator card for Riley, ops card for Sadie, per starters.md) rather than the generic 8-tab recruiter card. Once built, Kev shares each as Contributor with that person on their start date. Not shared with anyone yet."
+}

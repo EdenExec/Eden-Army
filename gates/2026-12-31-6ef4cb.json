@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-31-6ef4cb",
+  "subject": "PB South 2027 agreement and headhunting credit ledger (Docket, 31 Dec 2026)",
+  "preparer": "docket",
+  "checker": "tally",
+  "status": "open",
+  "items": [
+    {
+      "label": "PB South retainers billed, count",
+      "claimed": 8,
+      "unit": "count",
+      "source": "Drive sheet EES_Revenue_2025+2024 (11eCljkXeQmzU4GE1VFFHXMW8nSNZWPuc2Nl_QKSV7ms): PB South monthly retainer rows from Sep 2025; plus Hub sheet 1J1RSMPF5B5tFooRN_PEJdAzK6y74lXBqgxIxq6byP24, tab '2026 Rev Report': PB South retainer rows with a non-zero Eden Gross. Exclude rows showing zero or 'didn't send', and drafts"
+    },
+    {
+      "label": "PB South retainers billed, dollars",
+      "claimed": 60000,
+      "unit": "usd",
+      "source": "Sum of the rows counted in the retainers-billed item"
+    },
+    {
+      "label": "Credits applied to placement invoices, count",
+      "claimed": 7,
+      "unit": "count",
+      "source": "Drive sheet EES_Revenue_2025+2024 (11eCljkXeQmzU4GE1VFFHXMW8nSNZWPuc2Nl_QKSV7ms) and Hub sheet 1J1RSMPF5B5tFooRN_PEJdAzK6y74lXBqgxIxq6byP24, tab '2026 Rev Report' discount columns plus the invoice docs, PB South placements. Count each placement whose latest invoice deducts the monthly amount without calling it a relocation discount. Exclude a row whose fee is zero in the Hub"
+    },
+    {
+      "label": "Closing Credit, contract 7.1",
+      "claimed": 7500,
+      "unit": "usd",
+      "source": "Dollars billed less (credits applied, count, times one month's payment). Also check bank receipts for every retainer, whether an April 2026 retainer was billed or paid (Pipeline Pulse doc 1uc2kaHB5OyZtAc0yA-OpI9Fdl9HE_G63vb2rYkIpc2A lists one), and whether any unpaid retainer should drop out"
+    },
+    {
+      "label": "PB South 18% placements since Sep 2025, count",
+      "claimed": 14,
+      "unit": "count",
+      "source": "Drive sheet EES_Revenue_2025+2024 (11eCljkXeQmzU4GE1VFFHXMW8nSNZWPuc2Nl_QKSV7ms) and Hub sheet 1J1RSMPF5B5tFooRN_PEJdAzK6y74lXBqgxIxq6byP24, tab '2026 Rev Report': PB South rows at the RPO rate that started on or after 1 Sep 2025 and have a non-zero fee in the latest version of the sheet"
+    },
+    {
+      "label": "PB South 18% placements in 2026, base salary total",
+      "claimed": 1615000,
+      "unit": "usd",
+      "source": "Hub sheet 1J1RSMPF5B5tFooRN_PEJdAzK6y74lXBqgxIxq6byP24, tab '2026 Rev Report': Salary column for PB South rows at the RPO rate with a non-zero fee"
+    },
+    {
+      "label": "2026 fees at the RPO rate before discounts",
+      "claimed": 290700,
+      "unit": "usd",
+      "source": "2026 base salary total times the framework's reduced fee rate"
+    },
+    {
+      "label": "2027 effective rate at 2026 volume",
+      "claimed": 23.6,
+      "unit": "pct",
+      "source": "(2026 fees at the RPO rate plus twelve monthly retainers) divided by the 2026 base salary total; retainer amount from contract 4.2"
+    },
+    {
+      "label": "Contract 5.3 placement fee",
+      "claimed": 33300,
+      "unit": "usd",
+      "source": "projects/legal/pb-south-2027/ draft docx, clause 5.3 salary times the clause 4.4 rate"
+    },
+    {
+      "label": "Contract 5.3 days from invoice to due date",
+      "claimed": 30,
+      "unit": "days",
+      "source": "projects/legal/pb-south-2027/ draft docx, clause 5.3 invoice date to due date; must agree with 5.2"
+    },
+    {
+      "label": "Perklov 62032 shortfall on invoice face",
+      "claimed": 3000,
+      "unit": "usd",
+      "source": "Invoice 62032 (Perklov) in Drive: fee less the retainer discount, minus the Total Amount Due printed on it"
+    }
+  ],
+  "createdAt": "2026-12-31T19:05:38.406Z"
+}
