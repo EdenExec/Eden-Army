@@ -7,7 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 @font-face{font-family:Norwester;src:url(norwester.woff2) format("woff2");font-display:swap}
-:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#121211);--paper:light-dark(#fbfbf8,#1a1a18);--ink:light-dark(#141413,#ecebe6);--body:light-dark(#4a4740,#c9c4b8);--mut:light-dark(#7a766d,#8c877c);--rule:light-dark(#dedad1,#302f2c);--ox:light-dark(#823030,#c99a8e);--oxs:light-dark(#f1e5e2,#2a1d1b);--night:#161615;--cream:#f2efe8}
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#121211);--paper:light-dark(#fbfbf8,#1a1a18);--ink:light-dark(#141413,#ecebe6);--body:light-dark(#4a4740,#c9c4b8);--mut:light-dark(#7a766d,#8c877c);--rule:light-dark(#dedad1,#302f2c);--ox:light-dark(#823030,#c99a8e);--oxs:light-dark(#f1e5e2,#2a1d1b);--night:#161615;--cream:#f2efe8;--van:light-dark(#2f5d45,#8fc2a2);--boi:light-dark(#2d4f80,#93b4e0)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -61,7 +61,11 @@ main{padding-block:28px 60px}
 .tok{display:inline-flex;flex-direction:column;align-items:center;gap:4px;width:66px;background:none;border:0;padding:2px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
 .tok svg{width:44px;height:44px;display:block}
 .tok .hd{fill:var(--ink)}
-.tok.new .hd{fill:var(--mut)}
+.tok.o-vancouver .hd{fill:var(--van)}
+.tok.o-boise .hd{fill:var(--boi)}
+.tok.new .hd{opacity:.5}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--mut);align-items:center}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 .tok .ring{fill:none;stroke:var(--ox);stroke-width:1.5;opacity:0}
 .tok:hover .ring,.tok:focus-visible .ring{opacity:1}
 .tok b{font-size:12px;font-weight:700;line-height:1.15;text-align:center;max-width:66px}
@@ -126,13 +130,15 @@ dialog li{padding:6px 0;border-bottom:1px solid var(--rule)}
 </div><div class="stats" id="stats"></div></div></header>
 <div class="bar pad"><div class="wrap">
  <div class="crumb" id="crumb"></div>
+ <div class="legend" aria-label="Offices"><span><i style="background:var(--van)"></i>Vancouver</span><span><i style="background:var(--boi)"></i>Boise</span></div>
  <div class="zoom" id="zoom" role="group" aria-label="Zoom"></div>
 </div></div>
 <main class="pad"><div class="wrap stage"><div class="view" id="view"><p class="empty">Loading the path…</p></div>
  <section class="tray" id="tray" data-drop="tray"><h3>Not on the path yet</h3><div class="lane" id="trayLane" data-drop="tray"></div><p class="note" style="margin:6px 0 0">Drag someone up onto a level, or tap them and choose Start Level 0.</p></section>
- <section class="roster"><h3>Roster</h3><div class="scroll"><table class="stack" id="roster"><thead><tr><th>Person</th><th>Role</th><th>Level</th><th>Lesson</th><th>Moved</th></tr></thead><tbody></tbody></table></div><p class="note" id="foot"></p></section>
+ <section class="roster"><h3>Roster</h3><div class="scroll"><table class="stack" id="roster"><thead><tr><th>Person</th><th>Role</th><th>Office</th><th>Level</th><th>Lesson</th><th>Moved</th></tr></thead><tbody></tbody></table></div><p class="note" id="foot"></p></section>
 </div></main>
 <dialog id="sheet"><h2 id="sName"></h2><div class="note" id="sRole"></div>
+ <label for="sOffice">Office</label><select id="sOffice"><option value="Vancouver">Vancouver</option><option value="Boise">Boise</option></select>
  <label for="sLevel">Level</label><select id="sLevel"></select>
  <label for="sStation">Lesson or chapter</label><select id="sStation"></select>
  <div class="row"><button class="btn" type="button" id="sStart" hidden>Start Level 0</button><button class="btn" type="button" id="sCancel">Cancel</button><button class="btn pri" type="button" id="sSave">Move</button></div>
@@ -151,7 +157,7 @@ function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clea
 const people=()=>Object.entries(PEOPLE).map(([id,p])=>({id,...p})).sort((a,b)=>(a.sort||99)-(b.sort||99)||String(a.name).localeCompare(String(b.name)));
 
 function tok(p){const st=p.station?stById(p.station):null;const isNew=p.level==null;
- return `<button type="button" class="tok${isNew?' new':''}" data-p="${esc(p.id)}" aria-label="${esc(p.name)}${p.level!=null?', Level '+esc(p.level):''}${st?', '+esc(st.code):''}. Drag to move, or press to choose."><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring" cx="22" cy="22" r="21"/><circle class="hd" cx="22" cy="15.5" r="7.5"/><path class="hd" d="M7.5 39c1.6-8.4 7.6-13 14.5-13s12.9 4.6 14.5 13z"/></svg><b>${esc(p.name)}</b>${zoom==null&&st?`<i>${esc(st.code)}</i>`:''}</button>`}
+ const off=String(p.office||'').toLowerCase();return `<button type="button" class="tok${isNew?' new':''}${off?' o-'+esc(off):''}" data-p="${esc(p.id)}" aria-label="${esc(p.name)}${p.level!=null?', Level '+esc(p.level):''}${st?', '+esc(st.code):''}. Drag to move, or press to choose."><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring" cx="22" cy="22" r="21"/><circle class="hd" cx="22" cy="15.5" r="7.5"/><path class="hd" d="M7.5 39c1.6-8.4 7.6-13 14.5-13s12.9 4.6 14.5 13z"/></svg><b>${esc(p.name)}</b>${zoom==null&&st?`<i>${esc(st.code)}</i>`:''}</button>`}
 
 function stats(){const ps=people(),on=ps.filter(p=>p.level!=null);const avg=on.length?(on.reduce((a,p)=>a+p.level,0)/on.length).toFixed(1):'–';
  $('#stats').innerHTML=[[on.length,'on the path'],[ps.length-on.length,'not started'],[avg,'average level']].map(([b,s])=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('')}
@@ -178,7 +184,7 @@ function render(){if(!LV.length)return;chrome();stats();
  $('#trayLane').innerHTML=people().filter(p=>p.level==null).map(tok).join('');
  roster();wire()}
 
-function roster(){const ps=people();$('#roster tbody').innerHTML=ps.map(p=>{const s=p.station?stById(p.station):null;return `<tr><td class="nm">${esc(p.name)}</td><td>${esc(p.role||'')}</td><td>${p.level==null?'<small>Not started</small>':'Level '+esc(p.level)+' · '+esc(LV[p.level]?.name||'')}</td><td>${s?esc(s.code)+' · '+esc(s.title):'<small>–</small>'}</td><td>${p.updated?esc(day(p.updated)):'<small>–</small>'}${p.estimate?' <small>(starting estimate)</small>':''}</td></tr>`}).join('');
+function roster(){const ps=people();$('#roster tbody').innerHTML=ps.map(p=>{const s=p.station?stById(p.station):null;return `<tr><td class="nm">${esc(p.name)}</td><td>${esc(p.role||'')}</td><td>${esc(p.office||'–')}</td><td>${p.level==null?'<small>Not started</small>':'Level '+esc(p.level)+' · '+esc(LV[p.level]?.name||'')}</td><td>${s?esc(s.code)+' · '+esc(s.title):'<small>–</small>'}</td><td>${p.updated?esc(day(p.updated)):'<small>–</small>'}${p.estimate?' <small>(starting estimate)</small>':''}</td></tr>`}).join('');
  $('#foot').textContent=canWrite?'Drag a person, or press their head to choose a level and lesson. Every move is kept.':'You can view the path. Only leadership can move people.'}
 
 async function go(z){const v=$('#view');if(z===zoom)return;v.classList.add(z==null?'in':'out');await new Promise(r=>setTimeout(r,matchMedia('(prefers-reduced-motion:reduce)').matches?0:180));zoom=z;try{location.hash=z==null?'':'level-'+z}catch(e){}render();v.classList.remove('in','out');v.classList.add(z==null?'out':'in');requestAnimationFrame(()=>requestAnimationFrame(()=>v.classList.remove('in','out')))}
@@ -212,7 +218,8 @@ function openSheet(pid){const p=PEOPLE[pid];if(!p)return;sheetP=pid;$('#sName').
  const lv=$('#sLevel');lv.innerHTML='<option value="">Not started</option>'+LV.map(l=>`<option value="${l.n}">Level ${l.n} · ${esc(l.name)}</option>`).join('');lv.value=p.level==null?'':String(p.level);
  const fill=()=>{const n=lv.value===''?null:+lv.value;$('#sStation').innerHTML='<option value="">Not set</option>'+(n==null?'':ST.filter(s=>s.level===n).map(s=>`<option value="${esc(s.id)}">${esc(s.code)} · ${esc(s.title)}</option>`).join(''));$('#sStation').value=(p.level===n&&p.station)?p.station:''};
  fill();lv.onchange=()=>{p0=null;fill()};let p0;
- [lv,$('#sStation'),$('#sSave'),$('#sStart')].forEach(e=>e.disabled=!canWrite);$('#sStart').hidden=p.level!=null;
+ $('#sOffice').value=p.office||'Boise';$('#sOffice').onchange=async()=>{const o=$('#sOffice').value;PEOPLE[pid]={...PEOPLE[pid],office:o};render();try{await db.doc('people/'+pid).update({office:o});toast(p.name+' · '+o)}catch(e){toast('That did not save')}};
+ [lv,$('#sStation'),$('#sSave'),$('#sStart'),$('#sOffice')].forEach(e=>e.disabled=!canWrite);$('#sStart').hidden=p.level!=null;
  const h=MOVES.filter(m=>m.person===pid).sort((a,b)=>String(b.at).localeCompare(String(a.at))).slice(0,12);
  $('#sHist').innerHTML=h.length?h.map(m=>`<li>${esc(day(m.at))}: ${esc(lab(m.from))} → ${esc(lab(m.to))}</li>`).join(''):'<li>No moves yet.</li>';
  $('#sheet').showModal()}

@@ -245,7 +245,7 @@ const TRACKS=[
  {k:'leadership',n:'Leadership: building your empire',d:'For pod leaders and those becoming one.'}
 ];
 const SECTORS=[['Construction','Being built next: GCs and subs, field and preconstruction roles, owners and developers']];
-const LEVELS=[[0,'Recruiter GPS'],[1,'Vision and 10-5-3-1'],[2,'Operationally excellent'],[3,'101 · Headhunter and niche expert'],[4,'201 · CEO of your desk'],[5,'301 · Pod leader']];
+const LEVELS=[[0,'Recruiter GPS'],[1,'Vision and 10-5-3-1'],[2,'Operationally excellent'],[3,'101 · Becoming an expert in your craft'],[4,'201 · CEO of your desk'],[5,'301 · Pod leader']];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const para=s=>{const out=[];let ul=null;String(s||'').split('\n').forEach(l=>{const t=l.trim();if(/^[-*] /.test(t)){if(!ul){ul=[];out.push(ul)}ul.push(t.slice(2))}else{ul=null;if(t)out.push(t)}});return out.map(x=>Array.isArray(x)?'<ul>'+x.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul>':'<p>'+esc(x)+'</p>').join('')};

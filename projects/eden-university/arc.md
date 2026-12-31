@@ -17,7 +17,7 @@ Kev, 9 Nov 2026: "Can we start developing an arc that we are pursuing for a grea
 | 0 | Recruiter GPS | Every new hire, week 0 | 2 days | Knows where they're going and where they stand today | Kev |
 | 1 | Vision and 10-5-3-1 | Every new hire, week 1; everyone yearly | 1 week | A written 10-5-3-1 that Kev has read | Kev |
 | 2 | Operationally excellent at Eden | New class, weeks 1 to 4 | 4 weeks | Desk live, logging right, scorecard in on time | Nick (Bridger runs the day to day) |
-| 3 | Headhunter and niche expert | Months 1 to 6 | 5 months | Fills searches in their niche; talks like an insider | Nick |
+| 3 | Becoming an expert in your craft (was Headhunter and niche expert; Kev 31 Dec, so the path fits the admin team too) | Months 1 to 6 | 5 months | Fills searches in their niche; talks like an insider | Nick |
 | 4 | 201 · CEO of your desk | Months 6 to 18 | Year 1 | Owns searches end to end and builds their own book | Kev |
 | 5 | Pod leader | Year 2 on, by invitation | Ongoing | Runs a pod: scorecards, coaching, QC, lead gen, commission and payroll process | Kev |
 
