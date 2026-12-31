@@ -129,7 +129,7 @@ const RATE=['Poor','Fine','Good','Excellent'];
 const PILLARS=['Righteousness','Winning','Accountability','Discipline','Transparency','Growth','Execution'];
 const CVR=['Set the Example','Did Fine','Fell Short','Failed'];
 const DEEP=15,SHORT_GAP=10,SHORT_MIN=80;
-let db=null,user=null,me=null,W=null,scope='mine',PEOPLE={},MINE=null,LEAD={},REL={},SELF={},NAMES={},unsubs=[],saveT={},ready=false;
+let db=null,user=null,me=null,W=null,scope='mine',PEOPLE={},MINE=null,LEAD={},REL={},SELF={},NAMES={},unsubs=[],saveT={},ready=false,LEADER=null,FULL=true;
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),1900)}
 const pad=n=>String(n).padStart(2,'0');
 const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
@@ -137,7 +137,10 @@ function mondays(){const t=new Date();t.setHours(12,0,0,0);const m=new Date(t);m
 const label=w=>{const [y,mo,d]=w.split('-').map(Number);return new Date(y,mo-1,d,12).toLocaleDateString(undefined,{day:'numeric',month:'short'})};
 const docId=(w,l,s)=>w+'__'+l+'__'+s;
 const people=()=>Object.entries(PEOPLE).map(([id,p])=>({id,...p})).filter(p=>p.scored!==false).sort((a,b)=>(a.sort||99)-(b.sort||99));
-const shown=()=>{const ps=people();return scope==='mine'&&MINE&&MINE.length?ps.filter(p=>MINE.includes(p.id)):ps};
+/* Kev, 29 Dec: pod leaders (any leader whose leaders/<uid> doc is not full:true) see only their own office's people.
+   Nothing here ever shows commission or revenue — that stays on company revenue (Nick/Kev's desks) and each person's own desk. */
+const podPeople=()=>{const off=LEADER&&LEADER.office;return off?people().filter(p=>p.office===off):[]};
+const shown=()=>{if(!FULL)return podPeople();const ps=people();return scope==='mine'&&MINE&&MINE.length?ps.filter(p=>MINE.includes(p.id)):ps};
 const mine=s=>LEAD[docId(W,me,s)]||{};
 function score(rec){return typeof rec.score==='number'?rec.score:null}
 function summary(slug){const recs=Object.values(LEAD).filter(r=>r.week===W&&r.slug===slug&&score(r)!=null);const avg=recs.length?Math.round(recs.reduce((a,r)=>a+r.score,0)/recs.length):null;const self=typeof SELF[slug]==='number'?SELF[slug]:null;
@@ -147,7 +150,7 @@ function summary(slug){const recs=Object.values(LEAD).filter(r=>r.week===W&&r.sl
 const REC={deep:'Deep dive',short:'Short form next week',full:'Full scorecard',wait:'Not enough yet'};
 
 function sel(slug,key,i,labels){const r=mine(slug),arr=r[key]||[],v=arr[i];return `<select data-s="${esc(slug)}" data-k="${key}" data-i="${i}" class="${v==null?'':'v'+v}" aria-label="${esc(PEOPLE[slug].name)}, ${esc(key==='wr'?WEEKLY[i]:PILLARS[i])}"><option value="">–</option>${labels.map((l,j)=>`<option value="${j}"${v===j?' selected':''}>${esc(l)}</option>`).join('')}</select>`}
-function grid(){picker();const ps=shown();if(!ps.length){$('#grid').innerHTML='<p class="empty">No one to score yet.</p>';$('#notes').innerHTML='';return}
+function grid(){podBanner();picker();const ps=shown();if(!ps.length){$('#grid').innerHTML='<p class="empty">No one to score yet.</p>';$('#notes').innerHTML='';return}
  const head=`<tr><th class="name">Measure</th>${ps.map(p=>`<th>${esc(p.name)}<small>${esc(p.role||'')}</small></th>`).join('')}</tr>`;
  const rows=[`<tr class="grp"><td class="name">Weekly Must Dos</td>${ps.map(()=>'<td></td>').join('')}</tr>`].concat(WEEKLY_ORDER.map(i=>`<tr><td class="name">${esc(WEEKLY[i])}</td>${ps.map(p=>`<td>${sel(p.id,'wr',i,RATE)}</td>`).join('')}</tr>`),
   [`<tr class="grp"><td class="name">Core values</td>${ps.map(()=>'<td></td>').join('')}</tr>`],PILLARS.map((n,i)=>`<tr><td class="name">${i+1}. ${esc(n)}</td>${ps.map(p=>`<td>${sel(p.id,'cvr',i,CVR)}</td>`).join('')}</tr>`),
@@ -162,7 +165,7 @@ function grid(){picker();const ps=shown();if(!ps.length){$('#grid').innerHTML='<
 function edit(slug,fn){if(!db||!me)return;const id=docId(W,me,slug);const r=JSON.parse(JSON.stringify(LEAD[id]||{week:W,leader:me,slug}));fn(r);r.updated=new Date().toISOString();LEAD[id]=r;const sv=$('#sv-'+slug);if(sv)sv.textContent='Saving…';
  clearTimeout(saveT[id]);saveT[id]=setTimeout(async()=>{try{await db.doc('lead/'+id).set(r);const s2=$('#sv-'+slug);if(s2)s2.textContent='Saved';gaps()}catch(e){toast('That did not save. Check your connection.');const s2=$('#sv-'+slug);if(s2)s2.textContent='Not saved'}},600)}
 
-async function gaps(){const ps=people();
+async function gaps(){const ps=FULL?people():podPeople();
  $('#gaps').innerHTML=`<div class="g head"><span>Person</span><span>Leaders</span><span>Self</span><span>Gap</span><span>Suggestion</span><span></span></div>`+ps.map(p=>{const s=summary(p.id),rl=REL[W+'__'+p.id];
   return `<div class="g"><div class="nm">${esc(p.name)}<small>${s.recs.length} leader score${s.recs.length===1?'':'s'}</small></div><div class="num">${s.avg==null?'–':s.avg}<small>leaders' avg</small></div><div class="num">${s.self==null?'–':s.self}<small>self score</small></div><div class="num" style="color:${s.rec==='deep'?'var(--ox)':'inherit'}">${s.gap==null?'–':(s.gap>0?'+':'')+s.gap}<small>self minus leaders</small></div><div class="rc"><span class="chip ${s.rec}">${REC[s.rec]}</span><span class="why">${esc(s.why)}</span></div><div class="ac">${rl&&rl.released?`<span class="rel">Released ${esc(new Date(rl.at).toLocaleDateString(undefined,{month:'short',day:'numeric'}))}</span> <button class="btn" type="button" data-un="${esc(p.id)}">Hold back</button>`:`<button class="btn" type="button" data-rel="${esc(p.id)}"${s.avg==null?' disabled title="Score first"':''}>Release…</button>`}</div></div>`}).join('');
  $('#gaps').querySelectorAll('[data-rel]').forEach(b=>b.onclick=()=>openRel(b.dataset.rel));
@@ -181,7 +184,10 @@ $('#dGo').onclick=async()=>{const slug=relSlug,s=summary(slug);const shared=Obje
 
 function setScope(s){scope=s;document.querySelectorAll('#scope button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===s)));grid()}
 document.querySelectorAll('#scope button').forEach(b=>b.onclick=()=>{if(b.dataset.s==='mine'&&!(MINE&&MINE.length))MINE=people().map(p=>p.id);setScope(b.dataset.s)});
-function picker(){const el=$('#pick');if(!el)return;if(scope!=='mine'){el.innerHTML='';return}const ps=people();el.innerHTML='<span class="sub" style="margin:0">Your people:</span>'+ps.map(p=>`<button type="button" class="btn" data-m="${esc(p.id)}" aria-pressed="${MINE&&MINE.includes(p.id)}" style="${MINE&&MINE.includes(p.id)?'background:var(--ink);color:var(--bg)':''}">${esc(p.name)}</button>`).join('');
+function podBanner(){const el=$('#scope');if(!el)return;if(FULL){el.style.display='';return}el.style.display='none';
+ const off=LEADER&&LEADER.office;const note=$('#gridSub');if(!note)return;
+ note.textContent=off?'Your pod only ('+off[0].toUpperCase()+off.slice(1)+'). Commission and company revenue stay with Nick and Kev.':'Your access isn\'t set up yet. Tell Kev or Radar your id below so they can add your pod.'}
+function picker(){const el=$('#pick');if(!el)return;if(!FULL){if(!LEADER||!LEADER.office)el.innerHTML='<span class="sub" style="margin:0">Your id: '+esc(me)+' — send this to Kev or Radar.</span>';else el.innerHTML='';return}if(scope!=='mine'){el.innerHTML='';return}const ps=people();el.innerHTML='<span class="sub" style="margin:0">Your people:</span>'+ps.map(p=>`<button type="button" class="btn" data-m="${esc(p.id)}" aria-pressed="${MINE&&MINE.includes(p.id)}" style="${MINE&&MINE.includes(p.id)?'background:var(--ink);color:var(--bg)':''}">${esc(p.name)}</button>`).join('');
  el.querySelectorAll('[data-m]').forEach(b=>b.onclick=async()=>{const id=b.dataset.m;MINE=MINE||[];MINE=MINE.includes(id)?MINE.filter(x=>x!==id):MINE.concat(id);try{await db.doc('prefs/'+me).set({mine:MINE})}catch(e){}grid()})}
 
 function watch(){unsubs.forEach(u=>{try{u()}catch(e){}});unsubs=[];ready=false;$('#grid').innerHTML='<p class="empty">Loading…</p>';
@@ -198,8 +204,15 @@ async function boot(){const m=mondays();$('#wk').innerHTML=m.list.map(w=>`<optio
   if(user){try{me=await user.id()}catch(e){}try{const mm=await user.me();$('#who').innerHTML=`Scoring as <b>${esc((mm&&mm.name)||'you')}</b>`}catch(e){$('#who').textContent='Scoring as you'}}
   if(!me){$('#grid').innerHTML='<p class="empty">Sign in to Claude to score.</p>';return}
   db.collection('people').onSnapshot(sn=>{const n={};sn.docs.forEach(d=>{n[d.id]={...d.data()}});PEOPLE=n;if(ready){grid();gaps()}},()=>{});
+  /* Kev, 29 Dec: leaders/<uid> is the one general rule for every leader, Evan and any leader after him.
+     full:true (Nick, Kev) sees every pod and keeps Everyone/My people. Anyone else is locked to people.office===their office,
+     never sees another pod's scores or notes, and never sees commission (that stays on the Company revenue desk, Nick/Kev only). */
+  try{const l=await db.doc('leaders/'+me).get();
+   if(l.exists){LEADER=l.data();FULL=LEADER.full===true}
+   else{LEADER={full:false,office:null,registeredAt:new Date().toISOString()};FULL=false;try{await db.doc('leaders/'+me).set(LEADER)}catch(e){}}
+  }catch(e){LEADER={full:false,office:null};FULL=false}
   try{const p=await db.doc('prefs/'+me).get();MINE=p.exists?(p.data().mine||null):null}catch(e){}
-  setScope(MINE&&MINE.length?'mine':'all');watch();
+  setScope(FULL?(MINE&&MINE.length?'mine':'all'):'pod');watch();
  }catch(e){$('#grid').innerHTML='<p class="empty">Something went wrong loading the page. Reload it.</p>'}}
 boot();
 }
