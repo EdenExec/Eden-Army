@@ -1,24 +1,28 @@
 {
-  "task": "Check-in 27 Dec 2026 (sync patrol t-202612271420-smrl): desk refreshed",
-  "status": "27 Dec 2026 06:47 PT: live memory, git log, QC queue and Marlowe's Desk cards and notes checked. Since 22 Dec: Kev picked Dot Radar owl concept A (23 Dec); no other Marlowe project work found in git. Open: hot-tub pick still waits on Kev (latest card 25 Dec, unanswered; no new notes). Keys' 26 Dec session bears on it but does not settle it: the Vancouver house is owned by the family, kept for its own stays and as a future rental, so the landlord question applies only if the tub is for a different, leased home. Not assumed either way. eden-ranch-idaho brief done (land ~2028); orangery board parked, Unsplash and Pexels keys empty in this environment; Workshop patch still does not apply. No Marlowe items in QC. Not checked: board feedback, the 25 Dec status deck page, the live Workshop page. Nothing published, sent, spent or committed.",
+  "task": "Check-in 31 Dec 2026 (sync patrol t-202612311620-smrl): desk refreshed",
+  "status": "31 Dec 2026: live memory, git log since 27 Dec, QC pending folder and Marlowe's Desk cards and notes checked. Boise office (projects/boise-office, a project already in Marlowe's decision log; the commits do not name an employee) moved from layout v6 to v11 between 28 and 30 Dec PT. Latest is v11 (30 Dec PT): 6 bull pen desks, 1 new desk in Kev's room, 2 round tables. It is a draft: scale assumed, suite not measured, not code checked. The v11 note still carries an old watch point that counts 7 bull pen desks; the drawing shows 6. Shopping list is at draft 3 (31 Dec): about $1,902 before tax and delivery on the cheapest path, of which about $1,242 is workstations against the $2.5k to $3k workstation budget. All prices UNVERIFIED; the list says nothing is in a cart or bought. Hot-tub pick still waits on Kev (latest card 25 Dec, open; no notes). eden-ranch-idaho: no commits since 27 Dec, brief done (land ~2028). Orangery board parked: Unsplash and Pexels keys are empty in this environment. Workshop patch still does not apply. No Marlowe items in pending QC. Not checked: store prices or stock, the suite itself, board feedback, the 25 Dec status deck page, the live Workshop page. Nothing published, sent, spent or committed this check-in.",
   "state": "idle",
-  "lastHeard": "2026-12-27T14:47:36Z",
-  "updated": "2026-12-27T14:47:36Z",
+  "lastHeard": "2026-12-31T16:47:06Z",
+  "updated": "2026-12-31T16:47:06Z",
   "counts": {
-    "waitingOnKev": 3,
-    "openProjects": 2,
+    "waitingOnKev": 6,
+    "openProjects": 3,
     "qcPending": 0,
     "inFlight": 0
   },
-  "focus": "Portable 4-person hot tub for the rental backyard, moves to the forever house later",
-  "ticket": "t-202612271420-smrl",
-  "recommendation": "120V plug-and-play rotomolded tub first; wood-fired (Goodland) second if burning is allowed",
+  "focus": "Boise office layout v11 and shopping list draft 3; portable hot tub pick still open",
+  "ticket": "t-202612311620-smrl",
+  "recommendation": "Boise office: measure one wall before buying any desk tops. Hot tub: 120V plug-and-play rotomolded tub first; wood-fired (Goodland) second if burning is allowed",
   "waitingOnKev": [
+    "Boise office: one real wall measurement, so the layout scale is right",
+    "Boise office: do Zoom calls use the quiet room, or somewhere else? (v11 is drawn with the quiet room)",
+    "Boise office: which desk top and round table from shopping list draft 3? (cheapest path listed: EKBACKEN and VIHALS; any purchase needs Kev's yes)",
     "Which home is the hot tub for: the Boise home, the Vancouver house, or another?",
     "Ground pad or deck? (pick: ground pad)",
     "If that home is leased: landlord OK with a tub? (falls away for the Vancouver house)"
   ],
   "openProjects": [
+    "boise-office (layout v11 draft, shopping list draft 3, nothing bought)",
     "eden-ranch-idaho (brief done, land ~2028)",
     "orangery board rebuild when Unsplash key lands"
   ],
@@ -28,10 +32,10 @@
     "mock": "projects/barny-workshop/design-sweep-2026-11-15/mock.html",
     "shots": "projects/barny-workshop/design-sweep-2026-11-15/shots/",
     "state": "back with Marlowe: patch is stale and must be rebased before Barny applies it with Kev's yes",
-    "checked": "2026-12-27: git apply --check still fails on the repo's workshop.html, which changed again on 22 Dec PT"
+    "checked": "2026-12-31: git apply --check still fails on the repo's workshop.html"
   },
-  "next": "Next working session: rebase the Workshop patch on the current workshop.html, then hand it to Barny for Kev's yes. When Kev names the home, size the tub; if it is the Vancouver house, check insurance hot-tub exclusions and rental rules with Keys first. If silent, plan for a ground pad and buy nothing. Weekly status due Fri 1 Jan 1:50pm PT.",
-  "lastRun": "2026-12-27T14:47:36Z",
+  "next": "Weekly status due Fri 1 Jan 1:50pm PT. When Kev gives a wall measurement, rescale the Boise layout and correct the old desk-count note; check live prices before any purchase is queued. Next working session: rebase the Workshop patch on the current workshop.html, then hand it to Barny for Kev's yes. When Kev names the hot-tub home, size the tub. If silent, buy nothing.",
+  "lastRun": "2026-12-31T16:47:06Z",
   "nextDue": "2027-01-01T21:50:00Z",
   "missed": [
     "Marlowe's own status decks for Fri 11 Dec and Fri 18 Dec not built; Radar filed the weekly status cards from repo evidence (Desk: status-2026-12-11-housing-architect, status-2026-12-18-housing-architect)",
