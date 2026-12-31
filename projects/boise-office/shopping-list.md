@@ -34,15 +34,31 @@ Similar materials, unpriced: [Allwood birch edge-glued panels](https://homedepot
 | DOCKSTA round table, 40.5 in, white | 2 | $279 |
 | [TEODORES chair, 2-pack](https://www.ikea.com/us/en/p/teodores-chair-white-s59399837/) | 4 packs | $110 |
 
-## Rough total
+## Legs (7 desks, 28 legs, 28 in tall)
+| Option | Price | Total | Notes |
+|---|---|---|---|
+| Easy4Home hairpin, set of 4, Walmart | $19.99 | $140 | Cheapest; quality unknown |
+| [Hettich black steel hairpin, set of 4, Home Depot](https://homedepot.com/p/Hettich-28-in-Black-Matte-Steel-Hairpin-Table-Legs-4-Pack-9340393/327770123) | $42.58 | $298 | Safer choice |
+| 4x4 posts, 8 ft, pressure treated pine | about $9.70 | about $100 for 10 posts | Cut 3 legs per post; needs leg brackets; treated wood is greenish and not calm. Brackets not priced |
+
+## Bull pen desk chairs (6)
+| Option | Price | Total | Notes |
+|---|---|---|---|
+| Mainstays ergonomic mesh, Walmart | $64 | $384 | Cheapest decent option |
+| ATHOPE high-back mesh, Walmart | $89.99 | $540 | Headrest and lumbar |
+| IKEA MARKUS | $299.99 | $1,800 | Far over budget |
+
+## Rough total (cheapest sensible path)
 | Line | Estimate |
 |---|---|
-| Tops, cheapest option | $680 |
-| Round tables | $558 |
-| Chairs | $440 |
-| **Subtotal before legs, desk chairs and tax** | **$1,678** |
+| Tops, 4 (finished engineered birch) | $680 |
+| Legs, Hettich | $298 |
+| Desk chairs, 6 | $384 |
+| Round tables, 2 | $558 |
+| Round table chairs, 8 | $440 |
+| **Subtotal before tax and delivery** | **$2,360** |
 
 ## Watch points
-- Workstations alone (tops plus legs) come to about $700 to $1,000, inside the $2.5k to $3k budget.
-- Six desk chairs for the bull pen are not on the list. Say if you want them priced.
-- Legs are not priced yet: hairpin sets or 4x4 posts.
+- Workstations alone (tops, legs, desk chairs) come to about $1,360, under the $2.5k to $3k budget.
+- Hairpin legs under a 8 ft top cut to 4 ft are fine; check the load rating on each listing.
+- Every price is a search snapshot. Walmart repeats the same chair under different names and sellers, so match model numbers.
