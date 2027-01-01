@@ -11,7 +11,7 @@
   "updated": "2026-12-28T14:46:15Z",
   "blockedOn": "Kev: is Wed 30 Dec training off (t-202612220220-sdn1); Henry's start date 1 or 4 Jan and his Crelate login by Mon 4 Jan (t-202612242358-hnry). Carried from 22 Dec, no answer re-checked: Sadie/Rex/Presley hires, WIP & PIPE style, Drive read of Bran's guide, Riley week-2 rehearsal and track, team days off",
   "on": "Nothing in build; waiting on Kev",
-  "updatedAt": "2026-12-28T14:46:15Z",
+  "updatedAt": "2027-01-01T01:12:00Z",
   "last": "Role playbooks v1 drafted under projects/workforce/playbooks/ (7 files + README)",
   "open": [
     "Wed 30 Dec training: still on the bench as next; whether it is off waits on Kev (recommend: skip, next Wed 6 Jan)",
@@ -70,5 +70,6 @@
   },
   "euniOtherSession_2026-12-23": "Another session handles Eden University and Round Table comments fast (Complete button, Present full screen, hamburger menu, Request training pool; 6 incoming folders). Check thread before acting. Read Eden U \"Training requests\" pool at Tuesday prep. Local projects/eden-university/app/index.html is behind live.",
   "trainerPlaybook_2026-12-29": "Kev 28 Dec: \"bite off as much as you can… spin up sub agents\"; then \"playbook binder style (football program) so Nick and other trainers can use it\". Done 29 Dec: trainer notes on all 475 Eden U slides (was 175), 16 slide-vs-lesson fixes plus a new f11 gatekeepers/voicemail slide; playbook artifact https://claude.ai/artifact/RZHoGR9daDUYeH1ie3qSoD (private, 42 plays; source projects/eden-university/playbook/). Open policy calls flagged in notes: e03 ranking factors, e04 bonus timing, e06 CLAMPS letter threshold + Idaho, f02 Prime Directives, f08 fee basis (Docket), f17 condensed check, f18 day-90 schedule, f20 hold for counsel, b04 terms (Docket), b05 $150K Gold line. Repo app/ synced with live 29 Dec.",
-  "leaderScorecard_2026-12-29": "Built for Kev+Nick (Nick email 22 Dec): https://claude.ai/artifact/SJgbbZvue8Ly3f7aJLXZ38 (leadership-only, all db admin). Sunday close must: write self/<weekOf> from desks weeks/<wk>.self_score; copy ONLY release/<wk>__<slug> released:true items (avg, form, shared notes) to Round Table card + desk; never lead/ grids. Desk short-form mode not built (needs Kev yes). Training path https://claude.ai/artifact/RXxC1iTfgbAJuDqkYUz3Qm; Team development folder on Kev+Nick desks. Nick cannot open his desk/path/scorecard until Kev shares (all owner-only)."
+  "leaderScorecard_2026-12-29": "Built for Kev+Nick (Nick email 22 Dec): https://claude.ai/artifact/SJgbbZvue8Ly3f7aJLXZ38 (leadership-only, all db admin). Sunday close must: write self/<weekOf> from desks weeks/<wk>.self_score; copy ONLY release/<wk>__<slug> released:true items (avg, form, shared notes) to Round Table card + desk; never lead/ grids. Desk short-form mode not built (needs Kev yes). Training path https://claude.ai/artifact/RXxC1iTfgbAJuDqkYUz3Qm; Team development folder on Kev+Nick desks. Nick cannot open his desk/path/scorecard until Kev shares (all owner-only).",
+  "scorecardWeek_2026-12-28": "Opened Thu 31 Dec 01:10Z: scmeta/week + 7 desk meta/week set, lock Sun 3 Jan 5pm PT (2027-01-04T01:00Z). Prefill all zeros (holiday week: Crelate 0, CloudTalk outbound 0 for all). Pre-screen still 27, latest 5 Nov."
 }
