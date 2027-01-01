@@ -1,16 +1,16 @@
 {
-  "task": "Sync patrol 29 Dec (t-202612291622-sjet): desk check-in. Checked git history since 25 Dec, the repo runner log and QC folders: no new Jethro work or word from Kev on these items found; no Jethro item in QC pending or approved. Carried from 25 Dec, not re-verified: follow-through from the 15 Dec C12 Forum not recorded as started (7-day check date Tue 22 Dec passed; 30-day date Thu 14 Jan 2027); 30-day check-back on the 17 Nov changes overdue since Thu 17 Dec; coaching bookings (Micah, Dr Bob) not recorded as queued; 25 Dec Friday items (journaling prompts, reading note, lab-review deck) not recorded as delivered. Next Friday items due Fri 1 Jan before sundown. Next Forum Tue 19 Jan 2027; inputs request Wed 13 Jan, prep pack draft Fri 15 Jan, ready Sun 17 Jan. Not checked: Notion, Drive, calendar, mail or the ledger.",
-  "since": "2026-12-29T08:46:30-08:00",
-  "lastHeard": "2026-12-29T08:46:30-08:00",
+  "task": "Sync patrol 1 Jan (t-202701011622-sjet): desk check-in. Checked git history since 29 Dec, the repo, QC folders, the runner log and Notion (ledger rows and search): no new Jethro work and no word from Kev on these items found; no Jethro item in QC. Ledger: the December Dr Bob booking row and two December C12 prep rows still read Not started. Not recorded as done: follow-through on the 15 Dec Forum (7-day check date 22 Dec passed; 30-day date Thu 14 Jan); 30-day check-back on the 17 Nov changes (overdue since 17 Dec). Due today before sundown and not found: next week's journaling prompts, reading note, lab-review deck (no projects/growth folder in the repo, so no reading plan file either). Next Forum Tue 19 Jan 2027: inputs request Wed 13 Jan, prep pack draft Fri 15 Jan, ready Sun 17 Jan. Not checked: Google Calendar, Drive and mail (no tools in this session), so a session booked outside the ledger would not show. A Notion search of the Eden Journal since 15 Dec returned nothing, which does not prove it is empty.",
+  "since": "2027-01-01T16:46:16Z",
+  "lastHeard": "2027-01-01T16:46:16Z",
   "state": "idle",
   "blockedOn": "Kev",
-  "updated": "2026-12-29T08:46:30-08:00",
+  "updated": "2027-01-01T16:46:16Z",
   "counts": {
     "openAsks": 3,
     "qcPending": 0,
     "ledgerRowsProposed": 0,
     "checkBacksDue": 1
   },
-  "waitingOnKev": "Carried from 25 Dec, not re-verified: (1) Confirm the 15 Dec Forum notes are in your private Notion, so one to three changes can be pulled and handed to Radar. (2) Say whether to prepare coaching booking requests for Micah and Dr Bob for Jan, as QC items (recommend yes). (3) Answer the overdue 30-day check-back on the 17 Nov changes.",
-  "note": "Nothing sent, booked or committed. No personal content in this file. Prep draft and notes live in Kev's private Notion."
+  "waitingOnKev": "(1) Are your 15 Dec Forum notes in your private Notion, so one to three changes can be pulled for Radar (recommend yes; silence: none are logged). (2) January coaching: pick a Dr Bob slot on the TRU link and say whether to prepare a Micah booking request as a QC item (recommend yes to both; silence: nothing is booked or sent). (3) Where do the 17 Nov changes stand: done, keep going or drop (silence: stays open).",
+  "note": "Status only. Nothing sent, booked, spent or published. No personal content in this file."
 }
