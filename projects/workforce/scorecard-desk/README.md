@@ -14,6 +14,8 @@ Built 12-13 Nov 2026 for Kev's Friday Power Hour. Each recruiter has their own p
 | Nick | https://claude.ai/artifact/HCRrLRwCbvqA43YAQQPzJi |
 | Evan M | https://claude.ai/artifact/SJT2qqTEq5n644tk3DpUmL |
 | Kev | https://claude.ai/artifact/XNqDbHUQ2DErWeRKVTUVuT |
+| Henry (BD Associate, starts Mon 4 Jan 2027; built 1 Jan, not shared yet) | https://claude.ai/artifact/Wu9SCHkWbTonNk1gcKDH1C |
+| Harrison (Recruiting Intern under Bridger; built 1 Jan, not shared yet) | https://claude.ai/artifact/KnBWVQCzRxbCk4SU1xXbCR |
 
 Sharing (Kev, Share menu): each page with its one person as **Contributor** (Nick's with Nick; Kev owns his). Nobody else. The whole company fills these in at the Friday Scorecard Power Hour, 10:00 PT / 11:00 MT.
 
@@ -88,3 +90,10 @@ Page: https://claude.ai/artifact/SJgbbZvue8Ly3f7aJLXZ38 (source `projects/workfo
 - Defaults: gap over 15 = deep dive; gap within 10 with both at 80 or more = short form next week (radical candor plus the commission and revenue report); otherwise the full scorecard.
 
 **Safeguards for the Sunday close (Dean):** copy to the Round Table card and the recruiter's desk only from `release/` docs with `released: true`: the averaged score, next week's form and the shared notes. Never copy `lead/` grids, unshared notes or anything for a person with no release. A `released: false` doc means a leader held it back after releasing; remove what was copied. Next week's short form goes onto the desk only after Kev approves the desk short-form mode (not built yet).
+
+## Handbook folder (Kev, 1 Jan 2027)
+Every desk has a **Handbook** folder and a "Required: sign the company handbook" banner on Home until signed. Kev: "All team members must sign by 2nd scorecard of their employment."
+- `lead/handbook` {open, url, version, due} (leadership writes): absent or open:false shows "being finalised"; open:true shows the acknowledgement (checkbox + typed full name + Sign).
+- `edu/handbook` {name, version, url, at, uid}: the signature, written by the desk's person (Kev can sign only on his own desk; on others' desks the owner sees "Not signed yet").
+- Default link: the Drive draft "19 · Eden Team Handbook 2027 (draft)". Don't open signing until the handbook is final and Docket has cleared the acknowledgement wording.
+- Due: the Friday of the person's 2nd scorecard week (Henry: Fri 15 Jan 2027 if he starts 4 Jan).

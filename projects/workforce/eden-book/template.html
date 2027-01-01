@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Eden Book</title>
+<meta name="claude:search" content="Eden Partner Group's team phone book: org chart, contact directory with shareable QR contact cards, handbook link, FAQ, glossary and standing meetings, with one search box across all of it. A black, cream and oxblood pocket directory.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,700&display=swap" rel="stylesheet">
+<style>
+/* layout: night cover, sticky index with search, then ruled directory sections */
+@font-face{font-family:Norwester;src:url(data:font/woff2;base64,{{FONT}}) format("woff2");font-display:swap}
+:root{color-scheme:light;--bg:#f6f4ef;--paper:#fbfbf8;--ink:#141413;--body:#4a4740;--mut:#716d64;--rule:#dedad1;--ox:#823030;--night:#161615;--cream:#f2efe8;--num:Norwester,"Arial Narrow",Impact,sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#121211;--paper:#1a1a18;--ink:#ecebe6;--body:#c9c4b8;--mut:#958f83;--rule:#34332f;--ox:#c99a8e}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#121211;--paper:#1a1a18;--ink:#ecebe6;--body:#c9c4b8;--mut:#958f83;--rule:#34332f;--ox:#c99a8e}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:128px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Montserrat,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--rule)}
+:focus-visible{outline:2px solid var(--ox);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding-inline:max(5vw,16px)}
+h1,h2{font-family:var(--num);font-weight:400;text-transform:uppercase;letter-spacing:.04em;margin:0;line-height:1}
+h3{margin:0;font-size:16px;line-height:1.3}
+p{margin:0 0 10px}
+.mut{color:var(--mut)}.small,small{font-size:13px;color:var(--mut)}
+small{display:block}
+.cover{background:var(--night);color:var(--cream);padding-block:clamp(28px,5vw,64px)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.cover .brand{font-size:12px;font-weight:700;letter-spacing:.22em;margin-bottom:18px}
+.cover h1{font-size:clamp(52px,11vw,118px)}
+.cover .sub{font-style:italic;font-weight:700;color:#c99a8e;margin-top:14px}
+.cover .stats{display:flex;flex-wrap:wrap;gap:0 28px;margin:26px 0 0;padding:14px 0 0;border-top:1px solid #34332f;font-size:13px;color:#a8a397}
+.cover .stats b{font-family:var(--num);font-weight:400;font-size:20px;color:var(--cream);margin-right:6px;letter-spacing:.04em}
+.dial{width:clamp(0px,24vw,250px);aspect-ratio:1;position:relative}
+.dial:before{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(#8c877c 0 .5deg,transparent .5deg 6deg);-webkit-mask:radial-gradient(closest-side,transparent 90%,#000 91%);mask:radial-gradient(closest-side,transparent 90%,#000 91%)}
+.dial:after{content:"";position:absolute;inset:11%;border:1px solid #34332f;border-radius:50%}
+.dial img{position:absolute;inset:22%;width:56%;height:56%;filter:invert(1);opacity:.9}
+@media(max-width:620px){.cover .wrap{grid-template-columns:minmax(0,1fr)}.dial{display:none}}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;padding-block:10px 0}
+nav{display:flex;gap:2px;overflow-x:auto;flex:1 1 auto;order:2;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;font-size:13px;font-weight:600;color:var(--mut);padding:11px 9px;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current=true]{color:var(--ink);border-bottom-color:var(--ox)}
+.find{order:1;flex:1 1 100%;display:flex;gap:8px}
+@media(min-width:900px){.find{order:3;flex:0 1 270px;padding-bottom:6px}html{scroll-padding-top:74px}}
+input{width:100%;font:500 16px Montserrat,sans-serif;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:2px;padding:9px 12px}
+section{padding-block:clamp(36px,5vw,64px) 0}
+.sh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;border-bottom:1px solid var(--ink);padding-bottom:12px;margin-bottom:24px}
+h2{font-size:clamp(28px,4vw,40px)}
+.sh p{margin:0;font-size:13px;color:var(--mut)}
+.tc{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.04em;color:var(--ox);border:1px solid currentColor;border-radius:2px;padding:0 5px;line-height:1.7;white-space:nowrap}
+.btn,.cp{font:600 13px Montserrat,sans-serif;border-radius:2px;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);text-decoration:none}
+.btn.line{background:transparent;color:var(--ink)}
+.cp{background:none;border:0;color:var(--ox);padding:2px 4px;font-size:12px}
+.hb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;background:var(--paper);border:1px solid var(--rule);border-left:3px solid var(--ox);padding:22px 24px}
+.hb b{font-size:18px;line-height:1.4;display:block}
+@media(max-width:640px){.hb{grid-template-columns:minmax(0,1fr)}}
+/* org */
+.tree{text-align:left}
+.node{display:block;text-decoration:none;background:var(--paper);border:1px solid var(--rule);padding:10px 13px;line-height:1.35}
+.node:hover{border-color:var(--ink)}
+.node b{display:block;font-size:14px}.node span{font-size:12px;color:var(--mut);display:block}.node .tc{display:inline-block;color:var(--ox);font-size:10px;margin-top:4px}
+.node i{display:block;font-size:11px;font-style:normal;color:var(--ox);font-weight:600;margin-top:3px}
+.node.lead{background:var(--night);border-color:var(--night);color:var(--cream);width:min(320px,100%);text-align:center}
+.node.lead span{color:#a8a397}
+:root[data-theme=dark] .node.lead{border-color:#57544c}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .node.lead{border-color:#57544c}}
+.node.head{border-top:2px solid var(--ox)}
+.spine{display:flex;flex-direction:column;align-items:center}
+u.v{display:block;width:1px;height:18px;background:var(--ink)}
+u.v.g{background:none;border-left:1px dashed var(--mut)}
+.branches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;border-top:1px dashed var(--mut);padding-top:16px;align-items:start}
+.branch h3{font-family:var(--num);font-weight:400;letter-spacing:.07em;text-transform:uppercase;font-size:14px;color:var(--ox);margin-bottom:10px}
+.tree ul{list-style:none;margin:0;padding:0 0 0 16px}
+.tree li{position:relative;padding:8px 0 0 16px;border-left:1px dashed var(--mut)}
+.tree li:last-child{border-left-color:transparent}
+.tree li:before{content:"";position:absolute;left:-1px;top:0;height:32px;width:16px;border:solid var(--mut);border-width:0 0 1px 1px;border-style:dashed}
+.tree ul.rep>li{border-left-style:solid;border-left-color:var(--ink)}
+.tree ul.rep>li:last-child{border-left-color:transparent}
+.tree ul.rep>li:before{border-style:solid;border-color:var(--ink)}
+.tree ul.first{padding-left:0}
+.key{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:12px;color:var(--mut);margin-top:20px}
+.key i{display:inline-block;width:28px;border-top:1px solid var(--ink);vertical-align:middle;margin-right:8px}
+.key i.dash{border-top:1px dashed var(--mut)}
+.node.dim{opacity:.25}
+@media(max-width:760px){.branches{grid-template-columns:minmax(0,1fr)}}
+/* directory */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--rule);border-top:2px solid var(--ink);padding:18px 18px 16px;display:flex;flex-direction:column;gap:14px}
+.card:target{border-color:var(--ox)}
+.card header{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.card h3{font-size:18px}
+.card header p{margin:3px 0 0;font-size:13px;color:var(--body)}
+.ext{text-align:right;flex:none}
+.ext b{display:block;font-family:var(--num);font-weight:400;font-size:34px;line-height:1;letter-spacing:.04em}
+.ext b.none{color:var(--mut)}
+.ext span{font-size:11px;color:var(--mut)}
+dl{margin:0}
+.card dl{display:grid;grid-template-columns:52px minmax(0,1fr);gap:6px 10px;font-size:14px;font-variant-numeric:tabular-nums;border-top:1px solid var(--rule);padding-top:12px}
+.card dt{color:var(--mut);font-size:12px;padding-top:2px}.card dd{margin:0;overflow-wrap:anywhere}
+.card em{color:var(--mut);font-style:normal}
+.card>.btn,.card>p{margin-top:auto}
+.office{margin-top:22px;padding-top:16px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:12px 48px;font-size:14px}
+.office b{display:block}
+/* faq, glossary, meetings */
+.fg{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:8px 32px;padding-block:20px;border-top:1px solid var(--rule)}
+.fg:first-child{border-top:0;padding-top:0}
+.fg h3{grid-row:span 30;color:var(--ox);font-size:13px;padding-top:12px}
+.fg details{grid-column:2;border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;font-weight:600;padding:12px 28px 12px 0;list-style:none;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:4px;top:11px;color:var(--ox);font-size:18px;font-weight:500}
+details[open] summary:after{content:"\2212"}
+details p{color:var(--body);max-width:66ch;padding-bottom:6px}
+@media(max-width:700px){.fg{grid-template-columns:minmax(0,1fr)}.fg h3{grid-row:auto;padding:0}.fg details{grid-column:1}}
+.gl{columns:2 340px;column-gap:40px}
+.term{break-inside:avoid;padding:11px 0;border-bottom:1px solid var(--rule)}
+.term dt{font-family:var(--num);letter-spacing:.06em;font-size:17px}
+.term dd{margin:2px 0 0;color:var(--body);font-size:14px}
+.mtg{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:8px 32px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.when b{display:block;font-family:var(--num);font-weight:400;font-size:22px;letter-spacing:.05em;text-transform:uppercase}
+.when span{font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
+.mtg ol{margin:8px 0 0;padding-left:20px;color:var(--body);font-size:14px}
+@media(max-width:600px){.mtg{grid-template-columns:minmax(0,1fr)}}
+.rules{margin-top:20px;font-size:13px;color:var(--mut)}
+#none{padding-top:40px}
+footer{margin-top:72px;border-top:1px solid var(--ink);padding-block:22px 40px;font-size:13px;color:var(--mut)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+footer b{color:var(--ink);letter-spacing:.14em;font-size:12px}
+dialog{border:0;padding:0;background:var(--night);color:var(--cream);width:min(360px,calc(100vw - 32px));max-height:calc(100vh - 32px);text-align:center}
+dialog::backdrop{background:rgba(10,10,9,.82)}
+dialog .in{padding:24px 22px 20px}
+dialog h3{font-family:var(--num);font-weight:400;font-size:26px;letter-spacing:.05em;text-transform:uppercase}
+dialog p{color:#a8a397;font-size:13px;margin:4px 0 16px}
+dialog .code{background:#fff;line-height:0;margin:0 auto;max-width:300px}
+dialog .code svg{width:100%;height:auto}
+dialog .btn{background:var(--cream);color:var(--night);border-color:var(--cream);width:100%}
+@media print{.bar,.btn,.cp,.dial{display:none!important}.cover{background:none;color:#000;padding:0}.cover .sub,.cover .stats b{color:#000}.card,.mtg,.term{break-inside:avoid}:root{--bg:#fff;--paper:#fff;--ink:#000;--body:#222;--mut:#555}.node.lead{background:#fff;color:#000;border-color:#000}}
+</style></head><body>
+<header class="cover"><div class="wrap">
+ <div>
+  <div class="brand">EDEN PARTNER GROUP</div>
+  <h1>The Eden<br>Book</h1>
+  <div class="sub">Who’s who, how to reach them, and what we mean.</div>
+  <div class="stats"><span><b>{{NP}}</b>people</span><span><b>{{NQ}}</b>questions</span><span><b>{{NG}}</b>terms</span><span><b>5</b>standing meetings</span></div>
+ </div>
+ <div class="dial" aria-hidden="true"><img src="data:image/png;base64,{{GLOBE}}" alt=""></div>
+</div></header>
+<div class="bar"><div class="wrap">
+ <div class="find"><input id="q" type="search" placeholder="Search the book" aria-label="Search the Eden Book" autocomplete="off"></div>
+ <nav aria-label="Sections"><a href="#handbook">Handbook</a><a href="#org">Org chart</a><a href="#directory">Directory</a><a href="#faq">FAQ</a><a href="#glossary">Glossary</a><a href="#meetings">Meetings</a></nav>
+</div></div>
+<main class="wrap">
+<p id="none" class="mut" role="status" hidden>Nothing matches. Try a first name, a term like PTC, or a word like PTO.</p>
+
+<section id="handbook"><div class="hb" data-s="handbook sign acknowledgement policy">
+ <div><b>Every team member signs the handbook acknowledgement on their desk page by their second scorecard.</b><span class="small">Team Handbook 2027 <span class="tc">draft</span></span></div>
+ <a class="btn" href="{{HB}}" target="_blank" rel="noopener">Open the handbook</a>
+</div></section>
+
+<section id="org"><div class="sh"><h2>Org chart</h2><p>Select a name for contact details.</p></div>{{ORG}}</section>
+
+<section id="directory"><div class="sh"><h2>Directory</h2><p>Work lines only. “Share my card” shows a code a phone camera can save as a contact.</p></div>
+<div class="cards">{{CARDS}}</div>
+<div class="office" data-s="office address boise vancouver website suite 170">
+ <div><b>Boise office</b>3320 N. Milwaukee St., Suite 170<br>Boise, Idaho 83704</div>
+ <div><b>Vancouver, Washington</b>Remote team, Pacific hours</div>
+ <div><b>Web</b><a href="https://edenpartnergroup.com" target="_blank" rel="noopener">edenpartnergroup.com</a></div>
+</div></section>
+
+<section id="faq"><div class="sh"><h2>FAQ</h2><p>The first-months questions.</p></div>{{FAQ}}</section>
+
+<section id="glossary"><div class="sh"><h2>Glossary</h2><p>What Eden means when it says it.</p></div><dl class="gl">{{GLOSS}}</dl></section>
+
+<section id="meetings"><div class="sh"><h2>Standing meetings</h2><p>Times are shown Pacific / Mountain.</p></div>{{MEET}}
+<p class="rules" data-s="meeting colours tags agenda rules tomato tangerine grape">No agenda, no meeting. Can’t-miss meetings carry a tag and a calendar colour: [LEAD] Tomato, [1:1] Tangerine, [DEV] Grape.</p></section>
+</main>
+<footer><div class="wrap"><div><b>EDEN PARTNER GROUP</b><br>edenpartnergroup.com</div><div>Keep this current: tell leadership what’s missing.<br>Last updated 1 Jan 2027. For the Eden team.</div></div></footer>
+
+<dialog id="dlg" aria-labelledby="dn"><div class="in"><h3 id="dn"></h3><p id="dt"></p><div class="code" id="dc"></div><p style="margin-top:14px">Point a phone camera at the code to save the contact.</p><button class="btn" type="button" id="dx">Close</button></div></dialog>
+{{QRS}}
+<script>
+(()=>{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const dlg=$('#dlg');
+$$('.share').forEach(b=>b.addEventListener('click',()=>{const t=$('#qr-'+b.dataset.k);$('#dn').textContent=t.dataset.n;$('#dt').textContent=t.dataset.t;$('#dc').replaceChildren(t.content.cloneNode(true));dlg.showModal?dlg.showModal():dlg.setAttribute('open','')}));
+$('#dx').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+$$('.cp').forEach(b=>b.addEventListener('click',()=>{const done=t=>{b.textContent=t;setTimeout(()=>b.textContent='Copy',1600)};try{navigator.clipboard.writeText(b.dataset.c).then(()=>done('Copied'),()=>done('Select the text to copy'))}catch(e){done('Select the text to copy')}}));
+const norm=s=>s.toLowerCase().replace(/[’']/g,'');
+const items=$$('[data-s]:not(.node)').map(el=>({el,t:norm((el.dataset.s||'')+' '+el.textContent)}));
+const nodes=$$('.node').map(el=>({el,t:norm(el.dataset.s)}));
+$('#q').addEventListener('input',e=>{
+ const words=norm(e.target.value).split(/\s+/).filter(Boolean), on=words.length>0;
+ const hit=t=>words.every(w=>t.includes(w));
+ items.forEach(i=>{i.el.hidden=on&&!hit(i.t);if(i.el.tagName==='DETAILS')i.el.open=on&&!i.el.hidden});
+ let orgHit=0;nodes.forEach(n=>{const h=!on||hit(n.t);n.el.classList.toggle('dim',!h);if(h)orgHit++});
+ $$('.fg').forEach(g=>g.hidden=!g.querySelector('details:not([hidden])'));
+ let any=0;$$('main section').forEach(s=>{const v=!on||(s.id==='org'?orgHit>0:!!s.querySelector('[data-s]:not([hidden])'));s.hidden=!v;if(v)any++});
+ $('#none').hidden=any>0;
+ if(on){const top=$('main').getBoundingClientRect().top+scrollY-$('.bar').offsetHeight;if(scrollY>top)scrollTo(0,top)}
+});
+const links=$$('nav a');
+if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)links.forEach(a=>a.setAttribute('aria-current',a.hash==='#'+x.target.id))}),{rootMargin:'-30% 0px -60% 0px'});$$('main section').forEach(s=>io.observe(s))}
+})();
+</script>
+</body></html>

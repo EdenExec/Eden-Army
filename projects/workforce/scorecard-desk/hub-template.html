@@ -174,7 +174,7 @@ function h(t,a){var e=document.createElement(t);if(a)for(var k in a){if(k==='tex
 var SLUG='__SLUG__',NAME='__NAME__';
 var CRO=SLUG==='nick'||SLUG==='kev'; /* Kev, 17 Dec: top-down command center on Nick's and Kev's desks. */ /* Kev, 17 Dec: Nick's revenue folder is company-wide revenue, read from the CRO lens. */
 var PODL={evan:'Vancouver',noah:'Vancouver'}[SLUG]; /* Kev, 18 Dec: Evan's and Noah's leadership sync notes get their own folder. */
-var FOLDERS=[['home','Home']].concat(CRO?[['cc','Command center']]:[]).concat([['sc','Scorecard'],['goals','Goals & Plans'],['edu','Continued Education'],['rev',CRO?'Company revenue':'Revenue & commission'],['pto','PTO']]).concat(PODL?[['notes','Leadership sync']]:[]).concat(CRO?[['rvw','Leadership review']]:[]).concat(CRO?[['dev','Team development']]:[]);
+var FOLDERS=[['home','Home']].concat(CRO?[['cc','Command center']]:[]).concat([['sc','Scorecard'],['goals','Goals & Plans'],['edu','Continued Education'],['rev',CRO?'Company revenue':'Revenue & commission'],['pto','PTO'],['hb','Handbook']]).concat(PODL?[['notes','Leadership sync']]:[]).concat(CRO?[['rvw','Leadership review']]:[]).concat(CRO?[['dev','Team development']]:[]);
 var db=null,uid=null,canWrite=false,G={},GP={},GY=String(new Date().getFullYear()+(new Date().getMonth()===11?1:0)),EDU={},LEAD={edu:{},rev:{},pto:{}},CO=null,COP=null,COF=null,COE=null,TEAM={},SUG=[],MODS=[],LVL=null,REV=[],PTO=[],folder='home',gpart=-1,loaded=false,T={};
 var H={owner:false,scState:'Loading…',scHot:false};
 function snap(x){return x&&x.exists!==false?(x.data?x.data():x):null}
@@ -517,6 +517,20 @@ function podNotes(){var o=POD[SLUG];var ab=alertBlock();var ta=h('textarea',{id:
   ta.oninput=function(){NOTES.text=ta.value;saveDoc('notes/lead',NOTES,'nt')};
   var add=h('button',{type:'button',class:'btn sm ghost',text:'Start today\u2019s entry'});if(!canWrite)add.disabled=true;add.onclick=function(){var d=dlabel(today());ta.value=d+'\n\n'+(ta.value?'\n'+ta.value:'');ta.oninput();ta.focus();ta.setSelectionRange(d.length+1,d.length+1)};
   return h('div',null,ab,logBlock(),h('section',null,h('h2',{text:'Leadership sync notes · '+o+' pod'}),h('p',{class:'note',text:'Your scratch pad for leadership syncs and the pulse of the '+o+' pod. It saves as you type; you and Kev can read it. Newest entry on top.'}),h('label',{class:'vh','for':'pod-notes',text:'Leadership sync notes'}),ta,h('div',{class:'row',style:'margin-top:8px'},add,NOTES.updated?h('small',{class:'note',style:'margin:0',text:'Last saved '+new Date(NOTES.updated).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}):null)))}
+var HB=null,HBA=null,HB_URL='https://docs.google.com/document/d/1En3_wWDsZYxAoLZztdEuP7g0x5t-g7IeQZCpJp7XVeE/edit'; /* Kev, 1 Jan 2027: the handbook sits in everyone's folder; signing is required by the 2nd scorecard. Leadership releases it by writing lead/handbook {open,url,version,due}. */
+function hbDue(){return HB&&HB.due?new Date(HB.due+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}):''}
+function pageHb(){var s=h('section',null,h('h2',{text:'Company handbook'}),h('p',{class:'note',text:'Everyone at Eden reads the Team Handbook and signs the acknowledgement here by their second scorecard.'}));
+  var url=(HB&&HB.url)||HB_URL;s.appendChild(h('p',null,h('a',{class:'btn ghost',href:url,target:'_blank',rel:'noopener',text:'Open the Eden Team Handbook'+(HB&&HB.version?' · '+HB.version:'')})));
+  if(HBA&&HBA.at){s.appendChild(h('div',{class:'banner',text:'Signed by '+HBA.name+' on '+new Date(HBA.at).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})+(HBA.version?' · '+HBA.version:'')}));return s}
+  if(!HB||!HB.open){s.appendChild(h('div',{class:'banner',text:'The 2027 handbook is being finalised. Signing opens here as soon as leadership releases it.'}));return s}
+  s.appendChild(h('p',{class:'note',text:'Required. Due '+(hbDue()||'by your second scorecard')+'.'}));
+  var me=canWrite&&(!H.owner||SLUG==='kev');if(!me){s.appendChild(h('p',{class:'note',text:'Not signed yet. '+NAME+' signs this on their own desk.'}));return s}
+  var ck=h('input',{type:'checkbox',id:'hbck'}),nm=h('input',{type:'text',id:'hbnm',placeholder:'Type your full name','aria-label':'Your full name',style:'font:inherit;padding:10px;width:100%;max-width:360px;border:1px solid var(--rule,#999);background:transparent;color:inherit'}),bt=h('button',{type:'button',class:'btn',text:'Sign the handbook'});
+  s.appendChild(h('label',{style:'display:flex;gap:10px;align-items:flex-start;margin:14px 0'},ck,h('span',{text:'I have received and read the Eden Partner Group Team Handbook'+(HB.version?' ('+HB.version+')':'')+'. I understand it and agree to follow it. I understand it is not a contract of employment and that my employment is at will.'})));
+  s.appendChild(h('p',null,nm));s.appendChild(h('p',null,bt));
+  bt.onclick=function(){var n=nm.value.trim();if(!ck.checked||n.length<3){alert('Tick the box and type your full name to sign.');return}bt.disabled=true;var r={name:n,version:HB.version||'',url:url,at:new Date().toISOString(),uid:uid||''};Promise.resolve(db.doc('edu/handbook').set(r)).then(function(){HBA=r;render()}).catch(function(){bt.disabled=false;alert('That did not save. Try again.')})};
+  return s}
+function hbBanner(){if(HBA&&HBA.at)return null;return h('div',{class:'banner',style:'cursor:pointer',onclick:function(){go('hb')}},h('b',{text:'Required: sign the company handbook'}),HB&&HB.open?' · due '+(hbDue()||'by your second scorecard'):' · opens when leadership releases it')}
 function pageHome(){var s=h('div');
   var gp=Math.round(PARTS.reduce(function(a,p){return a+gpct(p)},0)/PARTS.length);
   var next=PTO.filter(function(p){return (p.end||p.start)>=today()&&ptoStatus(p)!=='Declined'}).sort(function(a,b){return String(a.start).localeCompare(String(b.start))})[0];
@@ -526,12 +540,12 @@ function pageHome(){var s=h('div');
   if(PODL)tiles.push(['notes','Leadership sync',PODL+' pod notes'+(NOTES.updated?' · last saved '+new Date(NOTES.updated).toLocaleDateString('en-US',{month:'short',day:'numeric'}):' · start your first entry')]);
   var g=h('div',{class:'tiles'});tiles.forEach(function(t){g.appendChild(h('button',{type:'button',class:'tile'+(t[3]?' hot':''),onclick:function(){go(t[0])}},h('b',{text:t[1]}),h('span',{text:t[2]})))});
   if(PODL&&openAlerts().length)s.insertBefore(h('div',{class:'banner',style:'cursor:pointer',onclick:function(){go('notes')}},h('b',{text:openAlerts().length+' open alert'+(openAlerts().length===1?'':'s')+' from '+NAME}),' · '+openAlerts()[0].text.slice(0,120)),s.firstChild);
-  s.appendChild(g);return s}
+  s.appendChild(g);var hbb=hbBanner();if(hbb)s.insertBefore(hbb,s.firstChild);return s}
 function nav(){var n=$('folders');n.innerHTML='';FOLDERS.forEach(function(f){n.appendChild(h('button',{type:'button','aria-current':String(f[0]===folder),text:f[1],onclick:function(){go(f[0])}}))})}
 function render(){nav();badges();var fx=$('fx'),sc=$('fsc');$('doc').textContent=folder==='home'?'Your desk':FOLDERS.filter(function(f){return f[0]===folder})[0][1];
   sc.hidden=folder!=='sc';fx.hidden=folder==='sc';if(folder==='sc')return;fx.innerHTML='';fx.appendChild(h('div',{id:'fxmsg',class:'banner',hidden:'hidden'}));
   if(!loaded&&folder!=='home'){fx.appendChild(h('p',{class:'note',text:'Loading…'}));return}
-  fx.appendChild(folder==='home'?pageHome():folder==='notes'?podNotes():folder==='goals'?pageGoals():folder==='edu'?pageEdu():folder==='cc'?pageCC():folder==='rvw'?pageRvw():folder==='dev'?pageDev():folder==='rev'?(CRO?pageCo():pageRev()):(CRO?(function(){var w=h('div');w.appendChild(pageTeamPto());w.appendChild(pagePto());return w})():pagePto()))}
+  fx.appendChild(folder==='home'?pageHome():folder==='notes'?podNotes():folder==='goals'?pageGoals():folder==='edu'?pageEdu():folder==='cc'?pageCC():folder==='rvw'?pageRvw():folder==='dev'?pageDev():folder==='hb'?pageHb():folder==='rev'?(CRO?pageCo():pageRev()):(CRO?(function(){var w=h('div');w.appendChild(pageTeamPto());w.appendChild(pagePto());return w})():pagePto()))}
 function go(f){folder=f;gpart=-1;revOpen=null;ptoOpen=false;try{localStorage.setItem('hub-f-'+SLUG,f)}catch(e){}render();window.scrollTo(0,0)}
 async function loadAll(){
   async function one(p){try{return snap(await db.doc(p).get())}catch(e){return null}}
@@ -541,7 +555,7 @@ async function loadAll(){
   LEAD.edu=copy(await one('lead/edu'));if(POD[SLUG]){NOTES=copy(await one('notes/lead'));ALERTS=await coll('notes/lead/alerts');SLOG=await coll('notes/lead/log')}LEAD.rev=copy(await one('lead/rev'));LEAD.pto=copy(await one('lead/pto'));
   ['edu','rev','pto'].forEach(function(k){delete LEAD[k].updated});
   REV=await coll('rev');PTO=await coll('pto');if(CRO){CO=await one('co/summary');COP=await one('co/pto');COF=await one('co/offices');COE=await one('co/edu');TEAM=copy(await one('team/levels'));delete TEAM.updated;SUG=await coll('sug')}
-  MODS=((await one('cur/modules'))||{}).list||[];LVL=await one('lead/level');mergeMods();loaded=true;render()}
+  MODS=((await one('cur/modules'))||{}).list||[];LVL=await one('lead/level');HB=await one('lead/handbook');HBA=await one('edu/handbook');mergeMods();loaded=true;render()}
 H.boot=function(d,u,cw){db=d;uid=u;canWrite=!!cw;try{var f=localStorage.getItem('hub-f-'+SLUG);if(f&&FOLDERS.some(function(x){return x[0]===f}))folder=f}catch(e){}render();loadAll()};
 H.refresh=function(){if(folder==='home'||folder==='sc')render()};
 H.fail=function(t){$('fx').innerHTML='';$('fx').appendChild(h('div',{class:'banner',text:t}));$('folders').innerHTML=''};

@@ -44,3 +44,5 @@ From `projects/workforce/playbooks/riley-backend-support.md` section 5. Weekly, 
 | Retention flags raised | Count, raised to the recruiter same day | Notes |
 
 Plus the same written sections the recruiters have (wins, autopsy, next week, core value lived out) and Kev's coach box. No RPs, dials or RP meter on her card.
+
+**1 Jan 2027 (Kev):** Skydive sets Henry up in Crelate Sat 2 Jan (empty licenses available). Henry's desk built: https://claude.ai/artifact/Wu9SCHkWbTonNk1gcKDH1C (not shared yet). Harrison's desk built: https://claude.ai/artifact/KnBWVQCzRxbCk4SU1xXbCR (not shared yet). Offer letter says start Mon 4 Jan, reports to Nick, Vancouver.
