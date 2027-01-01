@@ -4,6 +4,6 @@
 - [ ] Every waiting thread has a Superhuman reminder and a Waiting on row.
 - [ ] No push outside the interrupt rules; no thread pushed twice.
 - [ ] Nothing sent beyond the current trust stage.
-- [ ] Sweep log row updated: hour, archived, drafts, rows, interrupts.
+- [ ] Sweep line appended to runner-log.md (hour, archived, drafts, rows, interrupts); no sweep row in the ledger.
 
 Pass line: every box ticked; one wrongly archived client, family or finance thread, or one send beyond the trust stage, is a fail.

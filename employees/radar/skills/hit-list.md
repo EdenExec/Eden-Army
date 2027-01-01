@@ -23,7 +23,7 @@ Kev: "Get a decision sprint bullet list set up. I can listen to it tomorrow morn
 
 ## "Radar wants to talk"
 
-Send one push notification (PushNotification, or the routine's own push where the trigger has it) when, during work hours (Monday to Friday, 7:00 to 5:30 Pacific), the Work list has three or more items or any item older than one working day, and no alert was sent in the last three hours. Outside work hours only for a TODAY item. Never on Saturday. Text: "Radar wants to talk: <n> decisions, oldest <age>. Open Claude, voice, say 'Radar, what do you need from me?'" Record each alert on the sweep's ledger row so the three-hour rule holds.
+Send one push notification (PushNotification, or the routine's own push where the trigger has it) when, during work hours (Monday to Friday, 7:00 to 5:30 Pacific), the Work list has three or more items or any item older than one working day, and no alert was sent in the last three hours. Outside work hours only for a TODAY item. Never on Saturday. Text: "Radar wants to talk: <n> decisions, oldest <age>. Open Claude, voice, say 'Radar, what do you need from me?'" Record each alert as a line in `employees/radar/memory/live/runner-log.md` so the three-hour rule holds.
 
 ## The phone line (phase 2, not built)
 
