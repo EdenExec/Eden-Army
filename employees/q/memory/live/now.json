@@ -1,8 +1,8 @@
 {
-  "task": "t-202701010022-qcrd: ZoomInfo credit watch now turns its month over at Pacific midnight (uncommitted). Still open: Henry Demsky's Crelate login (t-202612242358-hnry).",
+  "task": "t-202701011825-qlgt: office-prep now gives a desk with no light the computed one (uncommitted). Earlier, t-202701010022-qcrd: ZoomInfo month turnover at Pacific midnight. Still open: Henry Demsky's Crelate login (t-202612242358-hnry).",
   "since": "2026-12-25T00:45:00Z",
   "state": "blocked",
   "blockedOn": "Nick (or Kev): create Henry Demsky's Crelate login, before Fri 1 Jan if possible and no later than Mon 4 Jan.",
   "next": "Once the login exists, add its user id to Henry's ids in workshop/workforce/recruiting-board.ts (needed before the Thu 7 Jan prefill). Round Table picker (ROSTER, SC_ROSTER) is Dean's publish item.",
-  "updated": "2027-01-01T00:46:00Z"
+  "updated": "2027-01-01T18:46:30Z"
 }

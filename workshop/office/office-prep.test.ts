@@ -65,6 +65,18 @@ describe("office-prep (the ticket runner's floor refresh)", () => {
     assert.deepEqual(JSON.parse(readFileSync(host.file_path, "utf8")), { id: "host", light: "reply", counts: { reply: 2 }, lastHeard: "2026-10-26T20:00:00Z" });
   });
 
+  test("out: a live Jenny's desk with no light takes the computed light and counts", () => {
+    const d = dump(), outbox = join(d, "outbox"), dest = join(d, "dest");
+    mkdirSync(outbox);
+    writeFileSync(join(d, "existing.json"), JSON.stringify({ "agents/host": { version: 3, data: { id: "host", lastHeard: "2026-10-22T00:00:00Z" } } }));
+    writeFileSync(join(outbox, "batch-1.json"), JSON.stringify({ writes: [
+      { op: "set", collection: "agents", doc_id: "host", data: { id: "host", light: "urgent", counts: { urgent: 10 }, lastHeard: "2026-10-26T20:00:00Z" }, if_version: 3 },
+      { op: "set", collection: "meta", doc_id: "sync", data: { skipped: ["inbox replies (pass --inbox)"] }, if_version: 1 },
+    ] }));
+    prep("out", outbox, d, dest);
+    const host = (JSON.parse(readFileSync(join(dest, "writes.json"), "utf8")) as { doc_id: string; file_path: string }[]).find((w) => w.doc_id === "host")!;
+    assert.deepEqual(JSON.parse(readFileSync(host.file_path, "utf8")), { id: "host", light: "urgent", counts: { urgent: 10 }, lastHeard: "2026-10-26T20:00:00Z" });
+  });
   test("in: the Team Hub jobs are read-only input for the Client work bench, never versioned or written back", () => {
     const d = dump(), v = join(d, "versions.json");
     mkdirSync(join(d, "jobs"));

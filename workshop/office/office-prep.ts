@@ -121,7 +121,7 @@ function prepOut(outbox: string, dump: string, dest: string): void {
   // Jenny's desk still refreshes (lastHeard, task, tickets) every run, but keeps the light and counts the last inbox sweep gave it.
   const keepLight = (w: Write): Write => {
     const prior = (existing as Record<string, { data?: { light?: unknown; counts?: unknown } }>)["agents/host"]?.data;
-    return held.includes("sync-inbox-") && w.op === "set" && w.collection === "agents" && w.doc_id === "host" && prior && w.data
+    return held.includes("sync-inbox-") && w.op === "set" && w.collection === "agents" && w.doc_id === "host" && prior?.light !== undefined && w.data
       ? { ...w, data: { ...(w.data as object), light: prior.light, counts: prior.counts } } : w;
   };
   // A failed Crelate pull falls back to the repo's board file, which can be days old: never write that over a newer document (Q, 27 Dec 2026).
