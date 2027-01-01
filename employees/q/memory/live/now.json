@@ -1,5 +1,5 @@
 {
-  "task": "t-202701011825-qlgt: office-prep now gives a desk with no light the computed one (uncommitted). Earlier, t-202701010022-qcrd: ZoomInfo month turnover at Pacific midnight. Still open: Henry Demsky's Crelate login (t-202612242358-hnry).",
+  "task": "t-202701011825-qlgt: office-prep now gives a desk with no light the computed one (pushed as e206248b). Earlier, t-202701010022-qcrd: ZoomInfo month turnover at Pacific midnight. Still open: Henry Demsky's Crelate login (t-202612242358-hnry).",
   "since": "2026-12-25T00:45:00Z",
   "state": "blocked",
   "blockedOn": "Nick (or Kev): create Henry Demsky's Crelate login, before Fri 1 Jan if possible and no later than Mon 4 Jan.",
