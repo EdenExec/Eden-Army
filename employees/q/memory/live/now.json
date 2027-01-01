@@ -1,8 +1,8 @@
 {
-  "task": "t-202612242358-hnry: Henry Demsky added to the board roster (start 2027-01-01, no Crelate id yet). Prefill and scorecard-rows skip people not yet started or counted. Workforce tests 61/61; npm test 504/525, same 21 failures as before the change.",
+  "task": "t-202701010022-qcrd: ZoomInfo credit watch now turns its month over at Pacific midnight (uncommitted). Still open: Henry Demsky's Crelate login (t-202612242358-hnry).",
   "since": "2026-12-25T00:45:00Z",
   "state": "blocked",
   "blockedOn": "Nick (or Kev): create Henry Demsky's Crelate login, before Fri 1 Jan if possible and no later than Mon 4 Jan.",
-  "next": "Once the login exists, add its user id to Henry's ids in workshop/workforce/recruiting-board.ts (needed before the Thu 7 Jan prefill). Change is uncommitted. Round Table picker (ROSTER, SC_ROSTER) is Dean's publish item.",
-  "updated": "2026-12-25T00:55:00Z"
+  "next": "Once the login exists, add its user id to Henry's ids in workshop/workforce/recruiting-board.ts (needed before the Thu 7 Jan prefill). Round Table picker (ROSTER, SC_ROSTER) is Dean's publish item.",
+  "updated": "2027-01-01T00:46:00Z"
 }

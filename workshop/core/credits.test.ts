@@ -33,3 +33,11 @@ test("week and month totals per seat, a month-end pace, and flags", () => {
   assert.equal(d.month, "2026-11");
   assert.ok(!/@|\$/.test(JSON.stringify(d)));
 });
+
+test("the month turns over at Pacific midnight, not UTC midnight", () => {
+  const md = "- 2026-12-31 · seat a · paid credits 40";
+  const before = buildCredits(md, new Date("2027-01-01T00:20:00Z"));   // Thu 31 Dec 4:20pm PT
+  assert.deepEqual([before.month, before.seats[0]!.monthPaid, before.runs], ["2026-12", 40, 1]);
+  const after = buildCredits(md, new Date("2027-01-01T08:30:00Z"));    // Fri 1 Jan 12:30am PT
+  assert.deepEqual([after.month, after.seats[0]!.monthPaid, after.runs], ["2027-01", 0, 0]);
+});

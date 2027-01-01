@@ -10,6 +10,7 @@ export type CreditsDoc = { schema: 1; source: string; asOf: string; month: strin
 
 const DAY = 86_400_000;
 const ymd = (ms: number) => new Date(ms).toISOString().slice(0, 10);
+const pacificDay = (d: Date) => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
 /** Monday of the week holding a date (YYYY-MM-DD, treated as a calendar day). */
 export function mondayOf(date: string): string { const d = new Date(date + "T12:00:00Z"); return ymd(d.getTime() - ((d.getUTCDay() + 6) % 7) * DAY); }
 
@@ -26,7 +27,7 @@ export function parseLine(line: string): CreditLine | null {
 
 /** Per seat: paid credits this week and this month, a straight-line month-end projection, and a flag. */
 export function buildCredits(md: string, now: Date, cap = SEAT_CAP): CreditsDoc {
-  const today = ymd(now.getTime()), month = today.slice(0, 7), weekOf = mondayOf(today);
+  const today = pacificDay(now), month = today.slice(0, 7), weekOf = mondayOf(today);
   const lines = md.split(/\r?\n/).map(parseLine).filter((x): x is CreditLine => !!x && x.date <= today);
   const dim = new Date(Date.UTC(+month.slice(0, 4), +month.slice(5, 7), 0)).getUTCDate(), dayN = +today.slice(8, 10);
   const by = new Map<string, CreditLine[]>();
